@@ -1,30 +1,62 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-CHAPTER 195 H.P. 301 - L.D. 379
+PART CCCCC
 
-An Act to Amend the Lobster Fishing Owner and Operator Laws to Allow Limited Charter Vessel Operation
+Sec. CCCCC-1. 5 MRSA §1513, sub-§5 is enacted to read:
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+5. Death benefits. The Governor shall allocate funds from the Maine Rainy Day Fund as needed to pay benefits due pursuant to Title 25, chapter 195-A. Allocations may be made upon written request of the Chief of the State Police, State Fire Marshal or Director of Maine Emergency Medical Services, and after consultation with the State Budget Officer.
 
-Whereas, the 90-day period may not terminate until after the fishing season has begun; and
+Sec. CCCCC-2. 5 MRSA §18005, sub-§2, as amended by PL 1991, c. 885, Pt. E, §12 and affected by §47, is further amended to read:
 
-Whereas, the changes made in this Act will affect this year's fishing season; and
+2. Workers' compensation or similar law. The amount payable under this article must be reduced by any amount received by the surviving spouse and dependent child or dependent children under former Title 39, the Workers' Compensation Act or Title 39-A, Part 1, the Maine Workers' Compensation Act of 1992, or a similar law. For purposes of this article, a death benefit paid to a law enforcement officer, firefighter or emergency medical services person under Title 25, chapter 195-A is not considered a benefit paid under a "similar law" and may not be used to reduce the amount payable under this article.
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+A. Lump-sum settlements of benefits that would reduce the accidental death benefits under this subsection must be prorated on a monthly basis in an equitable manner prescribed by the board. B. The prorated lump-sum settlement amounts must reduce the accidental death benefits payable monthly under this article.
 
-Be it enacted by the People of the State of Maine as follows:
+Sec. CCCCC-3. 5 MRSA §18605, sub-§2, as amended by PL 1991, c. 885, Pt. E, §16 and affected by §47, is further amended to read:
 
-Sec. 1. 12 MRSA §6431-E, sub-§3, ¶¶C and D, as enacted by PL 1997, c. 693, §1 and affected by §3, are amended to read:
+2. Workers' compensation or similar law. The amount payable under this article must be reduced by any amount received by the surviving spouse and dependent child or dependent children under former Title 39, the Workers' Compensation Act or Title 39-A, Part 1, the Maine Workers' Compensation Act of 1992, or a similar law. For purposes of this article, a death benefit paid to a law enforcement officer, firefighter or emergency medical services person under Title 25, chapter 195-A is not considered a benefit paid under a "similar law" and may not be used to reduce the amount payable under this article.
 
-C. Documents to the commissioner by December 31, 2000 that that person fished for or took lobsters during the qualifying period in each of calendar years 1995, 1996 and 1997 from the same vessel and that vessel did not have on board an individual who meets the criteria of subsection 2, paragraph A or B. A person may not qualify for the exemption under this paragraph unless that person continues to fish for or take lobsters from the vessel from which the person harvested lobsters during the qualifying period in each of calendar years 1995, 1996 and 1997, or from a replacement vessel; or D. An individual, partnership, corporation or other entity documents to the commissioner by December 31, 2000 that that individual or partnership, corporation or other entity rented, leased or otherwise made available that vessel to the holder of a Class I, Class II or Class III lobster and crab fishing license during the qualifying period in each of calendar years 1995, 1996 and 1997 for the purpose of fishing for or taking lobsters. A person authorized under this paragraph may fish for or take lobsters only from the vessel that was made available during the qualifying period in each of calendar years 1995, 1996 and 1997, or a replacement vessel . ; or
+A. Lump-sum settlements of benefits that would reduce the accidental death benefits under this subsection must be prorated on a monthly basis in an equitable manner prescribed by the board. B. The prorated lump-sum settlement amounts must reduce the accidental death benefits payable monthly under this article.
 
-Sec. 2. 12 MRSA §6431-E, sub-§3, ¶E is enacted to read:
+Sec. CCCCC-4. 25 MRSA c. 195-A is enacted to read:
 
-E. The person is licensed by the United States Coast Guard to operate a passenger-carrying vessel in coastal waters. The vessel must be inspected by the United States Coast Guard and documented and licensed by the United States Coast Guard to carry passengers. By June 30, 2001, the owner of the vessel shall document to the commissioner that the vessel was utilized to fish for or take lobsters with paying passengers on board during the qualifying period in each of calendar years 1995, 1996 and 1997. The owner of the vessel shall notify the commissioner in writing on an annual basis, prior to the vessel being utilized to fish for or take lobsters, of the name and lobster license number of any person who will be using the vessel to fish for lobster during that calendar year. A person authorized under this paragraph may fish for or take lobsters only from the vessel that was made available during the qualifying period in each of calendar years 1995, 1996 and 1997, or a replacement vessel. No more than 40 lobster traps may be fished from that vessel.
+CHAPTER 195-A DEATH BENEFITS FOR LAW ENFORCEMENT OFFICERS, FIREFIGHTERS AND EMERGENCY MEDICAL SERVICES PERSONS WHO DIE WHILE IN THE LINE OF DUTY
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+§1611. Definitions
 
-Effective May 16, 2001.
+As used in this chapter, unless the context otherwise indicates, the following terms have the following meanings.
+
+1. Chief. "Chief" means the Chief of the State Police.
+
+2. Director. "Director" means the Director of Maine Emergency Medical Services as defined in Title 32, section 83, subsection 10-A.
+
+3. Emergency medical services person. "Emergency medical services person" has the same meaning as in Title 20-A, section 12552, subsection 1-C.
+
+4. Firefighter. "Firefighter" means an active municipal firefighter or an active volunteer firefighter, as defined in Title 30-A, section 3151.
+
+5. Law enforcement officer or officer. "Law enforcement officer" or "officer" means an active state police officer, municipal police officer, county sheriff, deputy sheriff, game warden, fire marshal, liquor enforcement officer or marine patrol officer in this State.
+
+§1612. Death benefit
+
+1. Amount; recipients. In a case in which the chief determines under rules adopted pursuant to this section that a law enforcement officer has died while in the line of duty or in a case in which the State Fire Marshal determines under rules adopted pursuant to this section that a firefighter has died while in the line of duty or in a case in which the director determines under rules adopted pursuant to this section that an emergency medical services person has died while in the line of duty, the State shall pay a benefit of $50,000 as follows:
+
+A. If there is no surviving child of the firefighter, law enforcement officer or emergency medical services person, to the surviving spouse of the person; B. If there is a surviving child or children and a surviving spouse of the firefighter, law enforcement officer or emergency medical services person, 1/2 to the surviving child or children in equal shares and 1/2 to the surviving spouse; C. If there is no surviving spouse of the firefighter, law enforcement officer or emergency medical services person, to the child or children in equal shares; or D. If there is no surviving child or spouse, to the parent or parents of the firefighter, law enforcement officer or emergency medical services person in equal shares.
+
+2. Interim benefit payment. Interim benefits may be paid as follows.
+
+A. When the State Fire Marshal determines upon showing of need and prior to final action that the death of a firefighter is a death for which a benefit will probably be paid, the State Fire Marshal may make an interim benefit payment not exceeding $3,000 to the individual or individuals entitled to receive a benefit under subsection 1 in the manner set out in subsection 1. B. When the chief determines upon showing of need and prior to final action that the death of an officer is a death for which a benefit will probably be paid, the chief may make an interim benefit payment not exceeding $3,000 to the individual or individuals entitled to receive a benefit under subsection 1 in the manner set out in subsection 1. C. When the director determines upon showing of need and prior to final action that the death of an emergency medical services person is a death for which a benefit will probably be paid, the director may make an interim benefit payment not exceeding $3,000 to the individual or individuals entitled to receive a benefit under subsection 1 in the manner set out in subsection 1.
+
+3. Deduction of interim payment. The State Fire Marshal, the chief or the director, as the case may be, shall deduct the amount of an interim payment made pursuant to subsection 2 from the amount of any final benefit paid to the individual or individuals entitled to receive a benefit under subsection 1.
+
+4. Repayment of interim payment; waiver. If a final benefit is not paid, the recipient or recipients of any interim payment under subsection 2 are liable for repayment of the amount received. The State Fire Marshal in the case of a firefighter, the chief in the case of a law enforcement officer or the director in the case of an emergency medical services person may waive all or part of the repayment if that official determines that undue hardship would result from that repayment.
+
+5. Execution or attachment prohibited. A benefit paid under this section is not subject to execution or attachment.
+
+6. Other benefits. The $50,000 benefit payable under this section may not be considered a benefit paid under "similar law" for purposes of Title 5, sections 18005 and 18605 and may not be used to reduce any accidental death benefit amount payable under those provisions or under any other provision of law.
+
+7. Payment from the Maine Rainy Day Fund. Benefits are payable from the Maine Rainy Day Fund as provided in Title 5, section 1513.
+
+8. Rulemaking. The State Fire Marshal, the chief and the Emergency Medical Services' Board shall adopt rules to carry out the purposes of this section. Rules adopted pursuant to this section are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
