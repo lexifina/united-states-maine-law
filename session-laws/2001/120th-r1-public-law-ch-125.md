@@ -1,80 +1,72 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-CHAPTER 125 S.P. 451 - L.D. 1505
+PART E
 
-An Act to Streamline the Administration of the Potato Marketing Improvement Fund
+Sec. E-1. 24-A MRSA §2701, sub-§2, ¶C, as enacted by PL 1995, c. 332, Pt. J, §1, is amended to read:
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+C. Section Sections 2736, 2736-A, 2736-B and 2736-C applies apply to:
 
-Whereas, the efficient administration of the Potato Marketing Improvement Fund enhances the benefits of the program; and
+(1) Association groups as defined by section 2805-A, except associations of employers; and (2) Other groups as defined by section 2808 , except employee leasing companies registered pursuant to Title 32, chapter 125 .
 
-Whereas, the changes in administration proposed by this Act can most expeditiously be implemented at the beginning of the next fiscal year; and
+Sec. E-2. 24-A MRSA §2736-C, sub-§3, ¶A, as amended by PL 1997, c. 445, §9 and affected by §32, is further amended to read:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+A. Coverage must be guaranteed to all residents of this State other than those eligible without paying a premium for Medicare Part A. On or after January 1, 1998, coverage must be guaranteed to all legally domiciled federally eligible individuals, as defined in section 2848, regardless of the length of time they have been legally domiciled in this State. Except for federally eligible individuals, coverage need not be issued to an individual whose coverage was terminated for nonpayment of premiums during the previous 91 days or for fraud or intentional misrepresentation of material fact during the previous 12 months. When a managed care plan, as defined by section 4301, provides coverage a carrier may:
 
-Be it enacted by the People of the State of Maine as follows:
+(1) Deny coverage to individuals who neither live nor reside within the approved service area of the plan for at least 6 months of each year; and (2) Deny coverage to individuals if the carrier has demonstrated to the superintendent's satisfaction that:
 
-Sec. 1. 7 MRSA §972, as amended by PL 1989, c. 503, Pt. B, §42, is further amended to read:
+(a) The carrier does not have the capacity to deliver services adequately to additional enrollees within all or a designated part of its service area because of its obligations to existing enrollees; and (b) The carrier is applying this provision uniformly to individuals and groups without regard to any health-related factor.
 
-§972. Potato Marketing Improvement Committee
+A carrier that denies coverage in accordance with this paragraph may not enroll individuals residing within the area subject to denial of coverage or groups or subgroups within the service that area for a period of 180 days after the date of the first denial of coverage.
 
-There is established an advisory committee, as authorized by Title 5, section 12004-H, subsection 10, of 10 members to be known as the Potato Marketing Improvement Committee. The Potato Marketing Improvement Committee shall advise the commissioner on the development and implementation of improved potato marketing systems, including the modernization, construction and operation of storage and central packing facilities. The Potato Marketing Improvement Committee shall also advise the commissioner concerning the funding and expenditures of the Potato Marketing Improvement Fund created pursuant to Title 10, section 973 1023-N . The commissioner shall appoint one member representing the University of Maine System, one member representing the Farmers Home Administration, one member representing the Farm Credit System, one member representing the Department of Economic and Community Development and one member representing the public. Each executive council established pursuant to Title 36, section 4603, subsection 3, shall appoint one person to serve as a member of the committee. The commissioner and the executive councils shall appoint as members persons with education, training or experience relevant to the development and implementation of improved potato marketing systems, including the modernization, construction and operation of storage and central packing facilities and with an understanding of the importance of those facilities for potato quality and marketing. When the commissioner finds it appropriate, the members representing the Farmers Home Administration and the Farm Credit System may serve as a loan review committee and advise the commissioner, on a confidential basis, on applications for funding.
+Sec. E-3. 24-A MRSA §2808-B, sub-§1, ¶D, as repealed and replaced by PL 1997, c. 445, §12 and affected by §32, is amended to read:
 
-Sec. 2. 7 MRSA §973, as amended by PL 1993, c. 699, §5, is repealed.
+D. "Eligible group" means any person, firm, corporation, partnership, association or subgroup engaged actively in a business that employed an average of 50 or fewer eligible employees during the preceding calendar year , more of whom are employed within this State than in any other state .
 
-Sec. 3. 7 MRSA §973-A is enacted to read:
+(1) If an employer was not in existence throughout the preceding calendar year, the determination must be based on the average number of employees that the employer is reasonably expected to employ on business days in the current calendar year. (2) In determining the number of eligible employees, companies that are affiliated companies or that are eligible to file a combined tax return for purposes of state taxation are considered one employer. (3) A group is not an eligible group if there is any one other state where there are more eligible employees than are employed within this State and the group had coverage in that state or is eligible for guaranteed issuance of coverage in that state.
 
-§973-A. Administration of Potato Marketing Improvement Fund
+Sec. E-4. 24-A MRSA §2808-B, sub-§2, ¶E, as repealed and replaced by PL 1999, c. 256, Pt. E, §1, is amended to read:
 
-The commissioner shall administer the Potato Marketing Improvement Fund established under Title 10, section 1023-N.
+E. The superintendent may exempt from the requirements of this subsection authorize a carrier to establish a separate community rate for an association group organized pursuant to section 2805-A or a trustee group organized pursuant to section 2806 that offers a , as long as association group membership or eligibility for participation in the trustee group is not conditional on health status, claims experience or other risk selection criteria and all small group health plan plans offered by the carrier through that association or trustee group :
 
-Sec. 4. 7 MRSA §974-A, sub-§2, as amended by PL 1999, c. 127, Pt. A, §14, is further amended to read:
+(1) Complies Are otherwise in compliance with the premium rate requirements of this subsection; and (2) Guarantees issuance and renewal to all persons and their dependents within Are offered on a guaranteed issue basis to all eligible employers that are members of the association or are eligible to participate in the trustee group except that a professional association may require that a minimum percentage of the eligible professionals employed by a subgroup be members of the association in order for the subgroup to be eligible for issuance or renewal of coverage through the association. The minimum percentage must not exceed 90%. For purposes of this subparagraph, "professional association" means an association that:
 
-2. State loan interest rate. The interest rate for state loans is 5%. Loans current on April 21, 1988 must be renegotiated to an interest rate of 5%.
+(a) Serves a single profession that requires a significant amount of education, training or experience or a license or certificate from a state authority to practice that profession; (b) Has been actively in existence for 5 years; (c) Has a constitution and bylaws or other analogous governing documents; (d) Has been formed and maintained in good faith for purposes other than obtaining insurance; (e) Is not owned or controlled by a carrier or affiliated with a carrier; (f) Does not make membership in the association conditional on health status or claims experience; (g) Has a least 1,000 members if it is a national association; 200 members if it is a state or local association; (h) All members and dependents of members are eligible for coverage regardless of health status or claims experience; and (i) Is governed by a board of directors and sponsors annual meetings of its members.
 
-A fee for administrative costs, which must be at a rate set by rule by the commissioner upon consultation with the Potato Marketing Improvement Committee but which that may not exceed 1% of the loan, must be charged on all loans made for projects, the total cost of which exceeds $50,000. This fee must be deposited in the fund Potato Marketing Improvement Fund .
+Producers may only market association memberships, accept applications for membership or sign up members in the professional association where the individuals are actively engaged in or directly related to the profession represented by the professional association.
 
-Sec. 5. 7 MRSA §977 is enacted to read:
+Sec. E-5. 24-A MRSA §2848, sub-§1-B, as amended by PL 1999, c. 256, Pt. L, §2, is further amended by amending the last blocked paragraph to read:
 
-§977. Potato Marketing Improvement Fund Operating Account
+For purposes of this subsection, a "period of continuing federally creditable coverage" means a period in which an individual has maintained federally creditable coverage through one or more plans or programs, with no break in coverage exceeding 63 days. In calculating the aggregate length of a period of continuing federally creditable coverage that includes one or more breaks in coverage, only the time actually covered is counted. A waiting period is not counted as a break in coverage if the individual has other federally creditable coverage during this period. For purposes of this subsection and subsection 1-C, "group health plan" has the same meaning as specified in the federal Public Health Service Act, Title XXVII, Section 2791(a).
 
-There is established a Potato Marketing Improvement Fund Operating Account. This account draws funds from the Potato Marketing Improvement Fund established in Title 10, section 1023-N on a periodic basis to be determined by the department to cover the costs of administering the fund and any grants made.
+Sec. E-6. 24-A MRSA §2849, sub-§4, as repealed and replaced by PL 1993, c. 349, §53, is repealed.
 
-Sec. 6. 10 MRSA §1023-N is enacted to read:
+Sec. E-7. 24-A MRSA §2849-B, sub-§2, ¶A, as amended by PL 1999, c. 36, §2, is further amended to read:
 
-§1023-N. Potato Marketing Improvement Fund
+A. That person was covered under an individual or group contract or policy issued by any nonprofit hospital or medical service organization, insurer, health maintenance organization, or was covered under an uninsured employee benefit plan that provides payment for health services received by employees and their dependents or a governmental program, including, but not limited to, those listed in section 2848, subsection 1-B, paragraph A, subparagraphs (3) to (10). For purposes of this section, the individual or group policy under which the person is seeking coverage is the "succeeding policy." The group or individual contract or policy or the , uninsured employee benefit plan or governmental program that previously covered the person is the "prior contract or policy"; and
 
-There is created a fund known as the Potato Marketing Improvement Fund, referred to in this section as the "fund." The fund must be deposited with and maintained by the authority. The fund must be administered by the Commissioner of Agriculture, Food and Rural Resources in accordance with Title 7, chapter 103, subchapter X. All money received by the authority from any source for the development and implementation of an improved storage, packing and marketing program must be credited to the fund. Any money credited to the fund from the issuance of bonds on behalf of the State for agricultural development may be used only for the purposes of state loans as prescribed by Title 7, section 974-A to provide assistance to farmers for the design, construction, improvement, support and operation of storage, packing and marketing facilities and to pay the administrative costs of processing loan applications and servicing and administering the fund and loans and grants made therein, to the extent that the costs exceed the fee for administrative costs established by Title 7, section 974-A, subsection 2. Repayment of these loans and interest on the loans must be credited to the fund to be available for making additional state loans for the same purposes, except that any interest earned on the cash balance of the fund may be used for the grants authorized by Title 7, section 975-A. In order to provide additional amounts for loans, the Commissioner of Agriculture, Food and Rural Resources, at the commissioner's discretion, may take such actions and enter into such agreements as may be necessary to sell or assign up to $2,000,000 in the aggregate principal amount of loans and undivided interests in a pool of loans and assign or pledge any mortgage or other security to the authority, under the terms and conditions the commissioner considers advisable. The assignment and related transactions may not result in indebtedness of the State. The proceeds of the sale or assignment must be credited to the fund and used for the purposes authorized in this section.
+Sec. E-8. 24-A MRSA §2849-B, sub-§3, as amended by PL 1999, c. 256, Pt. L, §7, is further amended to read:
 
-A purchaser of a modern storage facility that was previously financed with a state loan from the fund may receive a loan under the conditions of this section. Mortgages obtained from the fund may be assumed by subsequent purchasers of the property. The Department of Agriculture, Food and Rural Resources shall adopt rules concerning the purchase of existing buildings.
+3. Exception for late enrollees. Notwithstanding subsection 2, this section does not provide continuity of coverage for a late enrollee except as provided in this subsection. A late enrollee may be excluded from coverage for a waiting period of not more than 12 months based on medical underwriting or preexisting conditions. If a shorter waiting period or no waiting period is imposed, coverage for the late enrollee may exclude preexisting conditions for the lesser of 18 months, reduced by any federally creditable coverage, or 12 months. The exclusion is subject to the limitations set forth in section 1850 2850 . For purposes of this section, a "late enrollee" is a person who requests enrollment in a group plan following the initial enrollment period provided under the terms of the plan, except that a person is not a late enrollee if:
 
-Rules adopted pursuant to this section are routine technical rules as defined in Title 5, chapter 375, subchapter II-A. These rules must include provisions that ensure that such purchases are in keeping with the purposes and intent of this subchapter and of Private and Special Law 1981, chapters 65 and 75. They must also include a definition of a modern storage facility.
+A. The request for enrollment is made within 30 days after termination of coverage under a prior contract or policy and the individual did not request coverage initially under the succeeding contract or policy or terminated coverage under the succeeding contract because that individual was covered under a prior contract or policy and:
 
-Sec. 7. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act.
+(1) Coverage under that contract or policy ceased because the individual became ineligible for reasons other than fraud or material misrepresentation, including, but not limited to, termination of employment, termination of the group policy or group contract under which the individual was covered, death of a spouse or divorce; or (2) Employer contributions toward that coverage were terminated;
 
-2001-02 2002-03
+B. A court has ordered that coverage be provided for a spouse or minor child under a covered employee's plan and the request for coverage is made within 30 days after issuance of the court order; C-1. That person was covered by the Cub Care program under Title 22, section 3174-R, and the request for replacement coverage is made while coverage is in effect or within 30 days from the termination of coverage; or D. That person was previously ineligible for coverage and the request for enrollment is made within 30 days of the date the person becomes eligible.
 
-AGRICULTURE, FOOD AND RURAL RESOURCES, DEPARTMENT OF Market and Production Development, Division of
+Sec. E-9. 24-A MRSA §2850, sub-§1-A, as enacted by PL 1997, c. 445, §28 and affected by §32, is repealed and the following enacted in its place:
 
-Positions - Legislative Count (1.000) (1.000) Personal Services $63,582 $65,402 All Other 116,033 104,210
+1-A. Definitions. As used in this section, unless the context otherwise indicates, the following terms have the following meanings.
 
-__________ __________
+A. "Date of enrollment" means the effective date of coverage or, if earlier, the first day of the waiting period for such coverage. B. "Preexisting condition exclusion," with respect to coverage, means a limitation or exclusion of benefits relating to a condition based on the fact or perception that the condition was present, or that the person was at particularized risk of developing the condition, before the date of enrollment for coverage, whether or not any medical advice, diagnosis, care or treatment was recommended or received before that date.
 
-TOTAL $179,615 $169,612
+Sec. E-10. 24-A MRSA §2850-B, sub-§3, as enacted by PL 1997, c. 445, §30 and affected by §32, is amended by amending the first paragraph to read:
 
-Potato Marketing Improvement Fund
+3. Renewal. Renewal Coverage may not be cancelled, and renewal must be guaranteed to all individuals, to all groups and to all eligible members and their dependents in those groups except:
 
-Positions - Legislative Count (-1.000) (-1.000) Personal Services ($63,582) ($65,402) All Other (116,033) (104,210)
+Sec. E-11. 24-A MRSA §2850-B, sub-§4, ¶B, as enacted by PL 1997, c. 445, §30 and affected by §32, is amended to read:
 
-__________ __________
-
-TOTAL ($179,615) ($169,612)
-
-DEPARTMENT OF AGRICULTURE, FOOD AND RURAL RESOURCES ____________ ____________ TOTAL $0 $0
-
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect July 1, 2001.
-
-Effective July 1, 2001.
+B. Carriers that cease to write new small group business continue to be governed by section 2808-B with respect to business conducted after that section small group contracts in force and their renewal or replacement contracts .
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
