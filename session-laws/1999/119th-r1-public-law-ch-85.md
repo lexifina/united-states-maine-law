@@ -1,58 +1,68 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 85
 
-H.P. 899 - L.D. 1256
+H.P. 516 - L.D. 723
 
-Resolve, to Establish a Task Force to Study the Operation of and Support for the Board of Environmental Protection
+An Act to Establish a Marine Recreation Fishing Conservation and Management Fund and a Marine Recreational Fishing Advisory Council
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, there is an immediate need to review the structure and operation of the Board of Environmental Protection to determine whether the board's decision-making process is fair and responsible; and
+Sec. 1. 5 MRSA §12004-I, sub-§57-D is enacted to read:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+57-D. Marine Resources Marine Recreational Fishing Advisory Council None 12 MRSA §6033 Sec. 2. 12 MRSA §6024, sub-§1-A, as amended by PL 1995, c. 382, §2, is further amended to read: 1-A. Appointment; composition; term; compensation. The Marine Resources Advisory Council, established by Title 5, section 12004-G, subsection 27, consists of 15 members. The Chair of the Lobster Advisory Council is an and the chair of the Marine Recreational Fishing Advisory Council are ex officio member members of the council. Each other member is appointed by the Governor and is subject to review by the joint standing committee of the Legislature having jurisdiction over marine resources and to confirmation by the Legislature. Seven members must be persons who are licensed under this Part to engage in commercial harvesting activities. Those 7 members are selected by the Governor from names recommended to the Governor by groups representing commercial harvesting interests. Each member must represent a different commercial harvesting activity, except that none of those 7 members may represent lobster harvesters. The remaining 7 6 members must include one person who represents recreational marine fishing interests, one public member, 4 persons who hold a nonharvesting-related license under this Part and one person representing the aquaculture industry. The Governor shall select the person to represent the aquaculture industry from among the names recommended by the aquaculture industry. The composition of the council must reflect a geographical distribution along the coast. All appointed members are appointed for a term of 3 years, except a vacancy must be filled in the same manner as an original member for the unexpired portion of the term. An appointed member may not serve for more than 2 consecutive terms. Appointed members serve until their successors are appointed. The Chair of the Lobster Advisory Council and the chair of the Marine Recreational Fishing Advisory Council shall serve until a new Chair of the Lobster Advisory Council or a new chair of the Marine Recreational Fishing Advisory Council, respectively, is chosen. Members are compensated as provided in Title 5, chapter 379. Sec. 3. 12 MRSA §6032 is enacted to read: §6032. Marine Recreation Fishing Conservation and Management Fund The Marine Recreation Fishing Conservation and Management Fund, referred to in this section as the "fund," is established within the department. The commissioner may receive on behalf of the fund funds from any source. The purpose of the fund is to support activities related to the management and development of marine recreation fisheries. All money received into the fund must be used for the purposes of the fund. Unexpended balances in the fund at the end of the fiscal year do not lapse but must be carried forward to the next fiscal year to be used for the purposes of the fund. Any interest earned on the money in the fund must be credited to the fund. By February 1st of each year, the commissioner shall report to the joint standing committee of the Legislature having jurisdiction over marine resource matters on the amount of money collected in the fund and all expenditures made from the fund in the previous fiscal year. Sec. 4. 12 MRSA §6033 is enacted to read: §6033. Marine Recreational Fishing Advisory Council 1. Appointment; composition. The Marine Recreational Fishing Advisory Council, referred to in this section as the "council" and established by Title 5, section 12004-I, subsection 57-D, consists of 9 members. The commissioner shall appoint the members as follows: A. Four members representing the State's recreational marine fisheries. These members must reflect a geographical distribution along the coast; B. Three members representing the party charter boat industry; C. One member representing tackle shop owners; and D. One member representing the commercial fishing industry. 2. Term. A council member serves for a 3-year term and continues serving until a successor is duly appointed and qualified. An appointed member may not serve for more than 2 consecutive terms. In the case of a vacancy, the commissioner shall fill promptly the vacancy. 3. Quorum. A quorum is a majority of the current members of the council. 4. Chair and officers. The council shall annually elect one of its members to serve as chair for a one-year term. The council may select other officers and designate their duties. 5. Meetings. The council shall meet at least 4 times a year. It may also meet at other times at the call of the chair or the chair's designee or the commissioner or the commissioner's designee. 6. Purpose. The council shall advise the commissioner on activities of the department that relate to marine recreational fishing and shall make recommendations to the commissioner concerning expenditures from the Marine Recreation Fishing Conservation and Management Fund for the purposes described in section 6032. The council may investigate problems affecting marine recreational fishing and make recommendations to the commissioner and the Marine Resources Advisory Council concerning its investigations. The council may review current recreational fishing research programs and plans for research and submit to the commissioner and the Marine Resources Advisory Council, annually, its recommendations on those programs and plans. Sec. 5. Transition. The Commissioner of Marine Resources shall make all appointments necessary under this Act not later than 90 days following the effective date of this Act. Notwithstanding the Maine Revised Statutes, Title 12, section 6033, subsection 2, the commissioner shall make initial appointments to the Marine Recreational Fishing Advisory Council so that 3 members serve for one year, 3 members serve for 2 years and 3 members serve for 3 years. Sec. 6. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act. 1999-00 2000-01 MARINE RESOURCES, DEPARTMENT OF Bureau of Resource Management All Other $500 $500 Provides for the allocation of funds from the Marine Recreation Fishing Conservation and Management Fund to support activities related to the management and development of marine recreational fisheries. Effective September 18, 1999, unless otherwise indicated. Revisor of Statutes Homepage Subject Index Search Laws of Maine Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 (207) 287-1650 Fax: (207) 287-6468 Contact the Office of the Revisor of Statutes
 
-Sec. 1. The Task Force to Study the Operation of and Support for the Board of Environmental Protection established. Resolved: That the Task Force to Study the Operation of and Support for the Board of Environmental Protection, referred to in this resolve as the "task force," is established; and be it further
+57-D. Marine Resources | Marine Recreational Fishing Advisory Council | None | 12 MRSA §6033
 
-Sec. 2. Membership; chair. Resolved: That the task force consists of no more than 6 members of the Joint Standing Committee on Natural Resources, appointed as follows:
+57-D. Marine Resources
 
-1. No more than 2 members of the Senate, appointed by the President of the Senate; and
+Marine Recreational Fishing Advisory Council
 
-2. No more than 4 members of the House of Representatives, appointed by the Speaker of the House.
+None
 
-The first named Senate member is the Senate chair of the task force and the first named House member is the House chair.
+12 MRSA §6033
 
-Sec. 3. Appointments; convening of task force. Resolved: That all appointments must be made no later than 30 days following the effective date of this resolve. The appointing authorities shall notify the Executive Director of the Legislative Council upon making their appointments. Within 15 days after appointment of all members, the chair shall call and convene the first meeting of the task force; and be it further
+Sec. 2. 12 MRSA §6024, sub-§1-A, as amended by PL 1995, c. 382, §2, is further amended to read:
 
-Sec. 4. Duties. Resolved: That the task force shall review the structure and operation of the Board of Environmental Protection to determine whether the board is operating as an independent body or as part of the executive branch of government, whether the board has adequate administrative and technical staff and whether the board's structure and operation provide for credible, fair and responsible public participation in the decision-making process. In reviewing the board, the task force shall invite the participation of interested parties, including representatives of environmental groups, representatives of business interests and property owners; and be it further
+1-A. Appointment; composition; term; compensation. The Marine Resources Advisory Council, established by Title 5, section 12004-G, subsection 27, consists of 15 members. The Chair of the Lobster Advisory Council is an and the chair of the Marine Recreational Fishing Advisory Council are ex officio member members of the council. Each other member is appointed by the Governor and is subject to review by the joint standing committee of the Legislature having jurisdiction over marine resources and to confirmation by the Legislature. Seven members must be persons who are licensed under this Part to engage in commercial harvesting activities. Those 7 members are selected by the Governor from names recommended to the Governor by groups representing commercial harvesting interests. Each member must represent a different commercial harvesting activity, except that none of those 7 members may represent lobster harvesters. The remaining 7 6 members must include one person who represents recreational marine fishing interests, one public member, 4 persons who hold a nonharvesting-related license under this Part and one person representing the aquaculture industry. The Governor shall select the person to represent the aquaculture industry from among the names recommended by the aquaculture industry. The composition of the council must reflect a geographical distribution along the coast. All appointed members are appointed for a term of 3 years, except a vacancy must be filled in the same manner as an original member for the unexpired portion of the term. An appointed member may not serve for more than 2 consecutive terms. Appointed members serve until their successors are appointed. The Chair of the Lobster Advisory Council and the chair of the Marine Recreational Fishing Advisory Council shall serve until a new Chair of the Lobster Advisory Council or a new chair of the Marine Recreational Fishing Advisory Council, respectively, is chosen. Members are compensated as provided in Title 5, chapter 379.
 
-Sec. 5. Meetings. Resolved: That the task force may hold 5 meetings, and one of the meetings may be a public hearing; and be it further
+Sec. 3. 12 MRSA §6032 is enacted to read:
 
-Sec. 6. Compensation. Resolved: That the members of the task force are entitled to receive the legislative per diem, as defined in the Maine Revised Statutes, Title 3, section 2 and reimbursement for travel and other necessary expenses for attendance at authorized meetings of the task force; and be it further
+§6032. Marine Recreation Fishing Conservation and Management Fund
 
-Sec. 7. Staff assistance. Resolved: That upon approval of the Legislative Council, the Office of Policy and Legal Analysis shall provide necessary staffing services to the task force; and be it further
+The Marine Recreation Fishing Conservation and Management Fund, referred to in this section as the "fund," is established within the department. The commissioner may receive on behalf of the fund funds from any source. The purpose of the fund is to support activities related to the management and development of marine recreation fisheries. All money received into the fund must be used for the purposes of the fund. Unexpended balances in the fund at the end of the fiscal year do not lapse but must be carried forward to the next fiscal year to be used for the purposes of the fund. Any interest earned on the money in the fund must be credited to the fund. By February 1st of each year, the commissioner shall report to the joint standing committee of the Legislature having jurisdiction over marine resource matters on the amount of money collected in the fund and all expenditures made from the fund in the previous fiscal year.
 
-Sec. 8. Task force budget. Resolved: That the chair of the task force, with assistance from the task force staff, shall administer the task force's budget. Within 10 days after its first meeting, the task force shall present a work plan and proposed budget to the Legislative Council for approval. The task force may not incur expenses that would result in the task force exceeding its approved budget; and be it further
+Sec. 4. 12 MRSA §6033 is enacted to read:
 
-Sec. 9. Report. Resolved: That by December 1, 1999 the task force shall submit a report with its findings to the Joint Standing Committee on Natural Resources. The Joint Standing Committee on Natural Resources shall report out a bill to the Second Regular Session of the 119th Legislature concerning findings of the task force. If the task force requires a limited extension of time to conclude its study and make its report, it may apply to the Legislative Council, which may grant the extension; and be it further
+§6033. Marine Recreational Fishing Advisory Council
 
-Sec. 10. Appropriation. Resolved: That the following funds are appropriated from the General Fund to carry out the purposes of this resolve.
+1. Appointment; composition. The Marine Recreational Fishing Advisory Council, referred to in this section as the "council" and established by Title 5, section 12004-I, subsection 57-D, consists of 9 members. The commissioner shall appoint the members as follows:
 
-1999-00
+A. Four members representing the State's recreational marine fisheries. These members must reflect a geographical distribution along the coast; B. Three members representing the party charter boat industry; C. One member representing tackle shop owners; and D. One member representing the commercial fishing industry.
 
-LEGISLATURE
+2. Term. A council member serves for a 3-year term and continues serving until a successor is duly appointed and qualified. An appointed member may not serve for more than 2 consecutive terms. In the case of a vacancy, the commissioner shall fill promptly the vacancy.
 
-Task Force to Study the Operation of and Support for the Board of Environmental Protection
+3. Quorum. A quorum is a majority of the current members of the council.
 
-Personal Services $1,650 All Other 3,000
+4. Chair and officers. The council shall annually elect one of its members to serve as chair for a one-year term. The council may select other officers and designate their duties.
 
-Provides funds for the per diem and expenses of legislative members of the Task Force to Study the Operation of and Support for the Board of Environmental Protection, one public hearing and printing costs for the required report.
+5. Meetings. The council shall meet at least 4 times a year. It may also meet at other times at the call of the chair or the chair's designee or the commissioner or the commissioner's designee.
 
-LEGISLATURE ____________ TOTAL $4,650
+6. Purpose. The council shall advise the commissioner on activities of the department that relate to marine recreational fishing and shall make recommendations to the commissioner concerning expenditures from the Marine Recreation Fishing Conservation and Management Fund for the purposes described in section 6032. The council may investigate problems affecting marine recreational fishing and make recommendations to the commissioner and the Marine Resources Advisory Council concerning its investigations. The council may review current recreational fishing research programs and plans for research and submit to the commissioner and the Marine Resources Advisory Council, annually, its recommendations on those programs and plans.
 
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+Sec. 5. Transition. The Commissioner of Marine Resources shall make all appointments necessary under this Act not later than 90 days following the effective date of this Act. Notwithstanding the Maine Revised Statutes, Title 12, section 6033, subsection 2, the commissioner shall make initial appointments to the Marine Recreational Fishing Advisory Council so that 3 members serve for one year, 3 members serve for 2 years and 3 members serve for 3 years.
 
-Effective June 17, 1999.
+Sec. 6. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act.
+
+1999-00 2000-01
+
+MARINE RESOURCES, DEPARTMENT OF Bureau of Resource Management
+
+All Other $500 $500
+
+Provides for the allocation of funds from the Marine Recreation Fishing Conservation and Management Fund to support activities related to the management and development of marine recreational fisheries.
+
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
