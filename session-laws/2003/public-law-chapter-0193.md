@@ -1,0 +1,137 @@
+# An Act Regarding the Suspension of Licenses for Failure To Pay a Fine
+
+LD 701 pg. 1 | PUBLIC Law Chapter 193 Download Chapter Text |  | PUBLIC Law Chapter 193 |  | Download Chapter Text | LR 1417 Item 1
+
+ | PUBLIC Law Chapter 193 | 
+
+Download Chapter Text
+
+CHAPTER 193 H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1.  10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2.  10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions |  | CHAPTER 193 | CHAPTER 193 |  | H.P. 518 - L.D. 701 | H.P. 518 - L.D. 701 |  | An Act Regarding the Suspension of Licenses for Failure To | An Act Regarding the Suspension of Licenses for Failure To |  | Pay a Fine | Pay a Fine |  | Be it enacted by the People of the State of Maine as follows: | Be it enacted by the People of the State of Maine as follows: |  | Sec. 1.  10 MRSA §8005-A is enacted to read: |  | Sec. 1.  10 MRSA §8005-A is enacted to read: |  | §8005-A.__Licensees not in compliance with court-ordered fine, | §8005-A.__Licensees not in compliance with court-ordered fine, |  | fee or restitution; license qualifications and | fee or restitution; license qualifications and |  | conditions | conditions |  | In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. |  | In addition to other qualifications for licensure or | registration and conditions for continuing eligibility to hold a | license as required by bureaus, boards and commissions within or | affiliated with the department, applicants for licensure or | registration, licensees renewing their licenses and existing | licensees may not hold any such license when there has been a | court-ordered suspension of that license as provided by Title 14, | sections 3141 and 3142. |  | Sec. 2.  10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: |  | Sec. 2.  10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and | affected by Pt. E, §2, is further amended to read: |  | §8006. Licensees not in compliance with court | §8006. Licensees not in compliance with court |  | order of support and other court orders; enforcement of | order of support and other court orders; enforcement of |  | parental support obligations and suspensions | parental support obligations and suspensions
+
+CHAPTER 193 H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+CHAPTER 193 H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+CHAPTER 193 H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+CHAPTER 193 H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+CHAPTER 193 H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | CHAPTER 193 | CHAPTER 193
+
+CHAPTER 193
+
+H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+H.P. 518 - L.D. 701 An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | H.P. 518 - L.D. 701 | H.P. 518 - L.D. 701
+
+H.P. 518 - L.D. 701
+
+An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+An Act Regarding the Suspension of Licenses for Failure To Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | An Act Regarding the Suspension of Licenses for Failure To | An Act Regarding the Suspension of Licenses for Failure To
+
+An Act Regarding the Suspension of Licenses for Failure To
+
+Pay a Fine Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | Pay a Fine | Pay a Fine
+
+Pay a Fine
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | Be it enacted by the People of the State of Maine as follows: | Be it enacted by the People of the State of Maine as follows:
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+Sec. 1. 10 MRSA §8005-A is enacted to read: §8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | Sec. 1.  10 MRSA §8005-A is enacted to read: |  | Sec. 1.  10 MRSA §8005-A is enacted to read:
+
+ | Sec. 1.  10 MRSA §8005-A is enacted to read:
+
+§8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+§8005-A.__Licensees not in compliance with court-ordered fine, fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | §8005-A.__Licensees not in compliance with court-ordered fine, | §8005-A.__Licensees not in compliance with court-ordered fine,
+
+§8005-A.__Licensees not in compliance with court-ordered fine,
+
+fee or restitution; license qualifications and conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | fee or restitution; license qualifications and | fee or restitution; license qualifications and
+
+fee or restitution; license qualifications and
+
+conditions In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | conditions | conditions
+
+conditions
+
+In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | In addition to other qualifications for licensure or registration and conditions for continuing eligibility to hold a license as required by bureaus, boards and commissions within or affiliated with the department, applicants for licensure or registration, licensees renewing their licenses and existing licensees may not hold any such license when there has been a court-ordered suspension of that license as provided by Title 14, sections 3141 and 3142. |  | In addition to other qualifications for licensure or | registration and conditions for continuing eligibility to hold a | license as required by bureaus, boards and commissions within or | affiliated with the department, applicants for licensure or | registration, licensees renewing their licenses and existing | licensees may not hold any such license when there has been a | court-ordered suspension of that license as provided by Title 14, | sections 3141 and 3142.
+
+ | In addition to other qualifications for licensure or
+
+registration and conditions for continuing eligibility to hold a
+
+license as required by bureaus, boards and commissions within or
+
+affiliated with the department, applicants for licensure or
+
+registration, licensees renewing their licenses and existing
+
+licensees may not hold any such license when there has been a
+
+court-ordered suspension of that license as provided by Title 14,
+
+sections 3141 and 3142.
+
+Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+Sec. 2. 10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: §8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | Sec. 2.  10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and affected by Pt. E, §2, is further amended to read: |  | Sec. 2.  10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and | affected by Pt. E, §2, is further amended to read:
+
+ | Sec. 2.  10 MRSA §8006, as amended by PL 1995, c. 694, Pt. D, §8 and
+
+affected by Pt. E, §2, is further amended to read:
+
+§8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+§8006. Licensees not in compliance with court order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | §8006. Licensees not in compliance with court | §8006. Licensees not in compliance with court
+
+§8006. Licensees not in compliance with court
+
+order of support and other court orders; enforcement of parental support obligations and suspensions
+
+ | order of support and other court orders; enforcement of | order of support and other court orders; enforcement of
+
+order of support and other court orders; enforcement of
+
+parental support obligations and suspensions
+
+ | parental support obligations and suspensions | parental support obligations and suspensions
+
+parental support obligations and suspensions
+
+ |
