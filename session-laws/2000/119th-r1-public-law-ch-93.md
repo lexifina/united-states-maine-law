@@ -1,27 +1,27 @@
-### RESOLVES Second Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS Second Regular Session of the 119th
 
-CHAPTER 93 H.P. 1813 - L.D. 2544
+CHAPTER 93 H.P. 1892 - L.D. 2633
 
-Resolve, Regarding Legislative Review of Chapter 267: License Fees to Sell Nursery Stock, a Major Substantive Rule of the Department of Agriculture, Food and Rural Resources
+An Act to Implement the Recommendations of the Joint Standing Committee on Agriculture, Conservation and Forestry Relating to Review of the Maine Seed Potato Board Under the State Government Evaluation Act
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, the Maine Revised Statutes, Title 5, chapter 375, subchapter II-A requires legislative authorization before major substantive agency rules may be finally adopted by the agency; and
+Sec. 1. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Act.
 
-Whereas, the above-named major substantive rule has been submitted to the Legislature for review; and
+2000-01
 
-Whereas, immediate enactment of this resolve is necessary to record the Legislature's position on final adoption of the rule; and
+AGRICULTURE, FOOD AND RURAL RESOURCES, DEPARTMENT OF Maine Seed Potato Board
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+All Other $65,000 Capital Expenditures 35,000
 
-Sec. 1. Adoption. Resolved: That final adoption of Chapter 267: License Fees to Sell Nursery Stock, a provisionally adopted major substantive rule of the Department of Agriculture, Food and Rural Resources, that has been submitted to the Legislature for review pursuant to the Maine Revised Statutes, Title 5, chapter 375, subchapter II-A is authorized.
+Appropriates one-time funds for equipment, capital improvements and repairs at the Porter Nuclear Seed Facility. Funds appropriated for this purpose may not lapse but must be carried forward into the next fiscal year to be used for the same purpose.
 
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+DEPARTMENT OF AGRICULTURE, FOOD AND RURAL RESOURCES ____________ TOTAL $100,000
 
-Effective March 29, 2000.
+Effective August 11, 2000, unless otherwise indicated.
 
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
 
-About the 1999 Laws Of Maine
+About the 2nd Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
