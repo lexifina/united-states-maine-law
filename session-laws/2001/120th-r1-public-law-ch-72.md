@@ -1,90 +1,106 @@
-### PRIVATE & SPECIAL LAWS Second Regular Session of the 120th
+### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-CHAPTER 72 H.P. 1629 - L.D. 2129
+CHAPTER 72 H.P. 654 - L.D. 854
 
-An Act to Authorize a General Fund Bond Issue in the Amount of $25,000,000 to Build a New Correctional Facility in Machias and to Make Improvements to the Maine Correctional Center in South Windham
+An Act to Amend the Maine Insurance Code to Adopt Statutory Insurance Accounting Principles
 
-Preamble. Two thirds of both Houses of the Legislature deeming it necessary in accordance with the Constitution of Maine, Article IX, Section 14 to authorize the issuance of bonds on behalf of the State of Maine to build a new correctional facility in Machias and to make improvements to the Maine Correctional Center in South Windham. Be it enacted by the People of the State of Maine as follows:
+Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. Authorization of bonds to build a new correctional facility in Machias and make improvements to the Maine Correctional Center in South Windham. The Treasurer of State is authorized, under the direction of the Governor, to issue bonds in the name and on behalf of the State in an amount not exceeding $25,000,000 to build a new correctional facility in Machias and to make improvements to the Maine Correctional Center in South Windham as authorized by section 6. The bonds are a pledge of the full faith and credit of the State. The bonds may not run for a period longer than 10 years from the date of the original issue of the bonds. At the discretion of the Treasurer of State, with the approval of the Governor, any issuance of bonds may contain a call feature.
+Sec. 1. 24 MRSA §2301, sub-§9-A, ¶A, as enacted by PL 1993, c. 702, Pt. A, §1, is amended to read:
 
-Sec. 2. Records of bonds issued to be kept by the Treasurer of State. The Treasurer of State shall keep an account of each bond showing the number of the bond, the name of the successful bidder to whom sold, the amount received for the bond, the date of sale and the date when payable.
+A. A corporation subject to this chapter may invest funds in the same manner and to the same extent as domestic mutual insurers under the provisions of Title 24-A, chapter 13-A , except that such a corporation and shall maintain reserves for possible losses or fluctuation in the value of investments as contemplated in Title 24-A, section 921 901-A , subsection 6 2 . Those reserves must comprehend, at a minimum, an asset valuation reserve and an income maintenance reserve calculated by methods that are consistent with standards that have been adopted by the superintendent for management of investment risk by life and health insurers.
 
-Sec. 3. Sale; how negotiated; proceeds appropriated. The Treasurer of State may negotiate the sale of the bonds by direction of the Governor, but no bond may be loaned, pledged or hypothecated on behalf of the State. The proceeds of the sale of the bonds, which must be held by the Treasurer of State and paid by the Treasurer of State upon warrants drawn by the State Controller, are appropriated solely for the purposes set forth in this Act. Any unencumbered balances remaining at the completion of the project in section 6 lapse to the debt service account established for the retirement of these bonds.
+Sec. 2. 24 MRSA §2301, sub-§9-A, ¶H, as enacted by PL 1993, c. 702, Pt. A, §1, is amended to read:
 
-Sec. 4. Interest and debt retirement. The Treasurer of State shall pay interest due or accruing on any bonds issued under this Act and all sums coming due for payment of bonds at maturity.
+H. For corporations subject to this subsection, the following terms have the following meanings.
 
-Sec. 5. Disbursement of bond proceeds. The proceeds of the bonds must be expended as set out in section 6 under the direction and supervision of the Commissioner of Corrections.
+(1) "Admitted assets" means those assets owned by the corporation, as defined in recognized pursuant to Title 24-A, section 901 901-A , reduced in amount by any ap-plicable provision of this Title or Title 24-A. For purposes of applying the investment limitations of Title 24-A, chapter 13-A, the asset value must be that contained in the annual statement of the corporation as of December 31st of the year next preceding the making of the investment or contained in an audited financial report, as defined in Title 24-A, section 221-A, of more current origin prepared on the basis of statutory accounting principles. (2) "Subscriber reserves" means those reserves held by the corporation for the protection of subscribers that are the excess of the corporation's assets over its liabilities as set forth in the annual statement of the corporation as of December 31st of the year next preceding the making of the investment or contained in an audited financial report, as defined in Title 24-A, section 221-A, of more current origin prepared on the basis of statutory accounting principles;
 
-Sec. 6. Allocations from General Fund bond issue; capital repairs and improvements in public facilities. The proceeds of the sale of the bonds must be expended as designated in the following schedule.
+Sec. 3. 24 MRSA §2301, sub-§9-C, as enacted by PL 1993, c. 702, Pt. A, §1, is amended to read:
 
-CORRECTIONS, DEPARTMENT OF
+9-C. Health maintenance organizations. A corporation subject to this chapter is not required to maintain separate reserves or surplus with respect to the operations of a health maintenance organization that is not a separate legal entity. All assets of the corporation must be available to pay claims arising from corporate operations , other than with the exception of assets supporting reserves set aside in accordance with a plan for the continuation of benefits to health maintenance organization members under Title 24-A, section 4204, subsection 7 and assets supporting additional reserves as defined in Title 24-A, section 921, must be available to pay claims arising from corporate operations to the extent required by rules adopted by the superintendent pursuant to Title 24-A, section 901-A . A hospital or medical service corporation that establishes and maintains a health maintenance organization not organized as a separate legal entity shall maintain separate accounting for the health maintenance organization;
 
-Construct a new correctional $13,900,000
+Sec. 4. 24-A MRSA §222, sub-§2, ¶F, as amended by PL 1999, c. 113, §9, is further amended to read:
 
-facility in Machias to replace the
+F. "Subsidiary" of a specified person means an affiliate controlled by that person , directly or indirectly, through one or more intermediaries.
 
-existing Downeast Correctional
+Sec. 5. 24-A MRSA §222, sub-§8, ¶B, as enacted by PL 1975, c. 356, §1, is amended to read:
 
-Facility in Bucks Harbor in order to
+B. Every insurer subject to registration shall file a registration statement on a form provided by the superintendent, which shall must contain current information about:
 
-meet the need for minimum custody
+(1) The capital structure, general financial condition, ownership and management of the insurer and of any person controlling the insurer; (2) The following transactions currently outstanding between the insurer and its affiliates:
 
-prison beds, achieve operational
+(a) Loans and other investments, and purchases, sales or exchanges of securities of the affiliate by the insurer or of the insurer by its affiliates; (b) Purchases, sales or exchanges of assets; (c) Transactions not in the ordinary course of business; (d) Guarantees or undertakings for the benefit of an affiliate which that result in an actual contingent exposure of the insurer's assets to liability, other than insurance contracts entered into in the ordinary course of the insurer's business; (e) All management and service contracts and all cost-sharing arrangements, other than cost allocation arrangements based upon generally accepted accounting principles; (f) Reinsurance agreements covering all or substantially all of one or more lines of insurance of the ceding insurer ; and
 
-efficiencies and compliance with state
+(3) Other matters concerning transactions between the insurer and any affiliate as may be required by the superintendent;
 
-and national environmental and
+Sec. 6. 24-A MRSA §901, as amended by PL 1991, c. 828, §21, is repealed.
 
-building standards, and to support
+Sec. 7. 24-A MRSA §901-A is enacted to read:
 
-enhanced transition programs for
+§901-A. Statutory accounting principles; reserves
 
-prisoners reentering the community.
+1. Principles; admitted assets. In evaluating the financial condition of an insurer, the superintendent shall determine which assets may be recognized as admitted assets, and shall value the insurer's admitted assets and the insurer's liabilities in accordance with recognized statutory accounting principles as codified by the National Association of Insurance Commissioners or its successor organization and reflected in the association's accounting practices and procedures manual and its successor publications and in any permitted accounting practices approved by the superintendent.
 
-Construct an infirmary and $11,100,000
+2. Reserve required. If the superintendent finds, in view of the character of investments held by a domestic insurer, that it would be prudent for the insurer to establish a special reserve for possible losses or fluctuations in the value of its investments, including realty holdings acquired by mortgage loan default, the superintendent may permit or require the insurer to establish such a reserve, reasonable in amount, and may require that the reserve be maintained and reported in any statement or report of the financial condition of the insurer.
 
-extended care unit for special needs
+3. Rules. The superintendent may adopt rules to implement the purposes of this section. Rules adopted pursuant to this subsection are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
 
-prisoners, to modernize existing
+Sec. 8. 24-A MRSA §902, as amended by PL 1987, c. 399, §2, is repealed.
 
-buildings and to enhance security at
+Sec. 9. 24-A MRSA c. 11, sub-c. II, as amended, is repealed.
 
-the Maine Correctional Center in
+Sec. 10. 24-A MRSA c. 11, sub-c. IV, as amended, is repealed.
 
-South Windham in order to meet
+Sec. 11. 24-A MRSA §1110, sub-§1-A, ¶¶A and B, as enacted by PL 1999, c. 715, §4, are amended to read:
 
-current and future medical needs
+A. "Admitted assets" has the same meaning as "assets" as defined in section 901 means assets recognized by the superintendent pursuant to section 901-A . B. "Aggregate amount of investments" means the aggregate value of those investments as determined under sections 981 to 984, except as provided in section 1157, subsection 5 in accordance with statutory accounting principles pursuant to section 901-A and any rules adopted under that section .
 
-of the prisoner population,
+Sec. 12. 24-A MRSA §1131, sub-§1, ¶¶A and B, as repealed and replaced by PL 1987, c. 399, §12, are amended to read:
 
-support treatment programs for
+A. The loan or investment shall must fulfill the requirements of section 1103 and otherwise qualify as a sound investment. B. No such loan or investment may be represented by:
 
-health care, substance abuse and
+(1) Any item described in section 902 asset determined to be nonadmitted pursuant to section 901-A or rules adopted under that section ; (2) Any loan or investment expressly prohibited under section 1136; or (3) Agents' balances, or amounts advanced to or owing by agents, except as to mortgage loans and collateral loans to those agents otherwise authorized under this chapter.
 
-sex offenders and improve intake
+Sec. 13. 24-A MRSA §1151-A, sub-§§2 and 3, as enacted by PL 1999, c. 715, §8, are amended to read:
 
-and reception.
+2. Admitted assets. "Admitted assets" means assets that may be allowed in determining the financial condition of an insurer pursuant to sections 901 and 902 recognized by the superintendent pursuant to section 901-A .
 
-_____________
+3. Aggregate amount of investments. "Aggregate amount of investments" means the aggregate value of those investments, as determined under sections 981 to 984 in accordance with statutory accounting principles pursuant to section 901-A and any rules adopted under that section , except as provided in section 1157, subsection 5.
 
-TOTAL ALLOCATIONS $25,000,000
+Sec. 14. 24-A MRSA §1156, sub-§2, ¶H, as amended by PL 1993, c. 313, §27, is further amended to read:
 
-Sec. 7. Contingent upon ratification of bond issue. Sections 1 to 6 of this Act do not become effective unless the people of the State have ratified the issuance of the bonds as set forth in this Act.
+H. Investments that do not qualify or are not permitted under any other paragraph of this subsection; as long as:
 
-Sec. 8. Appropriation balances at year-end. At the end of each fiscal year, all unencumbered appropriation balances representing state money carry forward. Bond proceeds that have not been expended within 10 years after the date of the sale of the bonds lapse to General Fund debt service.
+(1) After giving effect to any investment made under this paragraph, the aggregate amount of those investments does not exceed 14% of total admitted assets, except that investments made under this paragraph in institutions or property not located within the State may not exceed 10% of total admitted assets; and, if the insurer makes investments described in paragraphs A to G and elects to charge those investments against the quantitative limits in this paragraph instead of the quantitative limits in paragraphs A to G, then the aggregate amount invested under this paragraph in those types of investments may not exceed 5% of total admitted assets for any one of those types of investments; (2) Investments that are neither interest bearing nor income entitled, including the cost of outstanding bona fide hedging transactions made under section 1153, subsection 2, are subject to all of the provisions of this paragraph; and the aggregate amount of those investments held at any one time may not exceed 3% of total admitted assets; (3) The investment limitations contained in this chapter, qualitative or otherwise, may do not apply to loans or investments made or acquired under this paragraph, provided that no loan or investment made or acquired under this paragraph may be represented by any item described in section 902 asset determined to be nonadmitted pursuant to section 901-A or rules adopted under that section ; any loan or investment expressly prohibited under section 1160; or agents' balances, or amounts advanced to or owing by agents, except as to policy loans, mortgage loans and collateral loans to those agents otherwise authorized under this chapter; or (4) The insurer shall keep a separate record of all loans and investments made or acquired under this paragraph. Any such loan or investment that, subsequent to the date of making or acquisition, has attained the standard of eligibility and qualifies under any other provision of this chapter may be considered to have been made or acquired under and in compliance with that provision and may no longer be considered to have been made or acquired under this paragraph.
 
-Sec. 9. Bonds authorized but not issued. Any bonds authorized but not issued, or for which bond anticipation notes are not issued within 5 years of ratification of this Act, are deauthorized and may not be issued; except that the Legislature may, within 2 years after the expiration of that 5-year period, extend the period for issuing any remaining unissued bonds or bond anticipation notes for an additional amount of time not to exceed 5 years.
+Sec. 15. 24-A MRSA §1157, sub-§5, ¶D, as enacted by PL 1987, c. 399, §14, is amended to read:
 
-Sec. 10. Referendum for ratification; submission at general election; form of question; effective date. This Act must be submitted to the legal voters of the State of Maine at the next general election in the month of November following passage of this Act. The municipal officers of this State shall notify the inhabitants of their respective cities, towns and plantations to meet, in the manner prescribed by law for holding a general election, to vote on the acceptance or rejection of this Act by voting on the following question:
+D. Investments made or acquired by subsidiaries referred to in paragraph B, subparagraph (1), shall be are considered to be made or acquired directly by the insurer, pro rata, in the case of a subsidiary not wholly owned, and shall , to such extent, be are subject to all the provisions and limitations on the making of investments specified in this chapter with respect to investments by the insurer; shall must be valued in accordance with the provisions of sections 981 to 984 section 901-A and any other applicable provisions of this Title and any applicable rules adopted by the superintendent ; and shall must be located pursuant to section 3408. Those subsidiaries shall be are subject to examination by the superintendent under section 221, subsection 1, and section 222, subsection 1.
 
-"Do you favor a $25,000,000 bond issue to raise funds to build a new correctional facility in Machias and to make improvements to the Maine Correctional Center in South Windham?"
+Sec. 16. 24-A MRSA §1157, sub-§6, as enacted by PL 1987, c. 399, §14, is amended to read:
 
-The legal voters of each city, town and plantation shall vote by ballot on this question and designate their choice by a cross or check mark placed within a corresponding square below the word "Yes" or "No." The ballots must be received, sorted, counted and declared in open ward, town and plantation meetings and returns made to the Secretary of State in the same manner as votes for members of the Legislature. The Governor shall review the returns and, if a majority of the legal votes are cast in favor of this Act, the Governor shall proclaim the result without delay, and this Act becomes effective 30 days after the date of the proclamation.
+6. Valuation of subsidiary stock. In determining the financial condition of an insurer, all investments made directly or indirectly in the stock of its subsidiaries shall must be valued in accordance with section 982, subsection 3, and regulations promulgated 901-A and any rules adopted under that section.
 
-The Secretary of State shall prepare and furnish to each city, town and plantation all ballots, returns and copies of this Act necessary to carry out the purpose of this referendum.
+Sec. 17. 24-A MRSA §3629, sub-§6, as enacted by PL 1969, c. 132, §1, is repealed.
 
-Effective pending referendum.
+Sec. 18. 24-A MRSA §3629, sub-§6-A is enacted to read:
+
+6-A. Section 901-A (statutory accounting principles);
+
+Sec. 19. 24-A MRSA §4204, sub-§2-A, ¶D, as corrected by RR 1993, c. 1, §67, is amended to read:
+
+D. The health maintenance organization is financially responsible, complies with the minimum surplus requirements of this section and, among other factors, can reasonably be expected to meet its obligations to enrollees and prospective enrollees.
+
+(1) In a determination of minimum surplus requirements, the following terms have the following meanings.
+
+(a) "Admitted assets" means assets as defined in section 901 recognized by the superintendent pursuant to section 901-A . For purposes of this chapter, the asset value is that contained in the annual statement of the corporation as of December 31st of the year preceding the making of the investment or contained in any audited financial report, as defined in section 221-A, of more current origin. (b) "Reserves" means those reserves held by corporations subject to this chapter for the protection of subscribers. For purposes of this chapter, the reserve value is that contained in the annual statement of the corporation as of December 31st of the preceding year or any audited financial report, as defined in section 221-A, of more current origin.
+
+(2) In making the determination whether the health maintenance organization is financially responsible, the superintendent may also consider:
+
+(a) The financial soundness of the health maintenance organization's arrangements for health care services and the schedule of charges used; (b) The adequacy of working capital; (c) Any agreement with an insurer, a nonprofit hospital or medical service corporation, a government or any other organization for insuring or providing the payment of the cost of health care services or the provision for automatic applicability of an alternative coverage in the event of discontinuance of the plan; (d) Any agreement with providers for the provision of health care services that contains a covenant consistent with subsection 6; and (e) Any arrangements for insurance coverage or an adequate plan for self-insurance to respond to claims for injuries arising out of the furnishing of health care services.
+
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
