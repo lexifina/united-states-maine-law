@@ -1,0 +1,1503 @@
+### Title & Section Cross-Reference to the 1999 Laws of Maine First Regular Session of the 119th Legislature
+
+TITLE 19-A
+
+§ Sub-§ ¶ Effect Chap. § of Law 1507 2 AMD PL 251 1 1657 3 AFF PL 486 6 1657 3 AMD PL 486 1 1701 AFF PL 486 6 1701 RP PL 486 2 1702 AFF PL 486 6 1702 RP PL 486 2 1703 AFF PL 486 6 1703 RP PL 486 2 1704 AFF PL 486 6 1704 RP PL 486 2 1705 AFF PL 486 6 1705 RP PL 486 2 1706 AFF PL 486 6 1706 RP PL 486 2 1707 AFF PL 486 6 1707 RP PL 486 2 1708 AFF PL 486 6 1708 RP PL 486 2 1709 AFF PL 486 6 1709 RP PL 486 2 1710 AFF PL 486 6 1710 RP PL 486 2 1711 AFF PL 486 6 1711 RP PL 486 2 1712 AFF PL 486 6 1712 RP PL 486 2 1713 AFF PL 486 6 1713 RP PL 486 2 1714 AFF PL 486 6 1714 RP PL 486 2 1715 AFF PL 486 6 1715 RP PL 486 2 1716 AFF PL 486 6 1716 RP PL 486 2 1717 AFF PL 486 6 1717 RP PL 486 2 1718 AFF PL 486 6 1718 RP PL 486 2 1719 AFF PL 486 6 1719 RP PL 486 2 1720 AFF PL 486 6 1720 RP PL 486 2 1721 AFF PL 486 6 1721 RP PL 486 2 1722 AFF PL 486 6 1722 RP PL 486 2 1723 AFF PL 486 6 1723 RP PL 486 2 1724 AFF PL 486 6 1724 RP PL 486 2 1725 AFF PL 486 6 1725 RP PL 486 2 1731 AFF PL 486 6 1731 NEW PL 486 3 1732 AFF PL 486 6 1732 NEW PL 486 3 1733 AFF PL 486 6 1733 NEW PL 486 3 1734 AFF PL 486 6 1734 NEW PL 486 3 1735 AFF PL 486 6 1735 NEW PL 486 3 1736 AFF PL 486 6 1736 NEW PL 486 3 1737 AFF PL 486 6 1737 NEW PL 486 3 1738 AFF PL 486 6 1738 NEW PL 486 3 1739 AFF PL 486 6 1739 NEW PL 486 3 1740 AFF PL 486 6 1740 NEW PL 486 3 1741 AFF PL 486 6 1741 NEW PL 486 3 1742 AFF PL 486 6 1742 NEW PL 486 3 1745 AFF PL 486 6 1745 NEW PL 486 3 1746 AFF PL 486 6 1746 NEW PL 486 3 1747 AFF PL 486 6 1747 NEW PL 486 3 1748 AFF PL 486 6 1748 NEW PL 486 3 1749 AFF PL 486 6 1749 NEW PL 486 3 1750 AFF PL 486 6 1750 NEW PL 486 3 1751 AFF PL 486 6 1751 NEW PL 486 3 1752 AFF PL 486 6 1752 NEW PL 486 3 1753 AFF PL 486 6 1753 NEW PL 486 3 1754 AFF PL 486 6 1754 NEW PL 486 3 1761 AFF PL 486 6 1761 NEW PL 486 3 1762 AFF PL 486 6 1762 NEW PL 486 3 1763 AFF PL 486 6 1763 NEW PL 486 3 1764 AFF PL 486 6 1764 NEW PL 486 3 1765 AFF PL 486 6 1765 NEW PL 486 3 1766 AFF PL 486 6 1766 NEW PL 486 3 1767 AFF PL 486 6 1767 NEW PL 486 3 1768 AFF PL 486 6 1768 NEW PL 486 3 1769 AFF PL 486 6 1769 NEW PL 486 3 1770 AFF PL 486 6 1770 NEW PL 486 3 1771 AFF PL 486 6 1771 NEW PL 486 3 1772 AFF PL 486 6 1772 NEW PL 486 3 1773 AFF PL 486 6 1773 NEW PL 486 3 1774 AFF PL 486 6 1774 NEW PL 486 3 1775 AFF PL 486 6 1775 NEW PL 486 3 1776 AFF PL 486 6 1776 NEW PL 486 3 1777 AFF PL 486 6 1777 NEW PL 486 3 1781 AFF PL 486 6 1781 NEW PL 486 3 1782 AFF PL 486 6 1782 NEW PL 486 3 1783 AFF PL 486 6 1783 NEW PL 486 3 2002 AMD PL 46 2 2107 RPR PL 327 1 2402 AMD PL 401 S1 4004 AFF PL 486 6 4004 AMD PL 486 4 4006 6 AMD PL 67 1 4007 1 G AFF PL 486 6 4007 1 G AMD PL 486 5 4007 6 AMD PL 67 2 Revisor of Statutes Homepage Laws of Maine Search Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+
+§ | Sub-§ | ¶ | Effect | Chap. | § of Law
+
+§
+
+Sub-§
+
+¶
+
+Effect
+
+Chap.
+
+§ of Law
+
+1507 | 2 |  | AMD | PL 251 | 1
+
+1507
+
+2
+
+AMD
+
+PL 251
+
+1
+
+1657 | 3 |  | AFF | PL 486 | 6
+
+1657
+
+3
+
+AFF
+
+PL 486
+
+6
+
+1657 | 3 |  | AMD | PL 486 | 1
+
+1657
+
+3
+
+AMD
+
+PL 486
+
+1
+
+1701 |  |  | AFF | PL 486 | 6
+
+1701
+
+AFF
+
+PL 486
+
+6
+
+1701 |  |  | RP | PL 486 | 2
+
+1701
+
+RP
+
+PL 486
+
+2
+
+1702 |  |  | AFF | PL 486 | 6
+
+1702
+
+AFF
+
+PL 486
+
+6
+
+1702 |  |  | RP | PL 486 | 2
+
+1702
+
+RP
+
+PL 486
+
+2
+
+1703 |  |  | AFF | PL 486 | 6
+
+1703
+
+AFF
+
+PL 486
+
+6
+
+1703 |  |  | RP | PL 486 | 2
+
+1703
+
+RP
+
+PL 486
+
+2
+
+1704 |  |  | AFF | PL 486 | 6
+
+1704
+
+AFF
+
+PL 486
+
+6
+
+1704 |  |  | RP | PL 486 | 2
+
+1704
+
+RP
+
+PL 486
+
+2
+
+1705 |  |  | AFF | PL 486 | 6
+
+1705
+
+AFF
+
+PL 486
+
+6
+
+1705 |  |  | RP | PL 486 | 2
+
+1705
+
+RP
+
+PL 486
+
+2
+
+1706 |  |  | AFF | PL 486 | 6
+
+1706
+
+AFF
+
+PL 486
+
+6
+
+1706 |  |  | RP | PL 486 | 2
+
+1706
+
+RP
+
+PL 486
+
+2
+
+1707 |  |  | AFF | PL 486 | 6
+
+1707
+
+AFF
+
+PL 486
+
+6
+
+1707 |  |  | RP | PL 486 | 2
+
+1707
+
+RP
+
+PL 486
+
+2
+
+1708 |  |  | AFF | PL 486 | 6
+
+1708
+
+AFF
+
+PL 486
+
+6
+
+1708 |  |  | RP | PL 486 | 2
+
+1708
+
+RP
+
+PL 486
+
+2
+
+1709 |  |  | AFF | PL 486 | 6
+
+1709
+
+AFF
+
+PL 486
+
+6
+
+1709 |  |  | RP | PL 486 | 2
+
+1709
+
+RP
+
+PL 486
+
+2
+
+1710 |  |  | AFF | PL 486 | 6
+
+1710
+
+AFF
+
+PL 486
+
+6
+
+1710 |  |  | RP | PL 486 | 2
+
+1710
+
+RP
+
+PL 486
+
+2
+
+1711 |  |  | AFF | PL 486 | 6
+
+1711
+
+AFF
+
+PL 486
+
+6
+
+1711 |  |  | RP | PL 486 | 2
+
+1711
+
+RP
+
+PL 486
+
+2
+
+1712 |  |  | AFF | PL 486 | 6
+
+1712
+
+AFF
+
+PL 486
+
+6
+
+1712 |  |  | RP | PL 486 | 2
+
+1712
+
+RP
+
+PL 486
+
+2
+
+1713 |  |  | AFF | PL 486 | 6
+
+1713
+
+AFF
+
+PL 486
+
+6
+
+1713 |  |  | RP | PL 486 | 2
+
+1713
+
+RP
+
+PL 486
+
+2
+
+1714 |  |  | AFF | PL 486 | 6
+
+1714
+
+AFF
+
+PL 486
+
+6
+
+1714 |  |  | RP | PL 486 | 2
+
+1714
+
+RP
+
+PL 486
+
+2
+
+1715 |  |  | AFF | PL 486 | 6
+
+1715
+
+AFF
+
+PL 486
+
+6
+
+1715 |  |  | RP | PL 486 | 2
+
+1715
+
+RP
+
+PL 486
+
+2
+
+1716 |  |  | AFF | PL 486 | 6
+
+1716
+
+AFF
+
+PL 486
+
+6
+
+1716 |  |  | RP | PL 486 | 2
+
+1716
+
+RP
+
+PL 486
+
+2
+
+1717 |  |  | AFF | PL 486 | 6
+
+1717
+
+AFF
+
+PL 486
+
+6
+
+1717 |  |  | RP | PL 486 | 2
+
+1717
+
+RP
+
+PL 486
+
+2
+
+1718 |  |  | AFF | PL 486 | 6
+
+1718
+
+AFF
+
+PL 486
+
+6
+
+1718 |  |  | RP | PL 486 | 2
+
+1718
+
+RP
+
+PL 486
+
+2
+
+1719 |  |  | AFF | PL 486 | 6
+
+1719
+
+AFF
+
+PL 486
+
+6
+
+1719 |  |  | RP | PL 486 | 2
+
+1719
+
+RP
+
+PL 486
+
+2
+
+1720 |  |  | AFF | PL 486 | 6
+
+1720
+
+AFF
+
+PL 486
+
+6
+
+1720 |  |  | RP | PL 486 | 2
+
+1720
+
+RP
+
+PL 486
+
+2
+
+1721 |  |  | AFF | PL 486 | 6
+
+1721
+
+AFF
+
+PL 486
+
+6
+
+1721 |  |  | RP | PL 486 | 2
+
+1721
+
+RP
+
+PL 486
+
+2
+
+1722 |  |  | AFF | PL 486 | 6
+
+1722
+
+AFF
+
+PL 486
+
+6
+
+1722 |  |  | RP | PL 486 | 2
+
+1722
+
+RP
+
+PL 486
+
+2
+
+1723 |  |  | AFF | PL 486 | 6
+
+1723
+
+AFF
+
+PL 486
+
+6
+
+1723 |  |  | RP | PL 486 | 2
+
+1723
+
+RP
+
+PL 486
+
+2
+
+1724 |  |  | AFF | PL 486 | 6
+
+1724
+
+AFF
+
+PL 486
+
+6
+
+1724 |  |  | RP | PL 486 | 2
+
+1724
+
+RP
+
+PL 486
+
+2
+
+1725 |  |  | AFF | PL 486 | 6
+
+1725
+
+AFF
+
+PL 486
+
+6
+
+1725 |  |  | RP | PL 486 | 2
+
+1725
+
+RP
+
+PL 486
+
+2
+
+1731 |  |  | AFF | PL 486 | 6
+
+1731
+
+AFF
+
+PL 486
+
+6
+
+1731 |  |  | NEW | PL 486 | 3
+
+1731
+
+NEW
+
+PL 486
+
+3
+
+1732 |  |  | AFF | PL 486 | 6
+
+1732
+
+AFF
+
+PL 486
+
+6
+
+1732 |  |  | NEW | PL 486 | 3
+
+1732
+
+NEW
+
+PL 486
+
+3
+
+1733 |  |  | AFF | PL 486 | 6
+
+1733
+
+AFF
+
+PL 486
+
+6
+
+1733 |  |  | NEW | PL 486 | 3
+
+1733
+
+NEW
+
+PL 486
+
+3
+
+1734 |  |  | AFF | PL 486 | 6
+
+1734
+
+AFF
+
+PL 486
+
+6
+
+1734 |  |  | NEW | PL 486 | 3
+
+1734
+
+NEW
+
+PL 486
+
+3
+
+1735 |  |  | AFF | PL 486 | 6
+
+1735
+
+AFF
+
+PL 486
+
+6
+
+1735 |  |  | NEW | PL 486 | 3
+
+1735
+
+NEW
+
+PL 486
+
+3
+
+1736 |  |  | AFF | PL 486 | 6
+
+1736
+
+AFF
+
+PL 486
+
+6
+
+1736 |  |  | NEW | PL 486 | 3
+
+1736
+
+NEW
+
+PL 486
+
+3
+
+1737 |  |  | AFF | PL 486 | 6
+
+1737
+
+AFF
+
+PL 486
+
+6
+
+1737 |  |  | NEW | PL 486 | 3
+
+1737
+
+NEW
+
+PL 486
+
+3
+
+1738 |  |  | AFF | PL 486 | 6
+
+1738
+
+AFF
+
+PL 486
+
+6
+
+1738 |  |  | NEW | PL 486 | 3
+
+1738
+
+NEW
+
+PL 486
+
+3
+
+1739 |  |  | AFF | PL 486 | 6
+
+1739
+
+AFF
+
+PL 486
+
+6
+
+1739 |  |  | NEW | PL 486 | 3
+
+1739
+
+NEW
+
+PL 486
+
+3
+
+1740 |  |  | AFF | PL 486 | 6
+
+1740
+
+AFF
+
+PL 486
+
+6
+
+1740 |  |  | NEW | PL 486 | 3
+
+1740
+
+NEW
+
+PL 486
+
+3
+
+1741 |  |  | AFF | PL 486 | 6
+
+1741
+
+AFF
+
+PL 486
+
+6
+
+1741 |  |  | NEW | PL 486 | 3
+
+1741
+
+NEW
+
+PL 486
+
+3
+
+1742 |  |  | AFF | PL 486 | 6
+
+1742
+
+AFF
+
+PL 486
+
+6
+
+1742 |  |  | NEW | PL 486 | 3
+
+1742
+
+NEW
+
+PL 486
+
+3
+
+1745 |  |  | AFF | PL 486 | 6
+
+1745
+
+AFF
+
+PL 486
+
+6
+
+1745 |  |  | NEW | PL 486 | 3
+
+1745
+
+NEW
+
+PL 486
+
+3
+
+1746 |  |  | AFF | PL 486 | 6
+
+1746
+
+AFF
+
+PL 486
+
+6
+
+1746 |  |  | NEW | PL 486 | 3
+
+1746
+
+NEW
+
+PL 486
+
+3
+
+1747 |  |  | AFF | PL 486 | 6
+
+1747
+
+AFF
+
+PL 486
+
+6
+
+1747 |  |  | NEW | PL 486 | 3
+
+1747
+
+NEW
+
+PL 486
+
+3
+
+1748 |  |  | AFF | PL 486 | 6
+
+1748
+
+AFF
+
+PL 486
+
+6
+
+1748 |  |  | NEW | PL 486 | 3
+
+1748
+
+NEW
+
+PL 486
+
+3
+
+1749 |  |  | AFF | PL 486 | 6
+
+1749
+
+AFF
+
+PL 486
+
+6
+
+1749 |  |  | NEW | PL 486 | 3
+
+1749
+
+NEW
+
+PL 486
+
+3
+
+1750 |  |  | AFF | PL 486 | 6
+
+1750
+
+AFF
+
+PL 486
+
+6
+
+1750 |  |  | NEW | PL 486 | 3
+
+1750
+
+NEW
+
+PL 486
+
+3
+
+1751 |  |  | AFF | PL 486 | 6
+
+1751
+
+AFF
+
+PL 486
+
+6
+
+1751 |  |  | NEW | PL 486 | 3
+
+1751
+
+NEW
+
+PL 486
+
+3
+
+1752 |  |  | AFF | PL 486 | 6
+
+1752
+
+AFF
+
+PL 486
+
+6
+
+1752 |  |  | NEW | PL 486 | 3
+
+1752
+
+NEW
+
+PL 486
+
+3
+
+1753 |  |  | AFF | PL 486 | 6
+
+1753
+
+AFF
+
+PL 486
+
+6
+
+1753 |  |  | NEW | PL 486 | 3
+
+1753
+
+NEW
+
+PL 486
+
+3
+
+1754 |  |  | AFF | PL 486 | 6
+
+1754
+
+AFF
+
+PL 486
+
+6
+
+1754 |  |  | NEW | PL 486 | 3
+
+1754
+
+NEW
+
+PL 486
+
+3
+
+1761 |  |  | AFF | PL 486 | 6
+
+1761
+
+AFF
+
+PL 486
+
+6
+
+1761 |  |  | NEW | PL 486 | 3
+
+1761
+
+NEW
+
+PL 486
+
+3
+
+1762 |  |  | AFF | PL 486 | 6
+
+1762
+
+AFF
+
+PL 486
+
+6
+
+1762 |  |  | NEW | PL 486 | 3
+
+1762
+
+NEW
+
+PL 486
+
+3
+
+1763 |  |  | AFF | PL 486 | 6
+
+1763
+
+AFF
+
+PL 486
+
+6
+
+1763 |  |  | NEW | PL 486 | 3
+
+1763
+
+NEW
+
+PL 486
+
+3
+
+1764 |  |  | AFF | PL 486 | 6
+
+1764
+
+AFF
+
+PL 486
+
+6
+
+1764 |  |  | NEW | PL 486 | 3
+
+1764
+
+NEW
+
+PL 486
+
+3
+
+1765 |  |  | AFF | PL 486 | 6
+
+1765
+
+AFF
+
+PL 486
+
+6
+
+1765 |  |  | NEW | PL 486 | 3
+
+1765
+
+NEW
+
+PL 486
+
+3
+
+1766 |  |  | AFF | PL 486 | 6
+
+1766
+
+AFF
+
+PL 486
+
+6
+
+1766 |  |  | NEW | PL 486 | 3
+
+1766
+
+NEW
+
+PL 486
+
+3
+
+1767 |  |  | AFF | PL 486 | 6
+
+1767
+
+AFF
+
+PL 486
+
+6
+
+1767 |  |  | NEW | PL 486 | 3
+
+1767
+
+NEW
+
+PL 486
+
+3
+
+1768 |  |  | AFF | PL 486 | 6
+
+1768
+
+AFF
+
+PL 486
+
+6
+
+1768 |  |  | NEW | PL 486 | 3
+
+1768
+
+NEW
+
+PL 486
+
+3
+
+1769 |  |  | AFF | PL 486 | 6
+
+1769
+
+AFF
+
+PL 486
+
+6
+
+1769 |  |  | NEW | PL 486 | 3
+
+1769
+
+NEW
+
+PL 486
+
+3
+
+1770 |  |  | AFF | PL 486 | 6
+
+1770
+
+AFF
+
+PL 486
+
+6
+
+1770 |  |  | NEW | PL 486 | 3
+
+1770
+
+NEW
+
+PL 486
+
+3
+
+1771 |  |  | AFF | PL 486 | 6
+
+1771
+
+AFF
+
+PL 486
+
+6
+
+1771 |  |  | NEW | PL 486 | 3
+
+1771
+
+NEW
+
+PL 486
+
+3
+
+1772 |  |  | AFF | PL 486 | 6
+
+1772
+
+AFF
+
+PL 486
+
+6
+
+1772 |  |  | NEW | PL 486 | 3
+
+1772
+
+NEW
+
+PL 486
+
+3
+
+1773 |  |  | AFF | PL 486 | 6
+
+1773
+
+AFF
+
+PL 486
+
+6
+
+1773 |  |  | NEW | PL 486 | 3
+
+1773
+
+NEW
+
+PL 486
+
+3
+
+1774 |  |  | AFF | PL 486 | 6
+
+1774
+
+AFF
+
+PL 486
+
+6
+
+1774 |  |  | NEW | PL 486 | 3
+
+1774
+
+NEW
+
+PL 486
+
+3
+
+1775 |  |  | AFF | PL 486 | 6
+
+1775
+
+AFF
+
+PL 486
+
+6
+
+1775 |  |  | NEW | PL 486 | 3
+
+1775
+
+NEW
+
+PL 486
+
+3
+
+1776 |  |  | AFF | PL 486 | 6
+
+1776
+
+AFF
+
+PL 486
+
+6
+
+1776 |  |  | NEW | PL 486 | 3
+
+1776
+
+NEW
+
+PL 486
+
+3
+
+1777 |  |  | AFF | PL 486 | 6
+
+1777
+
+AFF
+
+PL 486
+
+6
+
+1777 |  |  | NEW | PL 486 | 3
+
+1777
+
+NEW
+
+PL 486
+
+3
+
+1781 |  |  | AFF | PL 486 | 6
+
+1781
+
+AFF
+
+PL 486
+
+6
+
+1781 |  |  | NEW | PL 486 | 3
+
+1781
+
+NEW
+
+PL 486
+
+3
+
+1782 |  |  | AFF | PL 486 | 6
+
+1782
+
+AFF
+
+PL 486
+
+6
+
+1782 |  |  | NEW | PL 486 | 3
+
+1782
+
+NEW
+
+PL 486
+
+3
+
+1783 |  |  | AFF | PL 486 | 6
+
+1783
+
+AFF
+
+PL 486
+
+6
+
+1783 |  |  | NEW | PL 486 | 3
+
+1783
+
+NEW
+
+PL 486
+
+3
+
+2002 |  |  | AMD | PL 46 | 2
+
+2002
+
+AMD
+
+PL 46
+
+2
+
+2107 |  |  | RPR | PL 327 | 1
+
+2107
+
+RPR
+
+PL 327
+
+1
+
+2402 |  |  | AMD | PL 401 | S1
+
+2402
+
+AMD
+
+PL 401
+
+S1
+
+4004 |  |  | AFF | PL 486 | 6
+
+4004
+
+AFF
+
+PL 486
+
+6
+
+4004 |  |  | AMD | PL 486 | 4
+
+4004
+
+AMD
+
+PL 486
+
+4
+
+4006 | 6 |  | AMD | PL 67 | 1
+
+4006
+
+6
+
+AMD
+
+PL 67
+
+1
+
+4007 | 1 | G | AFF | PL 486 | 6
+
+4007
+
+1
+
+G
+
+AFF
+
+PL 486
+
+6
+
+4007 | 1 | G | AMD | PL 486 | 5
+
+4007
+
+1
+
+G
+
+AMD
+
+PL 486
+
+5
+
+4007 | 6 |  | AMD | PL 67 | 2
+
+4007
+
+6
+
+AMD
+
+PL 67
+
+2
+
+Revisor of Statutes Homepage | Laws of Maine | Search | Maine Legislature
+
+About the 1999 Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
