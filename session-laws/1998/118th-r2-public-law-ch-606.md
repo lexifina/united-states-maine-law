@@ -1,234 +1,196 @@
 ### PUBLIC LAWS OF MAINE Second Regular Session of the 118th
 
-PART D
+CHAPTER 606
 
-Sec. D-1. 20-A MRSA §15602, sub-§12 is enacted to read:
+H.P. 1442 - L.D. 2006
 
-12. Hardship cushion . The following hardship cushion is established for fiscal year 1998-99.
+An Act to Expand the Potato Licensing Laws to Include Rotation Crops
 
-A. A subsidy change from fiscal year 1997-98 to fiscal year 1998-99 is calculated for each school administrative unit as the amount in subparagraph (1) less the amount in subparagraph (2).
+Be it enacted by the People of the State of Maine as follows:
 
-(1) The amount is the state share for fiscal year 1998-99 for the allocation of the per pupil guarantee as determined under chapter 606-A, plus the state share for program costs and minimum subsidy allocation as determined under this chapter, less subsidies provided for bus purchases.
+Sec. 1. 7 MRSA §1011, as enacted by PL 1971, c. 366, is amended to read:
 
-(2) The amount is the state share for fiscal year 1997-98 for the allocation of the per pupil guarantee as determined under chapter 606-A, plus the state share for program costs and minimum subsidy allocation as determined under this chapter and the fiscal year 1997-98 hardship cushion, less subsidies provided for bus purchases.
+§1011. Purpose
 
-B. The hardship cushion targets funds to school administrative units according to a 50-50 weighting of 2 distribution strategies described in subparagraphs (1) and (2).
+The Legislature finds that the potato industry has a substantial and unique effect on the economy of the entire State and Aroostook County in particular. Large numbers of the people in the State are directly or indirectly dependent on the industry. Over the years the industry has experienced wide fluctuations in prices and quality of product. Such fluctuations have caused commensurate instability in the economy of a large portion of the State. To a great extent the well-being of the industry is dependent upon those persons engaged in the marketing of the potatoes and rotation crops grown by others and the manner in which their services are performed. The entire manner of marketing potatoes and rotation crops is unique and requires special consideration.
 
-(1) If the subsidy change calculated in paragraph A represents an increase from fiscal year 1997-98 to fiscal year 1998-99 that is less than 0.575% and the school administrative unit had a fiscal year 1997-98 local tax effort for education excluding debt service of 7.17 mills or higher, a hardship cushion is provided to ensure that the cushion adjusted gain as calculated in paragraph A does not exceed 0.575%.
+The Legislature intends through this legislation to exercise the police power of the State in order to protect and promote the general welfare of the potato industry and the people of the State and maintain and encourage fair and equitable practices in the handling, sale and storage of potatoes and rotation crops . Such stabilization of the potato industry will have the beneficial effect of improving the economy of the entire State.
 
-(2) If the subsidy change calculated in paragraph A represents an increase from fiscal year 1997-98 to fiscal year 1998-99 that is less than 1.932%, the school administrative unit had a fiscal year 1997-98 local tax effort for education excluding debt service of 7.17 mills or higher and the school administrative unit's per pupil fiscal capacity, as defined in section 15603, subsection 11-A, is below the state average, a hardship cushion is provided to ensure that the cushion adjusted gain as calculated in paragraph A does not exceed 1.932%.
+Sec. 2. 7 MRSA §1012, sub-§§1 and 4, as enacted by PL 1971, c. 366, are amended to read:
 
-Sec. D-2. 20-A MRSA §15605, sub-§1, as amended by PL 1993, c. 410, Pt. KKK, §1, is further amended to read:
+1. Agent. "Agent" means any person who sells or distributes potatoes or rotation crops in commerce for or on behalf of producers or others and whose operations may include the planting, cultivating, harvesting, grading, packing and furnishing containers, supplies or other services.
 
-1. Annual certification. Prior to December 15th of each year, the commissioner, with the approval of the state board, shall certify to the Governor and the Bureau of the Budget the funding levels that the commissioner recommends for sections 15604 and 15612. Commencing with the certification in December of 1994 1998 and each December thereafter, the commissioner's recommended funded level may not exceed 105% of the funding level in effect for the fiscal year then in progress. The certification for the fiscal year ending on June 30, 1994 must be consistent with the level of funding provided in the fiscal year 1994-95 biennial budget.
+4. Buyer. "Buyer" means any person other than a consumer who purchases or contracts to purchase potatoes or rotation crops .
 
-Sec. D-3. 20-A MRSA §15652, sub-§4, as enacted by PL 1995, c. 368, Pt. Z, §1 and affected by §2, is amended to read:
+Sec. 3. 7 MRSA §1012, sub-§5, as amended by PL 1981, c. 513, §9, is further amended to read:
 
-4. Normalized regional cost adjustment. "Normalized regional cost adjustment" means a factor that is used to adjust a median household income value up or down to reflect variations in regional costs. The statewide normalized regional cost adjustment is one. The department shall contract for the acquisition of annual normalized regional cost adjustment data, based on the National Chamber of Commerce model, except as follows. Beginning in fiscal year 1998-99, the weight of the housing component of the market basket is 14%, instead of 28% and the weights of the other market basket components are increased proportionately. In addition, for any municipality whose regional cost adjustment is less than 1.0, that adjustment is increased to 1.0.
+5. Dealer. "Dealer" means any person engaged in the business of buying or selling potatoes or rotation crops in wholesale or jobbing quantities in commerce and includes:
 
-Sec. D-4. 20-A MRSA §15653, sub-§3, as enacted by PL 1995, c. 368, Pt. Z, §1 and affected by §2, is amended to read:
+A. Jobbers, distributors and other wholesalers; and
 
-3. Legislature's contribution. The commissioner's recommendation for an appropriation for the Legislature's contribution to the per pupil guarantee for all subsidizable pupils in all school administrative units must be at least may not exceed the amount of the corresponding appropriation for the prior current fiscal year, unless a lesser amount is necessary to ensure compliance with section 15607, subsection 1. The appropriation for chapter 606 and this chapter may not exceed 105% 100% of the corresponding appropriation for the prior current fiscal year. Additional appropriations for general purpose aid for local schools under chapter 606 and this chapter for the Legislature's contribution may be requested in a supplemental appropriations budget bill.
+B. Producers who buy and resell potatoes or rotation crops grown by others in wholesale or jobbing quantities . ; and
 
-Sec. D-5. 20-A MRSA §15657, sub-§2, as enacted by PL 1995, c. 368, Pt. Z, §1 and affected by §2, is amended to read:
+C. Nonresidents of this State who carry on the business of buying and selling potatoes or rotation crops in this State, whether such dealer is licensed in the that dealer's state of his residence or not.
 
-2. Local median household income. The most recent local median household income is divided by the statewide average median household income. That amount is divided by the normalized regional cost adjustment as defined in section 15652, subsection 4. The final result is multiplied by an income weight of 0.15. The department shall use local median household income data, updated annually from the Federal Decennial Census. The department shall contract for the acquisition of annual normalized regional cost adjustment data, based on the National Chamber of Commerce model.
+The term "dealer" does not include persons buying potatoes or rotation crops for canning or processing, or both, within this State and persons buying potatoes or rotation crops for sale primarily to consumers.
 
-Sec. D-6. PL 1997, c. 24, Pt. XX, §1 is amended to read:
+Sec. 4. 7 MRSA §1012, sub-§9, as amended by PL 1971, c. 600, §3, is further amended to read:
 
-Sec. XX-1. Education in the Unorganized Territory; lapsed balances. Notwithstanding any other provision of law, $400,000 $644,951 of available balances in fiscal year 1996-97 in the Personal Services line category and $300,000 $1,131,698 of available balances in the All Other line category from fiscal year 1996-97 in the Education in the Unorganized Territory account in the Department of Education lapse to the General Fund revenue in fiscal year 1997-98.
+9. Retailer. "Retailer" means a person engaged in the business of buying potatoes or rotation crops in wholesale or jobbing quantities and reselling the potatoes or rotation crops bought primarily to consumers through at least 5 retail outlets located within or without the State of Maine .
 
-Sec. D-7. Basic elementary and secondary per pupil operating rates, per pupil guarantee and statewide factor. The basic elementary per pupil operating rate for 1998-99 is $3,107 and the basic secondary per pupil operating rate for 1998-99 is $3,862. The foundation per pupil operating rate for 1998-99 is $3,328. The per pupil guarantee for 1998-99 is $3,675. The statewide factor for 1998-99 is 0.53790.
+Sec. 5. 7 MRSA §1012, sub-§9-A is enacted to read:
 
-Sec. D-8. Basic education allocation. The basic allocation of state and local funds for 1998-99 for the purposes listed in this section are as follows:
+9-A. Rotation crop. "Rotation crop" means small grain, soybean or flax grown in rotation with potatoes.
 
-1998-99
+Sec. 6. 7 MRSA §1012, sub-§§10 and 11, as enacted by PL 1971, c. 366, are amended to read:
 
-OPERATING COSTS
+10. Sale. "Sale" shall include includes every contract of purchase or sale, contract to purchase or sell, purchase, sale and disposition of potatoes or rotation crops for value.
 
-Per Pupil Guarantee (Title 20-A, $797,339,690 section 15653)
+11. Seller. "Seller" means any person who sells or contracts to sell potatoes or rotation crops in the regular course of business.
 
-Less amount shifted to (4,500,000) Transportation Operating
+Sec. 7. 7 MRSA §1012, sub-§14, as enacted by PL 1971, c. 600, §4, is amended to read:
 
-_____________
+14. Processor. "Processor" means any person other than a consumer who purchases or contracts to purchase potatoes or rotation crops primarily for manufacture into articles of food or starch by operations which that change the physical form said the potatoes or rotation crops possessed when harvested. The effects of the following operations shall be are considered as changing the physical form possessed by potatoes or rotation crops when harvested: Chopping, slicing, cutting, dicing, mashing, removal of skin or peel, frying or otherwise cooking, freezing, canning, dehydrating or comparable methods of preparation for marketing in what is generally considered to be a processed form.
 
-ADJUSTED OPERATING 792,839,690
+Sec. 8. 7 MRSA §1014, 2nd ¶, as amended by PL 1975, c. 555, §2, is further amended to read:
 
-PROGRAM COSTS
+No A person shall may not buy, solicit or negotiate the sale of any potatoes or rotation crops in this State as a representative of any dealer, processor, broker or retailer, unless such a representative has been so authorized by a duly licensed dealer, processor, broker or retailer in writing, and a copy of such authorization is filed with the commissioner, except where such representative conducts business in the office of said the dealer, processor, broker or retailer. The commissioner shall must be notified in writing by said the dealer, processor, broker or retailer immediately upon the termination of such authorization.
 
-Early Childhood 557,218
+Sec. 9. 7 MRSA §1015, 4th ¶, as amended by PL 1997, c. 388, §4, is further amended to read:
 
-Special Education (Local) 132,508,608
+In order to insure the licensee's financial responsibility and to protect potato and rotation crop producers, the commissioner shall require the licensee to file a bond in a form and amount satisfactory to the commissioner, but in no event not less than $50,000 nor more than $300,000 in the case of dealers and brokers engaged in buying or selling either potatoes or rotation crops, but not both, not less than $50,000 nor more than $400,000 in the case of dealers and brokers engaged in buying and selling both potatoes and rotation crops , or not less than $100,000 nor more than $500,000 in the case of processors, payable to the commissioner in the commissioner's official capacity and conditioned on the full and prompt payment for all potatoes or rotation crops received or purchased from producers or other licensees during the effective period of the license. In the case of processors, the amount of bond required must be based on the licensee's anticipated monthly volume of purchases, but may be adjusted to reflect other federal escrow accounts or bond requirements met by the licensee that satisfy the purposes of this section.
 
-Special Education (Tuition and 12,887,552 Board)
+Sec. 10. 7 MRSA §1017, sub-§1, as amended by PL 1991, c. 837, Pt. A, §20, is further amended to read:
 
-Vocational Education 25,265,407
+1. Acts enumerated. The commissioner or his the commissioner's duly authorized agent may refuse to grant a license, after notice and opportunity for a hearing is provided in a manner consistent with the Maine Administrative Procedure Act as to adjudicatory proceedings, upon a finding that any of the following acts have existed within 2 years of the date of the filing of an application for license:
 
-Transportation Operating 60,394,791
+A. That fraudulent charges or returns have been made by the applicant or licensee for the handling, sale or storage of potatoes or rotation crops , or for the rendering of any service in connection with the handling, sale , or storage of potatoes or rotation crops ;
 
-Bus Purchases 4,500,000
+B. That the applicant or licensee has failed or refused to render a true account of sales, or to make a settlement thereon, within the time and in the manner required by this Article, or has failed or refused to pay for potatoes or rotation crops purchased by the applicant or licensee within 30 calendar days after acceptance of the potatoes or rotation crops ;
 
-_____________
+C. That the applicant or licensee has knowingly made any false material statement as to the condition, quality or quantity of potatoes or rotation crops received, handled, sold, purchased or stored by him the applicant or licensee ;
 
-PROGRAM COST TOTAL 236,113,576
+D. That the applicant or licensee directly or indirectly has purchased for his, that applicant's or its licensee's own account, potatoes or rotation crops received by him the applicant or licensee upon consignment without prior authorization from consignor together with price fixed by consignor or without promptly notifying the consignor of such purchase. This shall does not prevent any dealer, processor, broker, agent or retailer, in order to close the day's business, from taking into account in his the record of sales miscellaneous lots or parcels of potatoes or rotation crops remaining unsold, if such dealer, processor, broker, agent or retailer on the business day next follow-
 
-ADJUSTED PROGRAM COSTS
+ing shall properly enter enters any such transaction in his that applicant's or licensee's accounts;
 
-Less Percentage Reduction (Title 20-A, section 15603, subsection 26-A, paragraph F) (49,725,519)
+E. That the applicant , or licensee , has made any substantial misrepresentation as to the conditions of the market for potatoes or rotation crops ;
 
-Plus amount shifted to
+F. That the applicant , or licensee , has made fictitious sales or has defrauded or attempted to defraud a producer;
 
-Transportation Operating 4,500,000
+G. That a dealer, processor, broker, agent or retailer to whom any consignment is made has reconsigned such consignment to another dealer, processor, broker, agent or retailer and has received, collected or charged by such means more than one commission for making the sale therefor for the consignor without written consent of such consignor;
 
-ADJUSTED PROGRAM COSTS ___________ TOTAL 190,888,057
+H. That the licensee knowingly made any false material statements in the procurement of such license;
 
-DEBT SERVICE COSTS
+I. That the applicant or licensee has not accounted promptly and properly to the producer with regard to any claim settled or collected by him the applicant or licensee for such producer;
 
-Principal and Interest 66,868,166
+J. That the applicant or licensee has failed or refused, upon demand, to permit the commissioner or his the commissioner's agents to make the investigations, examinations or audits as provided in this Article or that the applicant or licensee has removed or sequestered any books, records , or papers necessary to any such investigations, examinations or audits, or has otherwise obstructed the same;
 
-Approved Leases 6,049,979
+K. That the licensee has failed or refused to keep and maintain the records as required by this Article;
 
-Insured Value Factor 2,215,205
+L. That the applicant or licensee has committed any act or conduct with regard to the handling, sale or storage of potatoes or rotation crops whether of the same or different character than specified in this subsection, which constitutes or demonstrates bad faith, incompetency or untrustworthiness, or dishonest, fraudulent or improper dealings; or
 
-____________
+M. That the applicant or licensee has failed to deliver to the seller the confirmation required by section 1022 within the time specified.
 
-DEBT SERVICE COSTS TOTAL 75,133,350
+The Administrative Court may, in a manner consistent with the Maine Administrative Procedure Act, suspend or revoke a license upon finding any of the enumerated violations within 2 years of the date of the filing of a complaint.
 
-Less Percentage Reduction of Insured Value Factor (Title 20-A, section 15603, subsection 26-A, paragraph F) (466,522)
+Sec. 11. 7 MRSA §1017, sub-§4, as amended by PL 1979, c. 731, §19, is further amended to read:
 
-ADJUSTED DEBT SERVICE ____________ COSTS TOTAL 74,666,828
+4. Notification of insufficient or no payment. Producers may notify the Department of Agriculture, Food and Rural Resources of insufficient or no payment for potatoes or rotation crops delivered to any processor in the State in violation of subsection 1, paragraph B.
 
-COMBINED ALLOCATIONS 1,058,394,575
+A. The Commissioner of Agriculture, Food and Rural Resources or his the commissioner's agent, upon notification by producers of insufficient or no payment shall immediately investigate the complaint and shall, in a manner consistent with the provisions of the Maine Administrative Procedure Act as to adjudicatory proceedings , hold a hearing, unless such hearing is waived by the processor against whom the charge has been made. The processor accused of nonpayment shall provide the commissioner with a copy of the contract, if any, and all other materials and information to enable the commissioner to carry out the provisions of this section. Upon finding , after investigation that the processor has violated the contract, express or implied, the commissioner shall require the processor to post a bond sufficient to cover the debt owed to the producer or producers.
 
-Minimum State Allocation 900,000
+(1) The commissioner may require the licensee, who has been accused or found guilty after a hearing of insufficient payment or nonpayment of debts owed a producer, to formulate a schedule of payments to the producer that is satisfactory to the commissioner. The schedule of payments shall may not exceed a 30-day period.
 
-_____________
+(2) The licensee accused of or found by a hearing to be in default of payment to a producer shall submit a payment schedule to the commissioner within one week from the commissioner's request for a payment schedule. In the event that the schedule of payment is not satisfactory to the commissioner, the commissioner shall establish the schedule of payment not to exceed a 30-day period.
 
-TOTAL ALLOCATION $1,059,294,575
+(3) The commissioner shall file a complaint with the Administrative Court seeking to suspend the license of any licensee who fails to conform to the payment schedule established in this section until the producer is paid the total claim to which the producer is entitled.
 
-Sec. D-9. Subsidy indexes. This section establishes mill rates as follows: Operating cost millage - 5.14 mills; program millage limit - 1.11 mills; debt service millage - 0.50 mills.
+(4) Upon the filing of a complaint by the commissioner in the Administrative Court,
 
-Sec. D-10. Appropriation. The appropriation provided for General Purpose Aid for Local Schools for the fiscal year beginning July 1, 1998 and ending June 30, 1999 is calculated as follows.
+the licensee shall post a bond sufficient to cover the total claim owed the producer on the date on which the complaint is filed. The bond required for an appeal procedure may be waived by the Administrative Court in the event that the bond required in paragraph A is valid and sufficient to cover the total claim owed the producer.
 
-1998-99
+(5) Nothing in this section shall may be construed to prohibit a producer from seeking redress for insufficient payment or nonpayment from licensees in any court or in accordance with any federal procedure established to obtain redress.
 
-STATE ALLOCATION $562,382,911
+Sec. 12. 7 MRSA §1022, sub-§1, as repealed and replaced by PL 1985, c. 506, Pt. A, §7, is amended to read:
 
-Adjustment to Maintain State Share
+1. Broker and dealer records. Every dealer and broker required to be licensed under this Article, upon having negotiated a sale of potatoes or rotation crops for others or upon having purchased potatoes or rotation crops from the producer, shall cause a record of that transaction to be made, and deliver a copy to the seller by depositing a record of transaction in the United States mail, postage paid, within 2 working days of negotiation of the sale, setting forth the following with reference to the handling, sale and storage of those potatoes or rotation crops :
 
-of Operating Cost Allocation -0-
+A. Date of sale;
 
-TOTAL ADJUSTED STATE ____________ ALLOCATION 562,382,911
+B. Name and address of producer;
 
-ADJUSTMENTS AND MISCELLANEOUS COSTS
+C. Name and address of seller;
 
-Cost of Geographic Isolation 250,000
+D. Name and address of buyer;
 
-Adjustments
+E. Name and address of broker, if any;
 
-Cost of Quality Incentive Adjustments -0-
+F. Name and address of handler, if any;
 
-Audit Adjustments -0-
+G. Name and address of any person designated as a secured party on a financing statement naming the seller as debtor filed in accordance with Title 11, section 9-401, covering the potatoes or rotation crops , if any;
 
-Cost of Reimbursement for Private
+H. Mode of transportation of shipment, if known; if unknown, this information shall must be provided to the seller prior to shipment;
 
-School Services 201,000
+I. Name of carrier, if known; if unknown, this information shall must be provided to the seller prior to shipment;
 
-Special Education Hardship Grants -0-
+J. If there is a broker or a retailer involved in a transaction, point of final destination;
 
-Special Education Tuition and Board for State Wards and Other Pupils
+K. Date of shipment;
 
-Placed Directly by the State 6,964,833
+L. If there is a broker or a retailer involved in the transaction, contemplated date of arrival at final destination;
 
-State Agency Clients 16,996,675
+M. Grade, size, weight and amount and other specifications;
 
-Out-of-district Placements 1,751,000
+N. Price for the potatoes or rotation crops , per unit and total;
 
-Long-term Drug Treatment Centers 58,000
+O. Any deductions to be made from the proceeds for expenses to be borne by the seller or handler;
 
-Contract for Cost-of-living and
+P. All other essential details of the purchase or sale; and
 
-Income Data 28,309
+Q. If there is a broker involved in the transaction, an itemized accounting which that separately sets forth all charges in connection with the sale, including the brokerage fee, if any.
 
-Fiscal Year 1998-99 Hardship 2,999,599
+Sec. 13. 7 MRSA §1022, sub-§1-A, as enacted by PL 1983, c. 465, §3, is amended to read:
 
-Cushion
+1-A. Processor records. Every processor licensed under this Article, upon having purchased potatoes or rotation crops from the producer, shall cause a record of the transaction to be made, and deliver promptly to the seller a copy thereof of that record setting forth the following with reference to the handling, sale and storage of those potatoes or rotation crops :
 
-____________
+A. Date of sale;
 
-TOTAL ADJUSTMENTS 29,249,416
+B. Name and address of producer;
 
-TOTAL RECOMMENDED ____________ FUNDING LEVEL 591,632,327
+C. Name and address of buyer; and
 
-Estimated Construction Audit Recoveries -0-
+D. Grade, size, weight and amount and other specifications.
 
-TOTAL APPROPRIATION FOR ____________ FISCAL YEAR 1998-99 $591,632,327
+In addition, the processor shall, for each transaction, specify the price for the potatoes or rotation crops , per unit and total, and deliver that information to the producer within 10 business days of delivery and acceptance of the potatoes or rotation crops .
 
-Sec. D-11. Limit of State obligation. If the State obligation for any individual program contained in sections D-8 and D-10 exceeds the level of funding provided for that program, any unexpended balances occurring in other programs may be applied to avoid proration of payments for any individual program. Any unexpended balances from section D-8 and D-10 may not lapse but must be carried forward to be for the same purposes.
+Sec. 14. 7 MRSA §1022, sub-§3, as amended by PL 1971, c. 600, §8, is further amended to read:
 
-Sec. D-12. Appropriation. Nothing in sections D-7 to D-11 may be construed to require the State to provide payments that exceed the appropriation of funds for General Purpose Aid for Local Schools for the fiscal year beginning July 1, 1998 and ending June 30, 1999.
+3. Waiver. In any sale by a producer in which the making of a record of such transaction is required by this Article and the name and address of the buyer are not set forth on such record, or if no such record of transaction is made or if a copy of said the record of transaction is not delivered by depositing said the copy in the United States mail, postage prepaid, addressed to the producer, prior to delivery of the potatoes or rotation crops at the point of final
 
-Sec. D-13. Education in the Unorganized Territory; lapsed balances. Notwithstanding any other provision of law, $250,000 of available balances in fiscal year 1997-98 in the Personal Services line category and $750,000 of available balances in the All Other line category from fiscal year 1997-98 in the Education in the Unorganized Territory account in the Department of Education lapse to the General Fund in fiscal year 1998-99.
+destination, the producer shall be is deemed not to have made any guarantees with regard to grade, size, weight or other specifications, and such omission by the buyer or broker or agent shall constitute constitutes a waiver of any and all claims against the producer for breach of warranty, expressed or implied.
 
-Sec. D-14. Recommended funding level. Notwithstanding the Maine Revised Statutes, Title 20-A, section 15605, subsection 1, the funding level for General Purpose Aid for Local Schools for fiscal year 1998-99 that is used as the basis for calculating the recommended funding level for the 2000-2001 biennium, must be reduced by $16,660,478.
+Sec. 15. 7 MRSA §1023, sub-§2, as enacted by PL 1971, c. 366, is amended to read:
 
-Sec. D-15. General Purpose Aid for Local Schools; lapsed balances. Notwithstanding any other provision of law, $1,978,864 in fiscal year 1997-98 in General Purpose Aid for Local Schools lapses to General Fund undedicated revenue as a result of construction aid recoveries.
+2. Duties of brokers. In addition to all the duties of the broker otherwise imposed by law or by agreement, the broker shall have has the following duties : .
 
-Sec. D-16. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Part.
+A. The broker shall invoice the buyer, shall collect and remit to the seller and any secured party noted on the record of the transaction any and all sums due on account of the sale, and shall render an itemized accounting to the seller promptly upon receipt of payment, showing the true gross selling price, all brokerage fees deducted, and any other charges or expenses incurred in connection with the sale of the potatoes or rotation crops . Agreement to collect from the buyer and remit to the seller is not a guarantee by the broker that the buyer will pay for the potatoes or rotation crops purchased, unless there is a specific agreement by the broker that the broker will pay if the buyer does not pay.
 
-1997-98 1998-99
+B. The broker shall, to the best of his the broker's ability, make all necessary arrangements to effect the transportation of said shipment to the buyer, but the broker, in the absence of a specific agreement, does not guarantee the carrier payment of carrier charges.
 
-EDUCATION, DEPARTMENT OF
+C. The broker shall prepare, file and fully process with the carrier any and all claims for the seller of the potatoes or rotation crops , including taking all necessary action to bring the matter to a conclusion.
 
-General Purpose Aid for Local Schools
+Sec. 16. 7 MRSA §1023, sub-§§3 and 5, as enacted by PL 1971, c. 600, §9, are amended to read:
 
-All Other ($2,021,136)
+3. Agents contracts. No A person required to be licensed by this Article shall may not act as an agent for any grower without first having an agreement with the grower reduced to a written contract clearly defining the duties and responsibilities of both parties, the extent of the agent's authority in distributing the potatoes or rotation crops , and the agent's fee or selling charge, if any.
 
-Deappropriates funds to be used to offset appropriations for services for preschool handicapped children.
+5. Duties of agents. In addition to all the duties of the agent of any grower otherwise imposed by law, rule or regulation, or by agreement, the agent shall have has the same duties as are imposed upon the broker by subsection 2, paragraphs A, B and C.
 
-Learning Systems
+Sec. 17. 7 MRSA §1024, sub-§1, as enacted by PL 1971, c. 366, is amended to read:
 
-All Other $72,210
+1. Producers. Producers are exempt from this Article when selling potatoes which or rotation crops that they have grown, which that they are presently growing or which that they intend to grow, except when acting as an agent.
 
-Provides funds to increase the state subsidy for adult education by an additional 2% in fiscal year 1998-99.
-
-DEPARTMENT OF EDUCATION ____________ ____________ TOTAL APPROPRIATION ($2,021,136) $72,210
-
-Sec. D-17. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Part.
-
-1998-99
-
-STATE BOARD OF EDUCATION
-
-State Board of Education
-
-All Other $25,000
-
-Provides funds to support the research and technical assistance needs of the Essential Programs and Services Study Committee.
-
-STATE BOARD OF EDUCATION __________ TOTAL 25,000
-
-EDUCATION, DEPARTMENT OF
-
-General Purpose Aid for Local Schools
-
-All Other (100,000)
-
-Deappropriates funds to be used to offset appropriations for the State Board of Education and the Education Research Institute.
-
-DEPARTMENT OF EDUCATION ____________ TOTAL (100,000)
-
-LEGISLATURE
-
-Education Research Institute
-
-All Other 75,000
-
-Provides one-time funds to support targeted research needs identified by the Legislature.
-
-LEGISLATURE ____________ TOTAL 75,000
-
-GENERAL FUND APPROPRIATION ____________ TOTAL $-0-
+Effective June 30, 1998, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
