@@ -1,36 +1,66 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### RESOLVES First Regular Session of the 119th
 
 CHAPTER 67
 
-H.P. 798 - L.D. 1121
+S.P. 697 - L.D. 1972
 
-An Act to Clarify the Laws Governing Service of Protection from Abuse Orders in Court
+Resolve, to Establish a Commission to Encourage Incorporations in Maine
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
 
-Whereas, it has recently become apparent that the laws governing service of protection from abuse orders were not amended to allow for service by court security officers when the statutory authority for those officers was established; and
+Whereas, the economic viability of the State can be greatly improved by encouraging businesses to incorporate in Maine; and
 
-Whereas, in many counties, court security officers are often the only law enforcement personnel in a courthouse during civil proceedings, including protection from abuse cases; and
+Whereas, the Commission to Encourage Incorporations in Maine needs to start its work immediately upon adjournment of the First Regular Session of the 119th Legislature; and
 
-Whereas, the best opportunity for service on a defendant is often when the defendant is in court and the opportunity for service may be lost if a court security officer is not authorized to handle this task; and
+Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preserva-tion of the public peace, health and safety; now, therefore, be it
 
-Whereas, the safety and security of a person who has been issued a protection from abuse order may be at greater risk while the order is unserved; and
+Sec. 1. Commission established. Resolved: That the Commission to Encourage Incorporations in Maine, referred to in this resolve as the "commission," is established; and be it further
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+Sec. 2. Membership. Resolved: That the commission consists of 8 members as follows:
 
-Be it enacted by the People of the State of Maine as follows:
+1. Three members of the Senate, appointed by the President of the Senate. At least one Senator must be a member of the Joint Standing Committee on Judiciary, and no more than 2 Senators may be from the majority party. The first Senator named serves as the Senate Chair of the commission; and
 
-Sec. 1. 19-A MRSA §4006, sub-§6, as enacted by PL 1995, c. 694, Pt. B, §2 and affected by Pt. E, §2, is amended to read:
+2. Five members of the House of Representatives, appointed by the Speaker of the House of Representatives. At least 3 Representatives must be members of the Joint Standing Committee on Judiciary, and no more than 4 Representatives may be members from the majority party. The first Representative named serves as the House Chair of the commission; and be it further
 
-6. Service of order. If the court issues a temporary order or orders emergency or interim relief, it the court shall order an appropriate law enforcement agency , or, if the defendant is present in the courthouse, a court security officer qualified pursuant to Title 4, section 17, subsection 15, to serve the defendant personally with the order, the complaint and the summons. To protect the plaintiff, the court may order the omission or deletion of the plaintiff's address from papers served on the defendant. The court shall cause the order to be delivered to the law enforcement agency or court security officer as soon as practicable following the issuance of the order and the law enforcement agency or court security officer shall make a good faith effort to serve process expeditiously.
+Sec. 3. Appointments. Resolved: That all appointments must be made no later than 30 days following the effective date of this resolve. The appointing authorities shall notify the Executive Director of the Legislative Council upon making their appointments. When the appointment of all members is complete, the chairs shall call and convene the first meeting of the commission no later than July 30, 1999; and be it further
 
-Sec. 2. 19-A MRSA §4007, sub-§6, as enacted by PL 1995, c. 694, Pt. B, §2 and affected by Pt. E, §2, is amended to read:
+Sec. 4. Duties. Resolved: That the commission shall study methods of encouraging corporations to incorporate or reincorporate in this State. In undertaking the study, the commission shall:
 
-6. Service of order. The court shall order a law enforcement agency or, if the defendant is present in the courthouse, a court security officer qualified pursuant to Title 4, section 17, subsection 15 to serve the defendant personally with a protective order or consent decree.
+1. Review recent actions, if any, taken by other states and the effects of such actions;
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+2. Review other studies and literature related to incorporations;
 
-Effective April 14, 1999.
+3. Consult with experts and interested parties;
+
+4. Look for creative incentives to broaden Maine's economic base; and
+
+5. Take any other action it determines appropriate; and be it further
+
+Sec. 5. Staff assistance. Resolved: That, upon approval by the Legislative Council, the Office of Policy and Legal Analysis shall provide necessary staffing services to the commission; and be it further
+
+Sec. 6. Reimbursement. Resolved: That the commission members are entitled to receive the legislative per diem, as defined in the Maine Revised Statutes, Title 3, section 2, for each day's attendance at meetings of the commission, as well as reimbursement for travel and other necessary expenses upon application to the Legislative Council. The chairs of the commission, with assistance from the commission staff, shall administer the study budget. Within 10 days after its first meeting, the commission shall present a work plan and proposed budget to the Legislative Council for approval. The commission may not incur expenses that result in the commission's exceeding its approved budget.
+
+Upon request from the commission, the Executive Director of the Legislative Council or the executive director's designee shall promptly provide the commission chairs and staff with a status report on the study budget, expenses incurred and paid and available funds; and be it further
+
+Sec. 7. Report. Resolved: That the commission shall submit its report with any accompanying legislation for the Second Regular Session of the 119th Legislature by December 15, 1999. If the commission requires a limited extension of time to conclude its study and make its report, it may apply to the Legislative Council, which may grant the extension; and be it further
+
+Sec. 8. Appropriation. Resolved: That the following funds are appropriated from the General Fund to carry out the purposes of this resolve.
+
+1999-00
+
+LEGISLATURE
+
+Commission to Encourage Incorporations in Maine
+
+Personal Services $2,200 All Other 2,500
+
+Provides funds for the per diem and expenses of legislative members for 5 meetings of the Commission to Encourage Incorporations in Maine and to print the required report.
+
+LEGISLATURE ____________ TOTAL $4,700
+
+Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+
+Effective June 10, 1999.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
