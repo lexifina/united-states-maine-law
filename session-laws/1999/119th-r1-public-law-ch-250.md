@@ -1,40 +1,28 @@
-### PUBLIC LAWS OF MAINE Second Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-PART SS
+CHAPTER 250
 
-Sec. SS-1. 22 MRSA c. 250-A is enacted to read:
+H.P. 743 - L.D. 1033
 
-CHAPTER 250-A HUMAN LEUKOCYTE ANTIGEN SCREENING FUND
+An Act to Allow Former Employees of Head Start Credit in the Maine State Retirement System
 
-§851. Human Leukocyte Antigen Screening Fund
+Be it enacted by the People of the State of Maine as follows:
 
-1. Creation of fund. The Human Leukocyte Antigen Screening Fund, referred to in this section as the "fund," is established as a nonlapsing fund to support bone marrow screening by individuals and organizations determined to be eligible according to rules adopted by the department under subsection 2. Money in the fund must be expended as allocated by the Legislature for the purposes of the fund and may be invested as provided by law. Interest on these investments must be credited to the fund.
+Sec. 1. 5 MRSA §17764, as enacted by PL 1989, c. 709, §3, is amended to read:
 
-2. Administration. The department shall administer the fund and shall adopt rules as necessary to administer the fund and to determine the criteria for eligible recipients. Rules adopted pursuant to this section are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
+§17764. Vista, Peace Corps, Head Start and foreign teaching
 
-3. Income tax checkoff funding. Revenue collected from the income tax checkoff pursuant to Title 36, section 5285-A must be credited to the fund.
+Members who served in the Peace Corps, foreign or domestic, the Volunteers in Service to America Program, or the Fulbright Exchange Program or ; who taught children of United States Foreign Service Corps personnel outside the continental United States or United States Armed Forces personnel located in any foreign country on a regularly established United States military base ; or who served as an employee of a Head Start program in Maine may purchase service credit for that service under the following conditions. For the purposes of this section "members" means state employees and teachers.
 
-4. Other funds. The fund may receive money from any source, including grants, gifts, bequests and donations.
+1. Limit on service credit. The service credit may not exceed 2 years.
 
-Sec. SS-2. 36 MRSA §5285-A is enacted to read:
+2. Creditable service required. Members whose service in these organizations preceded their becoming members in the Maine State Retirement System must, on the date of retirement, have at least 15 years of creditable service.
 
-§5285-A. Human Leukocyte Antigen Screening Fund checkoff
+3. Return to employment. Members who terminated service in the State as state employees or teachers prior to service with these organizations must return to state employment or active teaching in the State within one year of the completion of service in these organizations.
 
-1. Human Leukocyte Antigen Screening Fund. When filing a return, a taxpayer entitled to a refund under this Part may designate that a portion of that refund be paid into the Human Leukocyte Antigen Screening Fund established in Title 22, chapter 250-A. A taxpayer who is not entitled to a refund under this Part may contribute to the Human Leukocyte Antigen Screening Fund by including with that taxpayer's return sufficient funds to make the contribution. Each individual income tax return form must contain a designation in substantially the following form: "Human Leukocyte Antigen Screening Fund: ( ) $5, ( ) $10, ( ) $25 or ( ) Other $ ."
+4. Payment to fund. Members must, before any retirement benefit becomes effective, pay into the Members' Contribution Fund by a single direct payment or annual direct payments to the retirement system an amount that, together with regular interest on that amount, is the actuarial equivalent, at the effective date of the retirement benefit, of the portion of the retirement benefit based on the additional creditable service. Payments must be made as provided in section 17701.
 
-2. Contributions credited to the Human Leukocyte Antigen Screening Fund. The State Tax Assessor shall determine annually the total amount contributed pursuant to subsection 1. Prior to the beginning of the next year, the State Tax Assessor shall deduct the cost of administering the Human Leukocyte Antigen Screening Fund checkoff, but not exceeding $2,000 annually, and report the remainder to the Treasurer of State, who shall forward that amount to the Human Leukocyte Antigen Screening Fund.
-
-3. Effective date. This section applies to tax years beginning on and after January 1, 2000.
-
-Sec. SS-3. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Part.
-
-2000-01
-
-HUMAN SERVICES, DEPARTMENT OF Human Leukocyte Antigen Screening Fund
-
-All Other $250,000
-
-Provides for a one-time allocation of funds from the Fund for a Healthy Maine for the first-year funding of the Human Leukocyte Antigen Screening Fund.
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
