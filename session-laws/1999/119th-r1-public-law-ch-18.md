@@ -1,31 +1,23 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
 
-CHAPTER 18
+CHAPTER 18 S.P. 600 - L.D. 1723
 
-H.P. 6 - L.D. 16
-
-An Act to Close Elver Fishing on the West Side of the Orland River
-
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
-
-Whereas, it is necessary that this Act take effect prior to the beginning of the next elver fishing season in March 1999; and
-
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+An Act to Amend the Charter of the East Pittston Water District
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. 12 MRSA §6575-F is enacted to read:
+Sec. 1. P&SL 1987, c. 144, §9, first ¶ is amended to read:
 
-§6575-F. West side of Orland River closed to elver fishing
+Sec. 9. Trustees; how elected; first board; meeting; officers. All of the affairs of the district shall be are managed by a board of trustees composed of 3 members, all of whom shall must be residents of the district and reside in a household to which the district's service is provided , and elected as provided in the Maine Revised Statutes, Title 35-A, chapter 63 and this section.
 
-A person may not fish for or take elvers within the portion of the Orland River between the west bank and the center of the river from the southernmost point of land on Fish Point to the dam in Orland.
+Sec. 2. P&SL 1987, c. 144, §9, sub-§1, as amended by P&SL 1995, c. 57, §3, is further amended to read:
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+1. First board. Within 14 days after the acceptance of this Act, the municipal officers of the Town of Pittston, who are especially appointed for this purpose, shall appoint 3 trustees. After the selection of the first board, the only eligibility requirements for the office of trustee of the district are residence within the district , residence in a household to which the district's service is provided and eligibility to vote, and all subsequent trustees are elected by the residents of the district as provided in the Maine Revised Statutes, Title 35-A, chapter 63 64 in an annual election to be held during the annual election of town officials of Pittston.
 
-Effective March 19, 1999.
+Effective September 18, 1999, unless otherwise indicated.
 
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
 
-About the 1999 Laws Of Maine
+About the 1st Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
