@@ -1,40 +1,26 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 88
 
-H.P. 460 - L.D. 623
+S.P. 313 - L.D. 947
 
-Resolve, Regarding Legislative Review of Chapter 565: Nutrient Management Rules, a Major Substantive Rule of the Department of Agriculture, Food and Rural Resources
+An Act to Clarify Certain Liens
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, the Maine Administrative Procedure Act, Title 5, chapter 375, subchapter II-A, requires legislative authorization before major substantive agency rules may be finally adopted by the agency; and
+Sec. 1. 10 MRSA §3802, as amended by PL 1991, c. 225, is repealed and the following enacted in its place:
 
-Whereas, the above named major substantive rule has been submitted to the Legislature for review; and
+§3802. Filing in office of Secretary of State; inaccuracy does not invalidate lien
 
-Whereas, immediate enactment of this resolve is necessary to record the Legislature's position on final adoption of the rule; and
+1. Filing. A lien described in section 3801 is dissolved unless the claimant files the following documents in the office of the Secretary of State within 90 days after providing the labor, storage or materials:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+A. A financing statement in the form approved by the Secretary of State; and B. A notarized statement that includes an accurate description of the property manufactured or repaired; the name of the owner, if known; and the amount due the claimant for the labor, materials or storage, with any amount paid on account.
 
-Sec. 1. Adoption. Resolved: That final adoption of Sec. 3(6), 8 and 9 of Chapter 565: Nutrient Management Rules, a provisionally adopted major substantive rule of the Department of Agriculture, Food and Rural Resources, and submitted to the Legislature for review pursuant to the Maine Administrative Procedure Act, is authorized with the following amendment to the rule. A livestock operation requiring a permit under these rules is not required to have a permit prior to January 1, 2000.
+2. Fees. The fee for filing a lien under this section is the same as under Title 11, section 9-403, subsection (5).
 
-The Department of Agriculture, Food and Rural Resources is not required to hold hearings or conduct other formal proceedings prior to finally adopting the rule in accordance with this resolve; and be it further
+3. Inaccuracy. An inaccuracy in the notarized statement does not invalidate the proceedings unless it appears that the claimant willfully overstated the amount due.
 
-Sec. 2. Appropriation. Resolved: That the following funds are appropriated from the General Fund to carry out the purposes of this resolve.
-
-1999-00 2000-01
-
-AGRICULTURE, FOOD AND RURAL RESOURCES, DEPARTMENT OF Office of Agricultural, Natural and Rural Resources
-
-Positions - Legislative Count (2.000) (2.000) Personal Services $62,700 $87,793 All Other 57,300 32,207
-
-Appropriates funds for one Nutrient Management Specialist position, one Agricultural Compliance Officer position and operating costs necessary to administer certain nutrient management rules.
-
-DEPARTMENT OF AGRICULTURE, FOOD AND RURAL RESOURCES ____________ ____________ TOTAL $120,000 $120,000
-
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
-
-Effective June 17, 1999.
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
