@@ -1,68 +1,52 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-PART Z
+CHAPTER 316 H.P. 768 - L.D. 987
 
-Sec. Z-1. 5 MRSA c. 316-B is enacted to read:
+An Act to Change Certain Educational Requirements for Licensed Social Workers
 
-CHAPTER 316-B SEXUAL ASSAULT FORENSIC EXAMINER ADVISORY BOARD
+Be it enacted by the People of the State of Maine as follows:
 
-§3360-N. Sexual Assault Forensic Examiner Advisory Board established; membership
+Sec. 1. 32 MRSA §7001-A, sub-§8, as enacted by PL 1985, c. 736, §2, is amended to read:
 
-1. Establishment and membership. The Sexual Assault Forensic Examiner Advisory Board, referred to in this chapter as the "board," established under section 12004-J, subsection 13, is established within the Department of the Attorney General. The board consists of 13 members appointed by the Attorney General. Members must include the following:
+8. Licensed social worker. A "licensed social worker" is a person who has received a license as a licensed social worker from the board. In accordance with the provisions of section 7053, subsection 3-A, "licensed social worker" includes a person who has received a conditional license as a licensed social worker.
 
-A. One physician licensed to practice medicine in the State; B. One member of the State Board of Nursing; C. One sexual assault nurse examiner; D. One representative from a sexual assault center; E. One member from a statewide coalition against sexual assault; F. One survivor of sexual assault; G. One attorney from the Department of the Attorney General; H. One employee of the Maine State Police Crime Laboratory; I. One member from a statewide association of prosecutors; J. One member from a statewide association of hospitals; K. One member who is a forensic pediatric health care provider; and L. Two public members.
+Sec. 2. 32 MRSA §7053, sub-§3, as repealed and replaced by PL 1989, c. 682, is amended to read:
 
-2. Terms of appointment. The term of each member of the board is 3 years. When a vacancy occurs prior to the expiration of a term, the appointment to fill that vacancy is for the balance of the unexpired term. Notwithstanding this subsection, the Attorney General may appoint initial members of the board for terms of fewer than 3 years to ensure staggered terms.
+3. Requirements to be a licensed social worker on or before June 30, 2002. To be qualified to be licensed as a social worker an applicant must meet one of the following requirements. On or before June 30, 2002, the board may issue a license to an applicant who meets at least one of the requirements set out in this subsection:
 
-3. Chair. The member to be appointed by the Attorney General pursuant to subsection 1, paragraph G shall act as the chair of the board.
+A. The applicant must have received a bachelor's degree in social work or social welfare from an accredited educational institution; demonstrated to the satisfaction of the board adherence to the ethics of the social worker profession; and successfully completed the examination prescribed by the board . ; or B. The applicant must have received a bachelor's degree in a related field from an institution that, at the time the degree was received, did not have a program accredited by the Council on Social Work Education but subsequently offered such a program; demonstrated to the satisfaction of the board adherence to the ethics of the social worker profession; and successfully completed the examination prescribed by the board.
 
-4. Meetings. The board may not meet more than once a month.
+The board shall issue rules, in accordance with the Maine Administrative Procedure Act, Title 5, chapter 375, by which an individual who has a bachelor's degree that does not qualify under paragraph A or B may be eligible for a license. The board may not issue a licensed social worker conditional license under this subsection after June 30, 2002. Individuals who have met the requirements of this subsection and have a licensed social worker conditional license issued prior to June 30, 2002, may continue to work towards full licensure as a licensed social worker under this subsection.
 
-5. Quorum. Five members of the board constitute a quorum.
+Sec. 3. 32 MRSA §7053, sub-§3-A is enacted to read:
 
-§3360-O. Duties
+3-A. Requirements for licensed social worker after June 30, 2002. Except for those who meet the requirements for licensure as a social worker under section 7053, subsection 3, after June 30, 2002, the board may issue a conditional license or a license to an applicant who meets the requirements set out in this subsection.
 
-The board shall advise and assist the State in promoting and supporting the statewide creation, growth and sustainability of sexual assault forensic examiner programs. The board shall provide advice and assistance regarding training, technical assistance, standards and resources to the sexual assault forensic examiner programs.
+A. Requirements for a conditional license for a licensed bachelor social worker include:
 
-§3360-P. Administration
+(1) Documented proof of a bachelor's degree in social work or social welfare from an institution in candidacy for accreditation from the Council on Social Work Education or a successor organization; (2) Three letters of professional recommendation written within one year of receipt by the board, 2 of which are provided by licensed social workers from any state; (3) Evidence of employment in a social service delivery field; (4) Evidence of an arrangement of consultation to be provided by one of the following:
 
-The Department of the Attorney General shall provide general administrative oversight for the board's policies and responsibilities. When appropriate, the Department of the Attorney General may employ personnel necessary to carry out the purposes of the board; lease, rent or acquire adequate equipment and facilities; accept federal funds or grants that are available to carry out or implement the board's objectives; and provide technical assistance and training to sexual assault forensic examiners.
+(a) A licensed social worker with at least 5 years' experience; (b) A licensed master social worker; (c) A licensed clinical social worker; or (d) A certified social worker - independent practice.
 
-Sec. Z-2. 5 MRSA §12004-J, sub-§13 is enacted to read:
+(5) Payment of the application and license fee; and (6) Demonstration to the satisfaction of the board adherence to the ethics of the social worker profession.
 
-13. Criminal Justice Sexual Assault Forensic Examiner Advisory Board Expenses Only 5 MRSA §3360-N Sec. Z-3. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Part. 2001-02 2002-03 ATTORNEY GENERAL, DEPARTMENT OF THE Administration - Attorney General Positions - Legislative Count (1.000) (1.000) Personal Services $19,066 $56,457 All Other 12,264 29,283 Provides for the appropriation of funds effective March 1, 2002 to establish one Research Assistant position and related costs for the sexual assault forensic examiner program. DEPARTMENT OF THE ATTORNEY GENERAL ____________ ____________ TOTAL $31,330 $85,740 PUBLIC SAFETY, DEPARTMENT OF Administration - Public Safety Positions - Legislative Count (1.500) (1.500) Personal Services 73,530 98,000 All Other 26,470 27,000 Appropriates funds for one Coordinator position and one half-time Clerk Typist III position to reflect a delayed start date of October 1, 2001 for the new violence against women initiative. DEPARTMENT OF PUBLIC SAFETY ____________ ____________ TOTAL 100,000 125,000 ____________ ____________ TOTAL APPROPRIATIONS $131,330 $210,740 Revisor of Statutes Homepage Subject Index Search Laws of Maine Maine Legislature About the 2001 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+B. Requirements for a licensed social worker after June 30, 2002 include:
 
-13. Criminal Justice | Sexual Assault Forensic Examiner Advisory Board | Expenses Only | 5 MRSA §3360-N
+(1) Documented proof of a bachelor's degree in social work or social welfare from an accredited educational institution. If an applicant provides documented proof of a bachelor's degree in social work or social welfare from a program in candidacy for accreditation with the Council on Social Work Education or a successor organization, then the applicant must provide documented proof of 96 hours of consultation provided by a licensed social worker with at least 2 years' experience, a licensed master social worker, a licensed clinical social worker or a certified social worker - independent practice. This consultation must be concurrent with 3,200 hours of social work employment occurring in a period not less than 2 years but not more than 4 years; (2) An applicant with less than 2 years of social work employment must provide evidence of an arrangement of consultation provided by:
 
-13. Criminal Justice
+(a) A licensed social worker with at least 2 years' experience; (b) A licensed master social worker; (c) A licensed clinical social worker; or (d) A certified social worker - independent practice;
 
-Sexual Assault Forensic Examiner Advisory Board
+(3) Documentation of successfully passing the required examination; (4) Three letters of professional recommendation written within one year of receipt by the board of which 2 are provided by social workers licensed in any state. If the applicant is conditionally licensed as a licensed social worker, one recommendation must be from the consultant to the applicant's conditional license; (5) Evidence of employment in a social service delivery field; (6) Payment of the application and license fee; and (7) Demonstration to the satisfaction of the board adherence to the ethics of the social worker profession.
 
-Expenses Only
+Sec. 4. 32 MRSA §7053-A, sub-§4, ¶E, as amended by PL 1989, c. 296, §1, is further amended to read:
 
-5 MRSA §3360-N
+E. Participate in training and education of social work students from an accredited institution or an educational institution in candidacy for accreditation with the Council on Social Work Education or a successor organization and supervise other licensed social workers.
 
-Sec. Z-3. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Part.
+Sec. 5. 32 MRSA §7060, as amended by PL 1993, c. 659, Pt. A, §8, is further amended by adding at the end a new paragraph to read:
 
-2001-02 2002-03
+In addition to the other requirements of this section, a licensed social worker must provide documentation of 96 hours of consultation during the first 3,200 hours of social work employment in a period not less than 2 years but not more than 4 years.
 
-ATTORNEY GENERAL, DEPARTMENT OF THE Administration - Attorney General
-
-Positions - Legislative Count (1.000) (1.000) Personal Services $19,066 $56,457 All Other 12,264 29,283
-
-Provides for the appropriation of funds effective March 1, 2002 to establish one Research Assistant position and related costs for the sexual assault forensic examiner program.
-
-DEPARTMENT OF THE ATTORNEY GENERAL ____________ ____________ TOTAL $31,330 $85,740 PUBLIC SAFETY, DEPARTMENT OF Administration - Public Safety
-
-Positions - Legislative Count (1.500) (1.500) Personal Services 73,530 98,000 All Other 26,470 27,000
-
-Appropriates funds for one Coordinator position and one half-time Clerk Typist III position to reflect a delayed start date of October 1, 2001 for the new violence against women initiative.
-
-DEPARTMENT OF PUBLIC SAFETY ____________ ____________ TOTAL 100,000 125,000
-
-____________ ____________
-
-TOTAL APPROPRIATIONS $131,330 $210,740
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
