@@ -1,0 +1,21 @@
+### PUBLIC LAWS OF MAINE First Special Session of the 118th
+
+CHAPTER 397 S.P. 532 - L.D. 1637
+
+An Act to Authorize Interest-only Interim Financing in the School Construction Funding Process
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 20-A MRSA §15905, sub-§7 is enacted to read:
+
+7. Interest-only interim local financing. Notwithstanding any provision of law or rule to the contrary, the state board may accelerate the dates on which it grants concept approval and funding approval for a school construction project that has been placed on the special priority list of the state board on the condition that the school administrative unit provide interest-only interim local financing for the project in accordance with this subsection. The period of interest-only interim local financing must be determined by the state board at the time concept approval is granted for a project and must be based on the time difference between the date that final funding approval is expected to be granted on an accelerated basis and the date that final funding approval would have been expected to be granted in the normal course. The period of interim local financing for a project may not exceed 5 years.
+
+Notwithstanding any provision of law or rule to the contrary, a school administrative unit, including a school administrative unit established by private and special law, authorized to issue securities for school construction purposes may issue its securities for school construction purposes on an interest-only basis during a period of interest-only interim local financing approved by the state board in accordance with this subsection. The period of interest-only interim local financing must precede, and be in addition to, the periods for interest payments and principal payments otherwise established pursuant to the school construction rules of the state board. The length of the period of interest-only interim local financing and the length of the debt service schedule otherwise established must be clearly stated on the face of the securities. The interest-only payments made by a school administrative unit during the period of interim financing must be paid from local funds without state participation and may not be included in the unit's debt service costs for state subsidy purposes under section 15603, subsection 8. Such interest-only payments during the period of interim local financing may not be considered debt service costs as defined in section 15603, subsection 8, paragraph A for purposes of calculating amounts subject to the debt service limit established by section 15905, subsection 1, paragraph A. The referendum question that is submitted to the voters for a project subject to interest-only interim local financing under this subsection must include, in addition to the information required by section 15904, an informational statement that sets forth the length of the period of interest-only interim financing established by the state board, an estimate of the annual interest cost during the period of interest-only interim local financing and a statement that the interest-only payments during the period of interim local financing is not eligible for inclusion in the debt service allocation of the school administrative unit for purposes of calculating state school construction subsidy to the unit. The maximum period that securities for a school construction project may be outstanding under any applicable statute or rule must be extended by the length of the period of interest-only interim local financing approved by the state board under this subsection. If the voters of a school administrative unit do not vote to approve a school construction project subject to interest-only interim local financing under this subsection, the unit's school construction project remains eligible for concept and funding approval from the state board at the time that the project would be eligible for such approval without interest-only interim location funding.
+
+Effective September 19, 1997, unless otherwise indicated.
+
+Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+
+About the Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
