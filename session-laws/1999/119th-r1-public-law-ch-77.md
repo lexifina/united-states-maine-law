@@ -1,40 +1,40 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 77
 
-H.P. 1593 - L.D. 2241
+H.P. 802 - L.D. 1125
 
-Resolve, to Modify the State Valuation for the City of Westbrook and the Town of Livermore Falls for Purposes of Education Funding
+An Act to Modify the State's Safe Drinking Water Laws
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, the value of property within a municipality has a strong effect on the calculation of school appropriations; and
+Sec. 1. 22 MRSA §2615-A is enacted to read:
 
-Whereas, the City of Westbrook derives a large portion of its tax valuation from the presence of the former S.D. Warren plant, now owned by Sappi Fine Paper North America; and
+§2615-A. Consumer confidence reports
 
-Whereas, Sappi Fine Paper North America has recently announced the closure of its pulp mill and a machine that makes coated base paper at the facility in the City of Westbrook; and
+1. Annual reports to customers. The commissioner shall require each community water system, as defined in section 2660-B, subsection 2, to prepare and provide to each customer of the system at least once annually a consumer confidence report, which must include, but is not limited to, the source of drinking water and potential contamination sources, the level of detected regulated contaminants and detected unregulated contaminants for which monitoring is required by the primacy agency, the health risks associated with detected contaminants, the status and notice of public input in the renewal of variances or exemptions, the nature of applicable compliance violations, including remedial action, and access to additional information from the community water system and the United States Environmental Protection Agency's safe drinking water hotline.
 
-Whereas, not only will this closure adversely affect approximately 315 employees, but also the property valuation of the plant has decreased immensely, causing a decrease in property tax revenues for the City of Westbrook; and
+2. Reports to State. Each community water system shall mail to the department a copy of the consumer confidence report and a signed certification that the report is accurate and was delivered to each customer of the system.
 
-Whereas, unless immediate action is taken to account for this decrease in valuation, the City of Westbrook will also suffer through the loss of significant revenues based on the decreased valuation of the Sappi Fine Paper North America plant; and
+3. Delivery to customers. Each community water system shall mail a copy of the consumer confidence report to each customer of the system. The Governor may waive the mailing requirement for community water systems serving fewer than 10,000 persons and require those systems to publish the consumer confidence report in a newspaper of general circulation to inform customers that the report will not be mailed and to make the report available upon request. If the Governor waives the mailing requirement for systems serving fewer than 10,000 persons, community water systems serving 500 or fewer persons have the option of posting the consumer confidence report in an appropriate public location.
 
-Whereas, the Town of Livermore Falls derives a large portion of its tax valuation from the presence of the property of Northeast Empire Limited Partnership; and
+Each community water system serving 100,000 or more persons shall also post its current year's report to a publicly accessible site on the Internet.
 
-Whereas, the Town of Livermore Falls has granted an abatement to Northeast Empire Limited Partnership that results in a substantial loss in tax base for the 1999 tax year; and
+4. Rulemaking. The commissioner shall adopt rules establishing the requirements with respect to the form, content and delivery of consumer confidence reports under this section. Rules adopted pursuant to this subsection are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
 
-Whereas, this situation results in a significant and unanticipated burden on the property taxpayers in the Town of Livermore Falls, especially with regard to education funding; and
+Sec. 2. 30-A MRSA §5953-B, sub-§2, ¶A, as amended by PL 1997, c. 555, §3, is further amended to read:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+A. The bank may make loans from the fund to a public water system for one or more of the purposes set forth in subsection 1. Each of the loans is subject to the following conditions.
 
-Sec. 1. Modify 1999 state valuations. Resolved: That, notwithstanding the Maine Revised Statutes, Title 36, the 1999 state valuation for the City of Westbrook, for the purposes of calculating school appropriations, must be based on a valuation that values the property of Sappi Fine Paper North America in the City of Westbrook at $140,000,000; and be it further
+(1) The total amount of loans outstanding at any one time from the fund may not exceed the balance of the fund, provided that the proceeds of bonds or notes of the bank deposited in the fund, revenues from other sources deposited in the fund and binding financial commitments of the United States to deposit money in the fund are included in determining the fund balance.
 
-Sec. 2. Modify 1999 state valuations. Resolved: That, notwithstanding the Maine Revised Statutes, Title 36, the 1999 state valuation for the Town of Livermore Falls, for the purposes of calculating school appropriations, must be based on a valuation that values the property of Northeast Empire Limited Partnership in the Town of Livermore Falls at $23,809,523; and be it further
+(2) The loan must be evidenced by a municipal bond or other debt instrument in a form acceptable to the bank, payable by the public water system over a term not to exceed 20 years from completion of construction of the project , or 30 years from completion of construction of the project in the case of a public water system that the bank and the Department of Human Services have determined serves a disadvantaged community, with annual principal or interest payments commencing not later than one year after the project being financed is completed.
 
-Sec. 3. Transfer. Resolved: That, notwithstanding any other provision of law, at the close of fiscal year 1998-99, the State Controller shall transfer to the General Purpose Aid for Local Schools account in the Department of Education from the available balance in the General Fund after the deduction of all appropriations, financial commitments or other designated funds an amount up to $795,100 of lapsed balances from the amounts appropriated from the General Fund in fiscal year 1998-99 for the All Other line category. The amount transferred represents the additional school subsidy amounts that result from reducing the state valuation of certain property for the purpose of calculating school subsidy and includes $705,121 for the City of Westbrook and $89,979 for the Town of Livermore Falls.
+(3) The rate of interest charged for the loans must be at or below market interest rates, including an interest-free loan.
 
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+(4) Subject to the limitations of subparagraph (3), the rate of interest charged for the loans made to public water systems under this section or the manner of determining the rate of interest must be established from time to time by direction of the bank, taking into consideration the current average rate on outstanding marketable obligations and the policies of the Department of Human Services.
 
-Effective June 17, 1999.
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
