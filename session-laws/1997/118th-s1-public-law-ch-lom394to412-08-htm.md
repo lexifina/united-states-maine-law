@@ -1,0 +1,15 @@
+### PUBLIC LAWS OF MAINE First Special Session of the 118th
+
+PART E
+
+Sec. E-1. 22 MRSA §14, sub-§1, as amended by PL 1991, c. 9, Pt. N, §1, is further amended to read:
+
+1. Recovery procedures. When benefits are provided or will be provided to a beneficiary under the Medicaid program administered by the department pursuant to the United States Social Security Act, Title XIX, or under the Maine Health Program, section 3189, for the medical costs of injury, disease, disability or similar occurrence for which a 3rd party is, or may be, liable, the commissioner may recover from that party the reasonable value of the benefits provided. This right of recovery is separate and independent from any rights or causes of action belonging to a beneficiary under the Medicaid program or under the Maine Health Program. The Medicaid program and Maine Health Program are the payors of last resort and should provide medical coverage only when there are no other available resources. The Attorney General, or counsel for any fiscal intermediary with the permission of appointed by the Attorney General, may, to enforce this right, institute and prosecute legal proceedings directly against the 3rd party or, pursuant to this subsection, against the recipient, in the appropriate court , either in the name of the commissioner or in the name of the injured person, beneficiary, guardian, personal representative, estate or survivor .
+
+In addition to the right of recovery set forth in this subsection, the commissioner must also be subrogated, to the extent of any benefits provided under the Medicaid program or under the Maine Health Program, to any cause of action or claim that a beneficiary has against a 3rd party who is or may be liable for medical costs incurred by or on behalf of the beneficiary. The Attorney General, or counsel appointed by the Attorney General, to enforce this right may institute and prosecute legal proceedings in the name of the injured person, beneficiary, guardian, personal representative, estate or survivor. If a recipient of medical assistance receives a settlement or award from a 3rd party, the settlement or award is subject to disbursement as provided in subsection 2-F. If necessary to enforce the commissioner's right of recovery, the Attorney General, or counsel appointed by the Attorney General, may institute legal proceedings against any beneficiary who has received a settlement or award from a 3rd party, subject to the right of equitable apportionment set forth in subsection 2-F. The commissioner may compromise, or settle and execute a release of, any claim or waive any claim, in whole or in part, if the commissioner determines the collection will not be cost-effective. In any case in which 3rd-party liability is found under this section, the commissioner shall be subrogated to the rights of the individual for whom medical assistance was made available.
+
+Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+
+About the Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
