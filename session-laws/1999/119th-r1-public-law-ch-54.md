@@ -1,30 +1,26 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 54
 
-H.P. 1554 - L.D. 2211
+H.P. 951 - L.D. 1349
 
-Resolve, to Modify the State Valuation for the Sappi Plant in the City of Westbrook
+An Act to Protect Citizens from the Detrimental Effects of Tobacco
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, the value of property within a municipality has a strong effect on the calculation of municipal revenue sharing; and
+Sec. 1. 22 MRSA §1541, sub-§4, as enacted by PL 1993, c. 342, §1 and affected by §9, is amended to read:
 
-Whereas, the City of Westbrook derives a large portion of its tax valuation from the presence of the former SD Warren plant, now owned by Sappi Fine Paper North America; and
+4. Public place. "Public place" means any place , including a restaurant, not open to the sky into which the public is invited or allowed. Except as provided in section 1542, subsection 2, paragraph J, a private residence is not a public place.
 
-Whereas, Sappi has recently announced the closure of its pulp mill and a machine that makes coated base paper at the facility in Westbrook; and
+Sec. 2. 22 MRSA §1541, sub-§5, as enacted by PL 1993, c. 342, §1 and affected by §9, is repealed and the following enacted in its place:
 
-Whereas, not only will this closure adversely affect approximately 315 employees, but the property valuation of the plant has decreased immensely, causing a decrease in property tax revenues for the City of Westbrook; and
+5. Restaurant. "Restaurant" means any enclosed indoor restaurant or other enclosed establishment that invites the public to be served food for consumption on the premises. "Restaurant" does not include an establishment that according to its licensing requirements under Title 28-A generally prohibits minors from being served or present.
 
-Whereas, unless immediate action is taken to account for this decrease in valuation, the City of Westbrook will also suffer through the loss of significant revenues based on the decreased valuation of the Sappi plant; and
+Sec. 3. 22 MRSA §1542, sub-§2, ¶D, as enacted by PL 1993, c. 342, §1 and affected by §9, is repealed.
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+Sec. 4. 22 MRSA §1579-A, as amended by PL 1989, c. 451, §§1 and 2, is repealed.
 
-Sec. 1. Modify 1999 state valuations. Resolved: That notwithstanding the Maine Revised Statutes, Title 36, the 1999 state valuations for the City of Westbrook, for the purposes of calculating state-municipal revenue sharing funds, must be based on a valuation that values the property of Sappi Fine Paper North America in the City of Westbrook at $140,000,000.
-
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
-
-Effective June 5, 1999.
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
