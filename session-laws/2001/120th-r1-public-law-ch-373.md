@@ -1,143 +1,77 @@
-### PUBLIC LAWS OF MAINE First Special Session of the 120th
+### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-PART CC
+CHAPTER 373 H.P. 1224 - L.D. 1665
 
-Sec. CC-1. 22 MRSA §§3175-A and 3175-B are enacted to read:
+An Act to Further Reduce Mercury Emissions from Consumer Products
 
-§3175-A. Delinquent nursing home taxes to be withheld from Medicaid payments
+Be it enacted by the People of the State of Maine as follows:
 
-Whenever the commissioner receives written notice from the State Tax Assessor that a nursing home is delinquent by more than 30 days in making a health care provider tax payment required by Title 36, section 2873, the commissioner shall, upon 10 days' written notice, withhold the outstanding amount of tax, together with any applicable interest and penalties, from the nursing home's Medicaid payments. All amounts withheld by the commissioner pursuant to this section are deemed to be health care provider tax payments by the nursing home and must be transferred within 30 days to the State Tax Assessor, who shall apply the amount in question to the nursing home's tax account.
+Sec. 1. 38 MRSA §1310-B, sub-§2, as affected by PL 1989, c. 890, Pt. A, §40 and amended by Pt. B, §233, is further amended to read:
 
-§3175-B Delinquent residential treatment facility taxes to be withheld from Medicaid payments
+2. Hazardous waste information and information on mercury-added products. Information relating to hazardous waste submitted to the department under this subchapter or information relating to mercury-added products submitted to the department under chapter 16-B may be designated by the person submitting it as being only for the confidential use of the department, its agents and employees, the Department of Agriculture , Food and Rural Resources and the Department of Human Services and their agents and employees, other agencies of State Government, as authorized by the Governor, employees of the United States Environmental Protection Agency and the Attorney General and employees of the municipality in which the hazardous waste is located. The designation must be clearly indicated on each page or other portion of information. The commissioner shall establish procedures to insure that information so designated is segregated from public records of the department. The department's public records must include the indication that information so designated has been submitted to the department, giving the name of the person submitting the information and the general nature of the information. Upon a request for information, the scope of which includes information so designated, the commissioner shall notify the submittor. Within 15 days after receipt of the notice, the submittor shall demonstrate to the satisfaction of the department that the designated information should not be disclosed because the information is a trade secret, production, commercial or financial information, the disclosure of which would impair the competitive position of the submittor and would make available information not otherwise publicly available. Unless such a demonstration is made, the information must be disclosed and becomes a public record. The department may grant or deny disclosure for the whole or any part of the designated information requested and within 15 days shall give written notice of the decision to the submittor and the person requesting the designated information. Notwithstanding section 344, subsection 4, a A person aggrieved by a decision of the department may appeal only to the Superior Court in accordance with the provisions of section 346. All information provided by the department to the municipality under this subsection must be confidential and not a public record under Title 1, chapter 13. In the event a request for such information is submitted to the municipality, the municipality shall submit that request to the commissioner to be processed by the department as provided in this subsection.
 
-Whenever the commissioner receives written notice from the State Tax Assessor that a residential treatment facility is delinquent by more than 30 days in making a health care provider tax payment required by Title 36, section 2873, the commissioner shall, upon 10 days' written notice, withhold the outstanding amount of tax, together with any applicable interest and penalties, from the residential treatment facility's Medicaid payments. All amounts withheld by the commissioner pursuant to this section are deemed to be health care provider tax payments by the residential treatment facility and must be transferred within 30 days to the State Tax Assessor, who shall apply the amount in question to the residential treatment facility's tax account.
+Sec. 2. 38 MRSA §1661, sub-§1, ¶¶B and D, as enacted by PL 1999, c. 779, §2, are amended to read:
 
-Sec. CC-2. 36 MRSA §191, sub-§2, ¶R, as repealed and replaced by PL 1995, c. 625, Pt. A, §47, is amended to read:
+B. An electrical A switch or other device , individually or as part of another product , used to measure, control or regulate gas, other fluids or electricity ; D. An electric relay or other electrical device , excluding an electrical device that is in a mercury-added lamp ; and
 
-R. The disclosure to the Department of Human Services or the Department of Behavioral and Developmental Services of information relating to the administration and collection of the tax imposed by chapter 373 ;
+Sec. 3. 38 MRSA §§1661-A, 1661-B and 1661-C are enacted to read:
 
-Sec. CC-3. 36 MRSA c. 373 is enacted to read:
+§1661-A. Notification
 
-CHAPTER 373 HEALTH CARE PROVIDER TAX
+1. Prior written notice required. Effective January 1, 2002, a product to which mercury is intentionally added during formulation or manufacture, or a product containing one or more components to which mercury is intentionally added during formulation or manufacture, may not be offered for final sale or use or distributed for promotional purposes in the State unless the manufacturer of the product or product component or a trade association representing manufacturers of the product or component has provided written notice to the department in accordance with this section. The requirements of this section do not apply to drugs approved by the United States Food and Drug Administration. The notice must include the following information on a form provided by the department or the clearinghouse under section 1671:
 
-§2871. Definitions
+A. A brief description of the product or product component; B. The purpose for which mercury is used in the product or product component; C. The amount of mercury in each unit of the product or product component, reported as an exact number, as an average per product or component with an upper or lower limit or as falling within a range approved by the department; D. The total amount of mercury in all units of the product or product components sold in the United States during the most recent calendar year for which sales figures are available, reported either for the units or components sold by the manufacturer or as aggregated by a manufacturer trade association for all units of the product or components made by the industry; and E. The name and address of the manufacturer, and the name, address and phone number of a contact person for the manufacturer.
 
-As used in this chapter, unless the context otherwise indicates, the following terms have the following meanings.
+2. Exemption. A mercury-added product or product component for which federal law governs notice in a manner that preempts state authority is exempt from the requirements of this section.
 
-1. Annual gross patient services revenue. "Annual gross patient services revenue" means gross charges, excluding any grants, donations or research funding.
+3. Product category information. With the approval of the department, the manufacturer may supply the information required in subsection 1 for a product category rather than an individual product. The manufacturer shall update and revise the information in the notification whenever there is significant change in the information or when requested by the department. The information required under subsection 1, paragraph D must be updated and provided to the department every 3 years.
 
-2. Annual net operating revenue. "Annual net operating revenue" means gross charges less any amounts allowable as bad debts, charity care or payer discounts.
+4. Confidentiality. Information submitted to the department pursuant to this section may be kept confidential as provided under sections 1310-B and 1671.
 
-3. Fiscal year. "Fiscal year" means the state fiscal year.
+5. Product components. Notwithstanding subsection 1, paragraph B, the manufacturer of a product containing one or more mercury-added components is not required to include information on the purpose for which the mercury in the component is used in the notice to the department if the component manufacturer has provided that information to the department and the manufacturer of the product that contains the component identifies the component and component manufacturer in the notice.
 
-4. Nursing home. "Nursing home" means a facility providing nursing facility services and licensed under Title 22, chapter 405 to provide nursing facility services.
+An importer of the product or product component from a foreign country may not sell, use or distribute the product or product component in the State unless the manufacturer of the product or product component is in compliance with this section, except that this prohibition does not apply to retailers for whom importing is not a primary business.
 
-5. Nursing facility services. "Nursing facility services" means nursing care or rehabilitative services provided in a nursing home, by or under the direction of a physician, for the accommodation of convalescents or other persons who are not acutely ill and not in need of inpatient hospital care, but who do require skilled nursing care and related medical services.
+§1661-B. Disclosure for mercury-containing products used in hospitals
 
-6. Residential treatment facility. "Residential treatment facility" means an intermediate care facility for the mentally retarded, or a level I assisted living facility for the mentally retarded, that falls within the definitions provided by the United States Social Security Act, 42 United States Code, Section 1396(d) and that provides services to individuals with developmental disabilities and that is not state-operated. "Residential treatment facility" also means a community-based facility that provides similar services to the developmentally disabled under a waiver granted pursuant to the United States Social Security Act, 42 United States Code, Section 1396n(c) to the extent permitted by federal law and regulations.
+Effective January 1, 2002, the manufacturer of a formulated product that contains mercury or a mercury compound from any source or cause, whether intended or unintended, and that is offered for sale or use to a hospital in the State must provide, upon request of the hospital, a certificate of analysis documenting the mercury content of the product unless the concentration is less than 200 parts per 1,000,000,000,000. The certificate must be based on representative samples of the product as determined in consultation with the hospital and, at a minimum, an annual analysis of the product. The hospital shall provide a copy of the certificate to the department upon request. For the purpose of this section, a "formulated product" means a consistent mixture of chemicals, including, but not limited to, acids, alkalis, laboratory chemicals, bleach and other products used for cleaning or disinfection, pharmaceuticals, stains, reagents, preservatives, fixatives, buffers and dyes.
 
-7. Taxable revenues. "Taxable revenues" means annual gross patient services revenue in the case of a residential treatment facility and annual net operating revenue in the case of a nursing home.
+The requirements of this section do not apply to drugs approved by the United States Food and Drug Administration.
 
-§2872. Tax imposed; fiscal years beginning 2002
+§1661-C. Restrictions on sale and use of mercury
 
-For fiscal years beginning on or after July 1, 2002, in addition to all other fees and taxes assessed or imposed by the Maine Revised Statutes, a tax is imposed annually against each residential treatment facility and nursing home located in the State calculated as follows.
+1. Fever thermometers. Effective January 1, 2002, a person may not sell or supply a mercury fever thermometer to consumers and patients, except by prescription. With each mercury fever thermometer sold by prescription, the manufacturer shall supply clear instructions on the careful handling of the thermometer to avoid breakage and on proper cleanup should breakage occur. For purposes of this subsection, a "mercury fever thermometer" means a thermometer that contains mercury for the purpose of measuring body temperature, but does not include a thermometer containing mercury solely within a button-cell battery.
 
-1. Residential treatment facilities. The tax imposed against each residential treatment facility is equal to 6% of its annual gross patient services revenue for the fiscal year.
+2. Manometers. Effective January 1, 2002, a mercury-containing manometer of the type used in milking machines on dairy farms may not be sold or offered for sale, or distributed for promotional purposes in the State. Manufacturers of such manometers shall notify wholesalers and retailers about this ban and shall instruct them on how to properly dispose of the remaining inventory. The department, in consultation with the Department of Agriculture, Food and Rural Resources, shall conduct a program to collect and replace mercury-containing manometers already in use on dairy farms in the State.
 
-2. Nursing homes. The tax imposed against each nursing home is equal to 6% of its annual net operating revenue for the fiscal year attributable to the provision of nursing facility services.
+3. Schools. Effective January 1, 2002, bulk elemental or chemical mercury or mercury compounds may not be sold for use in a primary or secondary classroom in the State. Manufacturers of such materials shall notify wholesalers and retailers about this ban and shall instruct them on how to properly dispose of the remaining inventory. Mercury-added products used by schools are not subject to this ban.
 
-The tax imposed by this section is an obligation of the provider pursuant to section 2873 and may not be billed to a patient as a separately stated charge.
+4. Elemental mercury. Effective January 1, 2002, a person may not sell or provide elemental mercury to another person except for manufacturing or recycling purposes without providing that person with a material safety data sheet, as defined in 42 United States Code, Section 11049, and without requiring the purchaser or recipient to sign a statement that the purchaser or recipient:
 
-§2873. Return and payment of tax; application of revenues
+A. Will use the mercury only for medical, dental amalgam dispose-caps, research or manufacturing purposes; B. Understands that mercury is toxic and that the purchaser will store and use it appropriately so that no person is exposed to the mercury; and C. Will not place or allow anyone under the purchaser's control to place or cause to be placed the mercury in solid waste for disposal or in a wastewater treatment and disposal system.
 
-1. Monthly returns required; payment of estimated tax liability. On or before the 15th day of each month, each person subject to the tax imposed by this chapter shall submit to the assessor a return on a form prescribed and furnished by the assessor. Each return must be accompanied by a payment of an amount equal to 1/12 of the person's estimated tax liability for the entire current fiscal year. A person may estimate its tax liability for the current fiscal year by applying the tax rates provided by section 2872 to the most recent fiscal year for which relevant taxable revenues have been finally determined and are no longer open to audit adjustment or correction, provided that the fiscal year in question began no earlier than 3 years prior to the beginning of the current fiscal year. Once a taxpayer has made its first monthly payment for a fiscal year pursuant to this subsection, the monthly amount must remain fixed throughout the fiscal year unless the assessor authorizes a change. If the person's estimated annual tax liability as reported and paid pursuant to this subsection does not equal the tax imposed on that person by section 2872, any adjustments necessary to reconcile the estimated tax with the correct tax amount must be made pursuant to subsection 2.
+Sec. 4. 38 MRSA §1665, 2nd ¶, as enacted by PL 1999, c. 779, §2, is amended to read:
 
-2. Reconciliation return required. On or before October 15, 2003 and each October 15th thereafter, each person subject in a prior fiscal year or fiscal years to the tax imposed by the chapter shall submit a reconciliation return on a form prescribed and furnished by the assessor. The reconciliation return must account for any adjustments necessary to reconcile the annual tax for a prior fiscal year estimated pursuant to subsection 1 with the person's correct tax liability, and the person must submit with the reconciliation return payment of any amount due for the prior fiscal year or fiscal years. The taxpayer may also claim on the reconciliation return a refund or credit for any overpayment of tax. The determination of amounts due or overpaid is calculated by comparing the tax originally estimated and paid in the prior fiscal year or fiscal years with the tax imposed by section 2872 on taxable revenues actually received, together with any audit adjustments or corrections of which the person has knowledge on or before September 15th immediately preceding the due date of the return. The obligation to file a reconciliation return with respect to a particular fiscal year continues until the relevant taxable revenues for that fiscal year have been finally determined and are no longer open to audit adjustment or correction and the person has reported those revenues on a reconciliation return.
+By January 1, 2001, automobile manufacturers that sell automobiles at retail in this State or to a retailer in this State shall submit proposed alternative compliance plans to the department. By January 1, 2002, the department shall submit to the joint standing committee of the Legislature having jurisdiction over natural resources matters a plan for the labeling and source separation of automobile component parts to meet the requirements in sections 1662 and 1664. The plan also must include recommendations as to whether and how manufacturers should be required to reduce or phase out the use of mercury in the production of automobiles. The department shall develop the plan in consultation with automobile manufacturers, automobile dismantlers, automobile recyclers and other interested parties. The plan may provide for alternative compliance plans for labeling and must provide for the safe removal and management of mercury-added parts prior to the shredding of vehicles. The department shall also develop, in consultation with the interested parties, an assessment of whether and how mercury switches or other electrical devices in automobile components should be added to the universal waste rules adopted by the board and submit the assessment with the plan.
 
-3. Audit period to remain open; accrual of penalties and interest. Notwithstanding any other provision of law, the tax imposed against a person by section 2872 for any fiscal year remains open to audit and further assessment by the assessor until the person's taxable revenues for that fiscal year have been finally determined. Any underestimates of tax liability reported and paid pursuant to subsection 1 are subject to an assessment of interest at the rate provided in section 186 from the date or dates of underpayment until payment is made, unless the estimated tax liability was calculated by applying the tax rates provided by section 2872 to the most recent fiscal year for which relevant taxable revenues have been finally determined, in which case no interest may accrue prior to the date on which the reconciliation return for the year is due. Any amount of tax that is reported on a reconciliation return required by subsection 2 but not paid at the time the reconciliation return is filed is subject to the accrual of interest as provided by section 186, as well as to any applicable provisions of section 187-B, including, without limitation, the penalty provided by section 187-B, subsection 2 for failure to pay a tax.
+Sec. 5. 38 MRSA §1670, sub-§8, ¶D-1 is enacted to read:
 
-4. Application of revenues. Revenues derived by the tax imposed by this chapter must be credited to a General Fund suspense account. On the last day of each month, the State Controller shall make the following transfers:
+D-1. Include in its 2002 or 2003 annual report recommendations as to whether and how manufacturers should be required to reduce or phase out the use of mercury in consumer products;
 
-A. All revenues received by the assessor during the month pursuant to this chapter from nursing homes net of refunds must be credited to the Nursing Facilities Other Special Revenue funds account in the Department of Human Services. The Commissioner of Human Services is authorized to make revenue transfers from the Nursing Facilities Other Special Revenue funds account to the Medical Care - Payments to Providers Other Special Revenue funds account and the Long Term Care - Human Services Other Special Revenue funds account in amounts not to exceed legislative allocations in any fiscal year; and B. All revenues received by the assessor during the month pursuant to this chapter from residential treatment facilities net of refunds must be credited to the Residential Treatment Facilities Assessment Other Special Revenue funds account in the Department of Behavioral and Developmental Services.
+Sec. 6. 38 MRSA §1671 is enacted to read:
 
-Sec. CC-4. Residential Treatment Facilities Assessment Other Special Revenue funds program. There is created in the Department of Behavioral and Developmental Services an Other Special Revenue funds program to be known as the "Residential Treatment Facilities Assessment," which is composed of a portion of the assessment set forth in the Maine Revised Statutes, Title 36, chapter 373. Funds in the Residential Treatment Facilities Assessment may be expended only for behavioral and developmental services and may be expended only upon allocation by the Legislature. Any unexpended funds remaining at the end of each fiscal year may not lapse but must be carried forward to be used for the same purposes.
+§1671. Interstate clearinghouse
 
-Sec. CC-5. Appropriations and allocations. The following appropriations and allocations are made.
+The department may participate in the establishment and implementation of a regional, multistate clearinghouse to assist in carrying out the requirements of this chapter and to help coordinate reviews of the manufacturer notifications under section 1661-B, applications for alternative labeling under section 1662, education and outreach activities and any other activities related to the administration of this chapter. Notwithstanding section 1310-B, subsection 2, the department may provide the interstate clearinghouse with product information submitted to the department under section 1661-A and the department and the interstate clearinghouse may compile or publish analyses or summaries of such information provided the analyses or summaries do not identify any manufacturer or reveal any confidential information.
 
-BEHAVIORAL AND DEVELOPMENTAL SERVICES, DEPARTMENT OF 14 Residential Treatment Facilities Assessment (New)
+Sec. 7. Resolve 1997, c. 41, §2 is repealed.
 
-Initiative: Provides for the allocation of funds from revenue generated by the imposition of an assessment on residential treatment facilities for individuals with developmental disabilities. Other Special Revenue Funds 2002-03 All Other $1,358,000
+Sec. 8. Board to amend its rules. The Board of Environmental Protection shall amend its hazardous waste management rules to include mercury thermometers in the definition of "universal waste." Prior to those changes being incorporated into the board's rules, the Department of Environmental Protection may develop policies or guidelines as appropriate to facilitate the collection and retirement of the mercury in waste mercury thermometers consistent with applicable laws. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter II-A.
 
-BEHAVIORAL AND DEVELOPMENTAL SERVICES, DEPARTMENT OF 14 DEPARTMENT TOTALS 2002-03
+Effective September 21, 2001, unless otherwise indicated.
 
-OTHER SPECIAL REVENUE FUNDS 1,358,000
+Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
-__________ DEPARTMENT TOTAL - ALL FUNDS 1,358,000
-
-SECTION TOTALS 2002-03
-
-OTHER SPECIAL REVENUE FUNDS 1,358,000
-
-__________ SECTION TOTALS - ALL FUNDS $1,358,000
-
-Sec. CC-6. Appropriations and allocations. The following appropriations and allocations are made.
-
-HUMAN SERVICES, DEPARTMENT OF 10A Medical Care - Payments to Providers 0147
-
-Initiative: Provides for the allocation of funds to increase payments for private duty nursing/personal care; elderly and adults with disabilities waiver; adult day health care; adult family home care; and medical and remedial private, nonmedical institution services. Other Special Revenue Funds 2002-03 All Other $1,614,000
-
-__________ Total 1,614,000
-
-Federal Expenditures Fund 2002-03 All Other 1,900,000
-
-__________ Total 1,900,000
-
-Nursing Facilities 0148
-
-Initiative: Allocates dedicated revenue from the nursing facility tax in the MaineCare Program for program expenses. Other Special Revenue Funds 2002-03 All Other 9,500,000
-
-Nursing Facilities 0148
-
-Initiative: Provides for the allocation of funds required to make the payment of a nursing facility net operating revenue assessment an allowable cost under the MaineCare Program. Other Special Revenue Funds 2002-03 All Other 5,111,000
-
-__________ Total 5,111,000
-
-Federal Expenditures Fund 2002-03 All Other 10,724,459
-
-__________ Total 10,724,459
-
-Nursing Facilities 0148
-
-Initiative: Provides for the allocation of funds to increase recruitment and retention of direct care staff for nursing facilities. Other Special Revenue Funds 2002-03 All Other 5,447,000
-
-__________ Total 5,447,000
-
-Federal Expenditures Fund 2002-03 All Other 9,821,558
-
-__________ Total 9,821,558
-
-Long Term Care - Human Services 0420
-
-Initiative: Provides for the allocation of funds to increase payments to improve recruitment and retention of direct care staff in the Home Based Care Program for elders and adults with disabilities. Other Special Revenue Funds 2002-03 All Other 486,000
-
-HUMAN SERVICES, DEPARTMENT OF 10A DEPARTMENT TOTALS 2002-03
-
-OTHER SPECIAL REVENUE FUNDS 22,158,000 FEDERAL EXPENDITURES FUND 22,446,017
-
-__________ DEPARTMENT TOTALS - ALL FUNDS 44,604,017
-
-SECTION TOTALS 2002-03
-
-OTHER SPECIAL REVENUE FUNDS 22,158,000 FEDERAL EXPENDITURES FUND 22,446,017
-
-__________ SECTION TOTALS - ALL FUNDS $44,604,017
-
-Sec. CC-7. Rulemaking. The Commissioner of Human Services shall adopt rules necessary for the proper implementation of this Part. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
-
-Sec. CC-8. Application date; retroactivity. The sections of this Part that enact taxes on residential treatment facilities and nursing homes take effect with regard to each of those classes of facilities when the Commissioner of Human Services notifies the State Tax Assessor that, based on representations from the United States Department of Health and Human Services, the tax imposed by the Maine Revised Statutes, Title 36, section 2872 on that class of facilities is a permissible health care related tax as defined in Title 42, Part 433, Section 68 of the Code of Federal Regulations. Once effective, this Part applies retroactively to July 1, 2002. The first tax returns and payments required by this Part must be made on the first filing date that falls more than 45 days after the certification by the Commissioner of Human Services to the State Tax Assessor or on the first filing date that falls more than 45 days after the effective date of this Part, whichever occurs later. On the same filing date, persons subject to the health care provider tax required by Title 36, chapter 373 must file a return and make payment of all tax amounts for fiscal year 2002-03 that would otherwise have become due since July 1, 2002 had this Part been in effect at that time. If certification by the Commissioner of Human Services to the State Tax Assessor does not occur prior to June 30, 2003, this Part does not take effect.
-
-Sec. CC-9. Effective dates. Section 5 of this Part takes effect when the Commissioner of Human Services notifies the State Tax Assessor that the tax on residential treatment facilities is a permissible health care related tax as specified in section 8 of this Part; and section 6 of this Part takes effect when the Commissioner of Human Services notifies the State Tax Assessor that the tax on nursing homes is a permissible health care related tax as specified in section 8 of this Part.
-
-Revisor of Statutes Homepage | Search | Laws of Maine | Maine Legislature
+About the 2001 Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
