@@ -1,30 +1,48 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE Second Regular Session of the 119th
 
-CHAPTER 317
+PART WWW
 
-S.P. 241 - L.D. 663
+Sec. WWW-1. 10 MRSA c. 317 is enacted to read:
 
-An Act to Clarify the Powers of Game Wardens When Stopping Motor Vehicles
+CHAPTER 317 MAINE PATENT PROGRAM
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+§1921. Maine Patent Program
 
-Whereas, the authority of a game warden to stop a vehicle to protect a person from threat of death or personal injury is essential;
+The Maine Patent Program, referred to in this chapter as the "program," is administered by the University of Maine System, Center for Advanced Technology Law and Management. The program's purpose is to support the commercialization and manufacturing of innovations in the State by providing education and assistance with the patent process of the United States Patent and Trademark Office to companies, inventors and entrepreneurs in the State.
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+1. Program components. The program must:
 
-Be it enacted by the People of the State of Maine as follows:
+A. Provide at least 4 workshops each year on general topics concerning the patent process of the United States Patent and Trademark Office; B. Provide at least 4 workshops each year on focused topics and specific training concerning the patent process of the United States Patent and Trademark Office; C. Conduct innovation screening of 50 to 100 preliminary potential patent applications and patent searches on 25 to 50 potential patent applications each year; D. Prepare 10 to 20 patent applications per year; E. Provide licensing assistance; and F. Provide other assistance concerning the patent process of the United States Patent and Trademark Office as needed.
 
-Sec. 1. 12 MRSA §7053, sub-§2, ¶D-1, as enacted by PL 1989, c. 493, §5, is amended to read:
+2. Applicant's costs and duties. An applicant accepted by the program shall pay the costs of the patent search and opinion and for patent prosecution if the final product is manufactured or licensed out of state. An applicant shall pay to the program a reasonable percentage of the royalties for any successful innovation patented through the program.
 
-D-1. If in uniform and if they have a reasonable and articulable suspicion that a motor vehicle or other conveyance, or its operator or occupant, is or has been involved in, or may contain evidence of, a violation of chapters 701 to 721 or when necessary to protect a person from the threat of death or personal injury , stop the motor vehicle or other conveyance to check its registration and vehicle identification number, request personal identification of the operator or occupant and question the operator or occupant about the violation . This paragraph is repealed 90 days after adjournment of the Second Regular Session of the 119th Legislature ;
+3. Staffing. The University of Maine System, Center for Advanced Technology Law and Management shall hire a director for the program. The director must be a professional who:
 
-Sec. 2. 12 MRSA §7053, sub-§2, ¶D-2 is enacted to read:
+A. Is a registered patent attorney or patent agent; B. Has experience in commercialization, such as working as an in-house patent professional for a large company or an academic or nonprofit technology transfer operation; C. Has relevant experience working directly with manufacturers; D. Has relevant experience working directly with entrepreneurial startups; E. Has relevant experience working directly with independent inventors; F. Has experience with equity and royalty offerings; G. Has experience with successful licensing; and H. Has experience in educating the general public through workshops, seminars and continuing education courses.
 
-D-2. If in uniform and if they have a reasonable and articulable suspicion that a motor vehicle or other conveyance, or its operator or occupant, is or has been involved in, or may contain evidence of, a violation of chapters 701 to 721, stop the motor vehicle or other conveyance to check its registration and vehicle identification number, request personal identification of the operator or occupant and question the operator or occupant about the violation. This paragraph takes effect 90 days after adjournment of the Second Regular Session of the 119th Legislature.
+4. Fund. The Maine Patent Fund, referred to in this chapter as the "fund," is established as a revolving, nonlapsing fund to supplement the Maine Patent Program. All money from royalties received from applicants pursuant to this chapter must be credited to the fund. Money in the fund not currently needed to meet expenses of the program must be deposited with the Treasurer of State to the credit of the fund and may be invested as provided by law. Interest on these investments must be credited to the fund. Money in the fund may only be expended in accordance with allocations approved by the Legislature.
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+Sec. WWW-2. Report. By December 1, 2001, the University of Maine System, Center for Advanced Technology Law and Management shall submit to the joint standing committee or joint select committee of the Legislature having jurisdiction over research and development matters a report on the performance of the Maine Patent Program established in the Maine Revised Statutes, Title 10, chapter 317.
 
-Effective May 25, 1999.
+Sec. WWW-3. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Part.
+
+2000-01
+
+UNIVERSITY OF MAINE SYSTEM, BOARD OF TRUSTEES OF THE Maine Patent Program
+
+All Other $300,000
+
+Provides funds for staff and related operational costs for the Maine Patent Program to be administered by the Center for Advanced Technology Law and Management at the University of Southern Maine, including funds to conduct workshops and provide technical assistance to help state inventors.
+
+Sec. WWW-4. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Part.
+
+2000-01
+
+UNIVERSITY OF MAINE SYSTEM, BOARD OF TRUSTEES OF THE Maine Patent Program
+
+All Other $500
+
+Provides for the allocation of funds to authorize initial expenditures from the Maine Patent Fund to be administered by the Center for Advanced Technology Law and Management at the University of Southern Maine.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
