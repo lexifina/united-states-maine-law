@@ -1,84 +1,62 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### RESOLVES First Regular Session of the 119th
 
 CHAPTER 72
 
-S.P. 316 - L.D. 950
+H.P. 1572 - L.D. 2220
 
-An Act to Consolidate and Improve Agricultural Market Research and New Technology Grants in the Department of Agriculture, Food and Rural Resources to Encourage Economic Development of Maine Farms and Food Processors
+Resolve, Regarding Legislative Review of Portions of Sections 61, 62, 63, 68, 69 and 73 of 10-149, Chapter 5: Bureau of Elder and Adult Services Policy Manual, a Major Substantive Rule of the Department of Human Services
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
 
-Whereas, improvements in grant programs administered by the Department of Agriculture, Food and Rural Resources are needed to optimize benefits to agricultural industries of this State; and
+Whereas, the Maine Administrative Procedure Act, Title 5, chapter 375, subchapter II-A, requires legislative authorization before major substantive agency rules may be finally adopted by the agency; and
 
-Whereas, grants awarded can assist in adapting new technology and improved marketing of Maine agricultural products; and
+Whereas, the above named major substantive rule has been submitted to the Legislature for review; and
 
-Whereas, changes must be made to facilitate the grant process prior to soliciting applications and awarding grants; and
+Whereas, immediate enactment of this resolve is necessary to record the Legislature's position on final adoption of the rule; and
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
 
-Be it enacted by the People of the State of Maine as follows:
+Sec. 1. Adoption. Resolved: That final adoption of portions of Sections 61, 62, 63, 68, 69 and 73 of 10-149, Chapter 5: Bureau of Elder and Adult Services Policy Manual, a provisionally adopted major substantive rule of the Department of Human Services, and submitted to the Legislature for review pursuant to the Maine Administrative Procedure Act, is authorized as long as the rules are amended as follows.
 
-Sec. 1. 7 MRSA §125, sub-§7, as enacted by PL 1997, c. 711, §5, is amended to read:
+1. On page 47 in paragraph (D), the entry on consumer payments in the adult day services program must be amended to provide for payments at 3 levels, as follows:
 
-7. Long-range plan. By November 1, 1998 January 15, 2000 , the board shall establish a long-range plan for operation of the Agricultural Experiment Station and the Cooperative Extension Service programs that includes but is not limited to plans for each of the research farms, joint appointments for experiment station and extension faculty, better utilization of research farms and objectives for research for each agricultural commodity in the State. The plan developed by the board does not include operations, research and programs relating to forestry, wildlife, aquaculture and fisheries.
+Income as % of federal poverty level Co-pay
 
-Sec. 2. 7 MRSA c. 10 is amended by repealing the headnote and enacting the following in its place:
+less than 300% 20% 300 to 400% 35% over 400% 50%.
 
-CHAPTER 10
+2. On page 54 in paragraph (E), the entry on consumer payments in the congregate housing services program must be amended to provide for payments at 3 levels as follows:
 
-AGRICULTURAL DEVELOPMENT GRANT PROGRAM
+Income as % of federal poverty level Co-pay
 
-Sec. 3. 7 MRSA §305, as enacted by PL 1987, c. 402, Pt. A, §77, is repealed.
+less than 300% 20% 300 to 400% 35% over 400% 50%.
 
-Sec. 4. 7 MRSA §306, as enacted by PL 1987, c. 402, Pt. A, §77, is repealed.
+3. On page 89 in paragraph (E), the entry on consumer payments in the program on respite care for people with Alzheimer's or related disorders must be amended to provide for payments at 3 levels as follows:
 
-Sec. 5. 7 MRSA §306-A is enacted to read:
+Income as % of federal poverty level Co-pay
 
-§306-A. Agricultural Development Fund
+less than 300% 20% 300 to 400% 35% over 400% 50%.
 
-1. Agricultural Development Fund. The commissioner shall establish an agricultural development fund to accelerate new market development, adoption of advantageous technologies and promotion of state agricultural products by state producers.
+4. On page 91 in paragraph (B), the entry on consumer payments in the Bureau of Elder and Adult Services Administered Homemaker Services program must be amended to provide for payments at 3 levels as follows:
 
-2. Fund operation. The commissioner shall utilize the agricultural development fund to:
+Income as % of federal poverty level Co-pay
 
-A. Provide grants to individuals, firms or organizations to conduct market research or to undertake market promotion activities for the purpose of expanding existing markets and developing new markets for state agricultural products; and B. Test and demonstrate new technologies related to the production, storage and processing of state agricultural commodities.
+less than 300% 20% 300 to 400% 35% over 400% 50%.
 
-3. Rulemaking. The commissioner shall establish, by rule, in a manner consistent with Title 5, chapter 375, subchapter II-A criteria for the allocation of grant money, application requirements consistent with the provisions of this section, a schedule for accepting and reviewing applications, reporting requirements on grant expenditures and project results and any other administrative requirements necessary for the efficient implementation of this program. Rules adopted pursuant to this subsection are routine technical rules as defined in Title 5, chapter 375, subchapter II-A. The commissioner is guided by the following criteria:
+5. Calculation of consumer income in the consumer-directed home based care program must include spouse's income, phased in over 2 years. From February 1, 2000 to December 30, 2000, 50% of the spouse's income must be included in household income. From January 1, 2001, 100% of the spouse's income must be included in household income.
 
-A. Applications may be submitted by individuals, firms or organizations; B. At least 25% of the total cost of any project must be funded by the applicant or applicants and at least 10% of the total cost must be funded from nonpublic sources. A single grant may not exceed 20% of the total funds available to be granted in a given year; however, in no case may a single grant exceed $30,000; C. Information relative to market research or development activities provided to the commissioner prior to formal application, included in grant applications or provided to the commissioner to fulfill reporting requirements is confidential information and may not be publicly disclosed by the commissioner as long as:
+6. Calculation of consumer payments in the elders and disabled adults home based care program must include a percentage of consumer income, phased in over 2 years. From February 1, 2000, to January 1, 2001, 4% of income must be applied to the consumer payment. From January 1, 2001, 5% of income must be applied to the consumer payment.
 
-(1) The person to whom the information belongs or pertains has requested that certain information be designated as confidential; and
+7. The rule takes effect February 1, 2000.
 
-(2) The commissioner has determined that the information gives the person making the request opportunity to obtain business or competitive advantage over another person who does not have access to the information or will result in loss of business or other significant detriment to the person making the request if access is provided to others; and
+8. The Department of Human Services shall convene a working group of interested parties. The working group must consist of the following interest groups: providers of services, representatives of the department and consumers of services, equally divided among consumers of services for the elderly or representatives of those consumers and consumers of services for disabled persons or representatives of those consumers. The department shall provide notice of all meetings to the Joint Standing Committee on Health and Human Services.
 
-D. When possible, the commissioner shall award grants to applicants representing diverse agricultural enterprises and geographic areas of the State.
+The working group shall review the current rules, the provisionally adopted major substantive rules, the impact on consumers and comparisons of consumer payments among different programs administered by the Bureau of Elder and Adult Services as well as comparing these co-payments with co-payments in other programs administered by the department. The working group shall review options for establishing an equitable co-payment system for home based care programs. In reviewing the impact of the provisionally adopted rules, the working group shall consider the number of consumers affected, how household income and assets will be affected, the impact of using a different approach to assets, the definition of liquid assets, allowances for family size, administrative costs among different providers of services, wages, benefits, hours and overtime of employees of the providers of services and other issues as determined by the working group.
 
-4. Advisory committee. The commissioner shall establish the Agricultural Development Committee to evaluate market and production development grant applications and review project results.
+The working group shall report to the Joint Standing Committee on Health and Human Services by January 5, 2000 with recommendations supported by all or a majority of the working group members.
 
-Sec. 6. 7 MRSA §§307, 308 and 309, as enacted by PL 1987, c. 402, Pt. A, §77, are amended to read:
+Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
 
-§307. Special projects
-
-The commissioner may contract directly with the Agricultural Experiment Station or the Maine Cooperative Extension Service University of Maine System for market research, testing new technologies and for research on pressing, short-term technical problems related to the production, marketing, storage and processing of agricultural commodities.
-
-§308. Special revenues
-
-Funds Interest in the Agricultural Marketing Loan Fund, established in Title 10, section 1023-J, and funds contributed by commodity groups, associations or individuals , firms or organizations for special projects or for competitive technology transfer agricultural development projects shall must be deposited in a dedicated account which shall that does not lapse. Commodity groups, associations or individuals Individuals, firms or organizations may specify that funds contributed to this account may be used to initiate projects affecting specific commodities.
-
-§309. Annual review
-
-The commissioner , the Director of the Agricultural Experiment Station and the Director of the Cooperative Extension Service and the Agriculture Development Committee shall, on an annual basis, review the effectiveness of the programs operated under the provisions of this chapter in facilitating the introduction of new technologies for Maine agricultural operations .
-
-Sec. 7. 7 MRSA §401-D, as enacted by PL 1987, c. 444, is repealed.
-
-Sec. 8. 7 MRSA §436, as enacted by PL 1995, c. 658, §1, is amended to read:
-
-§436. Grants for technical assistance and research
-
-The commissioner may use all or a portion of the accrued interest in the cash balance of the fund Agricultural Marketing Loan Fund and interest portion of loan repayments, up to a maximum of $150,000 $250,000 per year, for grants for technical assistance and for the research programs identified in the technology transfer program in chapter 10, and the Agricultural Market Research and Development Fund established in section 401-D, for the purposes of supporting adoption of new and innovative technology to support agricultural production and marketing the agricultural development grant program in chapter 10 . The commissioner may expend grant dollars designated to an applicant in one fiscal year during the following fiscal year.
-
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
-
-Effective April 16, 1999.
+Effective June 11, 1999.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
