@@ -1,112 +1,58 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-CHAPTER 375
+PART B
 
-S.P. 641 - L.D. 1823
+Sec. B-1. 5 MRSA §17851, sub-§4, ¶B, as amended by PL 1997, c. 740, §3 and c. 769, §2, is repealed and the following enacted in its place:
 
-An Act to Increase Accessibility to the Department of Environmental Protection Clean-up Funds for Businesses
+B. Except as provided in section 17851-A, became a state police officer after September 15, 1984 and completed 25 years of creditable service as a state police officer.
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Sec. B-2. 12 MRSA §7827, sub-§26, as enacted by PL 1997, c. 739, §8, is repealed.
 
-Whereas, the construction season in Maine is very short; and
+Sec. B-3. 12 MRSA §7827, sub-§27 is enacted to read:
 
-Whereas, wastewater discharges from commercial establishments that are not in compliance with environmental protection laws create a public health concern; and
+27. Unlawfully renting or leasing a personal watercraft. A person is guilty of unlawfully renting or leasing a personal watercraft if that person rents or leases a personal watercraft in violation of section 7825-C.
 
-Whereas, grant money from the State has not been expended to support commercial establishments' efforts to come into compliance with the environmental protection laws because eligibility requirements for this grant money are too stringent; and
+Sec. B-4. 12 MRSA §7901, sub-§17, as enacted by PL 1997, c. 739, §9, is repealed.
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+Sec. B-5. 12 MRSA §7901, sub-§18 is enacted to read:
 
-Be it enacted by the People of the State of Maine as follows:
+18. Unlawfully renting or leasing a personal watercraft. A violation of section 7827, subsection 27 is a civil violation for which a forfeiture of not less than $200 must be adjudged. The $200 minimum fine may not be waived by the court.
 
-Sec. 1. 38 MRSA §411, first ¶, as repealed and replaced by PL 1995, c. 186, §1, is amended to read:
+Sec. B-6. 15 MRSA §3316, as amended by PL 1997, c. 591, §2 and c. 752, §25, is repealed and the following enacted in its place:
 
-The commissioner may pay an amount not to exceed 80% of the expense of a municipal or quasi-municipal pollution abatement construction program or a pollution abatement construction program in an unorganized township or plantation authorized by the county commissioners. The commissioner may make payments to the Maine Municipal Bond Bank to supply the State's share of the revolving loan fund established by Title 30-A, section 6006-A. The commissioner may pay up to 90% of the expense of a municipal or quasi-municipal pollution abatement construction program or a pollution abatement construction program in an unorganized township or plantation authorized by the county commissioners in which the construction cost of the project does not exceed $100,000 as long as total expenditures for the small projects do not exceed $1,000,000 in any fiscal year and not more than one grant is made to any applicant each year, except that the commissioner may pay a percentage of the cost of individual projects serving single-family dwellings, seasonal dwellings or commercial establishments according to the following schedule:
+§3316. Commitment to the Department of Corrections or the Department of Human Services
 
-ANNUAL INCOME SINGLE- FAMILY DWELLING SEASONAL DWELLING C OMMERCIAL ESTABLISH MENT $0 to $5,000 100% 25% 50% $5,001 to $20,000 90% 25% 50% $20,001 to $30,000 50% 25% 50% $30,001 to $40,000 25% 25% 25% $40,001 or more 0% 0% 0% GROSS PROFIT COMMERCIAL ESTABLISHMENT $0 to $50,000 $50,001 to $100,000 $100,001 or more 50% 25% 0% Sec. 2. 38 MRSA §411, 2nd ¶, as enacted by PL 1995, c. 186, §2, is amended to read: For the purposes of this section, "annual income" means the sum of all the property owner's federal taxable income for the previous year for single-family or seasonal dwellings and gross profit for commercial establishments "gross profit" means the sum of all the commercial establishment owner's gross profits for the previous year as listed on the relevant federal income tax returns . Sec. 3. Grants for commercial establishments. A municipality may apply in 1999 for a grant for a pollution abatement construction project undertaken in 1999 and serving a commercial establishment. If the project is eligible under the Maine Revised Statutes, Title 38, section 411, the Commissioner of Environmental Protection may reimburse the applicant when funds become available for the construction of water pollution control facilities through the sale of bonds. Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved. Effective June 1, 1999. Revisor of Statutes Homepage Subject Index Search Laws of Maine Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 (207) 287-1650 Fax: (207) 287-6468 Contact the Office of the Revisor of Statutes
+1. Sharing of information about a committed juvenile. Information regarding a committed juvenile must be shared as follows.
 
-ANNUAL INCOME | SINGLE- FAMILY DWELLING | SEASONAL DWELLING | C OMMERCIAL ESTABLISH MENT
+A. When a juvenile is committed to a Department of Corrections juvenile corrections facility or the Department of Human Services, the court shall transmit, with the commitment order, a copy of the petition, the order of adjudication, copies of the social study, any clinical or educational reports and other information pertinent to the care and treatment of the juvenile. B. The Department of Corrections facility or the Department of Human Services shall provide the court with any information concerning a juvenile committed to its care that the court at any time may require.
 
-ANNUAL INCOME
+2. Indeterminate disposition. The following provisions apply to indeterminate dispositions.
 
-SINGLE- FAMILY DWELLING
+A. A commitment of a juvenile to a Department of Corrections juvenile corrections facility pursuant to section 3314 must be for an indeterminate period not to extend beyond the juvenile's 18th birthday unless the court expressly further limits or extends the indeterminate commitment, as long as the court does not limit the commitment to less than one year nor extend the commitment beyond a juvenile's 21st birthday and as long as an order does not result in a commitment of less than one year, unless the commitment is for an indeterminate period not to extend beyond the juvenile's 21st birthday. Nothing in this Part may be construed to prohibit the provision to a juvenile following the expiration of the juvenile's term of commitment of services voluntarily accepted by the juvenile and the juvenile's parents, guardian or legal custodian if the juvenile is not emancipated; except that these services may not be extended beyond the juvenile's 21st birthday. B. A commitment of a juvenile to the Department of Human Services pursuant to section 3314 must be for an indeterminate period not to extend beyond the juvenile's 18th birthday unless the court expressly further limits the commitment.
 
-SEASONAL DWELLING
+3. Provision of services. Nothing in this chapter may prevent juveniles who are receiving services from the Department of Corrections from receiving services from the Department of Human Services.
 
-C OMMERCIAL ESTABLISH MENT
+4. Voluntary services. The following applies to voluntary services agreement provisions.
 
-$0      to $5,000 | 100% | 25% | 50%
+A. This chapter does not prevent a juvenile from receiving services from the Department of Corrections pursuant to a voluntary agreement with the juvenile and the juvenile's parents, guardian or legal custodian if the juvenile is not emancipated. B. If a juvenile is placed in a residence outside the juvenile's home pursuant to a voluntary services agreement, the Commissioner of Corrections or the commissioner's designee may request the court to make a determination whether reasonable efforts have been made to prevent or eliminate the need for removal of the juvenile from the juvenile's home and whether continuation in the juvenile's home would be contrary to the welfare of the juvenile. If requested, the court shall make that determination prior to the expiration of 180 days from the start of the placement and shall review that determination not less than once every 12 months until the juvenile is no longer residing outside the juvenile's home.
 
-$0 to $5,000
+Sec. B-7. 22 MRSA §1663, as enacted by PL 1983, c. 826, §1, is amended to read:
 
-100%
+§1663. Rules
 
-25%
+The Commissioner of Human Services is authorized and directed to adopt rules to implement this chapter to reflect widely accepted and current services which that are presently provided. The commissioner shall consult with organizations who counsel rape victims, the Maine Coalition in Rape Against Sexual Assault , and other appropriate parties and shall make allocations based on these recommendations.
 
-50%
+Sec. B-8. 22 MRSA §8704, sub-§4, as amended by PL 1997, c. 525, §2, is further amended to read:
 
-$5,001  to $20,000 | 90% | 25% | 50%
+4. Rulemaking. The board shall adopt rules necessary for the proper administration and enforcement of the requirements of this chapter. All rules must be adopted in accordance with Title 5, chapter 375 , subchapter II-A and unless otherwise provided are routine technical rules as defined in Title 5, chapter 375, subchapter II-A .
 
-$5,001 to $20,000
+Sec. B-9. 36 MRSA §5219-K, sub-§1, as enacted by PL 1995, c. 368, Pt. GGG, §7, is amended to read:
 
-90%
+1. Credit allowed. A taxpayer is allowed a credit against the tax due under this chapter Part equal to the sum of 5% of the excess, if any, of the qualified research expenses for the taxable year, over the base amount; and 7.5% of the basic research payments determined under subsection (e)(1)(A) of Section 41 of the Code. The term "base amount" means the average spent on qualified research expenses over the last 3 years by the taxpayer. The terms "qualified research expenses," "qualified organization base period amount," "basic research" and any other terms affecting the calculation of the credit, unless the context otherwise requires, have the same meanings as under Section 41 of the Code, as amended and in effect on December 31, 1994, but only apply to expenditures for research conducted in this State. In determining the amount of the credit allowable under this section, the State Tax Assessor may aggregate the activities of all corporations that are members of a controlled group of corporations, as defined by subsection (f)(1)(A) of Section 41 of the Code, and in addition may aggregate the activities of all entities, whether or not incorporated, that are under common control, as defined by subsection (f)(1)(B) of Section 41 of the Code.
 
-25%
+Sec. B-10. PL 1997, c. 795, §10 is amended to read:
 
-50%
-
-$20,001 to $30,000 | 50% | 25% | 50%
-
-$20,001 to $30,000
-
-50%
-
-25%
-
-50%
-
-$30,001 to $40,000 | 25% | 25% | 25%
-
-$30,001 to $40,000
-
-25%
-
-25%
-
-25%
-
-$40,001 or more | 0% | 0% | 0%
-
-$40,001 or more
-
-0%
-
-0%
-
-0%
-
-GROSS PROFIT | COMMERCIAL ESTABLISHMENT
-
-GROSS PROFIT
-
-COMMERCIAL ESTABLISHMENT
-
-$0      to $50,000 $50,001 to $100,000 $100,001 or more | 50% 25% 0%
-
-$0 to $50,000 $50,001 to $100,000 $100,001 or more
-
-50% 25% 0%
-
-Sec. 2. 38 MRSA §411, 2nd ¶, as enacted by PL 1995, c. 186, §2, is amended to read:
-
-For the purposes of this section, "annual income" means the sum of all the property owner's federal taxable income for the previous year for single-family or seasonal dwellings and gross profit for commercial establishments "gross profit" means the sum of all the commercial establishment owner's gross profits for the previous year as listed on the relevant federal income tax returns .
-
-Sec. 3. Grants for commercial establishments. A municipality may apply in 1999 for a grant for a pollution abatement construction project undertaken in 1999 and serving a commercial establishment.
-
-If the project is eligible under the Maine Revised Statutes, Title 38, section 411, the Commissioner of Environmental Protection may reimburse the applicant when funds become available for the construction of water pollution control facilities through the sale of bonds.
-
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
-
-Effective June 1, 1999.
+Sec. 10. Medicaid for persons with disabilities. Beginning October 1, 1998 the Department of Human Services is authorized to implement the provisions of the Balanced Budget Act of 1997, Public Law 105-33, 111 Stat. 251, Section 4793 4733 to create a Medicaid categorically needy eligibility group for individuals whose family income is less than 250% of the nonfarm income official poverty line and who, except for their earned income, would be considered to be receiving supplemental security income benefits.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
