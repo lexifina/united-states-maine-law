@@ -1,38 +1,28 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 120th
+### PRIVATE & SPECIAL LAWS First Regular Session of the 120th
 
-CHAPTER 8 H.P. 1022 - L.D. 1371
+CHAPTER 8 S.P. 156 - L.D. 500
 
-An Act to Establish the Dairy Industry Fund
+An Act to Clarify the Act of Separation of Frye Island from the Town of Standish
 
 Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
 
-Whereas, this legislation must take effect immediately in order that the fund established in this measure can begin to accrue money for distribution by the Maine Milk Commission; and
+Whereas, resolution is needed prior to June 30, 2001 of the issue of the membership of School Administrative District 6 for purposes of both the provision of educational services for students from the Town of Frye Island and clarification of the valuation for school funding purposes; and
 
 Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. 7 MRSA §2956-A is enacted to read:
+Sec. 1. P&SL 1997, c. 41, Pt. A, §8 is amended to read:
 
-§2956-A. Dairy Industry Fund
+8. Educational needs. If the Town of Frye Island is incorporated and separated from the Town of Standish, it remains in the School Administrative District 6 or its successor and pays its proportional share of costs , unless or until such time as it withdraws from the school administrative district in accordance with applicable state law . School transportation services must be provided as follows: The Town of Frye Island is authorized to require each resident with a child or children enrolled in School Administrative District 6 to provide transportation from the island to the mainland point of pickup at the resident's own expense; transportation costs from the mainland point of pickup to the school must be provided, as is customarily done, by the school administrative district.
 
-1. Fund established; source. The Dairy Industry Fund, referred to in this section as the "fund," is established. In addition to payments to the commission pursuant to section 2956, a dealer shall deduct 1¢ per hundredweight from amounts paid by the dealer to each Maine milk producer and pay that amount into the fund as a monthly payment.
+Sec. 2. P&SL 1997, c. 41, Pt. A, §9 is enacted to read:
 
-2. Distributions from fund. Notwithstanding section 2957, the commission shall make distributions from the fund to a statewide association that has been approved by the majority of dairy farmers in the State in amounts allocated from the fund for that purpose.
-
-Sec. 2. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act.
-
-2001-02 2002-03
-
-AGRICULTURE, FOOD AND RURAL RESOURCES, DEPARTMENT OF Maine Milk Commission
-
-All Other $70,000 $70,000
-
-Provides funds for payments to a statewide association representing dairy farmers.
+9. Authorization required. Notwithstanding any withdrawal proceedings initiated or completed pursuant to the Maine Revised Statutes, Title 20-A, section 1405 prior to the effective date of this section, or any subsequent action taken by the Town of Frye Island, the Town of Frye Island is a part of and may not withdraw from School Administrative District 6 or its successor unless such withdrawal is first authorized by further amendment to this chapter.
 
 Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
 
-Effective March 28, 2001.
+Effective April 11, 2001.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
