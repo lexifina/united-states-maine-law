@@ -1,13 +1,25 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
 
-PART A
+CHAPTER 56 H.P. 474 - L.D. 681
 
-Sec. A-1. 24-A MRSA §4301, sub-§1, as amended by PL 1997, c. 604, Pt. A, §1, is further amended to read:
+An Act to Fund Public School Alliances
 
-1. Carrier. "Carrier" means an insurance company licensed in accordance with this Title, a health maintenance organization licensed pursuant to chapter 56, a preferred provider organization licensed pursuant to chapter 32, a fraternal benefit society, as defined by section 4101, or a nonprofit hospital or medical service organization or health plan licensed pursuant to Title 24 or a multiple-employer welfare arrangement licensed pursuant to chapter 81. An employer exempted from the applicability of this chapter under the federal Employee Retirement Income Security Act of 1974, 29 United States Code, Sections 1001 to 1461 (1988) is not considered a carrier.
+Be it enacted by the People of the State of Maine as follows:
 
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+Sec. 1. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Act.
 
-About the 1999 Laws Of Maine
+2000-01
+
+EDUCATION, DEPARTMENT OF Leadership
+
+All Other $100,000
+
+Provides funds to establish a grant program to support up to 20 public school alliances per year. The department is authorized to adopt routine technical rules in accordance with the Maine Revised Statutes, Title 5, chapter 375, subchapter II-A to implement the grant program. The rules must include a preference in awarding grants to public school alliances that secure local resources to match all or part of the state funds.
+
+Effective September 18, 1999, unless otherwise indicated.
+
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
+
+About the 1st Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
