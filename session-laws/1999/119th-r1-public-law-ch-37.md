@@ -1,57 +1,93 @@
-### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-CHAPTER 37 S.P. 740 - L.D. 2089
+CHAPTER 37
 
-An Act to Authorize Department of Transportation Bond Issues in the Amount $56,042,031 to Match Available Federal Funds for Improvements to Highways and Bridges, Airports and State-owned Ferry Facilities; Development of Rail Corridors and Marine Infrastructure; and Replacement of Public Transportation Fleets Statewide
+S.P. 152 - L.D. 472
 
-Preamble. Two thirds of both Houses of the Legislature deeming it necessary in accordance with the Constitution of Maine, Article IX, Section 14, to authorize the issuance of bonds on behalf of the State of Maine to provide funds to match available federal funds for improvements to highways and bridges, airports and state-owned ferry facilities; development of rail corridors and marine infrastructure; and replacement of public transportation fleets statewide.
+An Act to Amend the Revised Maine Securities Act
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. Authorization of bonds to provide for improvements to highways and bridges, airports and state-owned ferry facilities; development of rail corridors and marine infrastructure; and replacement of public transportation fleets statewide. The Treasurer of State is authorized, under the direction of the Governor, to issue bonds in the name and on behalf of the State in an amount not exceeding $56,042,031 to provide funds to match available federal funds for improvements to highways and bridges, airports and state-owned ferry facilities; development of rail corridors and marine infrastructure; and replacement of public transportation fleets statewide, as authorized by section 6 of this Act. The bonds are a pledge of the full faith and credit of the State. The bonds may not run for a period longer than 20 years from the date of the original issue of the bonds. At the discretion of the Treasurer of State, with the approval of the Governor, any issuance of bonds may contain a call feature.
+Sec. 1. 32 MRSA §10301, sub-§2, as amended by PL 1997, c. 168, §1, is further amended to read:
 
-Sec. 2. Records of bonds issued to be kept by the Treasurer of State. The Treasurer of State shall keep an account of each bond showing the number of the bond, the name of the successful bidder to whom sold, the amount received for the bond, the date of sale and the date when payable.
+2. Employment of unlicensed persons. It is unlawful for any issuer or broker-dealer licensed under this Act to employ or contract with a person as a sales representative in this State unless the sales representative is licensed or exempt from licensing under this Act.
 
-Sec. 3. Sale; how negotiated; proceeds appropriated. The Treasurer of State may negotiate the sale of the bonds by direction of the Governor, but no bond may be loaned, pledged or hypothecated on behalf of the State. The proceeds of the sale of the bonds, which must be held by the Treasurer of State and paid by the Treasurer of State upon warrants drawn by the State Controller, are appropriated solely for the purposes set forth in this Act. Any unencumbered balances remaining at the completion of the project in section 6 of this Act lapse to the debt service account established for the retirement of these bonds.
+Sec. 2. 32 MRSA §10301, sub-§3, as amended by PL 1989, c. 542, §8, is further amended to read:
 
-Sec. 4. Interest and debt retirement. The Treasurer of State shall pay interest due or accruing on any bonds issued under this Act and all sums coming due for payment of bonds at maturity.
+3. Employment of suspended or barred persons. It is unlawful for a broker-dealer , investment adviser or an issuer engaged in offering securities in this State in connection with any of the broker-dealer's , investment adviser's or issuer's securities activities in this State to employ or contract with any person who is then suspended or barred from association with a broker-dealer or investment adviser by the administrator. No broker-dealer , investment adviser or issuer may be deemed to have violated this subsection if the broker-dealer , investment adviser or issuer sustains the burden of proof that the broker-dealer , investment adviser or issuer did not know and in the exercise of reasonable care could not have known of the suspension or bar. Upon request from a broker-dealer , investment adviser or issuer and for good cause shown, the administrator, by order, may waive the prohibition of this subsection with respect to a particular person then suspended or barred.
 
-Sec. 5. Disbursement of bond proceeds. The proceeds of the bonds must be expended as set out in section 6 of this Act under the direction and supervision of the Commissioner of Transportation.
+Sec. 3. 32 MRSA §10302, sub-§2, ¶A-2 is enacted to read:
 
-Sec. 6. Allocations from Highway Fund and General Fund bond issues; improvements to highways and bridges, airports and state-owned ferry facilities; development of rail corridors and marine infrastructure; and replacement of public transportation fleets statewide. The proceeds of the sale of bonds must be expended as designated in the following schedule.
+A-2. A sales representative acting for a broker-dealer licensed under section 10301, subsection 1, in effecting in this State transactions exclusively with financial and institutional investors acting for themselves or in a fiduciary capacity.
 
-TRANSPORTATION, DEPARTMENT OF Highway Fund
+Sec. 4. 32 MRSA §10306, sub-§3, as enacted by PL 1985, c. 400, §2, is amended to read:
 
-Highway and Bridge Improvements $19,226,031
+3. Branch offices. For purposes of this section, a "branch "Branch office" means each any office of a broker-dealer or investment adviser located in this State, other than the principal office of the broker-dealer in this State from which 3 or more sales representatives transact business or investment adviser .
 
-____________
+Sec. 5. 32 MRSA §10311, sub-§3 is enacted to read:
 
-Highway Fund Total $19,226,031 General Fund
+3. Successor firms. A successor firm shall file a license application with the administrator within 30 days of becoming a successor firm as described in section 10501, subsection 21.
 
-Airports $3,000,000 State-owned Ferry Facilities 1,000,000 Rail Corridor Development 19,700,000 Marine Infrastructure Development 11,676,000 Transit 1,440,000
+Sec. 6. 32 MRSA §10313, sub-§1, as amended by PL 1997, c. 660, Pt. C, §1, is further amended by amending the first paragraph to read:
 
-_____________
+1. Denial, suspension, revocation. The administrator may, after notice and opportunity for hearing, by order, deny, suspend or revoke any license, limit the activities which that an applicant or licensee may perform in this State or censure or bar any applicant or licensee from association with a an issuer, licensed broker-dealer or investment adviser, if the administrator finds that the order is in the public interest and that the applicant or licensee or, in the case of a broker-dealer or investment adviser, any partner, executive officer or director, any person occupying a similar status or performing similar functions or any person directly or indirectly controlling the broker-dealer or investment adviser:
 
-General Fund Total $36,816,000
+Sec. 7. 32 MRSA §10313, sub-§1, ¶F, as amended by PL 1989, c. 542, §25, is further amended by amending subparagraph (1) to read:
 
-Sec. 7. Contingent upon ratification of bond issue. Sections 1 to 6 of this Act do not become effective unless the people of the State have ratified the issuance of bonds as set forth in this Act.
+(1) An order by the securities agency or administrator of another state, Canadian province or territory or , the United States Securities and Exchange Commission , or the National Association of Securities Dealers entered after notice and opportunity for hearing, barring the applicant or denying, suspending or revoking the applicant's license as a broker-dealer, sales representative or investment adviser, or the substantial equivalent of those terms as defined in this Act;
 
-Sec. 8. Appropriation balances at year-end. At the end of each fiscal year, all unencumbered appropriation balances representing state money carry forward. Bond proceeds that have not been expended within 10 years after the date of the sale of the bonds lapse to General Fund or Highway Fund debt service.
+Sec. 8. 32 MRSA §10313, sub-§4, as amended by PL 1989, c. 542, §26, is further amended to read:
 
-Sec. 9. Bonds authorized but not issued. Any bonds authorized but not issued, or for which bond anticipation notes are not issued within 5 years of ratification of this Act, are deauthorized and may not be issued; except that the Legislature may, within 2 years after the expiration of that 5-year period, extend the period for issuing any remaining unissued bonds or bond anticipation notes for an additional amount of time not to exceed 5 years.
+4. Cancellation. If the administrator finds that any applicant or licensee is no longer in existence or has ceased to do business as a broker-dealer, sales representative or investment adviser, or is a successor firm that has failed to comply with section 10311, subsection 3, is subject to an adjudication of mental incompetence or to the control of a committee, conservator or guardian, or cannot can not be located after reasonable search, the administrator may, by order, cancel the license or application.
 
-Sec. 10. Referendum for ratification; submission at statewide election; form of question; effective date. This Act must be submitted to the legal voters of the State of Maine at a statewide election held on the Tuesday following the first Monday of November following passage of this Act. The municipal officers of this State shall notify the inhabitants of their respective cities, towns and plantations to meet, in the manner prescribed by law for holding a statewide election, to vote on the acceptance or rejection of this Act by voting on the following question:
+Sec. 9. 32 MRSA §10404, sub-§5, as enacted by PL 1987, c. 592, is amended to read:
 
-"Do you favor a $56,042,031 bond issue for improvements to highways and bridges, airports and state-owned ferry facilities; development of rail corridors and marine infrastructure; and replacement of public transportation fleets statewide that makes the State eligible for up to $112,000,000 in matching federal funds?"
+5. Simplified statement. For purposes of simplifying the registration statement for smaller offerings and promoting uniformity with other states, the superintendent administrator may adopt, by rule promulgated adopted in accordance with the Maine Administrative Procedure Act, Title 5, chapter 375, a form to be used as the registration statement for securities being registered under this section and sold in offerings in which the aggregate offering price does not exceed the maximum amount specified in the rule. The form need not require all the information included in this section and may require information not included in this section.
 
-The legal voters of each city, town and plantation shall vote by ballot on this question and designate their choice by a cross or check mark placed within a corresponding square below the word "Yes" or "No." The ballots must be received, sorted, counted and declared in open ward, town and plantation meetings and returns made to the Secretary of State in the same manner as votes for members of the Legislature. The Governor shall review the returns and, if a majority of the legal votes are cast in favor of this Act, the Governor shall proclaim the result without delay, and this Act becomes effective 30 days after the date of the proclamation.
+Sec. 10. 32 MRSA §10501, sub-§3, as amended by PL 1989, c. 542, §38, is further amended to read:
 
-The Secretary of State shall prepare and furnish to each city, town and plantation all ballots, returns and copies of this Act necessary to carry out the purpose of this referendum.
+3. Filing. "Filing" means the receipt of any document by the administrator or designee of the administrator for filing .
 
-Effective pending referendum.
+Sec. 11. 32 MRSA §10501, sub-§18, as amended by PL 1997, c. 168, §23, is further amended to read:
 
-Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
+18. Security. "Security" means any note; stock; treasury stock; bond; debenture; evidence of indebtedness; certificate of interest or participation in any profit-sharing agreement; any limited partnership interest; collateral-trust certificate; preorganization certificate or subscription; transferable share; investment contract; voting-trust certificate; certificate of deposit for a security; documents of title to and or certificates of interest or participation in an oil, gas or other mineral title or lease or in payments out of production under such any title, lease, right or royalty; any put, call, straddle or option entered into a national securities exchange relating to foreign currency; any put, call, straddle or option on any security, certificate of deposit or group or index of securities, including any interest therein or based on the value thereof; or, in general, any interest or instrument commonly known as a "security," or any certificate of interest or participation in, temporary or interim certificate for, receipt for, guarantee of, or warrant or right to subscribe to or purchase, any of the foregoing. "Security" does not include any insurance or endowment policy or annuity contract under which an insurance company promises to pay money either in a lump sum or periodically for life or some other specified period or any interest in a contributory or noncontributory pension or welfare plan subject to the United States Employee Retirement Income Security Act of 1974.
 
-About the 1st Regular Session Laws Of Maine
+Sec. 12. 32 MRSA §10501, sub-§21 is enacted to read:
+
+21. Successor firm. "Successor firm" includes any broker-dealer or investment adviser whose direct or indirect ownership or control has changed by more than 45% within a 10-year period.
+
+Sec. 13. 32 MRSA §10502, sub-§1, ¶C, as amended by PL 1993, c. 257, §10, is further amended to read:
+
+C. Any security issued by and representing an interest in or a direct obligation of, or guaranteed by, any depository institution or depository institution holding company, the deposit accounts of which are insured by the Federal Deposit Insurance Corporation or any successor to this agency authorized by federal law or a deposit insurance fund expressly authorized by state law and supervised by a state governmental official or agency . This exemption does not apply to securities representing an interest in a depository institution that is required by law to have as its majority shareholder a mutual holding company, to securities convertible into those securities or to warrants, options or rights to purchase those securities ;
+
+Sec. 14. 32 MRSA §10502, sub-§2, as amended by PL 1997, c. 168, §§24 and 25, is further amended by amending the first paragraph to read:
+
+2. Exempt transactions. The following transactions are exempted from sections section 10401 and 10504 :
+
+Sec. 15. 32 MRSA §10601, sub-§3, as amended by PL 1989, c. 542, §46, is further amended to read:
+
+3. Oaths; subpoenas; production of matters. For purposes of any investigation or proceeding under this Act, the administrator or any officer or employee designated by rule or order, may administer oaths and affirmations, take evidence, issue subpoenas to require the attendance of witnesses, compel testimony and require the production of any matter, including, but not limited to, books, papers, correspondence, memoranda, agreements or other documents or records, which is relevant to the inquiry.
+
+The administrator may require or permit any person to file a statement in writing, under oath or otherwise as the administrator may determine, as to the facts and circumstances concerning the matter to be investigated. It is unlawful to fail to provide promptly any written statement if requested.
+
+Nothing in this subsection may prevent an individual from asserting the privilege against self-incrimination.
+
+Sec. 16. 32 MRSA §10602, sub-§1, ¶C, as amended by PL 1991, c. 509, §35, is further amended to read:
+
+C. Bar that person from association with any licensed issuer, broker-dealer or investment adviser in this State, but in each case only after compliance with section 10708, subsection 6;
+
+Sec. 17. 32 MRSA §10602, sub-§3, as enacted by PL 1991, c. 82, §9, is amended to read:
+
+3. Liability of control persons. In an administrative action brought by the administrator, or a civil action brought by the Attorney General for a violation of any provision of this Act or any rule or order adopted or issued by the administrator pursuant to this Act, every person who directly or indirectly controls another person liable for the violation, every partner, officer or director of that other person, every person occupying a similar status or performing similar functions, every employee of that other person who materially aids in the act or transaction constituting the violation and every broker-dealer or sales representative who materially aids in the act or transaction constituting the violation is liable to the same extent as that other person, unless the person otherwise secondarily liable under this Act proves that the person did not know, and in the exercise of reasonable care could not have known, of the existence of the facts by reason of which the liability is alleged to exist. Any of the remedies authorized by section 10603, subsections 1 and 2 may be granted with respect to a person secondarily liable under this subsection. This subsection is not intended to abrogate any right to contribution that may exist at common law with respect to an award of restitution.
+
+Sec. 18. 32 MRSA §10702, sub-§1, as amended by PL 1989, c. 542, §57, is further amended to read:
+
+1. Cooperation. The administrator and the employees of the administrator may cooperate, including bearing the expense of the cooperation, with the securities agencies or securities administrator of another state or Canadian province or territory or another country, the United States Securities and Exchange Commission, the United States Commodity Futures Trading Commission, the Federal Trade Commission, the United States Securities Investor Protection Corporation, any self-regulatory organization established under the United States Securities Exchange Act of 1934 or the United States Commodity Exchange Act, any national or international organization of securities officials or agencies and any governmental law enforcement agency.
+
+Effective September 18, 1999, unless otherwise indicated.
+
+Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+
+About the 1999 Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
