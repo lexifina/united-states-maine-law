@@ -1,14 +1,20 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-PART M
+CHAPTER 201
 
-Sec. M-1. 30-A MRSA §4852, sub-§1, as amended by PL 1989, c. 104, Pt. C, §§8 and 10, is further amended to read:
+H.P. 954 - L.D. 1352
 
-1. Operator of program. Upon a General Fund appropriation of money for the Housing Opportunities for Maine Fund created by section 4853, subsection 1, the The Maine State Housing Authority shall operate the Housing Opportunities for Maine Program. This program may be operated in conjunction with or as part of one or more other programs of the Maine State Housing Authority.
+An Act to Ensure that Workers' Compensation Death Benefits are Paid to Dependents Without Regard to Country of Residence
 
-Sec. M-2. Maine State Housing Authority; rename program. The "Housing Opportunities for Maine Fund," a General Fund program in the Maine State Housing Authority, is renamed "Shelter Operating Subsidy."
+Be it enacted by the People of the State of Maine as follows:
 
-Sec. M-3. Additional shelter operating subsidy funding, 2000-2001 biennium only. Notwithstanding the Maine Revised Statutes, Title 30-A, chapter 201, subchapter VII, the Maine State Housing Authority shall transfer $600,000 in fiscal year 1999-00 and $600,000 in fiscal year 2000-01 from the Housing Opportunities for Maine Fund to the Shelter Operating Subsidy program.
+Sec. 1. 39-A MRSA §102, sub-§8, as enacted by PL 1991, c. 885, Pt. A, §8 and affected by §§9 to 11, is amended by amending the last blocked paragraph to read:
+
+In all other cases, questions of total or partial dependency must be determined in accordance with the fact as the fact was at the time of the injury. If there is more than one person wholly dependent, the compensation must be divided equally among them and persons partly dependent, if any, are not entitled to a part of the compensation during the period in which compensation is paid to persons wholly dependent. If there is no one wholly dependent and more than one person who is partly dependent, the compensation must be divided among them according to the relative extent of their dependency. If a dependent is an alien residing outside the United States or outside the Dominion of Canada, the compensation paid to any such dependent is 1/2 that provided in the case of the death of an employee.
+
+Sec. 2. Retroactivity. This Act applies retroactively to June 1, 1998.
+
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
