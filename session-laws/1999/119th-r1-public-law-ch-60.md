@@ -1,151 +1,51 @@
-### RESOLVES First Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
 
-CHAPTER 60
+CHAPTER 60 S.P. 748 - L.D. 2107
 
-H.P. 1603 - L.D. 2249
+An Act to Authorize a General Fund Bond Issue in the Amount of $12,500,000 to Construct Water Pollution Control Facilities and Make Other Environmental Improvements
 
-Resolve, for Laying of the County Taxes and Authorizing Expenditures of Androscoggin County for the Year 1999
+Preamble. Two thirds of both Houses of the Legislature deeming it necessary in accordance with the Constitution of Maine, Article IX, Section 14, to authorize the issuance of bonds on behalf of the State of Maine to provide funds to construct water pollution control facilities and make other environmental improvements. Be it enacted by the People of the State of Maine as follows:
 
-Mandate preamble. This measure requires one or more local units of government to expand or modify activities so as to necessitate additional expenditures from local revenues but does not provide funding for at least 90% of those expenditures. Pursuant to the Constitution of Maine, Article IX, Section 21, two thirds of all of the members elected to each House have determined it necessary to enact this measure.
+Sec. 1. Authorization of bonds to provide funds to construct water pollution control facilities and make other environmental improvements. The Treasurer of State is authorized, under the direction of the Governor, to issue bonds in the name and on behalf of the State in an amount not exceeding $12,500,000 to raise funds to construct water pollution control facilities; to close and clean up municipal solid waste landfills; to clean up tire stockpiles; to abate, clean up and mitigate threats to the public health and environment from uncontrolled hazardous substance sites or other hazardous waste discharges; and to make drinking water system improvements as authorized by section 6. The bonds are a pledge of the full faith and credit of the State. The bonds may not run for a period longer than 10 years from the date of the original issue of the bonds. At the discretion of the Treasurer of State, with the approval of the Governor, any issuance of bonds may contain a call feature.
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Sec. 2. Records of bonds issued to be kept by the Treasurer of State. The Treasurer of State shall keep an account of each bond showing the number of the bond, the name of the successful bidder to whom sold, the amount received for the bond, the date of sale and the date when payable.
 
-Whereas, Androscoggin County has certain expenses and liabilities that must be met as they become due; and
+Sec. 3. Sale; how negotiated; proceeds appropriated. The Treasurer of State may negotiate the sale of the bonds by direction of the Governor, but no bond may be loaned, pledged or hypothecated on behalf of the State. The proceeds of the sale of the bonds, which must be held by the Treasurer of State and paid by the Treasurer of State upon warrants drawn by the State Controller, are appropriated solely for the purposes set forth in this Act. Any unencumbered balances remaining at the completion of the project in section 6 lapse to the debt service account established for the retirement of these bonds.
 
-Whereas, it is necessary that the taxes for the year 1999 be immediately assessed in order to provide the required revenue for the county; and
+Sec. 4. Interest and debt retirement. The Treasurer of State shall pay interest due or accruing on any bonds issued under this Act and all sums coming due for payment of bonds at maturity.
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+Sec. 5. Disbursement of bond proceeds. The proceeds of the bonds must be expended as set out in section 6 under the direction and supervision of the Department of Environmental Protection and the Department of Human Services.
 
-Sec. 1. Androscoggin County; taxes apportioned. Resolved: That the following sum is granted as a tax on Androscoggin County to be apportioned, assessed, collected and applied to the purposes of paying debts and necessary expenses of the county as authorized in this resolve, and for other purposes of law, for the calendar year 1999:
+Sec. 6. Allocations from General Fund bond issue; environmental improvements. The proceeds of the sale of bonds must be expended as designated in the following schedule.
 
-1999 TAX
+2000-01
 
-$4,810,607.50
+ENVIRONMENTAL PROTECTION, DEPARTMENT OF Construction of water pollution control $7,000,000 facilities providing the state match for $12,500,000 in federal funds. Grants to municipalities to close and $2,500,000 clean up solid waste landfills. Clean up tire stockpiles to protect $500,000 the public health and safety and the environment. Abatement, cleanup and $1,000,000 mitigation of threats to the public health and environment from uncontrolled hazardous substance sites or other hazardous waste discharges. HUMAN SERVICES, DEPARTMENT OF Construction of drinking water system $1,500,000 improvements for public water supplies providing the state match for $7,500,000 in federal funds.
 
-; and be it further
+___________
 
-Sec. 2. General Fund expenditures authorized. Resolved: That the following sums, based on the county budget filed in the office of the Secretary of State, are authorized as General Fund expenditures by the county during the calendar year 1999, in the specific total amounts of expenditures for personal services, contractual services, commodities and capital expenditures for each account in the county budget:
+TOTAL ALLOCATIONS $12,500,000
 
-APPROPRIATION ACCOUNT NUMBER APPROPRIATIONS
+Sec. 7. Contingent upon ratification of bond issue. Sections 1 to 6 do not become effective unless the people of the State have ratified the issuance of bonds as set forth in this Act.
 
-1005 - Superior Court
+Sec. 8. Appropriation balances at year end. At the end of each fiscal year, all unencumbered appropriation balances representing state money carry forward. Bond proceeds that have not been expended within 10 years after the date of the sale of the bonds lapse to General Fund debt service.
 
-Contractual Services $10,000.00
+Sec. 9. Bonds authorized but not issued. Any bonds authorized but not issued, or for which bond anticipation notes are not issued within 5 years of ratification of this Act, are deauthorized and may not be issued; except that the Legislature may, within 2 years after the expiration of that 5-year period, extend the period for issuing any remaining unissued bonds or bond anticipation notes for an additional amount of time not to exceed 5 years.
 
-1010 - Emergency Management Agency
+Sec. 10. Referendum for ratification; submission at statewide election; form of question; effective date. This Act must be submitted to the legal voters of the State of Maine at a statewide election held on the Tuesday following the first Monday of November following passage of this Act. The municipal officers of this State shall notify the inhabitants of their respective cities, towns and plantations to meet, in the manner prescribed by law for holding a statewide election, to vote on the acceptance or rejection of this Act by voting on the following question:
 
-Personal Services 105,377.00 Contractual Services 7,525.00 Commodities 2,400.00 Capital Expenditures 10,000.00
+"Do you favor a $12,500,000 bond issue for the following purposes:
 
-1015 - District Attorney
+(1) $7,000,000 to construct water pollution control facilities, providing the state match for $12,500,000 in federal funds; (2) $2,500,000 to protect the State's drinking water resources by granting funds to cities and towns for the closure and cleanup of their solid waste landfills; (3) $500,000 to protect the public health, safety and the environment by providing funds for the cleanup of tire stockpiles; (4) $1,000,000 to abate, clean up and mitigate threats to the public health and environment from uncontrolled hazardous substance sites or other hazardous waste discharges; and (5) $1,500,000 to construct drinking water system improvements that address public health threats, providing the state match for $7,500,000 in federal funds.
 
-Personal Services 156,105.00 Contractual Services 19,300.00 Commodities 13,500.00 Capital Expenditures 9,000.00
+The legal voters of each city, town and plantation shall vote by ballot on this question and designate their choice by a cross or check mark placed within a corresponding square below the word "Yes" or "No." The ballots must be received, sorted, counted and declared in open ward, town and plantation meetings and returns made to the Secretary of State in the same manner as votes for members of the Legislature. The Governor shall review the returns and, if a majority of the legal votes are cast in favor of this Act, the Governor shall proclaim the result without delay, and this Act becomes effective 30 days after the date of the proclamation.
 
-1018 - District Attorney - Joint Budget
+The Secretary of State shall prepare and furnish to each city, town and plantation all ballots, returns and copies of this Act necessary to carry out the purpose of this referendum.
 
-Contractual Services 5,150.00 Commodities 500.00
+Effective pending referendum.
 
-1019 - District Attorney - Victim/Witness Grant
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
 
-Personal Services 14,036.00
-
-1020 - County Commissioners
-
-Personal Services 67,955.00 Contractual Services 15,880.00 Commodities 850.00 Capital Expenditures 4,125.00
-
-1025 - County Treasurer
-
-Personal Services 79,342.00 Contractual Services 6,315.00 Commodities 1,500.00 Capital Expenditures 400.00
-
-1040 - County Buildings
-
-Personal Services 49,567.00 Contractual Services 96,015.00 Commodities 29,800.00 Capital Expenditures 40,000.00
-
-1050 - Jail - Support of Prisoners
-
-Personal Services 1,643,519.00 Contractual Services 381,000.00 Commodities 223,350.00 Capital Expenditures 49,350.00
-
-1051 - Pretrial Services
-
-Personal Services 56,000.00
-
-1065 - Register of Deeds
-
-Personal Services 123,651.85 Contractual Services 95,970.00 Commodities 4,800.00 Capital Expenditures 7,300.00
-
-1070 - Register of Probate
-
-Personal Services 80,343.00 Contractual Services 30,125.00 Commodities 1,250.00
-
-1075 - Sheriff
-
-Personal Services 796,458.65 Contractual Services 87,350.00 Commodities 38,950.00 Capital Expenditures 74,800.00
-
-1090 - Auditing
-
-Contractual Services 9,500.00
-
-1095 - Debt Service
-
-Contractual Services 445,000.00
-
-2000 - Interest Expense
-
-Contractual Services 423,166.00
-
-2005 - Twin County Extension Service
-
-Contractual Services 45,000.00
-
-2020 - Time and Tide RC&D
-
-Contractual Services 1,500.00
-
-2025 - Employee Benefits
-
-Contractual Services:
-
-Blue Cross/Blue Shield 594,750.00 Unemployment Compensation 15,000.00 Maine State Retirement System 322,403.00 FICA 243,716.00
-
-2035 - Soil Conservation
-
-Contractual Services 12,500.00
-
-2040 - Duplicating Department
-
-Contractual Services 7,500.00 Commodities 1,000.00
-
-2050 - Insurance
-
-Contractual Services: Volunteer Firefighters 1,023.00 Auto 121,133.00 Workers' Compensation 35,000.00
-
-2080 - Contingency Account 15,454.89
-
-2082 - Salary Reserve Account 2,000.00
-
-____________
-
-TOTAL GENERAL FUND $6,734,505.39
-
-; and be it further
-
-Sec. 3. Summary. Resolved: That the figures appearing in this resolve represent the total amount of taxes and the total specific expenditures authorized for the calendar year 1999. The following is a summary of revenues and appropriations:
-
-Total Appropriations $6,734,505.39
-
-Available Credits:
-
-Estimated Revenue $1,312,897.89 Community Corrections 411,000.00 Transfer from Surplus 200,000.00
-
-Total Available Credits 1,923,897.89
-
-Amount to be raised by taxation $4,810,607.50
-
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
-
-Effective June 9, 1999.
-
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
-
-About the 1999 Laws Of Maine
+About the 1st Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
