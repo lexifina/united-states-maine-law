@@ -1,68 +1,30 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 82
 
-S.P. 332 - L.D. 986
+S.P. 285 - L.D. 803
 
-Resolve, Establishing a Commission to Study the Needs and Opportunities Associated with the Production of Salmonid Sport Fish in Maine
+An Act to Increase the Penalties for Violation of Lobster Conservation Laws
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, the salmonid sport fishery in Maine is important to the economy of the State; and
+Sec. 1. 12 MRSA §6431, sub-§7, as enacted by PL 1977, c. 661, §5, is amended to read:
 
-Whereas, the continuation of a healthy salmonid sport fishery requires careful management; and
+7. Penalty. Possession of lobsters in violation of this section shall be is a Class D crime, except that the court shall impose a fine of $25 $50 for each violation and, in addition, a fine of $10 $25 for each lobster involved, up to and including the first 5, and a fine of $30 $50 for each lobster in excess of 5, or, if the number of lobsters cannot be determined, a fine of not more than $1,000 $2,000 .
 
-Whereas, several critical factors necessary for effective management of that fishery must be studied; and
+Sec. 2. 12 MRSA §6432, sub-§5, as enacted by PL 1989, c. 413, §1, is amended to read:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+5. Penalty for possession. Possession of lobsters other than caught by the method specified in subsection 1 is a Class D crime, except that in addition to any punishment that may be imposed under Title 17-A, Part 3, the court shall impose a fine of $25 $50 for each violation and, in addition, a fine of $30 $100 for each lobster involved.
 
-Sec. 1. Commission established. Resolved: That the Commission to Study the Needs and Opportunities Associated with the Production of Salmonid Sport Fish in Maine, referred to in this resolve as the "commission," is established; and be it further
+Sec. 3. 12 MRSA §6436, sub-§5, as enacted by PL 1981, c. 433, §9, is amended to read:
 
-Sec. 2. Commission membership. Resolved: That the commission consists of the following 13 members:
+5. Penalty. Possession of lobsters in violation of this section is a Class D crime, except that in addition to any punishment which that may be imposed under Title 17-A, Part 3, the court shall impose a fine of $25 $50 for each violation and, in addition, a fine of $30 $100 for each lobster involved that is bearing eggs and a fine of $50 for each female lobster involved that is marked with a v-notch .
 
-1. One member of the Joint Standing Committee on Inland Fisheries and Wildlife appointed by the President of the Senate;
+Sec. 4. 12 MRSA §6438-A, sub-§2, as enacted by PL 1995, c. 468, §7, is amended to read:
 
-2. Two members of the Joint Standing Committee on Inland Fisheries and Wildlife appointed by the Speaker of the House;
+2. Penalty. A violation of this section is a Class D crime, except that the court shall impose a fine of $500 for each violation and, in addition, a fine of $100 $150 for each lobster.
 
-3. The Commissioner of Inland Fisheries and Wildlife or the commissioner's designee;
-
-4. The Superintendent of Fish Culture, Department of Inland Fisheries and Wildlife;
-
-5. One member of Trout Unlimited nominated by the president of that organization and appointed by the Governor;
-
-6. Two members of the Inland Fisheries and Wildlife Advisory Council appointed by the Governor;
-
-7. Three individuals representing owners or operators of a private fish hatchery in the State appointed by the Governor;
-
-8. One member of the Sportsman's Alliance of Maine nominated by the president of that organization and appointed by the Governor; and
-
-9. One individual who owns or operates a private aquaculture facility in the State and who is appointed by the Governor; and be it further
-
-Sec. 3. Appointments; meetings. Resolved: That all appointments must be made no later than 30 days following the effective date of this resolve. The appointing authorities must notify the Executive Director of the Legislative Council upon making their appointments. When the appointment of all members is complete, the chairs of the commission shall call and convene the first meeting of the commission no later than August 1, 1999. The first named Senate member is the Senate chair and the first named House member is the House chair; and be it further
-
-Sec. 4. Duties. Resolved: That the commission shall assess and evaluate salmonid fish culture facilities in Maine and associated production and distribution capabilities, opportunities and needs, including waste discharge licensing issues. In addition, the commission shall develop recommendations designed to provide for the production and distribution of fish needed to meet future sport fish management program needs in the most cost effective manner; and be it further
-
-Sec. 5. Staff assistance. Resolved: That the commission shall request staffing assistance from the Legislative Council; and be it further
-
-Sec. 6. Compensation. Resolved: That legislative members are entitled to receive the legislative per diem and reimbursement of necessary expenses for their attendance at authorized meetings of the commission. Public members not otherwise compensated by their employers or other entities whom they represent are entitled to receive reimbursement of necessary expenses for their attendance at authorized meetings of the commission; and be it further
-
-Sec. 7. Report. Resolved: That the commission shall submit its report, together with any necessary implementing legislation, to the Joint Standing Committee on Inland Fisheries and Wildlife no later than September 29, 2000. If the commission requires an extension, it may apply to the Legislative Council, which may grant the extension; and be it further
-
-Sec. 8. Appropriation. Resolved: That the following funds are appropriated from the General Fund to carry out the purposes of this resolve.
-
-1999-00 2000-01
-
-LEGISLATURE Commission to Study the Needs and Opportunities Associated with the Production of Salmonid Sport Fish in Maine
-
-Personal Services $660 $495 All Other 2,700 2,150
-
-Provides funds for the per diem and expenses of legislative members and expenses for other eligible members of the Commission to Study the Needs and Opportunities Associated with the Production of Salmonid Sport Fish in Maine and to print the required report.
-
-LEGISLATURE ____________ ____________ TOTAL $3,360 $2,645
-
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
-
-Effective June 17, 1999.
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
