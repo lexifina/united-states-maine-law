@@ -1,66 +1,126 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 81
 
-S.P. 393 - L.D. 1172
+H.P. 509 - L.D. 716
 
-Resolve, Establishing a Task Force to Study the Need for an Agricultural Vitality Zone Program
+An Act to Amend the Law Relating to School Construction and School Facilities
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, the vitality of agriculture is essential to this State; and
+Sec. 1. 20-A MRSA §1303, sub-§1, ¶C, as enacted by PL 1981, c. 693, §§5 and 8, is amended to read:
 
-Whereas, the duties of the task force established by this resolve are important to maintaining and enhancing agriculture in the State; and
+C. Include the proposed school budget and other articles the school board chooses to place before the voters, excluding authorization to borrow money for school construction purposes unless the alternate voting procedures of section 1305 are employed ;
 
-Whereas, the expeditious appointment of members and convening of the task force is important for a timely completion of its tasks; and
+Sec. 2. 20-A MRSA §4001, sub-§3, ¶A, as amended by PL 1997, c. 787, §2, is further amended to read:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+A. The term of a lease must be at least equal to the period during which similar property of the unit is used. A lease may not exceed a term of 5 10 years.
 
-Sec. 1. Task force established. Resolved: That the Task Force to Study the Need for an Agricultural Vitality Zone Program, referred to in this resolve as the "task force," is established; and be it further
+Sec. 3. 20-A MRSA §4001, sub-§7, as enacted by PL 1997, c. 787, §3, is amended to read:
 
-Sec. 2. Task force membership and invited participants. Resolved: That the task force consists of 9 members appointed as follows:
+7. Maintenance and capital improvement program. A school administrative unit, including the unorganized territories, shall establish and maintain a maintenance and capital improvement program for all school facilities, utilizing a maintenance template and software provided by the department and shall annually allocate a minimum percentage of the replacement value of its real estate to facility maintenance, capital improvement or capital reserve accounts commit resources to that program pursuant to established minimum standards . The department and the Department of Administrative and Financial Services, Bureau of General Services shall establish the minimum percentage in consultation with the education community standards . The Department of Education and the Bureau of General Services shall adopt rules necessary to implement this subsection. Rules adopted by the Department of Education and the Bureau of General Services to implement this subsection are major substantive rules pursuant to Title 5, chapter 375, subchapter II-A.
 
-1. Four citizens with experience in agriculture or agricultural marketing, appointed by the President of the Senate and the Speaker of the House; and
+Sec. 4. 20-A MRSA §15603, sub-§8, ¶F, as enacted by PL 1997, c. 787, §9, is amended to read:
 
-2. Two members of the Senate, appointed by the President of the Senate, and 3 members of the House of Representatives, appointed by the Speaker of the House. Appointments of House members must include one member of the party holding the largest number of seats in the House and one member of the party holding the 2nd largest number of seats in the House.
+F. Beginning in school year 2002-03, 1/5 of the aggregate amount of the approved leases defined in paragraphs B and E paragraph B and an additional 1/5 for each year thereafter may not be used to determine the debt service millage limit calculated under section 15611, subsection 1, paragraph A. The local share for the 1/5 of the aggregate amount of the approved leases defined in paragraphs B and E paragraph B and an additional 1/5 for each year thereafter must be calculated as the same percentage determined under section 15609, subsection 1, paragraph A. The department shall adopt rules necessary to implement this paragraph. Rules adopted by the department to implement this paragraph are major substantive rules pursuant to Title 5, chapter 375, subchapter II-A.
 
-The task force shall invite the participation of the Director of the State Planning Office or the director's designee; the Commissioner of Agriculture, Food and Rural Resources or the commissioner's designee; the Commissioner of Economic and Community Development or the commissioner's designee; and one representative each from the northern, southern, eastern and western Maine regional development districts; and be it further
+Sec. 5. 20-A MRSA §15603, sub-§26-A, ¶C, as enacted by PL 1993, c. 410, Pt. F, §15, is amended to read:
 
-Sec. 3. Chairs. Resolved: That the first named Senate member is the Senate chair of the task force and the first named House member is the House chair of the task force; and be it further
+C. "Debt service costs" includes the following:
 
-Sec. 4. Appointments; convening task force. Resolved: That all appointments must be made by July 16, 1999. The chairs shall call and convene the first meeting of the task force no later than July 30, 1999; and be it further
+(1) Principal and interest on approved school construction costs as described in subsection 8, paragraph A ; excluding payments made with funds from state and local government accounts established under the federal Internal Revenue Code and regulations for disposition of excess, unneeded proceeds of bonds issued for a school project ;
 
-Sec. 5. Duties. Resolved: That the task force shall hold a minimum of 4 meetings, one in each of the 4 development districts; gather information; create working groups; and request necessary data from public and private entities in order to:
+(2) Approved lease costs as described in subsection 8, paragraphs B and E; and
 
-1. Establish a process to identify those areas of the State where there is substantial existing or evolving small-scale agricultural activity, an evolving network of support services and developed or developing regional or direct markets;
+(3) Insured value factor costs as described in subsection 8, paragraph C.
 
-2. Target existing and potential state resources to promote agriculture and to create and support the development of agricultural vitality zones, including: farmland conservation and protection measures; job training programs, including beginning-farmer training programs; tax policy, tax credits and incentives; and grants and loans; and
+Sec. 6. 20-A MRSA §15901, sub-§4, as amended by PL 1991, c. 268, §5, is further amended to read:
 
-3. Identify, examine and propose strategies or measures that will benefit and expand the State's small-scale agricultural enterprises, including, but not limited to, new and existing marketing programs, the identification of new products and services, possibilities for collaboration, the development of spin-off or value-added businesses and the enhancement of support services; and be it further
+4. School construction project. "School construction project" means:
 
-Sec. 6. Staff assistance. Resolved: That upon approval of the Legislative Council the Office of Policy and Legal Analysis shall provide staffing services to the task force. The Department of Agriculture, Food and Rural Resources and the State Planning Office shall also provide assistance as needed; and be it further
+A. On-site additions to existing schools; B. New schools; C. The cost of land acquired in conjunction with projects otherwise defined by this subsection; D. The building of or acquisition of other facilities related to the operation of school administrative units; E. The complete restoration of existing school buildings in lieu of replacement when in the judgment of the commissioner the action is in the best interest of the State and local unit; and F. Off-site construction may only be included within the meaning of this term if, in the judgment of the commissioner, it is economically in the best interests of the State or there is no other practical way to complete a project.
 
-Sec. 7. Expenses. Resolved: That those members of the task force who are Legislators are entitled to receive the legislative per diem and reimbursement of necessary expenses for their attendance at authorized meetings of the task force. Other members of the task force who are not otherwise compensated by their employers or other entities whom they represent are entitled to receive reimbursement of necessary expenses incurred for their attendance at authorized meetings; and be it further
+"School construction project" does not mean the purchase, lease-purchase or construction of portable temporary classroom space, as defined in section 15603, subsection 19-A or , the lease-purchase of bus garage and maintenance facilities, as defined in section 15603, subsection 6-A or a permanent space lease-purchase project as defined in section 15901, subsection 4-B .
 
-Sec. 8. Report. Resolved: That by December 1, 1999, the task force shall submit a report of its findings to the Joint Standing Committee on Agriculture, Conservation and Forestry along with any implementing legislation. The Joint Standing Committee on Agriculture, Conservation and Forestry may report out a bill during the Second Regular Session of the 119th Legislature concerning findings and recommendations of the task force. If the task force requires a limited extension of time to conclude its study and make its report, it may apply to the Legislative Council, which may grant the extension; and be it further
+Sec. 7. 20-A MRSA §15901, sub-§4-B is enacted to read:
 
-Sec. 9. Appropriation. Resolved: That the following funds are appropriated from the General Fund to carry out the purposes of this resolve.
+4-B. Permanent space lease-purchase project. "Permanent space lease-purchase project" means the lease-purchase of permanent administrative space or permanent small nonadministrative or instructional space whose costs are wholly or partially eligible as
 
-1999-00
+debt service costs for subsidy purposes under section 15603, subsection 8, paragraph B, subparagraph (1) or subparagraph (3). "Permanent space lease-purchase project" does not mean the purchase, lease-purchase or construction of portable temporary classroom space, as defined in section 15603, subsection 19-A or the lease-purchase of bus garage and maintenance facilities, as defined in section 15603, subsection 6-A.
 
-LEGISLATURE
+Sec. 8. 20-A MRSA §15902, sub-§4, as enacted by PL 1981, c. 693, §§5 and 8, is amended to read:
 
-Task Force to Study the Need for an Agricultural Vitality Zone Program
+4. Final report to commissioner. On the completion of a school construction project or a permanent space lease-purchase project , the building committee shall certify to the commissioner that the construction project has been completed in conformity with the approved plans and specifications.
 
-Personal Services $1,100 All Other 2,000
+Sec. 9. 20-A MRSA §15903, sub-§1, as amended by PL 1983, c. 35, is further amended to read:
 
-Provides funds for the per diem and expenses of legislative members and the expenses of other eligible members of the Task Force to Study the Need for an Agricultural Vitality Zone Program and to print the required report.
+1. Application. A school construction project , permanent space lease-purchase project or the minor capital costs of a project with an estimated cost of more than $50,000 shall must meet the requirements of this section.
 
-LEGISLATURE ____________ TOTAL $3,100
+Sec. 10. 20-A MRSA §15903, sub-§5, as repealed and replaced by PL 1987, c. 379, is amended to read:
 
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+5. Inspection and compliance. Review and inspection of school construction projects and permanent space lease-purchase projects for compliance with approved plans and specifications shall must be provided in accordance with this subsection.
 
-Effective June 17, 1999.
+A. If it appears to the commissioner that the school construction project or permanent space lease-purchase project has not been completed in conformity with the approved plans and specifications, the commissioner may cause an inspection of the project to take place. B. Upon receipt by the commissioner of a written petition from one or more residents of the school administrative unit where the school construction project or permanent space lease-purchase project is located claiming that the project has not been completed in conformity with the approved plans and specifications, the commissioner shall cause an inspection of the project to be made or shall issue a written explanation to the petitioner or petitioners explaining his the commissioner's refusal to do so. The petitioner or petitioners shall certify as part of the petition that the claim of nonconformance has been brought to the attention of the superintendent of the school administrative unit in which the school construction project or permanent space lease-purchase project is located and that the superintendent has failed to respond in a satisfactory manner to that claim. C. If an investigation is held, the commissioner shall notify the building committee, or legislative body of the school administrative unit when no building committee exists, of the findings of the investigation and of any changes required. The building committee or legislative body of the school administrative unit shall make the changes within a reasonable period of time. Failure to do so shall render the school administrative unit liable to the penalties provided in section 6801-A.
+
+Sec. 11. 20-A MRSA §15904, sub-§2, as amended by PL 1987, c. 98, §6, is further amended to read:
+
+2. School administrative districts. In a school administrative district the vote shall must be conducted in accordance with section 1305 or sections 1351 to 1354.
+
+Sec. 12. 20-A MRSA §15904, sub-§6 is enacted to read:
+
+6. Permanent space lease-purchase projects. A permanent space lease-purchase project, as defined in section 15901, subsection 4-B, whose costs are wholly eligible as debt service costs for subsidy purposes under section 15603, subsection 8, paragraph B must receive a favorable vote of the legislative body of the school administrative unit. A permanent space lease-purchase project whose lease-purchase costs are not eligible as debt service costs for subsidy purposes under section 15603, subsection 8, paragraph B must receive a favorable vote of the legislative body conducted in accordance with this section, except that subsection 4 does not apply. The vote may authorize the school board or school committee to enter into a mortgage, security interest or other encumbrance on the permanent space lease-purchase project determined to be necessary for the permanent space lease-purchase project.
+
+Sec. 13. 20-A MRSA §15905, sub-§1, as amended by PL 1997, c. 469, §2, is further amended to read:
+
+1. Approval authority. The state board must approve each school construction project, unless it is a small scale school construction project as defined in section 15901, subsection 4-A, or a nonstate funded project as defined in section 15905-A or a permanent space lease-purchase project .
+
+A. The state board may approve projects as long as no project approval will cause debt service costs, as defined in section 15603, subsection 8, paragraph A, to exceed the maximum limits specified in Table 1 in subsequent fiscal years.
+
+Table 1
+
+Fiscal year Maximum Debt Service Limit
+
+1990 $ 48,000,000
+
+1991 $ 57,000,000
+
+1992 $ 65,000,000
+
+1993 $ 67,000,000
+
+1994 $ 67,000,000
+
+1995 $ 67,000,000
+
+1996 $ 67,000,000
+
+1997 $ 67,000,000
+
+1998 $ 67,000,000
+
+1999 $ 69,000,000
+
+2000 $ 72,000,000
+
+2001 $ 74,000,000
+
+A-1. Beginning with the second regular session of the Legislature in fiscal year 1990 and every other year thereafter, on or before March 1st, the commissioner shall recommend to the Legislature and the Legislature shall establish maximum debt service limits for the next biennium for which debt service limits have not been set. B. Nonstate funded projects, such as school construction projects or portions of projects financed by proceeds from insured losses, money from federal sources, other noneducational funds or local funds which that are not eligible for inclusion in an administrative unit's state-local allocation, shall be are outside the total cost limitations set by the Legislature.
+
+Sec. 14. 30-A MRSA §5953-E, first ¶, as enacted by PL 1997, c. 787, §12, is amended to read:
+
+There is established the Maine School Facilities Finance Program to promote efficient capital financing activities for the construction, renovation and maintenance of school facilities and the leasing and lease-purchase of school facilities.
+
+Sec. 15. 30-A MRSA §6006-E, as enacted by PL 1997, c. 787, §13, is amended to read:
+
+§6006-E. Maine school facilities finance lease-purchase program
+
+In addition to and in furtherance of any other assistance available to a school administrative unit in this chapter, the bank, in cooperation with the Department of Education, shall establish a lease lease-purchase program for buildings to be used by all school administrative units whose school facility lease lease-purchase payments receive reimbursement, subsidy or other payment from the State. For the purposes of this section, a lease lease-purchase program is a system for awarding leases for a school administrative unit pursuant to a competitive bidding process. All proceeds from leases administered by the bank must be held and invested by the bank and paid to the school administrative unit to reimburse incurred costs associated with capital acquisitions, leases or improvements approved by the Department of Education.
+
+Sec. 16. 30-A MRSA §6006-F, sub-§3, ¶B, as enacted by PL 1997, c. 787, §13, is amended to read:
+
+B. To make loans to refund bonds or notes of a school administrative unit issued for the purpose of financing any repair to finance expenditures incurred after June 1, 1998 for repairs or renovations authorized under paragraph A and certified under subsection 5 , if sold after June 1, 1998 ;
+
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
