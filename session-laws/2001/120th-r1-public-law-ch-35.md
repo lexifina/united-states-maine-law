@@ -1,32 +1,26 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-PART C
+CHAPTER 35 H.P. 563 - L.D. 718
 
-Sec. C-1. 24-A MRSA §2849-C is enacted to read:
+An Act Concerning Disability Registration Plates and Placards
 
-§2849-C. Certifications of coverage
+Be it enacted by the People of the State of Maine as follows:
 
-1. Application. This section applies to:
+Sec. 1. 29-A MRSA §521, sub-§1, as repealed and replaced by PL 1995, c. 482, Pt. A, §4, is amended to read:
 
-A. Individual health plans subject to section 2736-C; and B. Group and blanket health insurance contracts subject to chapter 35, except:
+1. Definition. "Person with a disability" means a person whose disability limits or impairs the ability to walk, as determined and certified by a licensed physician , physician assistant or nurse practitioner , to the extent that the person:
 
-(1) Medicare supplement policies subject to chapter 67; and (2) Contracts designed to cover specific diseases, hospital indemnity or accidental injury only.
+A. Can not walk 200 feet without stopping to rest; B. Can not walk without assistance from another person or the use of a brace, cane, crutch, prosthetic device, wheelchair or other assistive device; C. Is restricted by lung disease to such an extent that the person's forced expiratory volume for one second when measured by spirometry is less than 1 liter or when the arterial oxygen tension is less than 60m/hg on room air at rest; D. Uses portable oxygen; E. Has a cardiac condition to the extent that the person's functional limitations are classified in severity as Class 3 or Class 4 according to standards set by the American Heart Association; or F. Is severely limited in the ability to walk due to an arthritic, neurological or orthopedic condition.
 
-2. Requirement for certification of period of creditable coverage. The requirement for a certification of the period of creditable coverage is as follows.
+Sec. 2. 29-A MRSA §521, sub-§5, as amended by PL 1999, c. 544, §1, is further amended to read:
 
-A. A carrier, as defined in section 4301-A, subsection 3, must provide the certification described in paragraph B with respect to health plans subject to this section:
+5. Application; issuance. An application for a disability plate or placard must be accompanied by the certificate of a physician , physician assistant or nurse practitioner attesting to that person's physical disability as defined in subsection 1. The Secretary of State shall issue to an eligible applicant disability plates and windshield placards upon request. Proof of a disability must be submitted every 4 years on a form prescribed by the Secretary of State, except, when the Secretary of State determines the disability to be permanent, the time may be extended. When the applicant's need for the disability placard terminates or the applicant dies, the plate or placard must be immediately returned to the Secretary of State.
 
-(1) At the time an individual ceases to be covered under the plan or otherwise becomes covered under a COBRA continuation provision; (2) In the case of an individual becoming covered under a COBRA continuation provision, at the time the individual ceases to be covered under that provision; and (3) On the request on behalf of an individual made not later than 24 months after the date of cessation of the coverage described in subparagraph (1) or (2), whichever is later. The certification under subparagraph (1) may be provided, to the extent practicable, at a time consistent with notices required under any applicable COBRA continuation provision.
+Sec. 3. 29-A MRSA §521, sub-§6, ¶A, as repealed and replaced by PL 1995, c. 482, Pt. A, §4, is amended to read:
 
-B. The certification described in this paragraph is a written certification of:
+A. An application for a temporary placard must be accompanied by the certificate of a physician , physician assistant or nurse practitioner attesting to the applicant's physical disability as defined in subsection 1 and the period of time that the physician , physician assistant or nurse practitioner determines the applicant will have the disability. A temporary placard is not valid for a period of more than 6 months. The Secretary of State must give priority consideration to requests for temporary placards.
 
-(1) The period of federally creditable coverage of the individual under the plan and the coverage, if any, under the COBRA continuation provision; and (2) The waiting period, if any, imposed with respect to the individual for any coverage under the plan.
-
-3. Alternative evidence of prior coverage. A carrier may not deny continuity rights as required by section 2849-B solely because the individual does not provide a certification described in subsection 2. The carrier must accept alternative evidence of prior coverage provided by the individual. If the individual asserts the existence of prior coverage but is unable to provide evidence, the carrier must make reasonable efforts to verify the existence of the prior coverage. The carrier may deny continuity rights if the individual refuses to cooperate in the carrier's efforts to verify prior coverage, such as if the individual refuses to provide needed authorization for the release of information to the carrier when requested by the carrier.
-
-4. Notice. A carrier may not impose a preexisting condition exclusion before notifying the individual of the individual's continuity rights and giving the individual an opportunity to provide a certification as described in subsection 2 or alternative evidence of prior coverage as described in subsection 3.
-
-5. Rules. The superintendent may issue rules specifying the contents of certifications or other requirements consistent with this section. Rules adopted pursuant to this subsection are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
