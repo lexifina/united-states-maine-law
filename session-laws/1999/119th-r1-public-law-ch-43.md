@@ -1,40 +1,68 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-CHAPTER 43
+PART X
 
-H.P. 1393 - L.D. 1998
+Sec. X-1. 36 MRSA §1811, first ¶, as amended by PL 1993, c. 701, §6 and affected by §10, is further amended to read:
 
-An Act to Fulfill the Requirements of the Electric Restructuring Act
+A tax is imposed on the value of all tangible personal property and taxable services sold at retail in this State. The rate of tax is 7% on the value of liquor sold in licensed establishments as defined in Title 28-A, section 2, subsection 15, in accordance with Title 28-A, chapter 43; 7% on the value of rental of living quarters in any hotel, rooming house, tourist or trailer camp; 10% on the value of rental for a period of less than one year of an automobile; 7% on the value of prepared food sold in establishments that are licensed for on-premises consumption of liquor pursuant to Title 28-A, chapter 43; and 6% 5% on the value of all other tangible personal property and taxable services. Value is measured by the sale price, except as otherwise provided.
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Sec. X-2. 36 MRSA §1811, 3rd, 4th and 5th ¶¶, as enacted by PL 1993, c. 410, Pt. KKKK, §1, are repealed.
 
-Whereas, the Legislature has determined that the restructuring of the electric industry is of critical importance to the citizens of the State; and
+Sec. X-3. 36 MRSA §1811, last ¶, as amended by PL 1995, c. 281, §19, and affected by §42, is further amended to read:
 
-Whereas, the deadlines established in the Maine Revised Statutes, Title 35-A, section 3204 are of vital importance to establishing effective competition and accomplishing the goals of that law; and
+Rental or lease of an automobile for one year or more must be taxed at the time of the lease or rental transaction at 6% 5% of the following: the total monthly lease payment multiplied by the number of payments in the lease or rental, the amount of equity involved in any trade-in and the value of any cash down payment. Collection and remittance of the tax is the responsibility of the person that negotiates the lease transaction with the lessee.
 
-Whereas, the divestiture required in Title 35-A, section 3204, creates unique problems that could not have been foreseen when the restructuring law was enacted and subsequently amended; and
+Sec. X-4. 36 MRSA §1812, sub-§1, ¶A-1 is enacted to read:
 
-Whereas, compliance with the deadlines set forth in Title 35-A, section 3204 may be impaired by the unique problems of application of other laws and ordinances; and
+A-1. If the tax rate is 5%: Amount of Sale Price Amount of Tax $0.01 to $0.10, inclusive 0¢ .11 to .20, inclusive 1¢ .21 to .40, inclusive 2¢ .41 to .60, inclusive 3¢ .61 to .80, inclusive 4¢ .81 to 1.00, inclusive 5¢ Sec. X-5. Effective dates. Those sections of this Part that amend the Maine Revised Statutes, Title 36, section 1811, first and last paragraphs, take effect July 1, 2000. That section of this Part that repeals Title 36, section 1811, 3rd, 4th and 5th paragraphs takes effect retroactively to May 15, 1999. In the event that any revenue has been transferred as of the effective date of this Act into the Maine Rainy Day Fund pursuant to Title 36, section 1811, 3rd and 4th paragraphs, that revenue must be transferred on or before December 31, 1999 back into the General Fund and the Local Government Fund as if the transfers to the Maine Rainy Day Fund had never occurred. Revisor of Statutes Homepage Subject Index Search Laws of Maine Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 (207) 287-1650 Fax: (207) 287-6468 Contact the Office of the Revisor of Statutes
 
-Whereas, the public's interests are adequately protected by the oversight vested in the Public Utilities Commission pursuant to Title 35-A and other laws; and
+A-1.  If the tax rate is 5%: | 
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+A-1. If the tax rate is 5%:
 
-Be it enacted by the People of the State of Maine as follows:
+Amount of Sale Price | Amount of Tax
 
-Sec. 1. 35-A MRSA §3204, sub-§9 is enacted to read:
+Amount of Sale Price
 
-9. Other regulatory approvals; limitation. A transfer of interests or rights in real property necessary to consummate a divestiture pursuant to this section that results in a division of ownership of any lot or parcel of real property:
+Amount of Tax
 
-A. Is exempt from municipal and state agency approval required pursuant to laws, ordinances or rules related to land use, zoning, shoreland zoning or subdivision of property; and B. Does not constitute a violation of laws, ordinances or rules relating to land use, zoning, shoreland zoning or subdivision of property.
+$0.01 to $0.10, inclusive | 0¢
 
-Any subsequent regulated activity relating to any resulting parcel is subject to all applicable regulatory reviews and approvals by a municipality or state agency. A municipality or state agency, in its review of any subsequent regulated activity relating to any resulting parcel, may consider the division of ownership accomplished pursuant to the exemption granted under this subsection and may, in accordance with applicable standards established by law, rule or ordinance, deny or condition its approval based on the cumulative effect of that division of ownership and the subsequent regulated activity, as though both were occurring at the same time.
+$0.01 to $0.10, inclusive
 
-For purposes of this subsection, "subsequent regulated activity" means any activity occurring after a division of ownership accomplished pursuant to the exemption granted under this subsection that is subject to regulatory review by a municipality or state agency, including any change of use, division of ownership or development. For purposes of this subsection, "resulting parcel" means a lot or parcel of real property resulting from a division of ownership accomplished pursuant to an exemption granted under this subsection.
+0¢
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+.11 to      .20, inclusive | 1¢
 
-Effective March 30, 1999.
+.11 to .20, inclusive
+
+1¢
+
+.21 to      .40, inclusive | 2¢
+
+.21 to .40, inclusive
+
+2¢
+
+.41 to      .60, inclusive | 3¢
+
+.41 to .60, inclusive
+
+3¢
+
+.61 to      .80, inclusive | 4¢
+
+.61 to .80, inclusive
+
+4¢
+
+.81 to    1.00, inclusive | 5¢
+
+.81 to 1.00, inclusive
+
+5¢
+
+Sec. X-5. Effective dates. Those sections of this Part that amend the Maine Revised Statutes, Title 36, section 1811, first and last paragraphs, take effect July 1, 2000. That section of this Part that repeals Title 36, section 1811, 3rd, 4th and 5th paragraphs takes effect retroactively to May 15, 1999. In the event that any revenue has been transferred as of the effective date of this Act into the Maine Rainy Day Fund pursuant to Title 36, section 1811, 3rd and 4th paragraphs, that revenue must be transferred on or before December 31, 1999 back into the General Fund and the Local Government Fund as if the transfers to the Maine Rainy Day Fund had never occurred.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
