@@ -1,40 +1,30 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-PART A
+CHAPTER 270 H.P. 270 - L.D. 348
 
-Sec. A-1. 5 MRSA §12004-G, sub-§13-B, as enacted by PL 1991, c. 455, Pt. A, §1, is amended to read:
+An Act to Clarify the Laws Pertaining to Licensing Requirements for Landowners
 
-13-B. Environment/ Health Engineering Maine Water Well Drilling Commission $50 Per Meeting Plus Expenses 32 MRSA §4700-G Sec. A-2. 22 MRSA c. 270-C is amended by repealing the chapter headnote and enacting the following in its place: CHAPTER 270-C MAINE WATER WELL PROGRAM Sec. A-3. 22 MRSA §§1689 and 1689-A, as enacted by PL 1991, c. 455, Pt. A, §2, are amended to read: §1689. Program established The Maine Water Well Drilling Program, known in this chapter as "the program," is established to provide the public with the highest quality drinking water possible by ensuring that water wells are drilled, constructed, altered or abandoned in a manner that protects ground water groundwater from contamination. §1689-A. Administrative authority The Maine Water Well Drilling Commission, as established in Title 5, section 12004-G, subsection 13-B, shall administer the program. The commission has the powers and duties set forth in Title 32, chapter 69-C. Sec. A-4. 32 MRSA §3501, sub-§6, as enacted by PL 1993, c. 25, §1, is amended to read: 6. Installation, repair or replacement of well pumps. A person licensed under this subchapter who performs the initial installation , repair or replacement of a pump in a well, as defined in section 4700-E, subsection 8, shall install , repair or replace that pump in compliance with the code of performance adopted by the Maine Water Well Drilling Commission pursuant to section 4700-H, subsection 5. Any person licensed under this subchapter who performs the initial installation of a water well pump in violation of that code of performance , company, firm, partnership or corporation who installs, alters, repairs or replaces a pump system without being licensed as provided in this chapter or in violation of the code of performance, except for an apprentice pump installer as set forth in this chapter, or any person, firm, partnership or corporation who procures a license as provided in this chapter wrongfully or by fraud commits a civil violation punishable by a fine of not more than $1,000. This subsection does not prevent a person from making pump system installations, alterations, repairs or replacements in a single-family residence occupied by that person or to be occupied by that person as a bona fide personal abode, providing the installation, alteration, repair or replacement conforms to the standards set forth in this chapter and any rules adopted by the Maine Water Well Commission or the department. This subsection does not prevent a person from removing and replacing an existing pump for the purpose of well inspection or to test pumping if the pump and electrical system are not being modified. Revisor of Statutes Homepage Subject Index Search Laws of Maine Maine Legislature About the 2001 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+Be it enacted by the People of the State of Maine as follows:
 
-13-B. Environment/ Health Engineering | Maine Water Well Drilling Commission | $50 Per Meeting Plus Expenses | 32 MRSA §4700-G
+Sec. 1. 12 MRSA §7377, sub-§1, as amended by PL 1991, c. 443, §20, is further amended to read:
 
-13-B. Environment/ Health Engineering
+1. Hunting. Notwithstanding section 7371 as it applies to subchapter II, any resident over 10 years of age and any member of the resident's immediate family over 10 years of age , as long as the hunter's license to hunt is not under suspension or revocation, may hunt without a license, including an archery hunting license and a muzzle-loading license, on any single plot of land:
 
-Maine Water Well Drilling Commission
+A. To which they are legally entitled to possession; B. On which they are actually domiciled; C. Which is used exclusively for agricultural purposes; and D. Which is in excess of 10 acres.
 
-$50 Per Meeting Plus Expenses
+Sec. 2. 12 MRSA §7377, sub-§2, as amended by PL 1985, c. 506, Pt. A, §15, is further amended to read:
 
-32 MRSA §4700-G
+2. Trapping. Notwithstanding section 7371 as it applies to subchapter III, any resident and any member of his the resident's immediate family , as long as the trapper's license to trap is not under suspension or revocation, may trap for wild animals, except beaver, without a license on land:
 
-Sec. A-2. 22 MRSA c. 270-C is amended by repealing the chapter headnote and enacting the following in its place:
+A. To which they are legally entitled to possession; B. On which they are actually domiciled; and C. Which is used exclusively for agricultural purposes.
 
-CHAPTER 270-C MAINE WATER WELL PROGRAM
+Sec. 3. 12 MRSA §7377, sub-§3, as enacted by PL 1979, c. 420, §1, is amended to read:
 
-Sec. A-3. 22 MRSA §§1689 and 1689-A, as enacted by PL 1991, c. 455, Pt. A, §2, are amended to read:
+3. Fishing. Notwithstanding section 7371 as it applies to subchapter IV, any resident and any member of his the resident's immediate family , as long as the angler's license to fish is not under suspension or revocation, may fish without a license in open inland waters from land:
 
-§1689. Program established
+A. To which they are legally entitled to possession; B. On which they are actually domiciled; and C. Which is used exclusively for agricultural purposes.
 
-The Maine Water Well Drilling Program, known in this chapter as "the program," is established to provide the public with the highest quality drinking water possible by ensuring that water wells are drilled, constructed, altered or abandoned in a manner that protects ground water groundwater from contamination.
-
-§1689-A. Administrative authority
-
-The Maine Water Well Drilling Commission, as established in Title 5, section 12004-G, subsection 13-B, shall administer the program. The commission has the powers and duties set forth in Title 32, chapter 69-C.
-
-Sec. A-4. 32 MRSA §3501, sub-§6, as enacted by PL 1993, c. 25, §1, is amended to read:
-
-6. Installation, repair or replacement of well pumps. A person licensed under this subchapter who performs the initial installation , repair or replacement of a pump in a well, as defined in section 4700-E, subsection 8, shall install , repair or replace that pump in compliance with the code of performance adopted by the Maine Water Well Drilling Commission pursuant to section 4700-H, subsection 5. Any person licensed under this subchapter who performs the initial installation of a water well pump in violation of that code of performance , company, firm, partnership or corporation who installs, alters, repairs or replaces a pump system without being licensed as provided in this chapter or in violation of the code of performance, except for an apprentice pump installer as set forth in this chapter, or any person, firm, partnership or corporation who procures a license as provided in this chapter wrongfully or by fraud commits a civil violation punishable by a fine of not more than $1,000.
-
-This subsection does not prevent a person from making pump system installations, alterations, repairs or replacements in a single-family residence occupied by that person or to be occupied by that person as a bona fide personal abode, providing the installation, alteration, repair or replacement conforms to the standards set forth in this chapter and any rules adopted by the Maine Water Well Commission or the department. This subsection does not prevent a person from removing and replacing an existing pump for the purpose of well inspection or to test pumping if the pump and electrical system are not being modified.
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
