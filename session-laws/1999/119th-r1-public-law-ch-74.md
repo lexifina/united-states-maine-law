@@ -1,36 +1,86 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 74
 
-H.P. 99 - L.D. 112
+H.P. 57 - L.D. 71
 
-Resolve, to Study Current Regulations Imposed on Small Businesses to Require Greater Efficiency
+An Act Regarding Commercial Beano Halls
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, study of the regulation of small businesses is important to determining the appropriate level of regulation; and
+Sec. 1. 17 MRSA §311, sub-§§1-A and 7-A are enacted to read:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+1-A. Commercial beano hall permit. "Commercial beano hall permit" means written authority from the Chief of the State Police issued to a permittee who rents or leases premises for profit to a licensee to hold, conduct or operate "beano."
 
-Sec. 1. Task force established. Resolved: That the Task Force to Study the Effect of Government Regulation on Small Businesses, referred to in this resolve as the "task force," is established. For the purposes of this task force, "small businesses" means those businesses employing 15 or fewer employees; and be it further
+7-A. Permittee. "Permittee" means an individual, corporation, partnership or unincorporated association that rents or leases a building or facilities for profit to a licensee to hold, conduct or operate "beano."
 
-Sec. 2. Task force membership. Resolved: That the task force consists of 9 members. The President of the Senate shall appoint 4 members, to include one Senator, one member representing the private sector, one member representing a business employing fewer than 15 people and one member from the Joint Standing Committee on Business and Economic Development. The Speaker of the House shall appoint 4 members, to include one member of the House of Representatives, one member representing the public sector, one member representing a business employing fewer than 15 people and one member from the Joint Standing Committee on Business and Economic Development. The first named Senator is the Senate chair. The first named House member is the House chair. The Commissioner of Economic and Community Development or the commissioner's designee must be a member of the task force; and be it further
+Sec. 2. 17 MRSA §317, first ¶, as amended by PL 1997, c. 684, §2, is further amended to read:
 
-Sec. 3. Appointments; meetings. Resolved: That all appointments must be made no later than 30 days following the effective date of this resolve. The appointing authorities shall notify the Executive Director of the Legislative Council once the selections have been made. Within 15 days after appointment of all members, the chairs shall call and convene the first meeting of the task force; and be it further
+The Chief of the State Police has the power to adopt rules, not inconsistent with law, which that are necessary for the administration and enforcement of this chapter and for the licensing, conduct and operation of the amusement commonly known as "Beano" or "Bingo . " and for the permitting and operation of commercial beano halls. The Chief of the State Police has the power and authority to regulate, supervise and exercise general control over the operation of such amusement and commercial beano halls , including, but not limited to, the payment of prizes and the use of equipment. Any rule adopted by the Chief of the State Police concerning the value of prizes that may be awarded must include a provision that no single prize may exceed $400 in value and that no more than $1,400 in total prizes may be awarded on any one occasion. In establishing such rules , which are routine technical rules pursuant to Title 5, chapter 375, subchapter II-A , the Chief of the State Police must, in addition to the standards set forth in other provisions of this chapter, use the following standards setting forth conduct, conditions and activity considered undesirable:
 
-Sec. 4. Duties. Resolved: That the task force shall study the extent of regulation on small business and shall develop an inventory of filings and permits required to start and continue operation of a small business. The inventory must include, but is not limited to, filings required for taxation, licenses pertaining to health and safety compliance, licenses pertaining to pollution prevention and filings required under state labor laws. The task force is not required to undertake as part of the study an analysis of required professional licenses. The task force shall examine the purposes of the inventoried filings and permits, determine whether the filings and permits are necessary to meet legislative intent or federal regulations and examine areas in which there is duplication of federal and state filing requirements. For rules, licenses and permits that the task force determines are necessary to meet legislative intent or federal regulations, the task force shall review the permit, application and filing systems, including the One Stop License and Permit Center, to ensure that the systems are user-friendly and operating efficiently and shall make recommendations for improvements in the systems in its report to the Joint Standing Committee on Business and Economic Development. If the task force determines that certain rules, licenses and permits are not necessary to meet legislative intent or federal regulations, the task force shall submit necessary enabling legislation for the elimination of those rules, licenses or permits; and be it further
+Sec. 3. 17 MRSA §317-A, as enacted by PL 1997, c. 684, §3, is amended to read:
 
-Sec. 5. Staff assistance. Resolved: That the task force may request staffing assistance from the Legislative Council; and be it further
+§317-A. Investigations; suspension and revocation
 
-Sec. 6. Expenses. Resolved: That the legislative members of the task force receive legislative per diem, as defined in the Maine Revised Statutes, Title 3, section 2, for each day's attendance at task force hearings, and other members of the task force not otherwise reimbursed by their employer or other entity are entitled to receive reimbursement for reasonable expenses for each day's attendance at task force hearings; and be it further
+1. Chief of the State Police. The Chief of the State Police may:
 
-Sec. 7. Report. Resolved: That no later than December 15, 1999, the task force shall submit its report, together with any recommendations for legislation, to the Joint Standing Committee on Business and Economic Development. The Joint Standing Committee on Business and Economic Development is authorized to report out a bill during the Second Regular Session of the 119th Legislature concerning the findings and recommendations of the task force.
+A. Investigate all aspects of this chapter including the direct and indirect ownership or control of any licenses or commercial beano hall permits ; B. Suspend or revoke a license, after notice of the opportunity for a hearing, if the licensee or the licensee's agent or employee violates a provision of this chapter or Title 17-A, chapter 39; and C. Immediately suspend or revoke a license if there is probable cause to believe that the licensee or the licensee's agent or employee violated a provision of Title 17-A, chapter 39 . ; D. Suspend or revoke a commercial beano hall permit, after notice of the opportunity for hearing, if a permittee or permittee's employee commits murder or a Class A, B or C crime or violates a provision of this chapter or Title 17-A, chapter 15, 29, 37 or 39; and E. Immediately suspend or revoke a commercial beano hall permit if there is probable cause to believe that the permittee or the permittee's employee committed murder or a Class A, B or C crime or violated a provision of Title 17-A, chapter 15, 29, 37 or 39.
 
-If the task force requires an extension of the reporting deadline, it may apply to the Legislative Council, which may grant the extension.
+2. Suspension or revocation after notice and opportunity for hearing. The Chief of the State Police must notify the licensee or permittee in writing, before a license or permit is suspended or revoked and after notice of the opportunity for a hearing, pursuant to subsection 1, paragraph B or D , of the intended commencement date of the suspension or revocation, which may not be made any sooner than 96 hours after the licensee's or permittee's receipt of the notice, of the duration of the suspension or revocation and of the right to a hearing pursuant to this subsection. The licensee or permittee has the right to request a hearing before the Commissioner of Public Safety or the commissioner's designee. Upon the licensee's or permittee's request for a hearing, the Commissioner of Public Safety shall provide a hearing. The hearing must comply with the Maine Administrative Procedure Act. The purpose of the hearing is to determine whether a preponderance of the evidence establishes that the licensee or the licensee's agent or employee violated a provision of this chapter or Title 17-A, chapter 39 or the permittee or the permittee's employee committed murder or a Class A, B or C crime or violated a provision of this chapter or Title 17-A, chapter 15, 29, 37 or 39 . A request for a hearing may not be made any later than 10 days after the licensee or permittee is notified of the proposed suspension or revocation. The suspension or revocation action must be stayed pending the hearing; the hearing may not be held any later than 30 days after the date the commissioner receives the request.
 
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+3. Immediate suspension or revocation. A licensee whose license or permittee whose permit is immediately suspended or revoked by the Chief of the State Police pursuant to subsection 1, paragraph C or E must be notified in writing of the duration of the suspension or revocation and the licensee's or the permittee's right to request a hearing before the Commissioner of Public Safety or the commissioner's designee. Upon the licensee's or permittee's request for a hearing, the Commissioner of Public Safety shall provide a hearing. The hearing must comply with the Maine Administrative Procedure Act. The purpose of the hearing is to determine whether a preponderance of the evidence establishes that the licensee or the licensee's agent or employee violated a provision of Title 17-A, chapter 39 or the permittee or the permittee's employee committed murder or a Class A, B or C crime or violated a provision of Title 17-A, chapter 15, 29, 37 or 39 . A request for a hearing may not be made any later than 48 hours after the licensee or permittee is notified of the suspension or revocation. A hearing may not be held any later than 10 days after the date the commissioner receives the request.
 
-Effective June 17, 1999.
+Sec. 4. 17 MRSA §322, as enacted by PL 1975, c. 307, §2, is amended to read:
+
+§322. Reports
+
+The Chief of the State Police shall require from any organization licensed to operate "Beano" or "Bingo" and any individual, corporation, partnership or unincorporated association that has a permit to operate a commercial beano hall whatever reports he deems the chief determines necessary for the purpose of the administration and enforcement of this chapter.
+
+Sec. 5. 17 MRSA §323, as amended by PL 1997, c. 728, §7, is further amended to read:
+
+§323. Access to premises
+
+Any An organization making application to the Chief of the State Police to conduct or operate "Beano" or "Bingo," or any an organization licensed under this chapter to operate "Beano" or "Bingo , " a commercial beano hall permit applicant or a commercial beano hall permittee shall permit inspection of any equipment, prizes, records or items and materials used or to be used in the conduct or operation of "Beano" or "Bingo" by the Chief of the State Police or the chief's authorized representative.
+
+The licensee or permittee shall permit at any time an inspector from the Department of Public Safety or the city or town fire inspectors of the municipality in which "Beano" is being conducted to enter and inspect the licensed premises.
+
+Sec. 6. 17 MRSA §325, as enacted by PL 1975, c. 307, §2, is amended by adding at the end a new paragraph to read:
+
+An individual, corporation, partnership or unincorporated association that rents or leases a building or facilities to hold, conduct or operate "Beano" or "Bingo" without a commercial beano hall permit issued by the Chief of the State Police or who violates any of the provisions of this chapter or any rules adopted by the Chief of the State Police pursuant to this chapter is guilty of a Class E crime.
+
+Sec. 7. 17 MRSA §328 is enacted to read:
+
+§328. Commercial beano hall
+
+1. Permit required. An individual, corporation, partnership or unincorporated association may not rent or lease space for profit to a licensee to hold, conduct or operate "Beano" or "Bingo" unless a commercial beano hall permit is obtained from the Chief of the State Police.
+
+2. Application. An individual, corporation, partnership or unincorporated association desiring to rent or lease space for profit for the purpose given in subsection 1 shall apply to the Chief of the State Police for a commercial beano hall permit. The application must be on forms provided by the Chief of the State Police, must contain the full name and address of the individual or entity seeking to be permitted and the location of the building or facility to be rented or leased. An applicant who is an individual shall list the individual's name and address. An applicant that is a corporation, partnership or unincorporated association shall also list the names and addresses of any owners with a 10% or greater interest in the corporation, partnership or unincorporated association seeking the permit.
+
+A. The applicant shall submit 2 fingerprint cards bearing the legible rolled and flat impression of the fingerprints of the owner, if the owner is an individual, of any owner who owns or controls a 50% or greater interest in the corporation, partnership or the unincorporated association, and, of the manager, if the manager is not the owner as previously described, prepared by a state or local public law enforcement agency to be forwarded to the State Bureau of Identification for the purpose of conducting state and national criminal history record checks.
+
+3. Renewal; change of ownership or manager. A permittee seeking to renew a permit shall submit an application, but is not required to submit additional fingerprint cards. The permittee is required to notify the Chief of the State Police of any change in ownership or management of the commercial beano hall. The Chief of the State Police may require additional information or fingerprint submission subsequent to a change in ownership or management.
+
+4. Use of criminal history record. The Chief of the State Police may use state and federal criminal history record information for the purpose of screening applicants. The Chief of the State Police may refuse to issue or renew a permit for an individual, corporation, partnership or unincorporated association if an owner or manager has been found guilty of murder or a Class A, B or C crime or a violation of this chapter or Title 17-A, chapter 15, 29, 37 or 39 or a similar law in another state or jurisdiction, unless that conduct is not punishable as a crime under the laws of that state or other jurisdiction in which it occurred.
+
+5. Duration of permit and fee. The Chief of the State Police may issue a commercial beano hall permit for a calendar year for a fee of $500.
+
+6. Membership in licensee organization. The permittee or the permittee's employee may not be a member of a licensee organization renting or leasing the commercial beano hall.
+
+7. Rent or lease amount. The permittee shall charge a licensee fair market value and may not charge based on the percentage of profit which the licensee makes for the rent or lease of a commercial beano hall.
+
+8. Exception. The requirements of this section do not apply to an agricultural fair association that qualifies for a license and operates beano or bingo games pursuant to section 314.
+
+Sec. 8. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act.
+
+1999-00 2000-01
+
+PUBLIC SAFETY, DEPARTMENT OF Licensing and Enforcement - Public Safety
+
+All Other $3,392 $3,392
+
+Allocates funds to cover the costs of administering
+
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
