@@ -1,31 +1,25 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
 
-CHAPTER 44
+CHAPTER 44 S.P. 98 - L.D. 237
 
-H.P. 23 - L.D. 33
-
-An Act to Delay Implementation of a Separate Community Rate for Individuals Eligible for Medicare
-
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
-
-Whereas, this Act needs to take effect immediately for the protection of those individuals with individual health insurance who will soon become eligible for Medicare; and
-
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+An Act to Enhance Senior Volunteerism in Maine
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. 24-A MRSA §2736-C, sub-§2, ¶E, as enacted by PL 1997, c. 370, Pt. E, §3, is amended to read:
+Sec. 1. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Act.
 
-E. A separate community rate may be established for individuals eligible for Medicare Part A without paying a premium; however, this rate may not be applied if both the Medicare eligibility date and the issue date are prior to the effective date of this paragraph July 1, 2000 .
+1999-00 2000-01
 
-Sec. 2. Retroactivity. This Act applies retroactively to September 19, 1997.
+HUMAN SERVICES, DEPARTMENT OF Bureau of Elder and Adult Services
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+All Other $44,000 $44,000
 
-Effective April 2, 1999.
+Provides additional funds for 8 community-based senior volunteer programs. This amount, along with amounts included in the current services budget, will provide each program with $15,000 annually.
 
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+Effective September 18, 1999, unless otherwise indicated.
 
-About the 1999 Laws Of Maine
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
+
+About the 1st Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
