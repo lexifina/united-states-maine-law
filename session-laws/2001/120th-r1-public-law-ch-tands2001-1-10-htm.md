@@ -1,0 +1,1167 @@
+### Title & Section Cross-Reference to the 2001 Laws of Maine First Regular Session of the 120th Legislature
+
+TITLE 10
+
+§ Sub-§ ¶ Effect Chap. § of Law 393 1-A NEW PL 367 1 394 4-A NEW PL 367 2 681 NEW PL 456 1 682 NEW PL 456 1 683 NEW PL 456 1 684 NEW PL 456 1 685 NEW PL 456 1 686 NEW PL 456 1 687 NEW PL 456 1 688 NEW PL 456 1 689 NEW PL 456 1 690 NEW PL 456 1 691 NEW PL 456 1 963-A 31-A AMD PL 417 2 963-A 42-F NEW PL 356 2 963-A 49-C AMD PL 231 1 963-A 49-E AMD PL 231 2 963-A 49-G AMD PL 356 3 963-A 49-I NEW PL 356 4 963-A 51-A AMD PL 417 3 963-A 51-C AMD PL 356 5 964 2 AMD PL 417 4 965 1 RP PL 417 5 965 3 AMD PL 417 6 966 1st AMD PL 417 7 973 AMD PL 417 8 984 2 L AMD PL 417 9 985 RP PL 417 10 1013 1 AMD PL 70 1 1013 15 AMD PL 417 11 1013 16 AMD PL 417 12 1013 17 NEW PL 417 13 1016 RP PL 417 14 1023-D 3 AMD PL 231 3 1023-J 1st RPR PL 471 A12 1023-K 4 AMD PL 367 3 1023-L AMD PL 356 6 1023-M AMD PL 356 7 1023-N NEW PL 125 6 1026-D 3 B AMD PL 417 15 1076 4 AMD PL 417 16 1079 1 AMD PL 417 17 1100-T 2 A AFF PL 446 6 1100-T 2 A AMD PL 446 1 1100-T 2-A A AFF PL 446 6 1100-T 2-A A AMD PL 446 2 1100-T 2-A C AFF PL 446 6 1100-T 2-A C AMD PL 446 2 1100-T 2-A D AFF PL 446 6 1100-T 2-A D AMD PL 446 2 1100-T 2-A E AFF PL 446 6 1100-T 2-A E AMD PL 446 2 1100-T 2-A H AFF PL 446 6 1100-T 2-A H AMD PL 446 2 1100-T 4 AFF PL 446 6 1100-T 4 AMD PL 446 3 1114 2 AMD PL 471 A13 1126 1 AFF PL 44 14 1126 1 AMD PL 44 8 1194 NEW PL 256 2 1210 NEW PL 210 1 1210 AMD PL 471 E1 1210-A NEW PL 210 1 1210-B NEW PL 471 E2 1244 3 NEW PL 246 1 1250-F 1 AMD PL 246 2 1250-K NEW PL 387 1 1313-A 2 A AMD PL 371 7 1313-A 2 B AMD PL 371 7 1313-A 2 B1 NEW PL 371 8 1313-A 2 B2 NEW PL 371 8 1313-A 2 C AMD PL 371 9 1313-A 2 C1 NEW PL 371 10 1313-A 2 C2 NEW PL 371 10 1313-A 4 NEW PL 371 11 1313-A 5 NEW PL 371 11 1313-A 6 NEW PL 371 11 1313-A 7 NEW PL 371 11 1313-B NEW PL 371 12 1320 1-A COR RR 2 11 1320 4 COR RR 2 12 1678 4 NEW PL 352 6 3331 AFF PL 421 C1 3331 RPR PL 421 B9 8001 1 AFF PL 44 14 8001 1 AMD PL 44 9 8001 3-A NEW PL 182 5 8003 2-A D AMD PL 323 9 8003 5 AFF PL 44 14 8003 5 AMD PL 44 10 8003 5 AMD PL 167 1 8003-B 2-A D AMD PL 345 1 8004-A NEW PL 323 10 9002 6 RPR PL 260 A1 9006-D NEW PL 281 1 9021 9 NEW PL 281 2 Revisor of Statutes Homepage Laws of Maine Search Maine Legislature About the 2001 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+
+§ | Sub-§ | ¶ | Effect | Chap. | § of Law
+
+§
+
+Sub-§
+
+¶
+
+Effect
+
+Chap.
+
+§ of Law
+
+393 | 1-A |  | NEW | PL 367 | 1
+
+393
+
+1-A
+
+NEW
+
+PL 367
+
+1
+
+394 | 4-A |  | NEW | PL 367 | 2
+
+394
+
+4-A
+
+NEW
+
+PL 367
+
+2
+
+681 |  |  | NEW | PL 456 | 1
+
+681
+
+NEW
+
+PL 456
+
+1
+
+682 |  |  | NEW | PL 456 | 1
+
+682
+
+NEW
+
+PL 456
+
+1
+
+683 |  |  | NEW | PL 456 | 1
+
+683
+
+NEW
+
+PL 456
+
+1
+
+684 |  |  | NEW | PL 456 | 1
+
+684
+
+NEW
+
+PL 456
+
+1
+
+685 |  |  | NEW | PL 456 | 1
+
+685
+
+NEW
+
+PL 456
+
+1
+
+686 |  |  | NEW | PL 456 | 1
+
+686
+
+NEW
+
+PL 456
+
+1
+
+687 |  |  | NEW | PL 456 | 1
+
+687
+
+NEW
+
+PL 456
+
+1
+
+688 |  |  | NEW | PL 456 | 1
+
+688
+
+NEW
+
+PL 456
+
+1
+
+689 |  |  | NEW | PL 456 | 1
+
+689
+
+NEW
+
+PL 456
+
+1
+
+690 |  |  | NEW | PL 456 | 1
+
+690
+
+NEW
+
+PL 456
+
+1
+
+691 |  |  | NEW | PL 456 | 1
+
+691
+
+NEW
+
+PL 456
+
+1
+
+963-A | 31-A |  | AMD | PL 417 | 2
+
+963-A
+
+31-A
+
+AMD
+
+PL 417
+
+2
+
+963-A | 42-F |  | NEW | PL 356 | 2
+
+963-A
+
+42-F
+
+NEW
+
+PL 356
+
+2
+
+963-A | 49-C |  | AMD | PL 231 | 1
+
+963-A
+
+49-C
+
+AMD
+
+PL 231
+
+1
+
+963-A | 49-E |  | AMD | PL 231 | 2
+
+963-A
+
+49-E
+
+AMD
+
+PL 231
+
+2
+
+963-A | 49-G |  | AMD | PL 356 | 3
+
+963-A
+
+49-G
+
+AMD
+
+PL 356
+
+3
+
+963-A | 49-I |  | NEW | PL 356 | 4
+
+963-A
+
+49-I
+
+NEW
+
+PL 356
+
+4
+
+963-A | 51-A |  | AMD | PL 417 | 3
+
+963-A
+
+51-A
+
+AMD
+
+PL 417
+
+3
+
+963-A | 51-C |  | AMD | PL 356 | 5
+
+963-A
+
+51-C
+
+AMD
+
+PL 356
+
+5
+
+964 | 2 |  | AMD | PL 417 | 4
+
+964
+
+2
+
+AMD
+
+PL 417
+
+4
+
+965 | 1 |  | RP | PL 417 | 5
+
+965
+
+1
+
+RP
+
+PL 417
+
+5
+
+965 | 3 |  | AMD | PL 417 | 6
+
+965
+
+3
+
+AMD
+
+PL 417
+
+6
+
+966 |  | 1st | AMD | PL 417 | 7
+
+966
+
+1st
+
+AMD
+
+PL 417
+
+7
+
+973 |  |  | AMD | PL 417 | 8
+
+973
+
+AMD
+
+PL 417
+
+8
+
+984 | 2 | L | AMD | PL 417 | 9
+
+984
+
+2
+
+L
+
+AMD
+
+PL 417
+
+9
+
+985 |  |  | RP | PL 417 | 10
+
+985
+
+RP
+
+PL 417
+
+10
+
+1013 | 1 |  | AMD | PL 70 | 1
+
+1013
+
+1
+
+AMD
+
+PL 70
+
+1
+
+1013 | 15 |  | AMD | PL 417 | 11
+
+1013
+
+15
+
+AMD
+
+PL 417
+
+11
+
+1013 | 16 |  | AMD | PL 417 | 12
+
+1013
+
+16
+
+AMD
+
+PL 417
+
+12
+
+1013 | 17 |  | NEW | PL 417 | 13
+
+1013
+
+17
+
+NEW
+
+PL 417
+
+13
+
+1016 |  |  | RP | PL 417 | 14
+
+1016
+
+RP
+
+PL 417
+
+14
+
+1023-D | 3 |  | AMD | PL 231 | 3
+
+1023-D
+
+3
+
+AMD
+
+PL 231
+
+3
+
+1023-J |  | 1st | RPR | PL 471 | A12
+
+1023-J
+
+1st
+
+RPR
+
+PL 471
+
+A12
+
+1023-K | 4 |  | AMD | PL 367 | 3
+
+1023-K
+
+4
+
+AMD
+
+PL 367
+
+3
+
+1023-L |  |  | AMD | PL 356 | 6
+
+1023-L
+
+AMD
+
+PL 356
+
+6
+
+1023-M |  |  | AMD | PL 356 | 7
+
+1023-M
+
+AMD
+
+PL 356
+
+7
+
+1023-N |  |  | NEW | PL 125 | 6
+
+1023-N
+
+NEW
+
+PL 125
+
+6
+
+1026-D | 3 | B | AMD | PL 417 | 15
+
+1026-D
+
+3
+
+B
+
+AMD
+
+PL 417
+
+15
+
+1076 | 4 |  | AMD | PL 417 | 16
+
+1076
+
+4
+
+AMD
+
+PL 417
+
+16
+
+1079 | 1 |  | AMD | PL 417 | 17
+
+1079
+
+1
+
+AMD
+
+PL 417
+
+17
+
+1100-T | 2 | A | AFF | PL 446 | 6
+
+1100-T
+
+2
+
+A
+
+AFF
+
+PL 446
+
+6
+
+1100-T | 2 | A | AMD | PL 446 | 1
+
+1100-T
+
+2
+
+A
+
+AMD
+
+PL 446
+
+1
+
+1100-T | 2-A | A | AFF | PL 446 | 6
+
+1100-T
+
+2-A
+
+A
+
+AFF
+
+PL 446
+
+6
+
+1100-T | 2-A | A | AMD | PL 446 | 2
+
+1100-T
+
+2-A
+
+A
+
+AMD
+
+PL 446
+
+2
+
+1100-T | 2-A | C | AFF | PL 446 | 6
+
+1100-T
+
+2-A
+
+C
+
+AFF
+
+PL 446
+
+6
+
+1100-T | 2-A | C | AMD | PL 446 | 2
+
+1100-T
+
+2-A
+
+C
+
+AMD
+
+PL 446
+
+2
+
+1100-T | 2-A | D | AFF | PL 446 | 6
+
+1100-T
+
+2-A
+
+D
+
+AFF
+
+PL 446
+
+6
+
+1100-T | 2-A | D | AMD | PL 446 | 2
+
+1100-T
+
+2-A
+
+D
+
+AMD
+
+PL 446
+
+2
+
+1100-T | 2-A | E | AFF | PL 446 | 6
+
+1100-T
+
+2-A
+
+E
+
+AFF
+
+PL 446
+
+6
+
+1100-T | 2-A | E | AMD | PL 446 | 2
+
+1100-T
+
+2-A
+
+E
+
+AMD
+
+PL 446
+
+2
+
+1100-T | 2-A | H | AFF | PL 446 | 6
+
+1100-T
+
+2-A
+
+H
+
+AFF
+
+PL 446
+
+6
+
+1100-T | 2-A | H | AMD | PL 446 | 2
+
+1100-T
+
+2-A
+
+H
+
+AMD
+
+PL 446
+
+2
+
+1100-T | 4 |  | AFF | PL 446 | 6
+
+1100-T
+
+4
+
+AFF
+
+PL 446
+
+6
+
+1100-T | 4 |  | AMD | PL 446 | 3
+
+1100-T
+
+4
+
+AMD
+
+PL 446
+
+3
+
+1114 | 2 |  | AMD | PL 471 | A13
+
+1114
+
+2
+
+AMD
+
+PL 471
+
+A13
+
+1126 | 1 |  | AFF | PL 44 | 14
+
+1126
+
+1
+
+AFF
+
+PL 44
+
+14
+
+1126 | 1 |  | AMD | PL 44 | 8
+
+1126
+
+1
+
+AMD
+
+PL 44
+
+8
+
+1194 |  |  | NEW | PL 256 | 2
+
+1194
+
+NEW
+
+PL 256
+
+2
+
+1210 |  |  | NEW | PL 210 | 1
+
+1210
+
+NEW
+
+PL 210
+
+1
+
+1210 |  |  | AMD | PL 471 | E1
+
+1210
+
+AMD
+
+PL 471
+
+E1
+
+1210-A |  |  | NEW | PL 210 | 1
+
+1210-A
+
+NEW
+
+PL 210
+
+1
+
+1210-B |  |  | NEW | PL 471 | E2
+
+1210-B
+
+NEW
+
+PL 471
+
+E2
+
+1244 | 3 |  | NEW | PL 246 | 1
+
+1244
+
+3
+
+NEW
+
+PL 246
+
+1
+
+1250-F | 1 |  | AMD | PL 246 | 2
+
+1250-F
+
+1
+
+AMD
+
+PL 246
+
+2
+
+1250-K |  |  | NEW | PL 387 | 1
+
+1250-K
+
+NEW
+
+PL 387
+
+1
+
+1313-A | 2 | A | AMD | PL 371 | 7
+
+1313-A
+
+2
+
+A
+
+AMD
+
+PL 371
+
+7
+
+1313-A | 2 | B | AMD | PL 371 | 7
+
+1313-A
+
+2
+
+B
+
+AMD
+
+PL 371
+
+7
+
+1313-A | 2 | B1 | NEW | PL 371 | 8
+
+1313-A
+
+2
+
+B1
+
+NEW
+
+PL 371
+
+8
+
+1313-A | 2 | B2 | NEW | PL 371 | 8
+
+1313-A
+
+2
+
+B2
+
+NEW
+
+PL 371
+
+8
+
+1313-A | 2 | C | AMD | PL 371 | 9
+
+1313-A
+
+2
+
+C
+
+AMD
+
+PL 371
+
+9
+
+1313-A | 2 | C1 | NEW | PL 371 | 10
+
+1313-A
+
+2
+
+C1
+
+NEW
+
+PL 371
+
+10
+
+1313-A | 2 | C2 | NEW | PL 371 | 10
+
+1313-A
+
+2
+
+C2
+
+NEW
+
+PL 371
+
+10
+
+1313-A | 4 |  | NEW | PL 371 | 11
+
+1313-A
+
+4
+
+NEW
+
+PL 371
+
+11
+
+1313-A | 5 |  | NEW | PL 371 | 11
+
+1313-A
+
+5
+
+NEW
+
+PL 371
+
+11
+
+1313-A | 6 |  | NEW | PL 371 | 11
+
+1313-A
+
+6
+
+NEW
+
+PL 371
+
+11
+
+1313-A | 7 |  | NEW | PL 371 | 11
+
+1313-A
+
+7
+
+NEW
+
+PL 371
+
+11
+
+1313-B |  |  | NEW | PL 371 | 12
+
+1313-B
+
+NEW
+
+PL 371
+
+12
+
+1320 | 1-A |  | COR | RR 2 | 11
+
+1320
+
+1-A
+
+COR
+
+RR 2
+
+11
+
+1320 | 4 |  | COR | RR 2 | 12
+
+1320
+
+4
+
+COR
+
+RR 2
+
+12
+
+1678 | 4 |  | NEW | PL 352 | 6
+
+1678
+
+4
+
+NEW
+
+PL 352
+
+6
+
+3331 |  |  | AFF | PL 421 | C1
+
+3331
+
+AFF
+
+PL 421
+
+C1
+
+3331 |  |  | RPR | PL 421 | B9
+
+3331
+
+RPR
+
+PL 421
+
+B9
+
+8001 | 1 |  | AFF | PL 44 | 14
+
+8001
+
+1
+
+AFF
+
+PL 44
+
+14
+
+8001 | 1 |  | AMD | PL 44 | 9
+
+8001
+
+1
+
+AMD
+
+PL 44
+
+9
+
+8001 | 3-A |  | NEW | PL 182 | 5
+
+8001
+
+3-A
+
+NEW
+
+PL 182
+
+5
+
+8003 | 2-A | D | AMD | PL 323 | 9
+
+8003
+
+2-A
+
+D
+
+AMD
+
+PL 323
+
+9
+
+8003 | 5 |  | AFF | PL 44 | 14
+
+8003
+
+5
+
+AFF
+
+PL 44
+
+14
+
+8003 | 5 |  | AMD | PL 44 | 10
+
+8003
+
+5
+
+AMD
+
+PL 44
+
+10
+
+8003 | 5 |  | AMD | PL 167 | 1
+
+8003
+
+5
+
+AMD
+
+PL 167
+
+1
+
+8003-B | 2-A | D | AMD | PL 345 | 1
+
+8003-B
+
+2-A
+
+D
+
+AMD
+
+PL 345
+
+1
+
+8004-A |  |  | NEW | PL 323 | 10
+
+8004-A
+
+NEW
+
+PL 323
+
+10
+
+9002 | 6 |  | RPR | PL 260 | A1
+
+9002
+
+6
+
+RPR
+
+PL 260
+
+A1
+
+9006-D |  |  | NEW | PL 281 | 1
+
+9006-D
+
+NEW
+
+PL 281
+
+1
+
+9021 | 9 |  | NEW | PL 281 | 2
+
+9021
+
+9
+
+NEW
+
+PL 281
+
+2
+
+Revisor of Statutes Homepage | Laws of Maine | Search | Maine Legislature
+
+About the 2001 Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
