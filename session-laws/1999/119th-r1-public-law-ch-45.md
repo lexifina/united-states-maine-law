@@ -1,27 +1,25 @@
-### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-CHAPTER 45 H.P. 587 - L.D. 827
+CHAPTER 45
 
-An Act to Promote the Cranberry Industry and to Encourage Cultivation of Cranberries in the State
+H.P. 179 - L.D. 257
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
-
-Whereas, the 90-day period may not terminate until after the beginning of the next fiscal year; and
-
-Whereas, continuation of the pest management program during the summer months is of critical importance; and
-
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+An Act Regarding General Assistance
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. Integrated pest management program for cranberries; University of Maine Cooperative Extension. The funding for the integrated pest management program for cranberries at the University of Maine Cooperative Extension first provided in fiscal year 1998-99 in Private and Special Law 1997, chapter 93 and currently funded at approximately $50,000 per year is ongoing funding to be used for that purpose only. Any cost-of-living adjustments provided for the "current services" budget of the University of Maine System must also be applied to the funding for this program.
+Sec. 1. 22 MRSA §4308, sub-§2, as amended by PL 1993, c. 410, Pt. AAA, §6, is further amended to read:
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+2. Emergencies. A person who does not have sufficient resources to provide one or more basic necessities in an emergency is eligible for emergency general assistance, even when that applicant has been found ineligible for nonemergency general assistance, except as provided in this subsection.
 
-Effective June 11, 1999.
+A. A person who is currently disqualified from general assistance for a violation of section 4315, 4316-A or 4317 is ineligible for emergency assistance under this subsection. B. Municipalities may by standards adopted in municipal ordinances restrict the disbursement of emergency assistance to alleviate emergency situations to the extent that those situations could not have been averted by the applicant's use of income and resources for basic necessities. The person requesting assistance shall provide evidence of income and resources for the applicable time period.
 
-Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
+A municipality may provide emergency assistance when the municipality determines that an emergency is imminent and that failure to provide assistance may result in undue hardship and unnecessary costs.
 
-About the 1st Regular Session Laws Of Maine
+Effective September 18, 1999, unless otherwise indicated.
+
+Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+
+About the 1999 Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
