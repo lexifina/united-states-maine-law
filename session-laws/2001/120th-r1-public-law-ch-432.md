@@ -1,52 +1,56 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-PART HHHH
+CHAPTER 432 H.P. 765 - L.D. 984
 
-Sec. HHHH-1. 20-A MRSA c. 432-A is enacted to read:
+An Act to Protect Nongroup and Small Group Insureds
 
-CHAPTER 432-A HEALTH CARE TRAINING
+Be it enacted by the People of the State of Maine as follows:
 
-§12741. Definitions
+Sec. 1. 24 MRSA §2317-B, sub-§7-A is enacted to read:
 
-As used in this chapter, unless the context otherwise indicates, the following terms have the following meanings.
+7-A. Title 24-A, sections 2735-A and 2839-A. Notice of rate filings and rate increases, Title 24-A, sections 2735-A and 2839-A;
 
-1. President of the system. "President of the system" means the President of the Maine Technical College System.
+Sec. 2. 24 MRSA §2321, sub-§4, ¶D, as enacted by PL 1997, c. 344, §6, is repealed.
 
-2. System. "System" means the Maine Technical College System.
+Sec. 3. 24 MRSA §2321, sub-§5, ¶D, as enacted by PL 1997, c. 344, §6, is repealed.
 
-§12742. Health Workforce Retraining Program
+Sec. 4. 24-A MRSA §2735-A is enacted to read:
 
-The president of the system shall establish the Health Workforce Retraining Program for the purpose of making these education and training programs available to eligible businesses and organizations, including, but not limited to, hospitals, long-term care facilities and other health care facilities, to support the training and retraining of health care employees to address changes in the health care workforce. The education and training programs must be established on the basis of need for workers in a particular area of health care.
+§2735-A. Notice of rate filing and rate increase
 
-1. Rules established. The president of the system shall adopt rules to establish:
+1. Notice of rate filing or rate increase on existing policies. An insurer offering individual health plans as defined in section 2736-C must provide written notice by first class mail of a rate filing to all affected policyholders at least 60 days before the effective date of any proposed increase in premium rates or any proposed rating formula, classification of risks or modification of any formula or classification of risks. The notice must also inform policyholders of their right to request a hearing pursuant to section 229 or a special rate hearing pursuant to section 2736, subsection 4 or Title 24, section 2321, subsection 5. The notice must show the proposed rate and state that the rate is subject to regulatory approval. The superintendent may not take final action on a rate filing until 40 days after the date notice is mailed by an insurer. An increase in premium rates may not be implemented until 60 days after the notice is provided or until the effective date under section 2736, whichever is later.
 
-A. Criteria for eligible health care businesses and organizations; B. Guidelines for the establishment of education and training programs through a request-for-proposal procedure; and C. Procedures for establishing a matching grant program allowing state funds to match contributions from the private sector.
+2. Notice of rate increase on new business. When an insurer offering individual health plans as defined in section 2736-C quotes a rate for new business, it must disclose any rate increase that the insurer anticipates implementing within the following 90 days. If the quote is in writing, the disclosure must also be in writing. If the increase is pending approval at the time of notice, the disclosure must include the proposed rate and state that it is subject to regulatory approval. If disclosure required by this subsection is not provided, an increase may not be implemented until at least 90 days after the date the quote is provided or the effective date under section 2736, whichever is later.
 
-2. Program lapses. The Health Workforce Retraining Program under subsection 1 is based on a 50-50 partnership between the State and the private sector. If, by June 30, 2003, there are no funds from the private sector to be matched by state funds, the program expires and all state funds lapse to the General Fund.
+Sec. 5. 24-A MRSA §2736, sub-§3, ¶C, as enacted by PL 1997, c. 344, §8, is repealed.
 
-§12743. Health Care Training Fund
+Sec. 6. 24-A MRSA §2736, sub-§4, ¶D, as enacted by PL 1997, c. 344, §8, is repealed.
 
-1. Establishment. The Health Care Training Fund, referred to in this section as the "program fund," is established as a dedicated fund to be directed and administered by the president of the system and held by the Treasurer of State. The Treasurer of State shall keep the program fund segregated from all other funds held by the Treasurer of State and shall invest and reinvest the program fund for the benefit of the Health Workforce Retraining Program.
+Sec. 7. 24-A MRSA §2839-A is enacted to read:
 
-2. Sources of money. The following sources of money must be paid into the program fund:
+§2839-A. Notice of rate increase
 
-A. All money appropriated for inclusion in the program fund; B. All interest, dividends or other pecuniary gains from investment of money in the program fund; C. All money received pursuant to participation agreements; and D. Any grants, gifts and other money from the State and from any unit of federal, state or local government or from any person, firm, partnership or corporation for deposit to the program fund.
+1. Notice of rate increase on existing policies. An insurer offering group health insurance, except for accidental injury, specified disease, hospital indemnity, disability income, Medicare supplement, long-term care or other limited benefit group health insurance, must provide written notice by first class mail of a rate increase to all affected policyholders or others who are directly billed for group coverage at least 60 days before the effective date of any increase in premium rates. An increase in premium rates may not be implemented until 60 days after the notice is provided.
 
-3. Application of program fund. Money in the program fund must be continuously applied by the president of the system to carry out this section and may not be used for any other purpose.
+2. Notice of rate increase on new business. When an insurer offering group health insurance, except for accidental injury, specified disease, hospital indemnity, disability income, Medicare supplement, long-term care or other limited benefit group health insurance, quotes a rate for new business, it must disclose any rate increase that the insurer anticipates implementing within the following 90 days. If the quote is in writing, the disclosure must also be in writing. If such disclosure is not provided, an increase may not be implemented until at least 90 days after the date the quote is provided.
 
-§12744. Rulemaking
+Sec. 8. 24-A MRSA §4222-B, sub-§15 is enacted to read:
 
-The president of the system shall adopt rules to implement this chapter. Rules adopted pursuant to this chapter are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
+15. Sections 2735-A and 2839-A, relating to notice of rate filings and rate increases, apply to health maintenance organizations.
 
-Sec. HHHH-2. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Part.
+Sec. 9. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act.
 
-2001-02
+2001-02 2002-03
 
-MAINE TECHNICAL COLLEGE SYSTEM, BOARD OF TRUSTEES OF THE Health Care Training Fund
+PROFESSIONAL AND FINANCIAL REGULATION, DEPARTMENT OF Bureau of Insurance
 
-All Other $80,000
+Positions - Legislative Count (1.000) (1.000) Personal Services $47,880 $63,840 All Other 13,335 15,780
 
-Provides a one-time appropriation for the establishment of the Health Workforce Retraining Program.
+Provides funds for one half-time Attorney position and one half-time Actuarial Assistant position and related administrative expenses associated with an expected increase in the number of rate hearings due to the requirement that an insurer notify policyholders of the right to request a rate hearing.
+
+DEPARTMENT OF PROFESSIONAL AND FINANCIAL REGULATION ____________ ____________ TOTAL $61,215 $79,620
+
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
