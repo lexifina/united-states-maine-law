@@ -1,51 +1,59 @@
-### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-CHAPTER 29 S.P. 832 - L.D. 2232
+CHAPTER 29
 
-An Act to Allow the Cumberland County Domestic Violence Unit to Hire 2 New Assistant District Attorneys Immediately
+H.P. 269 - L.D. 378
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
-
-Whereas, the 119th Legislature recently passed Private and Special Law 1999, chapter 10, An Act to Strengthen the Criminal Justice Response to Domestic Violence to allow the Cumberland County District Attorney to employ 2 assistant district attorneys in a federally funded domestic violence unit; and
-
-Whereas, the federal grant becomes available June 1, 1999 but the Act does not take effect until 90 days after adjournment of the First Regular Session of the 119th Legislature; and
-
-Whereas, domestic violence is a serious problem that needs to be addressed as quickly as possible; and
-
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+An Act to Expand the Use of Emergency Equipment on Vehicles Operated by Liquor Enforcement Officers
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act.
+Sec. 1. 28-A MRSA §2212, as amended by PL 1995, c. 65, Pt. A, §82 and affected by §153 and Pt. C, §15, is repealed.
 
-1999-00 2000-01
+Sec. 2. 29-A MRSA §2054, sub-§1, ¶B, as enacted by PL 1993, c. 683, Pt. A, §2 and affected by Pt. B, §5, is amended to read:
 
-ATTORNEY GENERAL, DEPARTMENT OF THE District Attorney Salaries
+B. "Authorized emergency vehicle" means any one of the following vehicles:
 
-Positions - Legislative Count (-2.000) (-2.000) Personal Services ($96,124) ($104,264) All Other (2,086) (2,262)
+(1) An ambulance;
 
-Deallocates funds allocated in Private and Special Law 1999, chapter 10.
+(2) A Baxter State Park Authority vehicle operated by a Baxter State Park ranger;
 
-DEPARTMENT OF THE ATTORNEY GENERAL __________ __________ TOTAL ($98,210) ($106,526)
+(3) A Bureau of Marine Patrol vehicle operated by a coastal warden;
 
-Sec. 2. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Act.
+(4) A Department of Conservation vehicle operated by a forest ranger;
 
-1998-99 1999-00 2000-01
+(5) A Department of Conservation vehicle used for forest fire control;
 
-ATTORNEY GENERAL, DEPARTMENT OF THE District Attorney Salaries
+(6) A Department of Corrections vehicle used for responding to the escape of or performing the high-security transfer of a prisoner, juvenile client or juvenile detainee;
 
-Positions - Legislative Count (2.000) (2.000) (2.000) Personal Services $9,508 $98,890 104,264 All Other 206 2,145 2,262
+(7) A Department of Inland Fisheries and Wildlife vehicle operated by a warden;
 
-Allocates funds for 2 Assistant District Attorney positions in Cumberland County as a result of a federal grant to establish a domestic violence unit in the Cumberland County District Attorney's office. These 2 positions terminate once the federal grant terminates. Any request to continue those positions beyond that date must be presented to the Legislature for approval.
+(8) A Department of Public Safety vehicle operated by a liquor enforcement officer for the purpose of enforcing section 2411 or Title 28-A , a state fire inspector or a Maine Drug Enforcement Agency officer;
 
-DEPARTMENT OF THE ATTORNEY GENERAL _____ ________ _______ TOTAL $9,714 $101,035 $106,526
+(9) An emergency medical service vehicle;
 
-Emergency clause. In view of the emergency cited in the preamble, section 2 of this Act takes effect June 1, 1999.
+(10) A fire department vehicle;
 
-Effective June 3, 1999, unless otherwise indicated.
+(11) A hazardous material response vehicle;
 
-Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
+(12) A railroad police vehicle;
 
-About the 1st Regular Session Laws Of Maine
+(13) A sheriff's department vehicle;
+
+(14) A State Police or municipal police department vehicle;
+
+(15) A vehicle operated by a chief of police, a sheriff or a deputy sheriff when authorized by the sheriff;
+
+(16) A vehicle operated by a municipal fire inspector, a municipal fire chief, an assistant or deputy chief or a town forest fire warden;
+
+(17) A vehicle operated by a qualified deputy sheriff or other qualified individual to perform court security-related functions and services as authorized by the State Court Administrator pursuant to Title 4, section 17, subsection 15; or
+
+(18) A Federal Government vehicle operated by a federal law enforcement officer.
+
+Effective September 18, 1999, unless otherwise indicated.
+
+Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+
+About the 1999 Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
