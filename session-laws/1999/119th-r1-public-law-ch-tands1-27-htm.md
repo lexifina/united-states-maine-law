@@ -1,0 +1,647 @@
+### Title & Section Cross-Reference to the 1999 Laws of Maine First Regular Session of the 119th Legislature
+
+TITLE 25
+
+§ Sub-§ ¶ Effect Chap. § of Law 1502 5th NEW PL 119 1 1508 RPR PL 111 1 1541 4 AFF PL 260 B18 1541 4 AMD PL 260 B1 1541 4-A AFF PL 260 B18 1541 4-A RPR PL 260 B2 1541 6 AMD PL 401 W1 1541 7 NEW PL 110 3 1542-A 1 E AMD PL 110 4 1542-A 1 F AMD PL 110 5 1542-A 1 G NEW PL 110 6 1542-A 1 A AFF PL 260 B18 1542-A 1 A AMD PL 260 B3 1542-A 1 B AFF PL 260 B18 1542-A 1 B AMD PL 260 B4 1542-A 1 E AFF PL 260 B18 1542-A 1 E AMD PL 260 B5 1542-A 1 F AFF PL 260 B18 1542-A 1 F AMD PL 260 B6 1542-A 1 G AFF PL 260 B18 1542-A 1 G AMD PL 260 B7 1542-A 1 H AFF PL 260 B18 1542-A 1 H NEW PL 260 B8 1542-A 2 AFF PL 260 B18 1542-A 2 AMD PL 260 B9 1542-A 3 F NEW PL 110 7 1542-A 3 B AFF PL 260 B18 1542-A 3 B AMD PL 260 B10 1542-A 3 G AFF PL 260 B18 1542-A 3 G NEW PL 260 B11 1542-A 4 AMD PL 110 8 1542-A 4 AFF PL 260 B18 1542-A 4 AMD PL 260 B12 1542-A 5 A AFF PL 260 B18 1542-A 5 A RP PL 260 B13 1542-A 5 B AFF PL 260 B18 1542-A 5 B AMD PL 260 B14 1542-A 6 AFF PL 260 B18 1542-A 6 AMD PL 260 B15 1542-A 8 AMD PL 110 9 1542-A 8 AFF PL 260 B18 1542-A 8 AMD PL 260 B16 1547 AFF PL 260 B18 1547 RPR PL 260 B17 2453 AMD PL 384 19 2804-H NEW PL 114 1 2930 2 RPR PL 209 1 2931 RPR PL 80 1 3503-A AMD PL 47 1 Revisor of Statutes Homepage Laws of Maine Search Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+
+§ | Sub-§ | ¶ | Effect | Chap. | § of Law
+
+§
+
+Sub-§
+
+¶
+
+Effect
+
+Chap.
+
+§ of Law
+
+1502 |  | 5th | NEW | PL 119 | 1
+
+1502
+
+5th
+
+NEW
+
+PL 119
+
+1
+
+1508 |  |  | RPR | PL 111 | 1
+
+1508
+
+RPR
+
+PL 111
+
+1
+
+1541 | 4 |  | AFF | PL 260 | B18
+
+1541
+
+4
+
+AFF
+
+PL 260
+
+B18
+
+1541 | 4 |  | AMD | PL 260 | B1
+
+1541
+
+4
+
+AMD
+
+PL 260
+
+B1
+
+1541 | 4-A |  | AFF | PL 260 | B18
+
+1541
+
+4-A
+
+AFF
+
+PL 260
+
+B18
+
+1541 | 4-A |  | RPR | PL 260 | B2
+
+1541
+
+4-A
+
+RPR
+
+PL 260
+
+B2
+
+1541 | 6 |  | AMD | PL 401 | W1
+
+1541
+
+6
+
+AMD
+
+PL 401
+
+W1
+
+1541 | 7 |  | NEW | PL 110 | 3
+
+1541
+
+7
+
+NEW
+
+PL 110
+
+3
+
+1542-A | 1 | E | AMD | PL 110 | 4
+
+1542-A
+
+1
+
+E
+
+AMD
+
+PL 110
+
+4
+
+1542-A | 1 | F | AMD | PL 110 | 5
+
+1542-A
+
+1
+
+F
+
+AMD
+
+PL 110
+
+5
+
+1542-A | 1 | G | NEW | PL 110 | 6
+
+1542-A
+
+1
+
+G
+
+NEW
+
+PL 110
+
+6
+
+1542-A | 1 | A | AFF | PL 260 | B18
+
+1542-A
+
+1
+
+A
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 1 | A | AMD | PL 260 | B3
+
+1542-A
+
+1
+
+A
+
+AMD
+
+PL 260
+
+B3
+
+1542-A | 1 | B | AFF | PL 260 | B18
+
+1542-A
+
+1
+
+B
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 1 | B | AMD | PL 260 | B4
+
+1542-A
+
+1
+
+B
+
+AMD
+
+PL 260
+
+B4
+
+1542-A | 1 | E | AFF | PL 260 | B18
+
+1542-A
+
+1
+
+E
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 1 | E | AMD | PL 260 | B5
+
+1542-A
+
+1
+
+E
+
+AMD
+
+PL 260
+
+B5
+
+1542-A | 1 | F | AFF | PL 260 | B18
+
+1542-A
+
+1
+
+F
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 1 | F | AMD | PL 260 | B6
+
+1542-A
+
+1
+
+F
+
+AMD
+
+PL 260
+
+B6
+
+1542-A | 1 | G | AFF | PL 260 | B18
+
+1542-A
+
+1
+
+G
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 1 | G | AMD | PL 260 | B7
+
+1542-A
+
+1
+
+G
+
+AMD
+
+PL 260
+
+B7
+
+1542-A | 1 | H | AFF | PL 260 | B18
+
+1542-A
+
+1
+
+H
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 1 | H | NEW | PL 260 | B8
+
+1542-A
+
+1
+
+H
+
+NEW
+
+PL 260
+
+B8
+
+1542-A | 2 |  | AFF | PL 260 | B18
+
+1542-A
+
+2
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 2 |  | AMD | PL 260 | B9
+
+1542-A
+
+2
+
+AMD
+
+PL 260
+
+B9
+
+1542-A | 3 | F | NEW | PL 110 | 7
+
+1542-A
+
+3
+
+F
+
+NEW
+
+PL 110
+
+7
+
+1542-A | 3 | B | AFF | PL 260 | B18
+
+1542-A
+
+3
+
+B
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 3 | B | AMD | PL 260 | B10
+
+1542-A
+
+3
+
+B
+
+AMD
+
+PL 260
+
+B10
+
+1542-A | 3 | G | AFF | PL 260 | B18
+
+1542-A
+
+3
+
+G
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 3 | G | NEW | PL 260 | B11
+
+1542-A
+
+3
+
+G
+
+NEW
+
+PL 260
+
+B11
+
+1542-A | 4 |  | AMD | PL 110 | 8
+
+1542-A
+
+4
+
+AMD
+
+PL 110
+
+8
+
+1542-A | 4 |  | AFF | PL 260 | B18
+
+1542-A
+
+4
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 4 |  | AMD | PL 260 | B12
+
+1542-A
+
+4
+
+AMD
+
+PL 260
+
+B12
+
+1542-A | 5 | A | AFF | PL 260 | B18
+
+1542-A
+
+5
+
+A
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 5 | A | RP | PL 260 | B13
+
+1542-A
+
+5
+
+A
+
+RP
+
+PL 260
+
+B13
+
+1542-A | 5 | B | AFF | PL 260 | B18
+
+1542-A
+
+5
+
+B
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 5 | B | AMD | PL 260 | B14
+
+1542-A
+
+5
+
+B
+
+AMD
+
+PL 260
+
+B14
+
+1542-A | 6 |  | AFF | PL 260 | B18
+
+1542-A
+
+6
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 6 |  | AMD | PL 260 | B15
+
+1542-A
+
+6
+
+AMD
+
+PL 260
+
+B15
+
+1542-A | 8 |  | AMD | PL 110 | 9
+
+1542-A
+
+8
+
+AMD
+
+PL 110
+
+9
+
+1542-A | 8 |  | AFF | PL 260 | B18
+
+1542-A
+
+8
+
+AFF
+
+PL 260
+
+B18
+
+1542-A | 8 |  | AMD | PL 260 | B16
+
+1542-A
+
+8
+
+AMD
+
+PL 260
+
+B16
+
+1547 |  |  | AFF | PL 260 | B18
+
+1547
+
+AFF
+
+PL 260
+
+B18
+
+1547 |  |  | RPR | PL 260 | B17
+
+1547
+
+RPR
+
+PL 260
+
+B17
+
+2453 |  |  | AMD | PL 384 | 19
+
+2453
+
+AMD
+
+PL 384
+
+19
+
+2804-H |  |  | NEW | PL 114 | 1
+
+2804-H
+
+NEW
+
+PL 114
+
+1
+
+2930 | 2 |  | RPR | PL 209 | 1
+
+2930
+
+2
+
+RPR
+
+PL 209
+
+1
+
+2931 |  |  | RPR | PL 80 | 1
+
+2931
+
+RPR
+
+PL 80
+
+1
+
+3503-A |  |  | AMD | PL 47 | 1
+
+3503-A
+
+AMD
+
+PL 47
+
+1
+
+Revisor of Statutes Homepage | Laws of Maine | Search | Maine Legislature
+
+About the 1999 Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
