@@ -1,27 +1,25 @@
-### RESOLVES Second Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS Second Regular Session of the 119th
 
-CHAPTER 92 H.P. 1801 - L.D. 2528
+CHAPTER 92 H.P. 123 - L.D. 154
 
-Resolve, Regarding Legislative Review of Chapter (unassigned): Rules Governing the Licensing and Inspection of Farm Cheese, a Major Substantive Rule of the Department of Agriculture, Food and Rural Resources
+An Act to Provide Funding to the Maine Center for the Blind and Visually Impaired
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, the Maine Revised Statutes, Title 5, chapter 375, subchapter II-A requires legislative authorization before major substantive agency rules may be finally adopted by the agency; and
+Sec. 1. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Act.
 
-Whereas, the above-named major substantive rule has been submitted to the Legislature for review; and
+2000-01
 
-Whereas, immediate enactment of this resolve is necessary to record the Legislature's position on final adoption of the rule; and
+LABOR, DEPARTMENT OF Division for the Blind and Visually Impaired
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+All Other $45,000
 
-Sec. 1. Adoption. Resolved: That final adoption of Chapter (unassigned): Rules Governing the Licensing and Inspection of Farm Cheese, a provisionally adopted major substantive rule of the Department of Agriculture, Food and Rural Resources, that has been submitted to the Legislature for review pursuant to the Maine Revised Statutes, Title 5, chapter 375, subchapter II-A is authorized.
+Provides funds on a one-time basis for the establishment of an audio information service through the Maine Center for the Blind and Visually Impaired for people who are blind or visually impaired and other people in the State who are unable to access printed information due to a disability. The Department of Labor shall report back to the joint standing committee of the Legislature having jurisdiction over appropriations and financial affairs by February 2, 2001 on the status of the Maine Airs program.
 
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+Effective August 11, 2000, unless otherwise indicated.
 
-Effective March 15, 2000.
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
 
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
-
-About the 1999 Laws Of Maine
+About the 2nd Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
