@@ -1,33 +1,29 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
 
-CHAPTER 5
+CHAPTER 5 H.P. 50 - L.D. 64
 
-S.P. 13 - L.D. 2
-
-An Act to Clarify the Application of Insurance Fraud Prevention Laws
+An Act to Amend the Mexico Water District Charter
 
 Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
 
-Whereas, it is imperative that the definition of insurance be clarified in the insurance fraud prevention laws; and
-
-Whereas, the clarification should occur retroactively with the effective date of the provisions recommended by the Commission to Study Insurance Fraud as passed in Public Law 1997, chapter 675; and
+Whereas, in order to ensure a smooth transition to a new beginning date for the terms of office of the trustees of the Mexico Water District, certain changes in law must be put into effect as soon as possible; and
 
 Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. 24-A MRSA §2186, sub-§1, ¶B, as enacted by PL 1997, c. 675, §2, is amended to read:
+Sec. 1. P&SL 1929, c. 102, §8, 8th sentence, as amended by P&SL 1993, c. 30, §1, is further amended to read:
 
-B. "Insurer" means a an authorized insurance company, reinsurer, surplus lines insurer, unauthorized insurer, nonprofit hospital and medical service organization, health maintenance organization, risk retention group or multiple employer welfare organization. "Insurer" also includes an insurance producer or other person acting on the behalf of an insurer. For the purposes of this section, "insurer" also means the state Medicaid program.
+The term of office of the trustees first chosen must date dates from the first Monday of April, 1929 , but the terms of office beginning after January 1, 1999 begin on July 1st .
 
-Sec. 2. Retroactivity. This Act applies retroactively to June 30, 1998.
+Sec. 2. Transition. The terms of office of the trustees of the Mexico Water District serving on the effective date of this Act are extended to June 30th of the 3rd year of the appointed 3-year terms.
 
 Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
 
-Effective March 11, 1999.
+Effective April 9, 1999.
 
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
 
-About the 1999 Laws Of Maine
+About the 1st Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
