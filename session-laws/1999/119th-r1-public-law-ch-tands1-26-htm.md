@@ -1,0 +1,1943 @@
+### Title & Section Cross-Reference to the 1999 Laws of Maine First Regular Session of the 119th Legislature
+
+TITLE 24-A
+
+§ Sub-§ ¶ Effect Chap. § of Law 208-A NEW PL 184 18 216 5 AMD PL 184 19 221-A 3 AMD PL 113 5 221-A 4 D AMD PL 113 6 221-A 6 AMD PL 113 7 221-A 7 AMD PL 113 7 222 2 B AMD PL 113 8 222 2 F AMD PL 113 9 222 2 I NEW PL 113 10 222 8 A AMD PL 113 11 222 11-A AMD PL 113 12 222 12 C NEW PL 113 13 222 17 AMD PL 113 14 222 18 AMD PL 113 14 226 1 AMD PL 113 15 226 2 AMD PL 113 15 412 1 AMD PL 113 16 413-A 1 AMD PL 113 17 421 7 NEW PL 113 18 601 25 NEW PL 268 1 731-B 1 C AMD PL 113 19 731-B 1 D AMD PL 113 20 731-B 6 RP PL 113 21 944 RP PL 113 22 1402 4 B RP PL 225 1 1402 4 C RP PL 225 1 1402 4 D AMD PL 225 2 1402 9 F AMD PL 270 1 1402 9 G AMD PL 270 1 1402 9 H NEW PL 270 2 1411 3 B AMD PL 225 3 1413 8 NEW PL 270 3 1427 1 C AMD PL 270 4 1427 1 D AMD PL 270 5 1427 1 E NEW PL 270 6 1445 2 AMD PL 225 4 1447 1 AMD PL 50 1 1466 2 AMD PL 225 5 1493 5 B AFF PL 127 A38 1493 5 B AMD PL 127 A37 2018 Hdnt COR RR 2 49 2159-B COR RR 2 50 2163-A AMD PL 8 1 2168 1-A AMD PL 127 A39 2168-B Last AMD PL 127 A40 2169 1st AMD PL 127 A41 2169-A 1 AMD PL 127 A42 2176 AMD PL 258 1 2186 1 B AFF PL 5 2 2186 1 B AMD PL 5 1 2241 NEW PL 268 2 2242 NEW PL 268 2 2243 NEW PL 268 2 2244 NEW PL 268 2 2245 NEW PL 268 2 2246 NEW PL 268 2 2385-F AMD PL 121 1 2411 AMD PL 223 1 2412-A NEW PL 328 1 2436 AMD PL 256 I1 2525 1 B AMD PL 256 J1 2525 2 AMD PL 256 J2 2525 2-A NEW PL 256 J3 2721-B RP PL 256 K1 2723-A NEW PL 256 N1 2736-C 1 C1 AMD PL 256 C1 2736-C 2 E AFF PL 44 2 2736-C 2 E AMD PL 44 1 2736-C 3 D NEW PL 256 D1 2736-C 8 AMD PL 256 D2 2745-E RAL RR 2 51 2745-G RAL RR 2 51 2755 AMD PL 21 2 2756 AFF PL 341 5 2756 NEW PL 341 2 2756 AFF PL 396 7 2756 NEW PL 396 2 2756 NEW PL 412 2 2804 3 AMD PL 256 G1 2805 3 AMD PL 256 G2 2805-A 4 AMD PL 256 G3 2806 3 AMD PL 256 G4 2807-A 3 AMD PL 256 G5 2808 4 AMD PL 256 G6 2808-B 1 C AMD PL 256 P1 2808-B 2 E RPR PL 256 E1 2808-B 3 AMD PL 256 L1 2808-B 4 A AMD PL 256 E2 2827-A AMD PL 21 3 2834-B 3 AMD PL 256 B1 2834-B 4 B AMD PL 256 B2 2834-B 5 B AMD PL 256 B3 2834-B 5 C AMD PL 256 B3 2834-B 5 D NEW PL 256 B4 2837-F RAL RR 2 52 2837-H RAL RR 2 52 2847-G AFF PL 341 5 2847-G NEW PL 341 3 2847-G AFF PL 396 7 2847-G NEW PL 396 3 2847-G NEW PL 412 3 2848 1-B AMD PL 256 L2 2848 1-C AMD PL 256 L3 2848 5 AMD PL 256 L4 2849-A 1 AMD PL 256 L5 2849-A 2 AMD PL 256 L6 2849-B 1 AMD PL 36 1 2849-B 2 A AMD PL 36 2 2849-B 2 B AMD PL 36 2 2849-B 2 D RP PL 36 3 2849-B 3 AMD PL 256 L7 2850 1 AMD PL 256 L8 2850 2 AMD PL 256 L9 2850-B 1 B AMD PL 256 L10 2851 RPR PL 256 H1 2902 2 AFF PL 271 3 2902 2 AMD PL 271 1 2902 5 NEW PL 271 2 3487 NEW PL 113 23 3703 6 AMD PL 120 1 4202-A 1 AMD PL 222 1 4202-A 12-A NEW PL 256 Q1 4204 2-A O NEW PL 222 2 4207-A 5-A AMD PL 21 4 4222-B 13 NEW PL 256 F1 4222-B 14 NEW PL 256 F1 4234-A 3 E AMD PL 256 O3 4243 RAL RR 2 53 4244 RAL RR 2 53 4245 NEW PL 256 Q2 4245 AFF PL 341 5 4245 NEW PL 341 4 4245 AFF PL 396 7 4245 NEW PL 396 4 4246 NEW PL 412 4 4301 1 AMD PL 256 A1 4303 5 AFF PL 396 7 4303 5 NEW PL 396 5 4306 AFF PL 396 7 4306 AMD PL 396 6 5002-B NEW PL 36 4 5015 RP PL 36 5 5057 NEW PL 292 1 5071 NEW PL 292 2 5072 NEW PL 292 2 5073 NEW PL 292 2 5074 NEW PL 292 2 5075 NEW PL 292 2 5076 NEW PL 292 2 5077 NEW PL 292 2 5078 NEW PL 292 2 5079 NEW PL 292 2 5080 NEW PL 292 2 6451-A NEW PL 113 24 6452 1 AMD PL 113 25 6453 3 A AMD PL 113 26 6453 6 AMD PL 113 27 6454 1 F AMD PL 113 28 6454 1 H AMD PL 113 28 6454 1 I AMD PL 113 28 6454 4 AMD PL 113 29 6603 1 H AMD PL 256 R1 Revisor of Statutes Homepage Laws of Maine Search Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+
+§ | Sub-§ | ¶ | Effect | Chap. | § of Law
+
+§
+
+Sub-§
+
+¶
+
+Effect
+
+Chap.
+
+§ of Law
+
+208-A |  |  | NEW | PL 184 | 18
+
+208-A
+
+NEW
+
+PL 184
+
+18
+
+216 | 5 |  | AMD | PL 184 | 19
+
+216
+
+5
+
+AMD
+
+PL 184
+
+19
+
+221-A | 3 |  | AMD | PL 113 | 5
+
+221-A
+
+3
+
+AMD
+
+PL 113
+
+5
+
+221-A | 4 | D | AMD | PL 113 | 6
+
+221-A
+
+4
+
+D
+
+AMD
+
+PL 113
+
+6
+
+221-A | 6 |  | AMD | PL 113 | 7
+
+221-A
+
+6
+
+AMD
+
+PL 113
+
+7
+
+221-A | 7 |  | AMD | PL 113 | 7
+
+221-A
+
+7
+
+AMD
+
+PL 113
+
+7
+
+222 | 2 | B | AMD | PL 113 | 8
+
+222
+
+2
+
+B
+
+AMD
+
+PL 113
+
+8
+
+222 | 2 | F | AMD | PL 113 | 9
+
+222
+
+2
+
+F
+
+AMD
+
+PL 113
+
+9
+
+222 | 2 | I | NEW | PL 113 | 10
+
+222
+
+2
+
+I
+
+NEW
+
+PL 113
+
+10
+
+222 | 8 | A | AMD | PL 113 | 11
+
+222
+
+8
+
+A
+
+AMD
+
+PL 113
+
+11
+
+222 | 11-A |  | AMD | PL 113 | 12
+
+222
+
+11-A
+
+AMD
+
+PL 113
+
+12
+
+222 | 12 | C | NEW | PL 113 | 13
+
+222
+
+12
+
+C
+
+NEW
+
+PL 113
+
+13
+
+222 | 17 |  | AMD | PL 113 | 14
+
+222
+
+17
+
+AMD
+
+PL 113
+
+14
+
+222 | 18 |  | AMD | PL 113 | 14
+
+222
+
+18
+
+AMD
+
+PL 113
+
+14
+
+226 | 1 |  | AMD | PL 113 | 15
+
+226
+
+1
+
+AMD
+
+PL 113
+
+15
+
+226 | 2 |  | AMD | PL 113 | 15
+
+226
+
+2
+
+AMD
+
+PL 113
+
+15
+
+412 | 1 |  | AMD | PL 113 | 16
+
+412
+
+1
+
+AMD
+
+PL 113
+
+16
+
+413-A | 1 |  | AMD | PL 113 | 17
+
+413-A
+
+1
+
+AMD
+
+PL 113
+
+17
+
+421 | 7 |  | NEW | PL 113 | 18
+
+421
+
+7
+
+NEW
+
+PL 113
+
+18
+
+601 | 25 |  | NEW | PL 268 | 1
+
+601
+
+25
+
+NEW
+
+PL 268
+
+1
+
+731-B | 1 | C | AMD | PL 113 | 19
+
+731-B
+
+1
+
+C
+
+AMD
+
+PL 113
+
+19
+
+731-B | 1 | D | AMD | PL 113 | 20
+
+731-B
+
+1
+
+D
+
+AMD
+
+PL 113
+
+20
+
+731-B | 6 |  | RP | PL 113 | 21
+
+731-B
+
+6
+
+RP
+
+PL 113
+
+21
+
+944 |  |  | RP | PL 113 | 22
+
+944
+
+RP
+
+PL 113
+
+22
+
+1402 | 4 | B | RP | PL 225 | 1
+
+1402
+
+4
+
+B
+
+RP
+
+PL 225
+
+1
+
+1402 | 4 | C | RP | PL 225 | 1
+
+1402
+
+4
+
+C
+
+RP
+
+PL 225
+
+1
+
+1402 | 4 | D | AMD | PL 225 | 2
+
+1402
+
+4
+
+D
+
+AMD
+
+PL 225
+
+2
+
+1402 | 9 | F | AMD | PL 270 | 1
+
+1402
+
+9
+
+F
+
+AMD
+
+PL 270
+
+1
+
+1402 | 9 | G | AMD | PL 270 | 1
+
+1402
+
+9
+
+G
+
+AMD
+
+PL 270
+
+1
+
+1402 | 9 | H | NEW | PL 270 | 2
+
+1402
+
+9
+
+H
+
+NEW
+
+PL 270
+
+2
+
+1411 | 3 | B | AMD | PL 225 | 3
+
+1411
+
+3
+
+B
+
+AMD
+
+PL 225
+
+3
+
+1413 | 8 |  | NEW | PL 270 | 3
+
+1413
+
+8
+
+NEW
+
+PL 270
+
+3
+
+1427 | 1 | C | AMD | PL 270 | 4
+
+1427
+
+1
+
+C
+
+AMD
+
+PL 270
+
+4
+
+1427 | 1 | D | AMD | PL 270 | 5
+
+1427
+
+1
+
+D
+
+AMD
+
+PL 270
+
+5
+
+1427 | 1 | E | NEW | PL 270 | 6
+
+1427
+
+1
+
+E
+
+NEW
+
+PL 270
+
+6
+
+1445 | 2 |  | AMD | PL 225 | 4
+
+1445
+
+2
+
+AMD
+
+PL 225
+
+4
+
+1447 | 1 |  | AMD | PL 50 | 1
+
+1447
+
+1
+
+AMD
+
+PL 50
+
+1
+
+1466 | 2 |  | AMD | PL 225 | 5
+
+1466
+
+2
+
+AMD
+
+PL 225
+
+5
+
+1493 | 5 | B | AFF | PL 127 | A38
+
+1493
+
+5
+
+B
+
+AFF
+
+PL 127
+
+A38
+
+1493 | 5 | B | AMD | PL 127 | A37
+
+1493
+
+5
+
+B
+
+AMD
+
+PL 127
+
+A37
+
+2018 |  | Hdnt | COR | RR 2 | 49
+
+2018
+
+Hdnt
+
+COR
+
+RR 2
+
+49
+
+2159-B |  |  | COR | RR 2 | 50
+
+2159-B
+
+COR
+
+RR 2
+
+50
+
+2163-A |  |  | AMD | PL 8 | 1
+
+2163-A
+
+AMD
+
+PL 8
+
+1
+
+2168 | 1-A |  | AMD | PL 127 | A39
+
+2168
+
+1-A
+
+AMD
+
+PL 127
+
+A39
+
+2168-B |  | Last | AMD | PL 127 | A40
+
+2168-B
+
+Last
+
+AMD
+
+PL 127
+
+A40
+
+2169 |  | 1st | AMD | PL 127 | A41
+
+2169
+
+1st
+
+AMD
+
+PL 127
+
+A41
+
+2169-A | 1 |  | AMD | PL 127 | A42
+
+2169-A
+
+1
+
+AMD
+
+PL 127
+
+A42
+
+2176 |  |  | AMD | PL 258 | 1
+
+2176
+
+AMD
+
+PL 258
+
+1
+
+2186 | 1 | B | AFF | PL 5 | 2
+
+2186
+
+1
+
+B
+
+AFF
+
+PL 5
+
+2
+
+2186 | 1 | B | AMD | PL 5 | 1
+
+2186
+
+1
+
+B
+
+AMD
+
+PL 5
+
+1
+
+2241 |  |  | NEW | PL 268 | 2
+
+2241
+
+NEW
+
+PL 268
+
+2
+
+2242 |  |  | NEW | PL 268 | 2
+
+2242
+
+NEW
+
+PL 268
+
+2
+
+2243 |  |  | NEW | PL 268 | 2
+
+2243
+
+NEW
+
+PL 268
+
+2
+
+2244 |  |  | NEW | PL 268 | 2
+
+2244
+
+NEW
+
+PL 268
+
+2
+
+2245 |  |  | NEW | PL 268 | 2
+
+2245
+
+NEW
+
+PL 268
+
+2
+
+2246 |  |  | NEW | PL 268 | 2
+
+2246
+
+NEW
+
+PL 268
+
+2
+
+2385-F |  |  | AMD | PL 121 | 1
+
+2385-F
+
+AMD
+
+PL 121
+
+1
+
+2411 |  |  | AMD | PL 223 | 1
+
+2411
+
+AMD
+
+PL 223
+
+1
+
+2412-A |  |  | NEW | PL 328 | 1
+
+2412-A
+
+NEW
+
+PL 328
+
+1
+
+2436 |  |  | AMD | PL 256 | I1
+
+2436
+
+AMD
+
+PL 256
+
+I1
+
+2525 | 1 | B | AMD | PL 256 | J1
+
+2525
+
+1
+
+B
+
+AMD
+
+PL 256
+
+J1
+
+2525 | 2 |  | AMD | PL 256 | J2
+
+2525
+
+2
+
+AMD
+
+PL 256
+
+J2
+
+2525 | 2-A |  | NEW | PL 256 | J3
+
+2525
+
+2-A
+
+NEW
+
+PL 256
+
+J3
+
+2721-B |  |  | RP | PL 256 | K1
+
+2721-B
+
+RP
+
+PL 256
+
+K1
+
+2723-A |  |  | NEW | PL 256 | N1
+
+2723-A
+
+NEW
+
+PL 256
+
+N1
+
+2736-C | 1 | C1 | AMD | PL 256 | C1
+
+2736-C
+
+1
+
+C1
+
+AMD
+
+PL 256
+
+C1
+
+2736-C | 2 | E | AFF | PL 44 | 2
+
+2736-C
+
+2
+
+E
+
+AFF
+
+PL 44
+
+2
+
+2736-C | 2 | E | AMD | PL 44 | 1
+
+2736-C
+
+2
+
+E
+
+AMD
+
+PL 44
+
+1
+
+2736-C | 3 | D | NEW | PL 256 | D1
+
+2736-C
+
+3
+
+D
+
+NEW
+
+PL 256
+
+D1
+
+2736-C | 8 |  | AMD | PL 256 | D2
+
+2736-C
+
+8
+
+AMD
+
+PL 256
+
+D2
+
+2745-E |  |  | RAL | RR 2 | 51
+
+2745-E
+
+RAL
+
+RR 2
+
+51
+
+2745-G |  |  | RAL | RR 2 | 51
+
+2745-G
+
+RAL
+
+RR 2
+
+51
+
+2755 |  |  | AMD | PL 21 | 2
+
+2755
+
+AMD
+
+PL 21
+
+2
+
+2756 |  |  | AFF | PL 341 | 5
+
+2756
+
+AFF
+
+PL 341
+
+5
+
+2756 |  |  | NEW | PL 341 | 2
+
+2756
+
+NEW
+
+PL 341
+
+2
+
+2756 |  |  | AFF | PL 396 | 7
+
+2756
+
+AFF
+
+PL 396
+
+7
+
+2756 |  |  | NEW | PL 396 | 2
+
+2756
+
+NEW
+
+PL 396
+
+2
+
+2756 |  |  | NEW | PL 412 | 2
+
+2756
+
+NEW
+
+PL 412
+
+2
+
+2804 | 3 |  | AMD | PL 256 | G1
+
+2804
+
+3
+
+AMD
+
+PL 256
+
+G1
+
+2805 | 3 |  | AMD | PL 256 | G2
+
+2805
+
+3
+
+AMD
+
+PL 256
+
+G2
+
+2805-A | 4 |  | AMD | PL 256 | G3
+
+2805-A
+
+4
+
+AMD
+
+PL 256
+
+G3
+
+2806 | 3 |  | AMD | PL 256 | G4
+
+2806
+
+3
+
+AMD
+
+PL 256
+
+G4
+
+2807-A | 3 |  | AMD | PL 256 | G5
+
+2807-A
+
+3
+
+AMD
+
+PL 256
+
+G5
+
+2808 | 4 |  | AMD | PL 256 | G6
+
+2808
+
+4
+
+AMD
+
+PL 256
+
+G6
+
+2808-B | 1 | C | AMD | PL 256 | P1
+
+2808-B
+
+1
+
+C
+
+AMD
+
+PL 256
+
+P1
+
+2808-B | 2 | E | RPR | PL 256 | E1
+
+2808-B
+
+2
+
+E
+
+RPR
+
+PL 256
+
+E1
+
+2808-B | 3 |  | AMD | PL 256 | L1
+
+2808-B
+
+3
+
+AMD
+
+PL 256
+
+L1
+
+2808-B | 4 | A | AMD | PL 256 | E2
+
+2808-B
+
+4
+
+A
+
+AMD
+
+PL 256
+
+E2
+
+2827-A |  |  | AMD | PL 21 | 3
+
+2827-A
+
+AMD
+
+PL 21
+
+3
+
+2834-B | 3 |  | AMD | PL 256 | B1
+
+2834-B
+
+3
+
+AMD
+
+PL 256
+
+B1
+
+2834-B | 4 | B | AMD | PL 256 | B2
+
+2834-B
+
+4
+
+B
+
+AMD
+
+PL 256
+
+B2
+
+2834-B | 5 | B | AMD | PL 256 | B3
+
+2834-B
+
+5
+
+B
+
+AMD
+
+PL 256
+
+B3
+
+2834-B | 5 | C | AMD | PL 256 | B3
+
+2834-B
+
+5
+
+C
+
+AMD
+
+PL 256
+
+B3
+
+2834-B | 5 | D | NEW | PL 256 | B4
+
+2834-B
+
+5
+
+D
+
+NEW
+
+PL 256
+
+B4
+
+2837-F |  |  | RAL | RR 2 | 52
+
+2837-F
+
+RAL
+
+RR 2
+
+52
+
+2837-H |  |  | RAL | RR 2 | 52
+
+2837-H
+
+RAL
+
+RR 2
+
+52
+
+2847-G |  |  | AFF | PL 341 | 5
+
+2847-G
+
+AFF
+
+PL 341
+
+5
+
+2847-G |  |  | NEW | PL 341 | 3
+
+2847-G
+
+NEW
+
+PL 341
+
+3
+
+2847-G |  |  | AFF | PL 396 | 7
+
+2847-G
+
+AFF
+
+PL 396
+
+7
+
+2847-G |  |  | NEW | PL 396 | 3
+
+2847-G
+
+NEW
+
+PL 396
+
+3
+
+2847-G |  |  | NEW | PL 412 | 3
+
+2847-G
+
+NEW
+
+PL 412
+
+3
+
+2848 | 1-B |  | AMD | PL 256 | L2
+
+2848
+
+1-B
+
+AMD
+
+PL 256
+
+L2
+
+2848 | 1-C |  | AMD | PL 256 | L3
+
+2848
+
+1-C
+
+AMD
+
+PL 256
+
+L3
+
+2848 | 5 |  | AMD | PL 256 | L4
+
+2848
+
+5
+
+AMD
+
+PL 256
+
+L4
+
+2849-A | 1 |  | AMD | PL 256 | L5
+
+2849-A
+
+1
+
+AMD
+
+PL 256
+
+L5
+
+2849-A | 2 |  | AMD | PL 256 | L6
+
+2849-A
+
+2
+
+AMD
+
+PL 256
+
+L6
+
+2849-B | 1 |  | AMD | PL 36 | 1
+
+2849-B
+
+1
+
+AMD
+
+PL 36
+
+1
+
+2849-B | 2 | A | AMD | PL 36 | 2
+
+2849-B
+
+2
+
+A
+
+AMD
+
+PL 36
+
+2
+
+2849-B | 2 | B | AMD | PL 36 | 2
+
+2849-B
+
+2
+
+B
+
+AMD
+
+PL 36
+
+2
+
+2849-B | 2 | D | RP | PL 36 | 3
+
+2849-B
+
+2
+
+D
+
+RP
+
+PL 36
+
+3
+
+2849-B | 3 |  | AMD | PL 256 | L7
+
+2849-B
+
+3
+
+AMD
+
+PL 256
+
+L7
+
+2850 | 1 |  | AMD | PL 256 | L8
+
+2850
+
+1
+
+AMD
+
+PL 256
+
+L8
+
+2850 | 2 |  | AMD | PL 256 | L9
+
+2850
+
+2
+
+AMD
+
+PL 256
+
+L9
+
+2850-B | 1 | B | AMD | PL 256 | L10
+
+2850-B
+
+1
+
+B
+
+AMD
+
+PL 256
+
+L10
+
+2851 |  |  | RPR | PL 256 | H1
+
+2851
+
+RPR
+
+PL 256
+
+H1
+
+2902 | 2 |  | AFF | PL 271 | 3
+
+2902
+
+2
+
+AFF
+
+PL 271
+
+3
+
+2902 | 2 |  | AMD | PL 271 | 1
+
+2902
+
+2
+
+AMD
+
+PL 271
+
+1
+
+2902 | 5 |  | NEW | PL 271 | 2
+
+2902
+
+5
+
+NEW
+
+PL 271
+
+2
+
+3487 |  |  | NEW | PL 113 | 23
+
+3487
+
+NEW
+
+PL 113
+
+23
+
+3703 | 6 |  | AMD | PL 120 | 1
+
+3703
+
+6
+
+AMD
+
+PL 120
+
+1
+
+4202-A | 1 |  | AMD | PL 222 | 1
+
+4202-A
+
+1
+
+AMD
+
+PL 222
+
+1
+
+4202-A | 12-A |  | NEW | PL 256 | Q1
+
+4202-A
+
+12-A
+
+NEW
+
+PL 256
+
+Q1
+
+4204 | 2-A | O | NEW | PL 222 | 2
+
+4204
+
+2-A
+
+O
+
+NEW
+
+PL 222
+
+2
+
+4207-A | 5-A |  | AMD | PL 21 | 4
+
+4207-A
+
+5-A
+
+AMD
+
+PL 21
+
+4
+
+4222-B | 13 |  | NEW | PL 256 | F1
+
+4222-B
+
+13
+
+NEW
+
+PL 256
+
+F1
+
+4222-B | 14 |  | NEW | PL 256 | F1
+
+4222-B
+
+14
+
+NEW
+
+PL 256
+
+F1
+
+4234-A | 3 | E | AMD | PL 256 | O3
+
+4234-A
+
+3
+
+E
+
+AMD
+
+PL 256
+
+O3
+
+4243 |  |  | RAL | RR 2 | 53
+
+4243
+
+RAL
+
+RR 2
+
+53
+
+4244 |  |  | RAL | RR 2 | 53
+
+4244
+
+RAL
+
+RR 2
+
+53
+
+4245 |  |  | NEW | PL 256 | Q2
+
+4245
+
+NEW
+
+PL 256
+
+Q2
+
+4245 |  |  | AFF | PL 341 | 5
+
+4245
+
+AFF
+
+PL 341
+
+5
+
+4245 |  |  | NEW | PL 341 | 4
+
+4245
+
+NEW
+
+PL 341
+
+4
+
+4245 |  |  | AFF | PL 396 | 7
+
+4245
+
+AFF
+
+PL 396
+
+7
+
+4245 |  |  | NEW | PL 396 | 4
+
+4245
+
+NEW
+
+PL 396
+
+4
+
+4246 |  |  | NEW | PL 412 | 4
+
+4246
+
+NEW
+
+PL 412
+
+4
+
+4301 | 1 |  | AMD | PL 256 | A1
+
+4301
+
+1
+
+AMD
+
+PL 256
+
+A1
+
+4303 | 5 |  | AFF | PL 396 | 7
+
+4303
+
+5
+
+AFF
+
+PL 396
+
+7
+
+4303 | 5 |  | NEW | PL 396 | 5
+
+4303
+
+5
+
+NEW
+
+PL 396
+
+5
+
+4306 |  |  | AFF | PL 396 | 7
+
+4306
+
+AFF
+
+PL 396
+
+7
+
+4306 |  |  | AMD | PL 396 | 6
+
+4306
+
+AMD
+
+PL 396
+
+6
+
+5002-B |  |  | NEW | PL 36 | 4
+
+5002-B
+
+NEW
+
+PL 36
+
+4
+
+5015 |  |  | RP | PL 36 | 5
+
+5015
+
+RP
+
+PL 36
+
+5
+
+5057 |  |  | NEW | PL 292 | 1
+
+5057
+
+NEW
+
+PL 292
+
+1
+
+5071 |  |  | NEW | PL 292 | 2
+
+5071
+
+NEW
+
+PL 292
+
+2
+
+5072 |  |  | NEW | PL 292 | 2
+
+5072
+
+NEW
+
+PL 292
+
+2
+
+5073 |  |  | NEW | PL 292 | 2
+
+5073
+
+NEW
+
+PL 292
+
+2
+
+5074 |  |  | NEW | PL 292 | 2
+
+5074
+
+NEW
+
+PL 292
+
+2
+
+5075 |  |  | NEW | PL 292 | 2
+
+5075
+
+NEW
+
+PL 292
+
+2
+
+5076 |  |  | NEW | PL 292 | 2
+
+5076
+
+NEW
+
+PL 292
+
+2
+
+5077 NEW PL 292 2 5078 NEW PL 292 2 5079 NEW PL 292 2 5080 NEW PL 292 2 6451-A NEW PL 113 24 6452 1 AMD PL 113 25 6453 3 A AMD PL 113 26 6453 6 AMD PL 113 27 6454 1 F AMD PL 113 28 6454 1 H AMD PL 113 28 6454 1 I AMD PL 113 28 6454 4 AMD PL 113 29 6603 1 H AMD PL 256 R1 Revisor of Statutes Homepage Laws of Maine Search Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+
+5077 |  |  | NEW | PL 292 | 2
+
+5077
+
+NEW
+
+PL 292
+
+2
+
+5078 |  |  | NEW | PL 292 | 2
+
+5078
+
+NEW
+
+PL 292
+
+2
+
+5079 |  |  | NEW | PL 292 | 2
+
+5079
+
+NEW
+
+PL 292
+
+2
+
+5080 |  |  | NEW | PL 292 | 2
+
+5080
+
+NEW
+
+PL 292
+
+2
+
+6451-A |  |  | NEW | PL 113 | 24
+
+6451-A
+
+NEW
+
+PL 113
+
+24
+
+6452 | 1 |  | AMD | PL 113 | 25
+
+6452
+
+1
+
+AMD
+
+PL 113
+
+25
+
+6453 | 3 | A | AMD | PL 113 | 26
+
+6453
+
+3
+
+A
+
+AMD
+
+PL 113
+
+26
+
+6453 | 6 |  | AMD | PL 113 | 27
+
+6453
+
+6
+
+AMD
+
+PL 113
+
+27
+
+6454 | 1 | F | AMD | PL 113 | 28
+
+6454
+
+1
+
+F
+
+AMD
+
+PL 113
+
+28
+
+6454 | 1 | H | AMD | PL 113 | 28
+
+6454
+
+1
+
+H
+
+AMD
+
+PL 113
+
+28
+
+6454 | 1 | I | AMD | PL 113 | 28
+
+6454
+
+1
+
+I
+
+AMD
+
+PL 113
+
+28
+
+6454 | 4 |  | AMD | PL 113 | 29
+
+6454
+
+4
+
+AMD
+
+PL 113
+
+29
+
+6603 | 1 | H | AMD | PL 256 | R1
+
+6603
+
+1
+
+H
+
+AMD
+
+PL 256
+
+R1
+
+Revisor of Statutes Homepage | Laws of Maine | Search | Maine Legislature
+
+About the 1999 Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
