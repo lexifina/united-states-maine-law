@@ -1,0 +1,31 @@
+### RESOLVES OF MAINE Second Regular Session of the 120th
+
+CHAPTER 108 S.P. 805 - L.D. 2168
+
+Resolve, Authorizing Certain Land Transactions by the Department of Conservation, Bureau of Parks and Lands
+
+Preamble. Whereas, the Constitution of Maine, Article IX, Section 23 requires that real estate held by the State for conservation purposes may not be reduced or its uses substantially altered except on the vote of 2/3 of all members elected to each House; and
+
+Whereas, the real estate authorized for conveyance by this resolve is under the designations described in the Maine Revised Statutes, Title 12, section 598-A; and
+
+Whereas, the Director of the Bureau of Parks and Lands within the Department of Conservation may sell or exchange lands with the approval of the Legislature in accordance with the Maine Revised Statutes, Title 12, sections 1837 and 1851; now, therefore, be it
+
+Sec. 1. Director of Bureau of Parks and Lands authorized to sell or convey certain real estate. Resolved: That the Director of the Bureau of Parks and Lands within the Department of Conservation may by quitclaim deed convey the following properties on such terms and conditions as the director may direct:
+
+1. A certain lot or parcel of land in Eagle Lake to be conveyed by the Bureau of Parks and Lands to the Inhabitants of the Town of Eagle Lake bounded and described as follows: Commencing at the southeast corner of those premises conveyed by Quitclaim Deed dated April 16, 1993 from Peoples Heritage Savings Bank to the State of Maine and recorded in the Northern District of the Aroostook County Registry of Deeds in Book 902, Page 238, said point being in the centerline of the Camp Road, so-called, at an iron pin, said point being also designated as "October 13, 1992 5/8"X 34" rebar & cap set"; thence in a generally easterly and northeasterly direction along the centerline of said Camp Road to a point in the centerline of said road which is thirty (30) feet, more or less, on a course south forty degrees thirty one minutes west of an iron pin in the southwesterly corner of the property formerly of Oran and Cecile P. Gagnon; thence on a course north forty degrees thirty one minutes east thirty (30) feet, more or less to the iron pin in the southwesterly corner of the property formerly of Oran and Cecile P. Gagnon; thence in a westerly and southwesterly direction maintaining a course parallel and always thirty feet distant from the center line of the above named Camp Road to a point in the westerly line of the subject property; thence south two degrees 25 minutes 30 seconds west 30 feet to the point of beginning, together with any and all rights to a strip of land 3 rods in width presently known as "camp road" extending southeasterly from the public road known as Sly Brook Road to the dwelling line between the town of Eagle Lake and Township 16 to Range 6.
+
+Said conveyance to be contingent upon the voters of the Town of Eagle Lake accepting said "camp road" as a public way, and provided further that in the event the said "camp road" is ever discontinued or abandoned by the Town of Eagle Lake, then an easement to be at all times and for all purposes be conveyed to the State and any and all rights conveyed by the State pursuant to this resolve shall revert to the State. Meaning and intending to convey a portion of those premises as described in the deed dated April 16, 1993 from Peoples Heritage Savings Bank to the State of Maine, recorded in the Aroostook County Registry of Deeds in Book 902, Page 238. See also, "Survey Plan for Roland and Emelda Toussaint and Bryan J. and Linda C. Harper as revised October 21, 1992 for Peoples Heritage Savings Bank" by Michael P. Cyr, P.L.S. 1255, File No. ELTOUSST (One E.L.).
+
+2. A certain lot or parcel of land in Eagle Lake to be conveyed in fee by the Bureau of Parks and Lands to Gordon and Juliette Bragdon, husband and wife, of RR 1, Box 1093-A, Eagle Lake, Maine 04739, said lot to be encumbered by an easement to be conveyed by the Bureau of Parks and Lands to Bertrand and Rita Collin, husband and wife, of 160 Stonedge Drive, Newington, Connecticut 06111; said lot to enclose the existing septic system shared jointly by Gordon and Juliette Bragdon and Bertrand and Rita Collin; said lot or parcel of land being on the northerly side of the Sly Brook Road Extension, so-called, and being opposite and across from the lands of said Bragdon and Collin and containing 1 acre, more or less. See deed from Roland and Emelda Toussaint to Gordon and Juliette Bragdon, dated June 12, 1968 and recorded in the Aroostook County Registry of Deeds, Northern Division, Book 362, Page 272. This conveyance is subject to the restriction that the parcel is to be used primarily for a septic system for the benefit of those residences of said Bragdons and Collins and their respective heirs and assigns and that all commercial or industrial uses as well as structures used for occupancy are prohibited.
+
+Said easement is to be conveyed to Bertrand and Rita Collin for their use and maintenance of the septic system that serves their property as described in a deed from Donald and Dorothy Gagnon to Bertrand and Rita Collin, dated December 7, 1987 and recorded in the Aroostook County Registry of Deeds in Book 731, Page 320, and the said property of Gordon and Juliette Bragdon. The above conveyances to Gordon and Juliette Bragdon in fee and to Bertrand and Rita Collin of an easement are to be conveyed at appraised fair market value.
+
+3. A certain lot or parcel of land, being a portion of the Codyville Public Lot, in Codyville, to be conveyed for $1.00 and other valuable consideration by the Bureau of Parks and Lands to Raymond E. and Lois J. Harvie, husband and wife, of 93 Norma Avenue, Weymouth, Massachusetts 02188, said lot or parcel being 5.4 acres, more or less, and located on the northerly side of Route 6 in the Town of Codyville, Washington County. Said conveyance to be in exchange for a release of any and all claims against the State of Maine by Raymond E. and Lois J. Harvie concerning title to the Codyville Public Lot.
+
+Effective July 25, 2002, unless otherwise indicated.
+
+Revisor of Statutes Homepage | Subject Index | Search | 120th Laws of Maine | Maine Legislature
+
+About the 2001 Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
