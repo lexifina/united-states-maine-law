@@ -1,43 +1,33 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 120th
+### RESOLVES First Regular Session of the 120th
 
-CHAPTER 55 S.P. 167 - L.D. 586
+CHAPTER 55 S.P. 283 - L.D. 994
 
-An Act to Clarify the Testing Process for the Licensing of Guides
+Resolve, to Provide a Process for Amending the Cost-sharing Method Used in School Administrative District No. 33
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Sec. 1. Commissioner of Education to develop alternative dispute resolution process for School Administrative District No. 33. Resolved: That the Commissioner of Education shall provide an alternative dispute resolution process for resolving the dispute between the representatives of St. Agatha and Frenchville in the 2-member district of School Administrative District No. 33 and amending the cost-sharing formula of the district. This process is meant to encourage, and not to substitute for, voluntary reconsideration of the method of sharing costs as provided in the Maine Revised Statutes, Title 20-A, section 1301, subsection 3; and be it further
 
-Whereas, the skills and expertise provided by licensed guides to their clientele ensure a high level of safety for the individual as well as the general public; and
+Sec. 2. Application; definition. Resolved: That this resolve applies to only reconsideration of the method of sharing the costs of operating the school administrative district, subject to the Maine Revised Statutes, Title 20-A, section 1301, between the 2 municipalities comprising School Administrative District No. 33. For the purposes of this resolve, the term "party" means a municipal representative chosen pursuant to Title 20-A, section 1301, subsection 3 to represent either St. Agatha or Frenchville; and be it further
 
-Whereas, the Department of Inland Fisheries and Wildlife staff are currently being diverted from other pressing duties to administer oral exams to guides; and
+Sec. 3. Notice; final negotiation; final offer. Resolved: That, within 15 calendar days following the last meeting of the parties, either party may notify the Commissioner of Education that it believes that a change in the method of sharing the costs of operating the district will not be approved pursuant to the Maine Revised Statutes, Title 20-A, section 1301, subsection 3, paragraph C. All reconsideration of amending the cost-sharing formula of the district must cease and each party shall submit in writing to the Commissioner of Education a final offer consisting, at a minimum, of the party's final offer, a draft of the proposed method of sharing the costs of operating the district and any other pertinent material. The Commissioner of Education shall provide copies of each party's written final offer to the arbitrator selected pursuant to section 4 of this resolve; and be it further
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+Sec. 4. Selection of arbitrator. Resolved: That, not later than 45 calendar days following the last meeting of the parties, the Commissioner of Education or the commissioner's representative shall meet with the parties and shall present a list with the names of 3 proposed neutral arbitrators. Each party may strike from the list one name peremptorily. The parties shall strike names alternately and the party entitled to strike the first name must be chosen by lot. The one name remaining after each party has struck one name is the arbitrator. The district is responsible for compensating the arbitrator and for any reasonable expenses incurred by the arbitrator in fulfilling the powers described in section 5 of this resolve; and be it further
 
-Be it enacted by the People of the State of Maine as follows:
+Sec. 5. Powers of arbitrator. Resolved: That the powers of the arbitrator are as follows.
 
-Sec. 1. 12 MRSA §7313, sub-§6, as amended by PL 1997, c. 432, §35, is repealed and the following enacted in its place:
+1. The arbitrator may hold hearings and administer oaths, examine witnesses and documents, take testimony and receive evidence and issue subpoenas to compel the attendance of witnesses and the production of records. The arbitrator may petition the District Court to enforce its order compelling the attendance of witnesses and the production of records.
 
-6. Oral examination. If an oral examination is administered, the exam must be conducted by at least 2 trained examiners designated pursuant to section 7320, subsection 2, paragraph D who are approved by the commissioner or members of the Advisory Board for the Licensing of Guides.
+2. The arbitrator may at no time engage in an effort to mediate or otherwise settle the dispute in any manner other than that prescribed in this section.
 
-Sec. 2. 12 MRSA §7320, as amended by PL 1995, c. 667, Pt. A, §26, is further amended to read:
+3. Not later than 90 days following the last meeting of the parties, the arbitrator shall choose the final offer of one party. The contractual language for that offer, submitted pursuant to section 3 of this resolve, must be prepared in a written proposal to change the method of sharing the costs of the district, which must be presented to the parties; and be it further
 
-§7320. Advisory board
+Sec. 6. Effect of final offer selected by arbitrator; district referendum. Resolved: That the final offer selected by the arbitrator presented to the parties pursuant to section 5 of this resolve is not binding on the parties unless it is approved by a majority vote of the district pursuant to the Maine Revised Statutes, Title 20-A, section 1301, subsection 3, paragraph D. Notwithstanding Title 20-A, section 1301, subsection 3, paragraph C, the final offer selected by the arbitrator must be presented to the voters of the 2 municipalities at a district meeting pursuant to Title 20-A, section 1301, subsection 3, paragraph D; and be it further
 
-1. Members. The Advisory Board for the Licensing of Guides, established by Title 5, section 12004-I, subsection 23, shall consist consists of the following 7 8 members:
+Sec. 7. State Board of Education to review effectiveness of alternative dispute resolution process used by School Administrative District No. 33. Resolved: That the State Board of Education shall review the alternative dispute resolution process implemented to resolve the dispute between the representatives of St. Agatha and Frenchville in the 2-member district of School Administrative District No. 33 and related to amending the cost-sharing formula of the district. Within 180 calendar days following the district referendum on the proposed amendment to the method of sharing costs in the district, the State Board of Education shall review the process and evaluate the potential for alternative dispute resolution processes by encouraging 2-member districts to resolve disputes to reconsider the method of sharing costs as provided in the Maine Revised Statutes, Title 20-A, section 1301, subsection 3. The State Board of Education shall report its findings and any recommendations to the Joint Standing Committee on Education and Cultural Affairs by April 15, 2002. The committee may report out legislation regarding the alternative dispute resolution process to the Second Regular Session of the 120th Legislature.
 
-A. One subordinate officer of the department designated by the commissioner; B. Two wardens of the department; and C. Four representatives of the public, with no more than 3 holding a license under this subchapter, to be appointed by the Governor for a term of 3 years to reflect a wide diversity of guiding experience. At least 2 members shall must be chosen for their expertise in outdoor recreation. The public members shall must be compensated as provided in Title 5, chapter 379 . ; and D. One marine patrol officer of the Department of Marine Resources.
-
-2. Duties. The board has the following duties:
-
-A. To provide advice and consent regarding rules proposed by the commissioner; B. At the request of the commissioner, to conduct oral examinations of applicants for guide licenses; and C. To advise the commissioner on granting and revoking guide licenses . ; and D. At the board's discretion, to designate examiners for the purpose of conducting oral examinations pursuant to section 7313, subsection 6. Examiners must be selected from active or retired members of the Bureau of Warden Service, current or former advisory board members, active or retired members of the marine patrol or currently licensed Maine guides. Designated examiners are entitled to compensation under the same provisions as the advisory board.
-
-3. Quorum. Five members of the board constitute a quorum.
-
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
-
-Effective April 12, 2001.
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
-About the 2001 Laws Of Maine
+About the 120th Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
