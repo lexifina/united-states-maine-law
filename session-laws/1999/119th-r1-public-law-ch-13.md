@@ -1,8 +1,18 @@
-### PUBLIC LAWS OF MAINE Second Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-PART O
+CHAPTER 13
 
-Sec. O-1. Legislative intent and authorization. It is the intent and authorization of the Legislature that the balance of funds held in the accounts of the Maine Sludge and Residuals Research Foundation, as established in the Maine Revised Statutes, Title 38, chapter 13-C, be transferred to the BioResource Engineering Department, University of Maine at Orono, to be used under the General Policy for State/University Cooperative Projects for the University - Department of Environmental Protection Cooperative Project "Characterizing Flow of Effluent and Movement of Nutrients from Stockpiled Biosolids."
+H.P. 544 - L.D. 765
+
+An Act to Make Materiality a Jury Issue Relative to the Crime of Perjury
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 17-A MRSA §451, sub-§2, as enacted by PL 1975, c. 499, §1, is amended to read:
+
+2. Whether a statement is material is a question of law to be determined by the court. In a prosecution under subsection 1, paragraph B, it need not be alleged or proved which of the statements is false but only that one or the other was false and not believed by the defendant person to be true.
+
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
