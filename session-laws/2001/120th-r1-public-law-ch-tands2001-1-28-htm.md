@@ -1,0 +1,719 @@
+### Title & Section Cross-Reference to the 2001 Laws of Maine First Regular Session of the 120th Legislature
+
+TITLE 25
+
+§ Sub-§ ¶ Effect Chap. § of Law 1505-A NEW PL 439 XXXX1 1511 AFF PL 290 3 1511 NEW PL 290 1 1512 AFF PL 290 3 1512 NEW PL 290 1 1513 AFF PL 290 3 1513 NEW PL 290 1 1514 AFF PL 290 3 1514 NEW PL 290 1 1515 AFF PL 290 3 1515 NEW PL 290 1 1521 NEW PL 439 QQQQ1 1541 3 A NEW PL 372 1 1541 3 B NEW PL 372 1 1541 9 NEW PL 372 2 1542-A 1 G AMD PL 52 4 1542-A 1 H AMD PL 52 5 1542-A 1 I NEW PL 52 6 1542-A 3 H NEW PL 52 7 1542-A 4 AMD PL 52 8 1544 2nd AMD PL 399 6 1574 1 AMD PL 325 1 1574 2 AMD PL 325 2 1574 3 RP PL 325 3 1574 4 AMD PL 325 4 1574 5 NEW PL 325 5 1611 NEW PL 439 CCCCC4 1612 NEW PL 439 CCCCC4 1701 NEW PL 372 3 1702 NEW PL 372 3 1703 NEW PL 372 3 1704 NEW PL 372 3 1705 NEW PL 372 3 1706 NEW PL 372 3 1707 NEW PL 372 3 1708 NEW PL 372 3 1709 NEW PL 372 3 1710 NEW PL 372 3 1711 NEW PL 372 3 2001 6 AMD PL 459 1 2001 7 NEW PL 459 2 2006 COR RR 2 28 2403 NEW PL 439 BBBBB1 2453 1st AMD PL 31 1 2476 3 AMD PL 343 5 2476 3 AFF PL 437 6,8 2476 3 AMD PL 437 5 2804-D AMD PL 386 6 2916 NEW PL 309 1 2921 10 NEW PL 53 1 2921 11 NEW PL 53 1 2926 2 B AMD PL 439 EEEE3 2926 2 F AMD PL 439 EEEE3 2926 2 H AMD PL 439 EEEE3 2926 2 I AMD PL 439 EEEE3 2926 2 J NEW PL 439 EEEE4 2926 5 NEW PL 439 EEEE5 2926 6 NEW PL 439 EEEE5 2927 1-B AMD PL 439 EEEE6 2927 2-B AMD PL 439 EEEE7 2933 NEW PL 53 2 Revisor of Statutes Homepage Laws of Maine Search Maine Legislature About the 2001 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+
+§ | Sub-§ | ¶ | Effect | Chap. | § of Law
+
+§
+
+Sub-§
+
+¶
+
+Effect
+
+Chap.
+
+§ of Law
+
+1505-A |  |  | NEW | PL 439 | XXXX1
+
+1505-A
+
+NEW
+
+PL 439
+
+XXXX1
+
+1511 |  |  | AFF | PL 290 | 3
+
+1511
+
+AFF
+
+PL 290
+
+3
+
+1511 |  |  | NEW | PL 290 | 1
+
+1511
+
+NEW
+
+PL 290
+
+1
+
+1512 |  |  | AFF | PL 290 | 3
+
+1512
+
+AFF
+
+PL 290
+
+3
+
+1512 |  |  | NEW | PL 290 | 1
+
+1512
+
+NEW
+
+PL 290
+
+1
+
+1513 |  |  | AFF | PL 290 | 3
+
+1513
+
+AFF
+
+PL 290
+
+3
+
+1513 |  |  | NEW | PL 290 | 1
+
+1513
+
+NEW
+
+PL 290
+
+1
+
+1514 |  |  | AFF | PL 290 | 3
+
+1514
+
+AFF
+
+PL 290
+
+3
+
+1514 |  |  | NEW | PL 290 | 1
+
+1514
+
+NEW
+
+PL 290
+
+1
+
+1515 |  |  | AFF | PL 290 | 3
+
+1515
+
+AFF
+
+PL 290
+
+3
+
+1515 |  |  | NEW | PL 290 | 1
+
+1515
+
+NEW
+
+PL 290
+
+1
+
+1521 |  |  | NEW | PL 439 | QQQQ1
+
+1521
+
+NEW
+
+PL 439
+
+QQQQ1
+
+1541 | 3 | A | NEW | PL 372 | 1
+
+1541
+
+3
+
+A
+
+NEW
+
+PL 372
+
+1
+
+1541 | 3 | B | NEW | PL 372 | 1
+
+1541
+
+3
+
+B
+
+NEW
+
+PL 372
+
+1
+
+1541 | 9 |  | NEW | PL 372 | 2
+
+1541
+
+9
+
+NEW
+
+PL 372
+
+2
+
+1542-A | 1 | G | AMD | PL 52 | 4
+
+1542-A
+
+1
+
+G
+
+AMD
+
+PL 52
+
+4
+
+1542-A | 1 | H | AMD | PL 52 | 5
+
+1542-A
+
+1
+
+H
+
+AMD
+
+PL 52
+
+5
+
+1542-A | 1 | I | NEW | PL 52 | 6
+
+1542-A
+
+1
+
+I
+
+NEW
+
+PL 52
+
+6
+
+1542-A | 3 | H | NEW | PL 52 | 7
+
+1542-A
+
+3
+
+H
+
+NEW
+
+PL 52
+
+7
+
+1542-A | 4 |  | AMD | PL 52 | 8
+
+1542-A
+
+4
+
+AMD
+
+PL 52
+
+8
+
+1544 |  | 2nd | AMD | PL 399 | 6
+
+1544
+
+2nd
+
+AMD
+
+PL 399
+
+6
+
+1574 | 1 |  | AMD | PL 325 | 1
+
+1574
+
+1
+
+AMD
+
+PL 325
+
+1
+
+1574 | 2 |  | AMD | PL 325 | 2
+
+1574
+
+2
+
+AMD
+
+PL 325
+
+2
+
+1574 | 3 |  | RP | PL 325 | 3
+
+1574
+
+3
+
+RP
+
+PL 325
+
+3
+
+1574 | 4 |  | AMD | PL 325 | 4
+
+1574
+
+4
+
+AMD
+
+PL 325
+
+4
+
+1574 | 5 |  | NEW | PL 325 | 5
+
+1574
+
+5
+
+NEW
+
+PL 325
+
+5
+
+1611 |  |  | NEW | PL 439 | CCCCC4
+
+1611
+
+NEW
+
+PL 439
+
+CCCCC4
+
+1612 |  |  | NEW | PL 439 | CCCCC4
+
+1612
+
+NEW
+
+PL 439
+
+CCCCC4
+
+1701 |  |  | NEW | PL 372 | 3
+
+1701
+
+NEW
+
+PL 372
+
+3
+
+1702 |  |  | NEW | PL 372 | 3
+
+1702
+
+NEW
+
+PL 372
+
+3
+
+1703 |  |  | NEW | PL 372 | 3
+
+1703
+
+NEW
+
+PL 372
+
+3
+
+1704 |  |  | NEW | PL 372 | 3
+
+1704
+
+NEW
+
+PL 372
+
+3
+
+1705 |  |  | NEW | PL 372 | 3
+
+1705
+
+NEW
+
+PL 372
+
+3
+
+1706 |  |  | NEW | PL 372 | 3
+
+1706
+
+NEW
+
+PL 372
+
+3
+
+1707 |  |  | NEW | PL 372 | 3
+
+1707
+
+NEW
+
+PL 372
+
+3
+
+1708 |  |  | NEW | PL 372 | 3
+
+1708
+
+NEW
+
+PL 372
+
+3
+
+1709 |  |  | NEW | PL 372 | 3
+
+1709
+
+NEW
+
+PL 372
+
+3
+
+1710 |  |  | NEW | PL 372 | 3
+
+1710
+
+NEW
+
+PL 372
+
+3
+
+1711 |  |  | NEW | PL 372 | 3
+
+1711
+
+NEW
+
+PL 372
+
+3
+
+2001 | 6 |  | AMD | PL 459 | 1
+
+2001
+
+6
+
+AMD
+
+PL 459
+
+1
+
+2001 | 7 |  | NEW | PL 459 | 2
+
+2001
+
+7
+
+NEW
+
+PL 459
+
+2
+
+2006 |  |  | COR | RR 2 | 28
+
+2006
+
+COR
+
+RR 2
+
+28
+
+2403 |  |  | NEW | PL 439 | BBBBB1
+
+2403
+
+NEW
+
+PL 439
+
+BBBBB1
+
+2453 |  | 1st | AMD | PL 31 | 1
+
+2453
+
+1st
+
+AMD
+
+PL 31
+
+1
+
+2476 | 3 |  | AMD | PL 343 | 5
+
+2476
+
+3
+
+AMD
+
+PL 343
+
+5
+
+2476 | 3 |  | AFF | PL 437 | 6,8
+
+2476
+
+3
+
+AFF
+
+PL 437
+
+6,8
+
+2476 | 3 |  | AMD | PL 437 | 5
+
+2476
+
+3
+
+AMD
+
+PL 437
+
+5
+
+2804-D |  |  | AMD | PL 386 | 6
+
+2804-D
+
+AMD
+
+PL 386
+
+6
+
+2916 |  |  | NEW | PL 309 | 1
+
+2916
+
+NEW
+
+PL 309
+
+1
+
+2921 | 10 |  | NEW | PL 53 | 1
+
+2921
+
+10
+
+NEW
+
+PL 53
+
+1
+
+2921 | 11 |  | NEW | PL 53 | 1
+
+2921
+
+11
+
+NEW
+
+PL 53
+
+1
+
+2926 | 2 | B | AMD | PL 439 | EEEE3
+
+2926
+
+2
+
+B
+
+AMD
+
+PL 439
+
+EEEE3
+
+2926 | 2 | F | AMD | PL 439 | EEEE3
+
+2926
+
+2
+
+F
+
+AMD
+
+PL 439
+
+EEEE3
+
+2926 | 2 | H | AMD | PL 439 | EEEE3
+
+2926
+
+2
+
+H
+
+AMD
+
+PL 439
+
+EEEE3
+
+2926 | 2 | I | AMD | PL 439 | EEEE3
+
+2926
+
+2
+
+I
+
+AMD
+
+PL 439
+
+EEEE3
+
+2926 | 2 | J | NEW | PL 439 | EEEE4
+
+2926
+
+2
+
+J
+
+NEW
+
+PL 439
+
+EEEE4
+
+2926 | 5 |  | NEW | PL 439 | EEEE5
+
+2926
+
+5
+
+NEW
+
+PL 439
+
+EEEE5
+
+2926 | 6 |  | NEW | PL 439 | EEEE5
+
+2926
+
+6
+
+NEW
+
+PL 439
+
+EEEE5
+
+2927 | 1-B |  | AMD | PL 439 | EEEE6
+
+2927
+
+1-B
+
+AMD
+
+PL 439
+
+EEEE6
+
+2927 | 2-B |  | AMD | PL 439 | EEEE7
+
+2927
+
+2-B
+
+AMD
+
+PL 439
+
+EEEE7
+
+2933 |  |  | NEW | PL 53 | 2
+
+2933
+
+NEW
+
+PL 53
+
+2
+
+Revisor of Statutes Homepage | Laws of Maine | Search | Maine Legislature
+
+About the 2001 Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
