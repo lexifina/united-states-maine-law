@@ -1,48 +1,10 @@
-### PRIVATE & SPECIAL LAWS First Regular Session of the 120th
+### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-CHAPTER 4 H.P. 25 - L.D. 25
+PART E
 
-An Act to Establish the Administrative Operating Budget for the Maine State Retirement System for the Fiscal Year Ending June 30, 2002
+Sec. E-1. PL 1999, c. 401, Pt. E, §5, as amended by PL 1999, c. 731, Pt. F, §4, is further amended to read:
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
-
-Whereas, the 90-day period may not terminate until after the beginning of the next fiscal year; and
-
-Whereas, certain obligations and expenses incident to the operation of the Maine State Retirement System will become due and payable before the 90-day period may terminate; and
-
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
-
-Be it enacted by the People of the State of Maine as follows:
-
-Sec. 1. Allocation of funds. Administrative operating expenses of the Maine State Retirement System for the fiscal year ending June 30, 2002 must be paid from the retirement system's Expense Fund in accordance with the following schedule.
-
-2001-02
-
-MAINE STATE RETIREMENT SYSTEM
-
-Personal Services $6,292,676 All Other 2,760,570
-
-MAINE STATE RETIREMENT SYSTEM __________ TOTAL ALLOCATIONS $9,053,246
-
-Sec. 2. Attribution of costs. The expenses identified in section 1 are attributed as follows.
-
-2001-02
-
-MAINE STATE RETIREMENT SYSTEM
-
-General Fund $5,839,344 Non-General Fund 1,484,732 Participating Local District and Other 1,729,170
-
-MAINE STATE RETIREMENT SYSTEM __________ TOTAL ATTRIBUTIONS $9,053,246
-
-Sec. 3. Transfers of allocations; year-end balances. Transfers of allocations and carry-forwards of unexpended balances must be carried out in accordance with the Maine Revised Statutes, Title 5, section 17103, subsection 13.
-
-Sec. 4. Collective bargaining agreements approval. The allocations made in section 1 and the attributions made in section 2 include the amounts required to fund the collective bargaining agreements approved in Private and Special Law 1999, chapter 69.
-
-Sec. 5. Authorization to expend retirement system reserve administrative operating funds. Of the amount authorized to be expended in section 1 for the administrative costs of the retirement system, $400,000 must be provided from the system's reserve administrative operating funds.
-
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect July 1, 2001.
-
-Effective July 1, 2001.
+Sec. E-5. Position authorization. Notwithstanding any other provision of law, the Department of Administrative and Financial Services, Bureau of the Budget is authorized to establish one 2 limited-period Senior Budget Analyst position positions for backup for an existing position positions assigned full time to the design and implementation of the new Budget Management System and one limited-period Management Analyst II position to provide project management support to the Budget Management System project team . These positions must be funded from the Budget Management System project budget provided for in Public Law 1999, chapter 4 and must end on June 30, 2001 2002 .
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
