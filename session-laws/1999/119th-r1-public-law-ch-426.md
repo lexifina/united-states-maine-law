@@ -1,154 +1,168 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-PART NN
-
-Sec. NN-1. 5 MRSA §12004-I, sub-§7-C is enacted to read:
-
-7-C. Education Advisory Committee on Dental Education Not Authorized 20-A MRSA §12304 Sec. NN-2. 20-A MRSA c. 426 is enacted to read: CHAPTER 426 MAINE DENTAL EDUCATION AND RECRUITMENT §12301. Definitions As used in this chapter, unless the context otherwise indicates, the following terms have the following meanings. 1. Authority. "Authority" means the Finance Authority of Maine. 2. Chief executive officer. "Chief executive officer" means the Chief Executive Officer of the Finance Authority of Maine. 3. Maine resident. "Maine resident" means a person who has been a resident of the State for a minimum of 2 years at the time of the person's entry to dental school for purposes other than education, as determined by rule of the authority. In determining residency, the authority shall consider: A. Length of residence in the State for other than tuition purposes; B. Secondary school attended; C. Legal residence of parents; D. Place of voting registration, if registered to vote; E. Place where taxes are paid; and F. Other indicators established by the authority. 4. Underserved population area. "Underserved population area" means a population group or geographical area receiving insufficient oral health care, as determined by the Commissioner of Human Services and as defined in rules adopted by the Department of Human Services pursuant to section 12305. The rules must take into consideration factors that include, but are not limited to, family income levels, availability of dental care and percentage of families qualifying for Medicaid coverage. §12302. Maine Dental Education Loan Program 1. Establishment. The Maine Dental Education Loan Program, referred to in this chapter as the "program," is established. The authority shall administer the program. Under this program, beginning in fiscal year 2000-01 the chief executive officer shall award up to 3 loans or loan repayment agreements annually up to an aggregate of 12. As provided in subsection 3: A. Loans are available to Maine residents enrolled in a dental school; or B. A loan repayment agreement is available to a person who is eligible for licensure as a doctor of dental medicine in Maine and who has outstanding dental education loans. 2. Application process. Application must be made directly to the authority. 3. Eligibility. The following persons are eligible to participate in the program: A. Applicants under subsection 1, paragraph A who meet eligibility criteria established by rule of the authority, which at a minimum must require: (1) That the student be a Maine resident; (2) That the student be enrolled in a dental school; and (3) That priority be given to a student: (a) Who previously received a loan pursuant to this section; (b) Who exhibits financial need; and (c) Who demonstrates an interest in serving an underserved population area; and B. Applicants under subsection 1, paragraph B who meet eligibility criteria established by rule of the authority, which at a minimum must require: (1) That the applicant be eligible for licensure to practice dental medicine in Maine; (2) That the applicant have outstanding dental education loans; and (3) That the applicant be willing to serve an underserved population area. 4. Maximum amount. The maximum loan or loan repayment amount available to each participant is $20,000 per year for a period of up to 4 years. 5. Loan agreement; forgiveness. A student applying under subsection 1, paragraph A shall enter into a loan agreement as set out in this subsection. A. Upon completion of professional education, the student shall repay the loan in accordance with this paragraph. (1) A loan recipient who does not obtain loan forgiveness pursuant to subparagraph (2) shall repay the entire principal of the loan plus simple interest at a rate to be determined by rule of the authority. Interest does not begin to accrue until the loan recipient completes dental education. (2) A loan recipient who, upon conclusion of the recipient's professional education, including any fellowships, elects to serve as a practitioner of dental medicine in an underserved population area is forgiven 25% of the original outstanding indebtedness for each year of that practice. B. Loans must be repaid over a term no longer than 10 years, except that the chief executive officer may extend an individual's term as necessary to ensure repayment of the loan. Repayment must commence when the loan recipient completes, withdraws from or otherwise fails to continue dental education. C. A loan recipient serving an underserved population area pursuant to paragraph A, subparagraph (2) must serve all patients regardless of ability to pay through insurance or other payment source. 6. Loan repayment agreement. An applicant under subsection 1, paragraph B shall enter into a loan repayment agreement as set out in this subsection. A. An applicant will receive payment from the authority on the applicant's outstanding indebtedness for dental education at a rate of $20,000 per year of service for up to 4 years as long as the applicant continues to serve as a practitioner of dental medicine in an underserved population area. B. A person receiving loan repayment payments under this subsection must serve all patients regardless of ability to pay through insurance or other payment source. 7. Default. A loan recipient who agrees to practice in an underserved population area and who fails to complete the period of service required to pay off the loan is liable to the authority for an amount equal to the sum of the total amount paid by or on behalf of the authority to or on behalf of the recipient under the contract plus interest at a rate determined by the authority. Credit for practice in an underserved population area will be awarded for each consecutive 12-month period served. Exceptions may be made by the authority in accordance with subsection 8. A loan recipient may be granted permission to default without penalty from an agreement to serve in an underserved population area by petitioning the authority. Grounds for permission to default without penalty include, but are not limited to, catastrophic circumstances that prevent the recipient from remaining in an underserved population area for the required period of time. The recipient receives credit for the number of months served and the remaining financial obligation plus interest must be repaid to the authority in cash under the terms of the original agreement. 8. Deferments. Deferments on the repayment of a loan under the program may be granted for causes established by rule of the authority. Interest at a rate to be determined by rule of the authority must be assessed during the deferment. The student's total debt to the authority, including principal and interest, must be repaid either through return service or cash payments. The chief executive officer shall make determinations of deferment on a case-by-case basis. The decision of the chief executive officer is final. §12303. Nonlapsing fund 1. Fund created. A nonlapsing, interest-earning, revolving fund under the jurisdiction of the authority is created to carry out the purposes of this chapter. Any unexpended balance in the fund carries over for continued use under this chapter. The authority may receive, invest and expend, on behalf of the fund, money from gifts, grants, bequests and donations in addition to money appropriated or allocated by the State. Loan repayments under this chapter or other repayments to the authority must be invested by the authority, as provided by law, with the earned income to be added to the fund. Money received by the authority on behalf of the fund, except interest income, must be used for the designated purpose; interest income may be used for the designated purpose or to pay student financial assistance administrative costs incurred by the authority for the operation of the program. 2. Allocation of repayments. The authority may reallocate a portion of the annual loan repayments for the purpose of recruiting dentists for underserved population areas. That portion may be used: A. In accordance with criteria established by the authority, to encourage dentists to practice in underserved population areas; or B. To repay education loans for the dental education of licensed dentists to enable the dentists to practice in underserved population areas. §12304. Advisory Committee on Dental Education 1. Committee. The Advisory Committee on Dental Education, established pursuant to Title 5, section 12004-I, subsection 7-C, shall assist the chief executive officer in evaluating and improving the program. 2. Members. The Advisory Committee on Dental Education consists of: A. Ten voting members appointed by the President of the Senate and the Speaker of the House as follows: (1) One member appointed by the Speaker who represents a major statewide organization representing dentists; (2) One member appointed by the Speaker who represents a major statewide coalition dedicated to issues concerning ambulatory care; (3) One member appointed by the Speaker who represents a major statewide alliance dedicated to children's issues; (4) One member appointed by the Speaker who represents the Department of Human Services, Bureau of Health, Oral Health Program; (5) Two members of the House of Representatives appointed by the Speaker; (6) One member appointed by the President who represents a major statewide organization of consumers dedicated to the cause of affordable health care; (7) One member appointed by the President who represents a major statewide organization dedicated to ensuring equal justice; (8) One member appointed by the President who represents the Department of Human Services, Bureau of Medical Services; and (9) One Senator appointed by the President. The chief executive officer may submit recommendations for appointees under this paragraph to the President of the Senate and the Speaker of the House; and B. Two nonvoting members, one of whom represents the authority, appointed by the Speaker, and one of whom represents an office of primary health care appointed by the President. 3. Vacancies. In the case of a vacancy or resignation, an appointment must be made as for a new member to fill the vacancy until the expiration of the term. 4. Terms. The term of office for all appointees is 2 years. §12305. Rules The authority shall establish rules necessary to implement this chapter. The Commissioner of Human Services shall develop rules for determining under-served population areas. These rules must include a process for ensuring guaranteed access to dental care through technical assistance and site visits to participating providers. The rules authorized by this section must be adopted in accordance with Title 5, chapter 375, subchapter II. Rules adopted pursuant to this section are routine technical rules as defined in Title 5, chapter 375, subchapter II-A. Sec. NN-3. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Part. 2000-01 FINANCE AUTHORITY OF MAINE Maine Dental Education Loan Program All Other $60,000 Provides funds for loans to Maine residents enrolled in a school of dental education or to repay loan agreements for practicing doctors of dental medicine who practice in underserved population areas from amounts available in the Fund for a Healthy Maine. Sec. NN-4. Contingent effective date. This Part takes effect July 1, 2000 only if sufficient funds are available in the Fund for a Healthy Maine. Revisor of Statutes Homepage Subject Index Search Laws of Maine Maine Legislature About the 1999 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 (207) 287-1650 Fax: (207) 287-6468 Contact the Office of the Revisor of Statutes
-
-7-C. Education | Advisory Committee on Dental Education | Not Authorized | 20-A MRSA §12304
-
-7-C. Education
-
-Advisory Committee on Dental Education
-
-Not Authorized
-
-20-A MRSA §12304
-
-Sec. NN-2. 20-A MRSA c. 426 is enacted to read:
-
 CHAPTER 426
 
-MAINE DENTAL EDUCATION AND RECRUITMENT
+H.P. 510 - L.D. 717
 
-§12301. Definitions
+An Act to Amend the Election Laws
 
-As used in this chapter, unless the context otherwise indicates, the following terms have the following meanings.
+Be it enacted by the People of the State of Maine as follows:
 
-1. Authority. "Authority" means the Finance Authority of Maine.
+Sec. 1. 21-A MRSA §1, sub-§51, as enacted by PL 1985, c. 161, §6, is amended to read:
 
-2. Chief executive officer. "Chief executive officer" means the Chief Executive Officer of the Finance Authority of Maine.
+51. Write-in candidate. "Write-in candidate" means a person whose name does not appear on the ballot under the office designation to which a voter may wish to elect him the candidate and who has filed a declaration to be a write-in candidate pursuant to section 722-A .
 
-3. Maine resident. "Maine resident" means a person who has been a resident of the State for a minimum of 2 years at the time of the person's entry to dental school for purposes other than education, as determined by rule of the authority. In determining residency, the authority shall consider:
+Sec. 2. 21-A MRSA §101, first ¶, as amended by PL 1997, c. 436, §13, is repealed.
 
-A. Length of residence in the State for other than tuition purposes; B. Secondary school attended; C. Legal residence of parents; D. Place of voting registration, if registered to vote; E. Place where taxes are paid; and F. Other indicators established by the authority.
+Sec. 3. 21-A MRSA §101, sub-§2, as amended by PL 1997, c. 436, §15, is repealed and the following enacted in its place:
 
-4. Underserved population area. "Underserved population area" means a population group or geographical area receiving insufficient oral health care, as determined by the Commissioner of Human Services and as defined in rules adopted by the Department of Human Services pursuant to section 12305. The rules must take into consideration factors that include, but are not limited to, family income levels, availability of dental care and percentage of families qualifying for Medicaid coverage.
+2. Appointment. The municipal officers of each municipality shall appoint in writing a qualified registrar of voters by January 1st of each odd-numbered year. The registrar shall serve for 2 years and until a successor is appointed and sworn. The municipal clerk may be appointed to serve as registrar, but the term of the clerk has no effect on the term of the registrar.
 
-§12302. Maine Dental Education Loan Program
+Sec. 4. 21-A MRSA §103, sub-§2, as amended by PL 1995, c. 459, §7, is repealed.
 
-1. Establishment. The Maine Dental Education Loan Program, referred to in this chapter as the "program," is established. The authority shall administer the program. Under this program, beginning in fiscal year 2000-01 the chief executive officer shall award up to 3 loans or loan repayment agreements annually up to an aggregate of 12. As provided in subsection 3:
+Sec. 5. 21-A MRSA §103, sub-§6, as repealed and replaced by PL 1995, c. 459, §9, is amended to read:
 
-A. Loans are available to Maine residents enrolled in a dental school; or B. A loan repayment agreement is available to a person who is eligible for licensure as a doctor of dental medicine in Maine and who has outstanding dental education loans.
+6. Hours. Upon receipt of a complaint by a person aggrieved by the decision of the registrar, the chair of the registration appeals board shall immediately fix a time and place for the board to meet for a prompt hearing. After hearing, the board may affirm, modify or reverse the decision of the registrar of voters. The aggrieved person may appeal the decision of the board to the District Superior Court in accordance with Rule 80B of the Rules of Civil Procedure.
 
-2. Application process. Application must be made directly to the authority.
+Sec. 6. 21-A MRSA §121, sub-§1-A, as amended by PL 1997, c. 436, §22, is further amended to read:
 
-3. Eligibility. The following persons are eligible to participate in the program:
+1-A. Identification and proof. Registration applications taken by outside agencies must be transferred to the Secretary of State within 5 days of receipt. An applicant who attempts to register within 20 days of an election must be advised that the registrar might not receive the application before that election, but that the applicant may register in person before or on election day.
 
-A. Applicants under subsection 1, paragraph A who meet eligibility criteria established by rule of the authority, which at a minimum must require:
+Registration applications received by the Secretary of State from outside agencies 21 days or more before an election must be transferred to the appropriate registrar's office within 10 days of receipt. Registration applications received by the Secretary of State from outside agencies 20 days or less before an election must be transferred to the appropriate registrar's office within 5 days of receipt. Registration applications by mail or by a 3rd person must be received in the registrar's office by the close of business 10 on the 10th business days day before election day in order for persons to appear on the list of registered voters for that election. If the registrar's office is not open on that day, the registrar must accept applications by mail that are received on the next day the registrar's office is open.
 
-(1) That the student be a Maine resident;
+A person who registers during the 10 9 business days before election day or on election day shall register in person and show proof of identity and residency. If satisfactory proof of identity and residency can not be provided to the registrar or deputy, the person's name is placed on the voting list and the person casts a challenged ballot.
 
-(2) That the student be enrolled in a dental school; and
+Sec. 7. 21-A MRSA §129, sub-§2, ¶A, as amended by PL 1997, c. 436, §27, is further amended to read:
 
-(3) That priority be given to a student:
+A. In a municipality which that has more than one voting district, if a voter has changed the voter's address and votes absentee after the close of registration, the voter must send a written notice of the voter's new address along with the voter's absentee application notifying the board of registration registrar of the voter's new address. A certificate containing the voter's name and new address must be directed to the warden of the voter's new voting place to be attached to the incoming voting list on election day.
 
-(a) Who previously received a loan pursuant to this section;
+Sec. 8. 21-A MRSA §145, sub-§1, as amended by PL 1997, c. 436, §32, is further amended to read:
 
-(b) Who exhibits financial need; and
+1. Candidates for nomination by nomination petition. If enrolled, candidates for nomination by nomination petition must withdraw their enrollment by on or before March 1st of that election year.
 
-(c) Who demonstrates an interest in serving an underserved population area; and
+Sec. 9. 21-A MRSA §163, as amended by PL 1995, c. 459, §19, is further amended to read:
 
-B. Applicants under subsection 1, paragraph B who meet eligibility criteria established by rule of the authority, which at a minimum must require:
+§163. Appeal
 
-(1) That the applicant be eligible for licensure to practice dental medicine in Maine;
+In a town that does not have a registration appeals board, if a person is aggrieved by the decision of the registrar of voters to remove a name from the voting list or to refuse to place it on the voting list, the person may appeal in writing to the municipal officers of a municipality by filing a complaint. The municipal officers shall immediately fix a time and place for a prompt hearing. After hearing, the municipal officers may affirm, modify or reverse the decision of the registrar of voters. The aggrieved person may appeal the decision of the municipal officers to the District Superior Court in accordance with Rule 80B of the Rules of Civil Procedure.
 
-(2) That the applicant have outstanding dental education loans; and
+Sec. 10. 21-A MRSA §303, sub-§4, as enacted by PL 1985, c. 161, §6, is amended to read:
 
-(3) That the applicant be willing to serve an underserved population area.
+4. Municipal caucuses. The proposed party must conduct municipal caucuses in at least one municipality in each of the 16 counties during that election year as prescribed in Article II. The chairman chair of the municipal committee or a resident voter in the municipality must file a copy of the notice required by section 311, subsection 3 with the Secretary of State, before 5 p.m. on April 15th March 20th .
 
-4. Maximum amount. The maximum loan or loan repayment amount available to each participant is $20,000 per year for a period of up to 4 years.
+Sec. 11. 21-A MRSA §353, as amended by PL 1995, c. 459, §25, is further amended to read:
 
-5. Loan agreement; forgiveness. A student applying under subsection 1, paragraph A shall enter into a loan agreement as set out in this subsection.
+§353. Qualification of candidate for nomination by petition
 
-A. Upon completion of professional education, the student shall repay the loan in accordance with this paragraph.
+A person who seeks nomination by petition qualifies by filing a nomination petition and consent as provided in sections 354 and 355. If enrolled, the person must also withdraw enrollment in a party prior to on or before March 1st to be eligible to file a petition as a candidate in that election year, as provided in section 145. The registrar, or clerk at the request or upon the absence of the registrar, in the candidate's municipality of residence must certify to that fact on the petition.
 
-(1) A loan recipient who does not obtain loan forgiveness pursuant to subparagraph (2) shall repay the entire principal of the loan plus simple interest at a rate to be determined by rule of the authority.
+Sec. 12. 21-A MRSA §355, sub-§3, as amended by PL 1997, c. 436, §51, is further amended to read:
 
-Interest does not begin to accrue until the loan recipient completes dental education.
+3. Qualifications declared. The consent must contain a declaration of the candidate's place of residence and the fact that the candidate has not been enrolled in a party qualified to participate in a primary or general election as of on or before March 1st of that election year and that the candidate meets the qualifications of the office the candidate seeks. The candidate must verify by oath or affirmation before a notary public or other person authorized by law to administer oaths or affirmations that the declaration is true. If, pursuant to the challenge procedures in section 356, any part of the declaration is found to be false by the Secretary of State, the consent and the nomination petition are void.
 
-(2) A loan recipient who, upon conclusion of the recipient's professional education, including any fellowships, elects to serve as a practitioner of dental medicine in an underserved population area is forgiven 25% of the original outstanding indebtedness for each year of that practice.
+A. Candidates for the office of county charter commission need not verify by oath or affirmation that they are not enrolled in a party.
 
-B. Loans must be repaid over a term no longer than 10 years, except that the chief executive officer may extend an individual's term as necessary to ensure repayment of the loan. Repayment must commence when the loan recipient completes, withdraws from or otherwise fails to continue dental education. C. A loan recipient serving an underserved population area pursuant to paragraph A, subparagraph (2) must serve all patients regardless of ability to pay through insurance or other payment source.
+Sec. 13. 21-A MRSA §371, first ¶, as enacted by PL 1985, c. 161, §6, is amended to read:
 
-6. Loan repayment agreement. An applicant under subsection 1, paragraph B shall enter into a loan repayment agreement as set out in this subsection.
+If a candidate for nomination dies, withdraws at least 60 days before the primary or becomes disqualified after having filed his the candidate's primary petition, so that a party has fewer candidates than there are offices to be filled, the vacancy may be filled as follows by a political committee pursuant to section 363 . The Secretary of State shall notify the Governor who shall issue a proclamation of vacancy pursuant to section 362.
 
-A. An applicant will receive payment from the authority on the applicant's outstanding indebtedness for dental education at a rate of $20,000 per year of service for up to 4 years as long as the applicant continues to serve as a practitioner of dental medicine in an underserved population area. B. A person receiving loan repayment payments under this subsection must serve all patients regardless of ability to pay through insurance or other payment source.
+Sec. 14. 21-A MRSA §371, sub-§§1 and 2, as enacted by PL 1985, c. 161, §6, are repealed.
 
-7. Default. A loan recipient who agrees to practice in an underserved population area and who fails to complete the period of service required to pay off the loan is liable to the authority for an amount equal to the sum of the total amount paid by or on behalf of the authority to or on behalf of the recipient under the contract plus interest at a rate determined by the authority. Credit for practice in an underserved population area will be awarded for each consecutive 12-month period served. Exceptions may be made by the authority in accordance with subsection 8.
+Sec. 15. 21-A MRSA §375, sub-§2, as enacted by PL 1985, c. 161, §6, is amended to read:
 
-A loan recipient may be granted permission to default without penalty from an agreement to serve in an underserved population area by petitioning the authority. Grounds for permission to default without penalty include, but are not limited to, catastrophic circumstances that prevent the recipient from remaining in an underserved population area for the required period of time. The recipient receives credit for the number of months served and the remaining financial obligation plus interest must be repaid to the authority in cash under the terms of the original agreement.
+2. Candidate for Vice President; death; withdrawal; disqualification. If a candidate for Vice President who has been nominated by petition under section 354, subsection 1, paragraph B, dies, withdraws at least 60 days before the election or becomes disqualified, the vacancy may be filled by a new vice-presidential candidate, if the following conditions are met:
 
-8. Deferments. Deferments on the repayment of a loan under the program may be granted for causes established by rule of the authority. Interest at a rate to be determined by rule of the authority must be assessed during the deferment. The student's total debt to the authority, including principal and interest, must be repaid either through return service or cash payments. The chief executive officer shall make determinations of deferment on a case-by-case basis. The decision of the chief executive officer is final.
+A. Written resignation is filed with the Secretary of State by the previous vice-presidential candidate, if the mental and physical condition of the candidate allows; B. Written consent is filed with the Secretary of State by the new vice-presidential candidate; C. Written acceptance of the new vice-presidential candidate is filed with the Secretary of State by the presidential candidate; and D. Written acceptance of the new vice-presidential candidate is filed with the Secretary of State by each of the presidential electors.
 
-§12303. Nonlapsing fund
+Sec. 16. 21-A MRSA §384, sub-§1, as enacted by PL 1985, c. 161, §6, is repealed.
 
-1. Fund created. A nonlapsing, interest-earning, revolving fund under the jurisdiction of the authority is created to carry out the purposes of this chapter. Any unexpended balance in the fund carries over for continued use under this chapter. The authority may receive, invest and expend, on behalf of the fund, money from gifts, grants, bequests and donations in addition to money appropriated or allocated by the State. Loan repayments under this chapter or other repayments to the authority must be invested by the authority, as provided by law, with the earned income to be added to the fund. Money received by the authority on behalf of the fund, except interest income, must be used for the designated purpose; interest income may be used for the designated purpose or to pay student financial assistance administrative costs incurred by the authority for the operation of the program.
+Sec. 17. 21-A MRSA §601, sub-§4, as amended by PL 1997, c. 436, §68, is further amended to read:
 
-2. Allocation of repayments. The authority may reallocate a portion of the annual loan repayments for the purpose of recruiting dentists for underserved population areas. That portion may be used:
+4. Distinctively colored. The ballots must be printed separately for each political party on paper of a distinctive color: white for the party that cast the greatest number of votes for Governor at the last gubernatorial election ; and yellow for the 2nd highest ; blue for the 3rd highest; and green for the 4th highest . The Secretary of State shall choose a distinctive color for ballots for any other political party. For municipalities which that include more than one single member district of the House of Representatives, or parts of more than one single member district, the Secretary of State may prepare primary election ballots of one or more distinctive colors for each single member district or part thereof of a single member district within the municipality.
 
-A. In accordance with criteria established by the authority, to encourage dentists to practice in underserved population areas; or B. To repay education loans for the dental education of licensed dentists to enable the dentists to practice in underserved population areas.
+Sec. 18. 21-A MRSA §601-A, sub-§3, as amended by PL 1993, c. 334, §4, is further amended to read:
 
-§12304. Advisory Committee on Dental Education
+3. Distinctively colored. The ballots must be printed separately for each political party on paper of a distinctive color: white for the party that cast the greatest number of votes for Governor at the last gubernatorial election ; and yellow for the 2nd highest ; blue for the 3rd highest; and green for the 4th highest . The Secretary of State shall choose a distinctive color for ballots for any other political party.
 
-1. Committee. The Advisory Committee on Dental Education, established pursuant to Title 5, section 12004-I, subsection 7-C, shall assist the chief executive officer in evaluating and improving the program.
+Sec. 19. 21-A MRSA §628, sub-§3, as amended by PL 1995, c. 459, §50, is further amended to read:
 
-2. Members. The Advisory Committee on Dental Education consists of:
+3. Defective, lost or destroyed. If a ballot box becomes defective, lost or destroyed, the clerk must apply in writing to notify the Secretary of State for another. The in writing and the Secretary of State shall supply or approve a replacement at the expense of the municipality.
 
-A. Ten voting members appointed by the President of the Senate and the Speaker of the House as follows:
+Sec. 20. 21-A MRSA §631, sub-§1, as enacted by PL 1985, c. 161, §6, is amended to read:
 
-(1) One member appointed by the Speaker who represents a major statewide organization representing dentists;
+1. Procedure. The municipal officers may divide a town or ward into convenient voting districts after public notice and hearing held at least 60 90 days before any election. After the hearing, the municipal officers must prepare a certificate defining the limits of each district. They must file the certificate with the clerk who shall record it. The clerk shall immediately file an attested copy of the certificate with the Secretary of State. The clerk shall post an attested copy of the certificate in a conspicuous, public place in the town or ward, and shall publish it in at least one newspaper having general circulation in the municipality at least 30 days before election day. The clerk shall file an attested copy of the certificate with the Secretary of State. Voting districts, once established, may be consolidated into a lesser number of districts by following the same procedure. Voting districts may be established or consolidated under this section for all or only certain classes of elections. If the municipal officers determine that there is no building within a voting district which that is suitable for a voting place, as described in section 627, the municipal officers may, subject to the approval of the Secretary of State, establish a voting place outside the voting district in a suitable building which that is as close as possible to the voting district and as convenient as possible to the voters of the voting district.
 
-(2) One member appointed by the Speaker who represents a major statewide coalition dedicated to issues concerning ambulatory care;
+Sec. 21. 21-A MRSA §681, sub-§3, ¶B, as amended by PL 1993, c. 33, §1, is further amended to read:
 
-(3) One member appointed by the Speaker who represents a major statewide alliance dedicated to children's issues;
+B. If a voter is accompanied by a child person of 12 17 years of age or younger, the child person may enter the voting booth with the voter.
 
-(4) One member appointed by the Speaker who represents the Department of Human Services, Bureau of Health, Oral Health Program;
+Sec. 22. 21-A MRSA §698, sub-§4, as enacted by PL 1985, c. 161, §6, is amended to read:
 
-(5) Two members of the House of Representatives appointed by the Speaker;
+4. Ballots and lists returned. The warden shall deliver the ballots and lists to the clerk immediately upon conclusion of the ballot count. In a municipality that has an island voting district, the warden must deliver the ballots and lists within 24 hours after the polls have closed.
 
-(6) One member appointed by the President who represents a major statewide organization of consumers dedicated to the cause of affordable health care;
+Sec. 23. 21-A MRSA §722, sub-§1, as amended by PL 1997, c. 436, §104, is repealed and the following enacted in its place:
 
-(7) One member appointed by the President who represents a major statewide organization dedicated to ensuring equal justice;
+1. How tabulated. The Secretary of State shall tabulate all votes that appear by an election return to have been cast for a candidate whose name appeared on the ballot. All write-in candidates, as defined in section 1, subsection 51, receiving less than 5% of the votes cast for that office must be titled "others" when the tabulation is processed.
 
-(8) One member appointed by the President who represents the Department of Human Services, Bureau of Medical Services; and
+Sec. 24. 21-A MRSA §722-A is enacted to read:
 
-(9) One Senator appointed by the President.
+§722-A. Determination of write-in candidate
 
-The chief executive officer may submit recommendations for appointees under this paragraph to the President of the Senate and the Speaker of the House; and B. Two nonvoting members, one of whom represents the authority, appointed by the Speaker, and one of whom represents an office of primary health care appointed by the President.
+To be considered a valid write-in candidate, a person must file a declaration of write-in candidacy with the Secretary of State, on a form approved by the Secretary of State, either before the election or no later than 3 business days after the election. The candidate must meet all the other qualifications for that office.
 
-3. Vacancies. In the case of a vacancy or resignation, an appointment must be made as for a new member to fill the vacancy until the expiration of the term.
+Sec. 25. 21-A MRSA §723, sub-§1, as amended by PL 1991, c. 244, is further amended to read:
 
-4. Terms. The term of office for all appointees is 2 years.
+1. Primary election. In a primary election, the person who receives a plurality of the votes cast for nomination to any office is nominated for that office, except for write-in candidates under paragraph A and section 722-A .
 
-§12305. Rules
+A. A person who has not qualified as a candidate for nomination by primary election by filing a petition and consent under sections 335 and 336, but who fulfills the other qualifications under section 334, may be nominated at the primary election if that person receives a number of valid write-in votes equal to at least twice the minimum number of signatures required under section 335, subsection 5, on a primary petition for a candidate for that office.
 
-The authority shall establish rules necessary to implement this chapter. The Commissioner of Human Services shall develop rules for determining under-served population areas. These rules must include a process for ensuring guaranteed access to dental care through technical assistance and site visits to participating providers. The rules authorized by this section must be adopted in accordance with Title 5, chapter 375, subchapter II. Rules adopted pursuant to this section are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
+(1) The Secretary of State shall send notice of nomination to a write-in candidate by certified mail, return receipt requested. For purposes of this paragraph, the notice is deemed given on the date the write-in candidate signs the receipt, or if the notice is undeliverable, the date the post office last attempts to deliver it. If the candidate fails to file a written acceptance with the Secretary of State within 15 days after receiving the notice, the candidate is disqualified and the candidate's name may not be printed on the general election ballot.
 
-Sec. NN-3. Allocation. The following funds are allocated from Other Special Revenue funds to carry out the purposes of this Part.
+B. The Secretary of State shall immediately certify by mail the nomination of each person nominated by the primary election.
 
-2000-01
+Sec. 26. 21-A MRSA §723, sub-§2, as enacted by PL 1985, c. 161, §6, is amended to read:
 
-FINANCE AUTHORITY OF MAINE
+2. Other elections. In any other election, the person who receives a plurality of the votes cast for election to any office is elected to that office , except that write-in candidates must also comply with section 722-A .
 
-Maine Dental Education Loan Program
+Sec. 27. 21-A MRSA §737-A, first ¶, as enacted by PL 1993, c. 473, §31 and affected by §46, is amended to read:
 
-All Other $60,000
+For the purposes of this section, a candidate may also be a write-in candidate who has met the qualifications of section 722-A. If, after an initial tally of the ballots, the margin between the number of votes cast for the leading candidate and the number of votes cast for the 2nd-place candidate is less than 1% of the total number of votes cast in that race, a recount is presumed necessary.
 
-Provides funds for loans to Maine residents enrolled in a school of dental education or to repay loan agreements for practicing doctors of dental medicine who practice in underserved population areas from amounts available in the Fund for a Healthy Maine.
+Sec. 28. 21-A MRSA §737-A, 4th ¶, as amended by PL 1995, c. 459, §67, is further amended to read:
 
-Sec. NN-4. Contingent effective date. This Part takes effect July 1, 2000 only if sufficient funds are available in the Fund for a Healthy Maine.
+A losing candidate in any election who desires a recount must file with the Secretary of State a written request for a recount within 7 5 business days after the election. The recount is held under the supervision of the Secretary of State, who shall allow the candidate's representatives or counsel to recount the ballots. The candidate may not act as a counter of ballots.
+
+Sec. 29. 21-A MRSA §751, sub-§7, as amended by PL 1997, c. 436, §105, is further amended to read:
+
+7. Residence in certain facilities. Residence in a licensed nursing home, as defined in Title 22, chapter 405, licensed boarding home residential care facility , as defined in Title 22, chapter 1665, or certified congregate housing unit, as defined in Title 22, chapter 1665. The licensed residential care facilities referred to in this subsection are those that are licensed as Level II facilities. Residents of those facilities may cast absentee ballots when the clerk is present;
+
+Sec. 30. 21-A MRSA §753, sub-§3-A, as amended by PL 1995, c. 670, Pt. A, §2 and affected by Pt. D, §5, is further amended to read:
+
+3-A. Alternate method of balloting by residents of certain facilities. The municipal clerk shall designate one or more times during the 30-day period prior to an election during which the municipal clerk must be present in any licensed nursing home, as defined in Title 22, chapter 405; licensed boarding home, as defined in Title 22, chapter 1665; or certified congregate housing unit, as defined in Title 22, chapter 1665, facility specified in section 751, subsection 7 for the purpose of absentee balloting by the residents of these homes or units facilities . The clerk shall designate which areas in these facilities constitute the voting place, the voting booth and the guardrail enclosure. Sections 681 and 682 apply to voting in these facilities within the areas designated by the clerk.
+
+Sec. 31. 21-A MRSA §1003, sub-§3, as enacted by PL 1985, c. 161, §6, is amended to read:
+
+3. State Auditor. The State Auditor and the Secretary of State shall assist the commission in making investigations and in other phases of the commission's duties under this chapter, as requested by the commission, and shall have has all necessary powers to carry out these responsibilities.
+
+Sec. 32. 21-A MRSA §1020-A, sub-§7, as corrected by RR 1995, c. 1, §10, is amended to read:
+
+7. Final notice of penalty. After a commission meeting, notice of the commission's final determination and the penalty, if any, imposed pursuant to this subchapter must be sent to the candidate , and the treasurer and the Secretary of State .
+
+If no determination is requested, the commission staff shall calculate the penalty as prescribed in subsection 4 and shall mail final notice of the penalty to the candidate and treasurer. A detailed summary of all notices must be provided to the commission and to the Secretary of State .
+
+Sec. 33. 21-A MRSA §1020-A, sub-§10, as enacted by PL 1995, c. 483, §15, is amended to read:
+
+10. Enforcement. The Secretary of State commission staff has the initial responsibility for collecting the full amount of any penalty within 30 days after receiving notice of the penalty from the commission. The Secretary of State and has all necessary powers to carry out this responsibility. Failure to pay the full amount of any penalty levied under this subchapter is a civil violation by the candidate, treasurer, political party or other person whose campaign finance activities are required by this subchapter to be reported. Thirty days after receiving issuing the notice of the penalty, the Secretary of State commission shall report to the Attorney General the name of any person who has failed to pay the full amount of any penalty. The Attorney General shall enforce the violation in a civil action to collect the full outstanding amount of the penalty. This action must be brought in the Superior Court for Kennebec County or the District Court, 7th District, Division of Southern Kennebec.
+
+Sec. 34. 21-A MRSA §1062-A, sub-§§6 and 9, as enacted by PL 1995, c. 483, §21, are amended to read:
+
+6. Final notice of penalty. After a commission meeting, notice of the final determination of the commission and the penalty, if any, imposed pursuant to this subchapter must be sent to the principal officer , and the treasurer of the political action committee and the Secretary of State .
+
+If no determination is requested, the commission staff shall calculate the penalty based on the provision of subsection 3 and shall mail final notice of the penalty to the principal officer and to the treasurer of the political action committee. A detailed summary of all notices must be provided to the commission and to the Secretary of State .
+
+9. Enforcement. The Secretary of State commission staff has the initial responsibility for collecting the full amount of any penalty within 30 days after receiving notice of that penalty from the commission. The Secretary of State and has all necessary powers to carry out this responsibility. Failure to pay the full amount of any penalty levied under this subchapter is a civil violation by the political action committee and its treasurer. Thirty days after receiving issuing the notice of penalty, the Secretary of State commission shall report to the Attorney General the name of any political action committee, along with the name of its treasurer, that has failed to pay the full amount of any penalty. The Attorney General shall enforce the violation in a civil action to collect the full outstanding amount of the penalty. This action must be brought in the Superior Court for Kennebec County or the District Court, 7th District, Division of Southern Kennebec.
+
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
