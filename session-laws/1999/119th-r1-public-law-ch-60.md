@@ -1,44 +1,148 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### RESOLVES First Regular Session of the 119th
 
 CHAPTER 60
 
-H.P. 399 - L.D. 541
+H.P. 1603 - L.D. 2249
 
-An Act to Clarify the Jurisdiction of the Public Utilities Commission with Regard to Wireless Carriers
+Resolve, for Laying of the County Taxes and Authorizing Expenditures of Androscoggin County for the Year 1999
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Mandate preamble. This measure requires one or more local units of government to expand or modify activities so as to necessitate additional expenditures from local revenues but does not provide funding for at least 90% of those expenditures. Pursuant to the Constitution of Maine, Article IX, Section 21, two thirds of all of the members elected to each House have determined it necessary to enact this measure.
 
-Whereas, the available supply of central office codes in the State is in danger of exhaustion, which would require the adoption of a 2nd area code within the State; and
+Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
 
-Whereas, it is necessary to provide immediate authority for the Public Utilities Commission to institute central office code conservation measures applicable to wireless carriers; and
+Whereas, Androscoggin County has certain expenses and liabilities that must be met as they become due; and
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+Whereas, it is necessary that the taxes for the year 1999 be immediately assessed in order to provide the required revenue for the county; and
 
-Be it enacted by the People of the State of Maine as follows:
+Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
 
-Sec. 1. 35-A MRSA §7104, sub-§3, as enacted by PL 1997, c. 692, §1, is amended to read:
+Sec. 1. Androscoggin County; taxes apportioned. Resolved: That the following sum is granted as a tax on Androscoggin County to be apportioned, assessed, collected and applied to the purposes of paying debts and necessary expenses of the county as authorized in this resolve, and for other purposes of law, for the calendar year 1999:
 
-3. Authority. The commission shall adopt rules to implement this section and may require providers of intrastate telecommunications services to contribute to a state universal service fund to support programs consistent with the goals of applicable provisions of this Title and the federal Telecommunications Act of 1996, Public Law 104-104, 110 Stat. 56. Prior to requiring that providers of intrastate telecommunica-tions services contribute to a state universal service fund, the commission shall assess the telecommunications needs of the State's consumers and establish the level of support required to meet those needs. If the commission establishes a state universal service fund pursuant to this section, the commission shall contract with an appropriate independent fiscal agent that is not a state entity to serve as administrator of the state universal service fund. Funds contributed to a state universal service fund are not state funds. Rules and any state universal service fund requirements established by the commission pursuant to this section must:
+1999 TAX
 
-A. Be reasonably designed to maximize federal assistance available to the State for universal service purposes; B. Meet the State's obligations under the federal Telecommunications Act of 1996, Public Law 104 - 104, 110 Stat. 56; C. Be consistent with the goals of the federal Telecommunications Act of 1996, Public Law 104 - 104, 110 Stat. 56; D. Ensure that any requirements regarding contributions to a state universal service fund be nondiscriminatory and competitively neutral; E. Require explicit identification on customer bills of contributions to any state universal service fund established pursuant to this section; and F. Allow consideration in appropriate rate-making proceedings of contributions to any state universal service fund established pursuant to this section.
+$4,810,607.50
 
-For purposes of this subsection, "providers of intrastate telecommunications services" includes providers of radio paging service and mobile telecommunications services. Rules adopted under this subsection are routine technical rules as defined in Title 5, chapter 375, subchapter II-A.
+; and be it further
 
-Sec. 2. 35-A MRSA §8502 is enacted to read:
+Sec. 2. General Fund expenditures authorized. Resolved: That the following sums, based on the county budget filed in the office of the Secretary of State, are authorized as General Fund expenditures by the county during the calendar year 1999, in the specific total amounts of expenditures for personal services, contractual services, commodities and capital expenditures for each account in the county budget:
 
-§8502. Central office code conservation
+APPROPRIATION ACCOUNT NUMBER APPROPRIATIONS
 
-To the extent permitted under federal law, the commission may exercise jurisdiction, control and regulation over radio paging service for the purpose of implementing central office code conservation measures.
+1005 - Superior Court
 
-Sec. 3. 35-A MRSA §8902 is enacted to read:
+Contractual Services $10,000.00
 
-§8902. Central office code conservation
+1010 - Emergency Management Agency
 
-To the extent permitted under federal law, the commission may exercise jurisdiction, control and regulation over mobile telecommunications services for the purpose of implementing central office code conservation measures.
+Personal Services 105,377.00 Contractual Services 7,525.00 Commodities 2,400.00 Capital Expenditures 10,000.00
 
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
+1015 - District Attorney
 
-Effective April 9, 1999.
+Personal Services 156,105.00 Contractual Services 19,300.00 Commodities 13,500.00 Capital Expenditures 9,000.00
+
+1018 - District Attorney - Joint Budget
+
+Contractual Services 5,150.00 Commodities 500.00
+
+1019 - District Attorney - Victim/Witness Grant
+
+Personal Services 14,036.00
+
+1020 - County Commissioners
+
+Personal Services 67,955.00 Contractual Services 15,880.00 Commodities 850.00 Capital Expenditures 4,125.00
+
+1025 - County Treasurer
+
+Personal Services 79,342.00 Contractual Services 6,315.00 Commodities 1,500.00 Capital Expenditures 400.00
+
+1040 - County Buildings
+
+Personal Services 49,567.00 Contractual Services 96,015.00 Commodities 29,800.00 Capital Expenditures 40,000.00
+
+1050 - Jail - Support of Prisoners
+
+Personal Services 1,643,519.00 Contractual Services 381,000.00 Commodities 223,350.00 Capital Expenditures 49,350.00
+
+1051 - Pretrial Services
+
+Personal Services 56,000.00
+
+1065 - Register of Deeds
+
+Personal Services 123,651.85 Contractual Services 95,970.00 Commodities 4,800.00 Capital Expenditures 7,300.00
+
+1070 - Register of Probate
+
+Personal Services 80,343.00 Contractual Services 30,125.00 Commodities 1,250.00
+
+1075 - Sheriff
+
+Personal Services 796,458.65 Contractual Services 87,350.00 Commodities 38,950.00 Capital Expenditures 74,800.00
+
+1090 - Auditing
+
+Contractual Services 9,500.00
+
+1095 - Debt Service
+
+Contractual Services 445,000.00
+
+2000 - Interest Expense
+
+Contractual Services 423,166.00
+
+2005 - Twin County Extension Service
+
+Contractual Services 45,000.00
+
+2020 - Time and Tide RC&D
+
+Contractual Services 1,500.00
+
+2025 - Employee Benefits
+
+Contractual Services:
+
+Blue Cross/Blue Shield 594,750.00 Unemployment Compensation 15,000.00 Maine State Retirement System 322,403.00 FICA 243,716.00
+
+2035 - Soil Conservation
+
+Contractual Services 12,500.00
+
+2040 - Duplicating Department
+
+Contractual Services 7,500.00 Commodities 1,000.00
+
+2050 - Insurance
+
+Contractual Services: Volunteer Firefighters 1,023.00 Auto 121,133.00 Workers' Compensation 35,000.00
+
+2080 - Contingency Account 15,454.89
+
+2082 - Salary Reserve Account 2,000.00
+
+____________
+
+TOTAL GENERAL FUND $6,734,505.39
+
+; and be it further
+
+Sec. 3. Summary. Resolved: That the figures appearing in this resolve represent the total amount of taxes and the total specific expenditures authorized for the calendar year 1999. The following is a summary of revenues and appropriations:
+
+Total Appropriations $6,734,505.39
+
+Available Credits:
+
+Estimated Revenue $1,312,897.89 Community Corrections 411,000.00 Transfer from Surplus 200,000.00
+
+Total Available Credits 1,923,897.89
+
+Amount to be raised by taxation $4,810,607.50
+
+Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+
+Effective June 9, 1999.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
