@@ -1,56 +1,26 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
 CHAPTER 87
 
-S.P. 643 - L.D. 1825
+H.P. 325 - L.D. 441
 
-Resolve, to Establish the Commission to Study Children in Need of Services
+An Act to Excuse Elections Staff from Jury Duty When Needed to Perform Election Functions
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+Be it enacted by the People of the State of Maine as follows:
 
-Whereas, children in need of services are difficult to identify and are sometimes resistant to accepting services and are sometimes endangered by their own behavior; and
+Sec. 1. 14 MRSA §1213, as repealed and replaced by PL 1981, c. 705, Pt. G, §6, is repealed and the following enacted in its place:
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+§1213. Excuses from jury service
 
-Sec. 1. Commission established. Resolved: That the Commission to Study Children in Need of Services, referred to in this resolve as "the commission," is established; and be it further
+1. Determination. Upon request of a prospective juror, the presiding justice or the clerk of court acting under the supervision of the presiding justice shall determine whether the prospective juror is excused from jury service. The determination must be made on the basis of information provided on the juror qualification form, supplemented by other competent evidence when considered necessary to the determination.
 
-Sec. 2. Membership. Resolved: That the commission consists of 15 members appointed as follows.
+2. Basis for excuse. A qualified prospective juror may be excused from jury service only upon a showing of undue hardship, extreme inconvenience, public necessity or inability to render satisfactory jury service because of physical or mental disability.
 
-1. The President of the Senate shall appoint 5 members: one Senator from the joint standing committee of the Legislature having jurisdiction over criminal justice matters, one Senator from the joint standing committee of the Legislature having jurisdiction over education matters, one Senator from the joint standing committee of the Legislature having jurisdiction over health and human services matters, one representative of community-based organizations working with children and their families and one representative of children.
+A. A person claiming to be excused on the grounds of disability may be required to submit a physician's certificate or accredited Christian Science practitioner's certificate. The certifying physician or Christian Science practitioner is subject to inquiry by the court at its discretion. B. Municipal election officials, as defined in Title 21-A, section 1, subsection 14, are excused from serving on a jury on the day of an election. State election officials and municipal clerks and registrars and their employees are excused from serving on a jury for 31 days prior to an election.
 
-2. The Speaker of the House shall appoint the following 5 members: one Representative from the joint standing committee of the Legislature having jurisdiction over criminal justice matters, one Representative from the joint standing committee of the Legislature having jurisdiction over education matters, one Representative from the joint standing committee of the Legislature having jurisdiction over health and human services matters, one representative of community-based organizations working with children and their families and one representative of parents.
+3. Extent of excuse; record. Depending upon the circumstances, a juror may be finally excused from jury service, be required to serve at a later specific time or be required to serve for a period of time less than the usual 15 court days. The clerk shall enter the determination regarding the requested excuse and the reason for the determination in the appropriate record kept for that purpose.
 
-3. The following commissioners or their designees are members: the Commissioner of Human Services; the Commissioner of Education; the Commissioner of Corrections; the Commissioner of Mental Health, Mental Retardation and Substance Abuse Services; and the Commissioner of Public Safety.
-
-4. The first named Senate member is the Senate chair and the first named Representative member is the House chair; and be it further
-
-Sec. 3. Appointments. Resolved: That all appointments must be made no later than 30 days following the effective date of this resolve. The appointing authorities shall notify the Executive Director of the Legislative Council upon making their appointments. When the appointment of all members is complete, the Chairs shall call and convene the first meeting of the commission no later than September 1, 1999; and be it further
-
-Sec. 4. Duties. Resolved: That the commission shall study truancy problems, children who run away from their homes, emancipation of children and other factors that cause children to be in need of services. In examining these issues, the commission shall consult with children, children's groups and organizations, schools and community-based organizations serving children and their families; and be it further
-
-Sec. 5. Staff assistance. Resolved: The commission may request staffing and clerical assistance from the Legislative Council; and be it further
-
-Sec. 6. Reimbursement. Resolved: That the commission members who are Legislators are entitled to receive the legislative per diem, as defined in the Maine Revised Statutes, Title 3, section 2, and reimbursement for necessary expenses for each day's attendance at meetings of the commission. Public members not otherwise compensated by their employers or other entities whom they represent are entitled to receive reimbursement of necessary expenses. The Executive Director of the Legislative Council shall administer the commission's budget; and be it further
-
-Sec. 7. Report. Resolved: That the commission shall submit its report with any accompanying legislation to the Joint Standing Committee on Health and Human Services by December 1, 1999. The commission may request an extension of the reporting date from the Legislative Council if it finds that it is unable to complete its work by December 1, 1999; and be it further
-
-Sec. 8. Appropriation. Resolved: That the following funds are appropriated from the General Fund to carry out the purposes of this resolve.
-
-1999-00
-
-LEGISLATURE
-
-Commission to Study Children in Need of Services
-
-Personal Services $1,320 All Other 2,500
-
-Provides funds for the per diem and expenses of legislative members and expenses for other eligible members for 4 meetings of the Commission to Study Children in Need of Services and to print the required report.
-
-LEGISLATURE ____________ TOTAL $3,820
-
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
-
-Effective June 17, 1999.
+Effective September 18, 1999, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
