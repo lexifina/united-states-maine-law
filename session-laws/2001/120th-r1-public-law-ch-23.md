@@ -1,36 +1,16 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-PART F
+CHAPTER 23 S.P. 67 - L.D. 263
 
-Sec. F-1. Supplemental allocations. There are allocated from the Highway Fund for the fiscal years ending June 30, 2002 and June 30, 2003, to the departments listed, the following sums.
+An Act to Authorize the Maine Land Use Regulation Commission to Receive Real Estate Transfer Tax Forms for Municipalities in its Jurisdiction
 
-2001-02 2002-03
+Be it enacted by the People of the State of Maine as follows:
 
-PUBLIC SAFETY, DEPARTMENT OF State Police
+Sec. 1. 36 MRSA §191, sub-§2, ¶F, as amended by PL 1993, c. 395, §7 and PL 1997, c. 526, §14, is further amended to read:
 
-All Other $780,000 $891,000
+F. The transmission of information among employees of the Bureau of Revenue Services for the purposes of enforcing the tax laws of this State and the delivery by a register of deeds to the State Tax Assessor or delivery by the State Tax Assessor to the appropriate municipal assessor or to the Maine Land Use Regulation Commission of "declarations of value" in accordance with section 4641-D . The State Tax Assessor may require entities requesting information pursuant to this paragraph other than municipal assessors to provide resources sufficient to cover the cost of providing the forms ;
 
-Allocates funds for the purchase of mobile data terminals for use in patrol cars.
-
-DEPARTMENT OF PUBLIC SAFETY ____________ ____________ TOTAL 780,000 891,000 TRANSPORTATION, DEPARTMENT OF Highway and Bridge Improvement
-
-Capital Expenditures 788,434 815,881
-
-Allocates funds to restore cuts made in Private and Special Law 2001, chapter 23.
-
-Highway and Bridge Improvement
-
-All Other 650,000 650,000 Capital Expenditures 650,000 650,000 ____________ ____________ Total 1,300,000 1,300,000
-
-Allocates additional funds for highway and bridge improvement projects.
-
-Urban-Rural Initiative Program
-
-All Other 662,802 (535,891)
-
-Adjusts the net allocation for the Urban-Rural Initiative Program as required by the provisions of the Maine Revised Statutes, Title 23, section 1803-B, subsection 1, paragraph D.
-
-DEPARTMENT OF TRANSPORTATION ____________ ____________ TOTAL 2,751,236 1,579,990 SECTION ____________ ____________ TOTAL ALLOCATIONS $3,531,236 $2,470,990
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
