@@ -1,41 +1,29 @@
-### PUBLIC LAWS OF MAINE First Regular Session of the 119th
+### PRIVATE & SPECIAL LAWS First Regular Session of the 119th
 
-CHAPTER 1
+CHAPTER 1 S.P. 12 - L.D. 1
 
-S.P. 30 - L.D. 44
-
-An Act to Clarify Laws Relating to the Acceptance of Gifts of Intellectual and Other Property by the State
+An Act to Transfer Funds from the Service Retirement Benefit Reserve to the Maine State Retirement System in Order to Fund the Modification of Retirement Laws for Certain Law Enforcement Personnel
 
 Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
 
-Whereas, the Legislature has been offered the gift of the copyright in a video about the legislative process, which will be available immediately; and
+Whereas, the 118th Legislature, in enacting Public Law 1997, chapter 740, established the Service Retirement Benefit Reserve in order to accrue sufficient funds to pay the full actuarial costs for the modification of retirement laws for certain law enforcement officers; and
 
-Whereas, the Legislature must immediately accept the gift in order to be able to effectively administer and protect the copyright in the work; and
+Whereas, sufficient funds accrued to the Service Retirement Benefit Reserve from the unappropriated surplus of the General Fund at the close of fiscal year 1997-98; and
+
+Whereas, Public Law 1997, chapter 740 prohibits the implementation of the modification of those retirement laws unless and until the Legislature takes additional action to direct payment of the full actuarial costs of that Act to the Maine State Retirement System; and
 
 Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
 
 Be it enacted by the People of the State of Maine as follows:
 
-Sec. 1. 2 MRSA §5, as amended by PL 1981, c. 53, is further amended to read:
-
-§5. Acceptance of gifts
-
-The Governor is authorized to accept in the name of the State any and all gifts, bequests, grants or conveyances to the State of Maine.
-
-No other state official or any member of any other branch of State Government may accept any gift, grant or conveyance to the State or to that branch of government, with a value greater than $50, unless specifically authorized to do so by statute law or by clear implication of statute law , or unless empowered to do so by the Governor.
-
-Sec. 2. 3 MRSA §162, sub-§16-A is enacted to read:
-
-16-A. Intellectual property. To use, manage or administer on behalf of the Legislature any copyright held by the Legislature or license to use copyrighted materials and to manage the copying, use and dissemination of copies of copyrighted materials in which the Legislature holds the copyright or a license;
-
-Sec. 3. Acceptance of copyright in video production on legislative process. The Legislature acknowledges and accepts the gift to the Legislature of the copyright in a video concerning the Maine legislative process titled "Person to Person: Legislating Maine" produced in 1998 by the Spring Point Media Center of Southern Maine Technical College.
+Sec. 1. Transfer from the Service Retirement Benefit Reserve. In accordance with Public Law 1997, chapter 740, sections 4, 5 and 6, and notwithstanding any other provisions of law, the State Controller is authorized to transfer $3,065,000 from the Service Retirement Benefit Reserve to the Maine State Retirement System no later than February 1, 1999 to pay the full actuarial costs for the modification of retirement laws in Public Law 1997, chapter 740, sections 1, 2 and 3.
 
 Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
 
-Effective January 14, 1999.
+Effective January 28, 1999.
 
-Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
+Revisor of Statutes Homepage | Subject Index | Search | 119th Laws of Maine | Maine Legislature
 
-About the 1999 Laws Of Maine
+About the 1st Regular Session Laws Of Maine
 
 Contact the Office of the Revisor of Statutes
