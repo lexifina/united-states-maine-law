@@ -1,32 +1,20 @@
-### PRIVATE & SPECIAL LAWS First Regular Session of the 120th
+### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-CHAPTER 43 S.P. 119 - L.D. 395
+PART TTTT
 
-An Act to Provide Funding for a Low-flow Study for the Aroostook Water and Soil Management Board
+Sec. TTTT-1. 36 MRSA §1752, sub-§8-A, as enacted by PL 1991, c. 591, Pt. WW, §2 and affected by §4, is repealed and the following enacted in its place:
 
-Emergency preamble. Whereas, Acts of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+8-A. Prepared food. "Prepared food" means:
 
-Whereas, irrigation projects are essential to maintaining the health of agriculture in the State; and
+A. Meals served on or off the premises of the retailer; B. Food and drinks that are prepared by the retailer and ready for consumption without further preparation; and C. All food and drinks sold from an establishment whose sales of food and drinks that are prepared by the retailer account for more than 75% of the establishment's gross receipts.
 
-Whereas, ongoing research efforts on a low-flow study in Aroostook County need to be continued on an uninterrupted basis during the current growing season; and
+"Prepared food" does not include bulk sales of grocery staples.
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+Sec. TTTT-2. 36 MRSA §1811, first ¶, as amended by PL 1999, c. 401, Pt. X, §1 and affected by §5, is further amended to read:
 
-Be it enacted by the People of the State of Maine as follows:
+A tax is imposed on the value of all tangible personal property and taxable services sold at retail in this State. The rate of tax is 7% on the value of liquor sold in licensed establishments as defined in Title 28-A, section 2, subsection 15, in accordance with Title 28-A, chapter 43; 7% on the value of rental of living quarters in any hotel, rooming house , or tourist or trailer camp; 10% on the value of rental for a period of less than one year of an automobile; 7% on the value of prepared food sold in establishments that are licensed for on-premises consumption of liquor pursuant to Title 28-A, chapter 43 ; and 5% on the value of all other tangible personal property and taxable services. Value is measured by the sale price, except as otherwise provided.
 
-Sec. 1. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Act.
-
-2001-02 2002-03
-
-AGRICULTURE, FOOD AND RURAL RESOURCES, DEPARTMENT OF Low-flow Study
-
-All Other $20,000 $20,000
-
-Provides funds to pay the United States Geological Survey to conduct a low-flow study in Aroostook County.
-
-Emergency clause. In view of the emergency cited in the preamble, this Act takes effect when approved.
-
-Effective June 29, 2001.
+Sec. TTTT-3. Application. Those sections of this Part that repeal and replace the Maine Revised Statutes, Title 36, section 1752, subsection 8-A and amend Title 36, section 1811 apply to sales occurring on or after October 1, 2001.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
