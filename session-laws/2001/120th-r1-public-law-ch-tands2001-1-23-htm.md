@@ -1,0 +1,1197 @@
+### Title & Section Cross-Reference to the 2001 Laws of Maine First Regular Session of the 120th Legislature
+
+TITLE 21-A
+
+§ Sub-§ ¶ Effect Chap. § of Law 1 20 AMD PL 310 1 1 27-A NEW PL 310 2 1 30-A NEW PL 310 2 23 1 AMD PL 310 3 101 9 AFF PL 415 5 101 9 NEW PL 415 1 122 5 RPR PL 310 4 142 3 NEW PL 310 5 143 1st AMD PL 310 6 144 1st AMD PL 310 7 144 2 AMD PL 310 8 145 2 AMD PL 310 9 152 3 AMD PL 310 10 152 5 AMD PL 310 11 156 2 AMD PL 310 12 158 AMD PL 102 1 161 4 RPR PL 310 13 162-A 3 RP PL 310 14 162-A 3-A NEW PL 310 15 303 3 AMD PL 310 16 311 2 AMD PL 310 17 312 AMD PL 310 18 362 RP PL 310 19 362-A NEW PL 310 20 364 AMD PL 310 21 371 AMD PL 310 22 373 AMD PL 310 23 374-A 1 AMD PL 310 24 393 AMD PL 310 25 413 AMD PL 310 26 501 3 AMD PL 310 27 503 2 C AMD PL 310 28 503 10 AFF PL 415 5 503 10 RP PL 415 2 505 7 AFF PL 415 5 505 7 AMD PL 415 3 505 7-A AFF PL 415 5 505 7-A NEW PL 415 4 601 AMD PL 310 29 601-A RP PL 310 30 602 RP PL 310 31 605 2 AMD PL 310 32 627 4 AMD PL 310 33 651 1 AMD PL 310 34 671 5 AMD PL 310 35 681 2 RPR PL 310 36 682 2 AMD PL 310 37 694 RP PL 310 38 696 2 AMD PL 310 39 696 3 AMD PL 310 40 696 4 A RP PL 310 41 696 5 NEW PL 310 42 697 AMD PL 310 43 698 1 AMD PL 310 44 698 2-A AMD PL 310 45 698 2-B AMD PL 310 46 698 3 AMD PL 310 47 711 RPR PL 310 48 723 1 A AMD PL 310 49 752 2 RPR PL 310 50 752 3 RPR PL 310 51 753-B 3 AMD PL 310 52 753-B 4 AMD PL 310 53 753-B 6 RPR PL 310 54 756 4 RP PL 310 55 756 5 AMD PL 310 56 760-A 1 AMD PL 310 57 808 1 AMD PL 310 58 808 3 RP PL 310 59 808 6 AMD PL 310 60 808 7 AMD PL 310 61 808 9 RP PL 310 62 808 11 AMD PL 310 63 848 RPR PL 310 64 848 1 AMD PL 84 1 852 5 AMD PL 310 65 855-A RP PL 310 66 856 RPR PL 310 67 906 1-A AMD PL 310 68 1002 AMD PL 430 7 1002 AMD PL 470 4 1003 2-A NEW PL 237 1 1003 4 AMD PL 470 5 1011 1st AMD PL 430 8 1014-B NEW PL 416 1 1017 3-B RPR PL 470 6 1019 2 AMD PL 465 1 1019-A NEW PL 465 2 1020-A 4 AFF PL 470 11 1020-A 4 AMD PL 470 7 1020-A 5 AFF PL 470 11 1020-A 5 AMD PL 470 8 1055 AMD PL 430 9 1056 1 AMD PL 430 10 1122 8 AMD PL 465 3 1122 9 AMD PL 465 3 1125 3 AMD PL 465 4 1125 7 AMD PL 465 4 1125 8 D AMD PL 465 5 1125 10 AMD PL 465 6 1126 AMD PL 465 7 Revisor of Statutes Homepage Laws of Maine Search Maine Legislature About the 2001 Laws Of Maine Office of the Revisor of Statutes State House, Room 108 Augusta, Maine 04333 Contact the Office of the Revisor of Statutes
+
+§ | Sub-§ | ¶ | Effect | Chap. | § of Law
+
+§
+
+Sub-§
+
+¶
+
+Effect
+
+Chap.
+
+§ of Law
+
+1 | 20 |  | AMD | PL 310 | 1
+
+1
+
+20
+
+AMD
+
+PL 310
+
+1
+
+1 | 27-A |  | NEW | PL 310 | 2
+
+1
+
+27-A
+
+NEW
+
+PL 310
+
+2
+
+1 | 30-A |  | NEW | PL 310 | 2
+
+1
+
+30-A
+
+NEW
+
+PL 310
+
+2
+
+23 | 1 |  | AMD | PL 310 | 3
+
+23
+
+1
+
+AMD
+
+PL 310
+
+3
+
+101 | 9 |  | AFF | PL 415 | 5
+
+101
+
+9
+
+AFF
+
+PL 415
+
+5
+
+101 | 9 |  | NEW | PL 415 | 1
+
+101
+
+9
+
+NEW
+
+PL 415
+
+1
+
+122 | 5 |  | RPR | PL 310 | 4
+
+122
+
+5
+
+RPR
+
+PL 310
+
+4
+
+142 | 3 |  | NEW | PL 310 | 5
+
+142
+
+3
+
+NEW
+
+PL 310
+
+5
+
+143 |  | 1st | AMD | PL 310 | 6
+
+143
+
+1st
+
+AMD
+
+PL 310
+
+6
+
+144 |  | 1st | AMD | PL 310 | 7
+
+144
+
+1st
+
+AMD
+
+PL 310
+
+7
+
+144 | 2 |  | AMD | PL 310 | 8
+
+144
+
+2
+
+AMD
+
+PL 310
+
+8
+
+145 | 2 |  | AMD | PL 310 | 9
+
+145
+
+2
+
+AMD
+
+PL 310
+
+9
+
+152 | 3 |  | AMD | PL 310 | 10
+
+152
+
+3
+
+AMD
+
+PL 310
+
+10
+
+152 | 5 |  | AMD | PL 310 | 11
+
+152
+
+5
+
+AMD
+
+PL 310
+
+11
+
+156 | 2 |  | AMD | PL 310 | 12
+
+156
+
+2
+
+AMD
+
+PL 310
+
+12
+
+158 |  |  | AMD | PL 102 | 1
+
+158
+
+AMD
+
+PL 102
+
+1
+
+161 | 4 |  | RPR | PL 310 | 13
+
+161
+
+4
+
+RPR
+
+PL 310
+
+13
+
+162-A | 3 |  | RP | PL 310 | 14
+
+162-A
+
+3
+
+RP
+
+PL 310
+
+14
+
+162-A | 3-A |  | NEW | PL 310 | 15
+
+162-A
+
+3-A
+
+NEW
+
+PL 310
+
+15
+
+303 | 3 |  | AMD | PL 310 | 16
+
+303
+
+3
+
+AMD
+
+PL 310
+
+16
+
+311 | 2 |  | AMD | PL 310 | 17
+
+311
+
+2
+
+AMD
+
+PL 310
+
+17
+
+312 |  |  | AMD | PL 310 | 18
+
+312
+
+AMD
+
+PL 310
+
+18
+
+362 |  |  | RP | PL 310 | 19
+
+362
+
+RP
+
+PL 310
+
+19
+
+362-A |  |  | NEW | PL 310 | 20
+
+362-A
+
+NEW
+
+PL 310
+
+20
+
+364 |  |  | AMD | PL 310 | 21
+
+364
+
+AMD
+
+PL 310
+
+21
+
+371 |  |  | AMD | PL 310 | 22
+
+371
+
+AMD
+
+PL 310
+
+22
+
+373 |  |  | AMD | PL 310 | 23
+
+373
+
+AMD
+
+PL 310
+
+23
+
+374-A | 1 |  | AMD | PL 310 | 24
+
+374-A
+
+1
+
+AMD
+
+PL 310
+
+24
+
+393 |  |  | AMD | PL 310 | 25
+
+393
+
+AMD
+
+PL 310
+
+25
+
+413 |  |  | AMD | PL 310 | 26
+
+413
+
+AMD
+
+PL 310
+
+26
+
+501 | 3 |  | AMD | PL 310 | 27
+
+501
+
+3
+
+AMD
+
+PL 310
+
+27
+
+503 | 2 | C | AMD | PL 310 | 28
+
+503
+
+2
+
+C
+
+AMD
+
+PL 310
+
+28
+
+503 | 10 |  | AFF | PL 415 | 5
+
+503
+
+10
+
+AFF
+
+PL 415
+
+5
+
+503 | 10 |  | RP | PL 415 | 2
+
+503
+
+10
+
+RP
+
+PL 415
+
+2
+
+505 | 7 |  | AFF | PL 415 | 5
+
+505
+
+7
+
+AFF
+
+PL 415
+
+5
+
+505 | 7 |  | AMD | PL 415 | 3
+
+505
+
+7
+
+AMD
+
+PL 415
+
+3
+
+505 | 7-A |  | AFF | PL 415 | 5
+
+505
+
+7-A
+
+AFF
+
+PL 415
+
+5
+
+505 | 7-A |  | NEW | PL 415 | 4
+
+505
+
+7-A
+
+NEW
+
+PL 415
+
+4
+
+601 |  |  | AMD | PL 310 | 29
+
+601
+
+AMD
+
+PL 310
+
+29
+
+601-A |  |  | RP | PL 310 | 30
+
+601-A
+
+RP
+
+PL 310
+
+30
+
+602 |  |  | RP | PL 310 | 31
+
+602
+
+RP
+
+PL 310
+
+31
+
+605 | 2 |  | AMD | PL 310 | 32
+
+605
+
+2
+
+AMD
+
+PL 310
+
+32
+
+627 | 4 |  | AMD | PL 310 | 33
+
+627
+
+4
+
+AMD
+
+PL 310
+
+33
+
+651 | 1 |  | AMD | PL 310 | 34
+
+651
+
+1
+
+AMD
+
+PL 310
+
+34
+
+671 | 5 |  | AMD | PL 310 | 35
+
+671
+
+5
+
+AMD
+
+PL 310
+
+35
+
+681 | 2 |  | RPR | PL 310 | 36
+
+681
+
+2
+
+RPR
+
+PL 310
+
+36
+
+682 | 2 |  | AMD | PL 310 | 37
+
+682
+
+2
+
+AMD
+
+PL 310
+
+37
+
+694 |  |  | RP | PL 310 | 38
+
+694
+
+RP
+
+PL 310
+
+38
+
+696 | 2 |  | AMD | PL 310 | 39
+
+696
+
+2
+
+AMD
+
+PL 310
+
+39
+
+696 | 3 |  | AMD | PL 310 | 40
+
+696
+
+3
+
+AMD
+
+PL 310
+
+40
+
+696 | 4 | A | RP | PL 310 | 41
+
+696
+
+4
+
+A
+
+RP
+
+PL 310
+
+41
+
+696 | 5 |  | NEW | PL 310 | 42
+
+696
+
+5
+
+NEW
+
+PL 310
+
+42
+
+697 |  |  | AMD | PL 310 | 43
+
+697
+
+AMD
+
+PL 310
+
+43
+
+698 | 1 |  | AMD | PL 310 | 44
+
+698
+
+1
+
+AMD
+
+PL 310
+
+44
+
+698 | 2-A |  | AMD | PL 310 | 45
+
+698
+
+2-A
+
+AMD
+
+PL 310
+
+45
+
+698 | 2-B |  | AMD | PL 310 | 46
+
+698
+
+2-B
+
+AMD
+
+PL 310
+
+46
+
+698 | 3 |  | AMD | PL 310 | 47
+
+698
+
+3
+
+AMD
+
+PL 310
+
+47
+
+711 |  |  | RPR | PL 310 | 48
+
+711
+
+RPR
+
+PL 310
+
+48
+
+723 | 1 | A | AMD | PL 310 | 49
+
+723
+
+1
+
+A
+
+AMD
+
+PL 310
+
+49
+
+752 | 2 |  | RPR | PL 310 | 50
+
+752
+
+2
+
+RPR
+
+PL 310
+
+50
+
+752 | 3 |  | RPR | PL 310 | 51
+
+752
+
+3
+
+RPR
+
+PL 310
+
+51
+
+753-B | 3 |  | AMD | PL 310 | 52
+
+753-B
+
+3
+
+AMD
+
+PL 310
+
+52
+
+753-B | 4 |  | AMD | PL 310 | 53
+
+753-B
+
+4
+
+AMD
+
+PL 310
+
+53
+
+753-B | 6 |  | RPR | PL 310 | 54
+
+753-B
+
+6
+
+RPR
+
+PL 310
+
+54
+
+756 | 4 |  | RP | PL 310 | 55
+
+756
+
+4
+
+RP
+
+PL 310
+
+55
+
+756 | 5 |  | AMD | PL 310 | 56
+
+756
+
+5
+
+AMD
+
+PL 310
+
+56
+
+760-A | 1 |  | AMD | PL 310 | 57
+
+760-A
+
+1
+
+AMD
+
+PL 310
+
+57
+
+808 | 1 |  | AMD | PL 310 | 58
+
+808
+
+1
+
+AMD
+
+PL 310
+
+58
+
+808 | 3 |  | RP | PL 310 | 59
+
+808
+
+3
+
+RP
+
+PL 310
+
+59
+
+808 | 6 |  | AMD | PL 310 | 60
+
+808
+
+6
+
+AMD
+
+PL 310
+
+60
+
+808 | 7 |  | AMD | PL 310 | 61
+
+808
+
+7
+
+AMD
+
+PL 310
+
+61
+
+808 | 9 |  | RP | PL 310 | 62
+
+808
+
+9
+
+RP
+
+PL 310
+
+62
+
+808 | 11 |  | AMD | PL 310 | 63
+
+808
+
+11
+
+AMD
+
+PL 310
+
+63
+
+848 |  |  | RPR | PL 310 | 64
+
+848
+
+RPR
+
+PL 310
+
+64
+
+848 | 1 |  | AMD | PL 84 | 1
+
+848
+
+1
+
+AMD
+
+PL 84
+
+1
+
+852 | 5 |  | AMD | PL 310 | 65
+
+852
+
+5
+
+AMD
+
+PL 310
+
+65
+
+855-A |  |  | RP | PL 310 | 66
+
+855-A
+
+RP
+
+PL 310
+
+66
+
+856 |  |  | RPR | PL 310 | 67
+
+856
+
+RPR
+
+PL 310
+
+67
+
+906 | 1-A |  | AMD | PL 310 | 68
+
+906
+
+1-A
+
+AMD
+
+PL 310
+
+68
+
+1002 |  |  | AMD | PL 430 | 7
+
+1002
+
+AMD
+
+PL 430
+
+7
+
+1002 |  |  | AMD | PL 470 | 4
+
+1002
+
+AMD
+
+PL 470
+
+4
+
+1003 | 2-A |  | NEW | PL 237 | 1
+
+1003
+
+2-A
+
+NEW
+
+PL 237
+
+1
+
+1003 | 4 |  | AMD | PL 470 | 5
+
+1003
+
+4
+
+AMD
+
+PL 470
+
+5
+
+1011 |  | 1st | AMD | PL 430 | 8
+
+1011
+
+1st
+
+AMD
+
+PL 430
+
+8
+
+1014-B |  |  | NEW | PL 416 | 1
+
+1014-B
+
+NEW
+
+PL 416
+
+1
+
+1017 | 3-B |  | RPR | PL 470 | 6
+
+1017
+
+3-B
+
+RPR
+
+PL 470
+
+6
+
+1019 | 2 |  | AMD | PL 465 | 1
+
+1019
+
+2
+
+AMD
+
+PL 465
+
+1
+
+1019-A |  |  | NEW | PL 465 | 2
+
+1019-A
+
+NEW
+
+PL 465
+
+2
+
+1020-A | 4 |  | AFF | PL 470 | 11
+
+1020-A
+
+4
+
+AFF
+
+PL 470
+
+11
+
+1020-A | 4 |  | AMD | PL 470 | 7
+
+1020-A
+
+4
+
+AMD
+
+PL 470
+
+7
+
+1020-A | 5 |  | AFF | PL 470 | 11
+
+1020-A
+
+5
+
+AFF
+
+PL 470
+
+11
+
+1020-A | 5 |  | AMD | PL 470 | 8
+
+1020-A
+
+5
+
+AMD
+
+PL 470
+
+8
+
+1055 |  |  | AMD | PL 430 | 9
+
+1055
+
+AMD
+
+PL 430
+
+9
+
+1056 | 1 |  | AMD | PL 430 | 10
+
+1056
+
+1
+
+AMD
+
+PL 430
+
+10
+
+1122 | 8 |  | AMD | PL 465 | 3
+
+1122
+
+8
+
+AMD
+
+PL 465
+
+3
+
+1122 | 9 |  | AMD | PL 465 | 3
+
+1122
+
+9
+
+AMD
+
+PL 465
+
+3
+
+1125 | 3 |  | AMD | PL 465 | 4
+
+1125
+
+3
+
+AMD
+
+PL 465
+
+4
+
+1125 | 7 |  | AMD | PL 465 | 4
+
+1125
+
+7
+
+AMD
+
+PL 465
+
+4
+
+1125 | 8 | D | AMD | PL 465 | 5
+
+1125
+
+8
+
+D
+
+AMD
+
+PL 465
+
+5
+
+1125 | 10 |  | AMD | PL 465 | 6
+
+1125
+
+10
+
+AMD
+
+PL 465
+
+6
+
+1126 |  |  | AMD | PL 465 | 7
+
+1126
+
+AMD
+
+PL 465
+
+7
+
+Revisor of Statutes Homepage | Laws of Maine | Search | Maine Legislature
+
+About the 2001 Laws Of Maine
+
+Contact the Office of the Revisor of Statutes
