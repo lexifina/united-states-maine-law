@@ -1,20 +1,16 @@
 ### PUBLIC LAWS OF MAINE First Regular Session of the 120th
 
-PART TTTT
+CHAPTER 43 H.P. 390 - L.D. 511
 
-Sec. TTTT-1. 36 MRSA §1752, sub-§8-A, as enacted by PL 1991, c. 591, Pt. WW, §2 and affected by §4, is repealed and the following enacted in its place:
+An Act to Provide an Opportunity for Minors Under 16 Years of Age to Work in Nonprofit Moving Image Archives
 
-8-A. Prepared food. "Prepared food" means:
+Be it enacted by the People of the State of Maine as follows:
 
-A. Meals served on or off the premises of the retailer; B. Food and drinks that are prepared by the retailer and ready for consumption without further preparation; and C. All food and drinks sold from an establishment whose sales of food and drinks that are prepared by the retailer account for more than 75% of the establishment's gross receipts.
+Sec. 1. 26 MRSA §773, first ¶, as amended by PL 1997, c. 353, §1, is further amended to read:
 
-"Prepared food" does not include bulk sales of grocery staples.
+A minor under 16 years of age may not be employed, permitted or suffered to work in, about or in connection with any manufacturing or mechanical establishment, hotel, rooming house, laundry, except those commonly known as automatic laundries, dry cleaning establishments, bakery, bowling alley, poolroom, commercial places of amusement, including traveling shows and circuses, or in any theater or moving picture house or in conjunction with an amusement, game or show that allows or conducts betting. The provisions of this section pertaining to theaters do not apply to minors under 16 years of age who are employed or in training as theatrical actors or film actors. This section does not prohibit a minor under 16 years of age from performing work for a nonprofit organization that preserves film and other moving images and provides education and research opportunities for the public or for a theater that is operated by such an organization as an integral part of its mission.
 
-Sec. TTTT-2. 36 MRSA §1811, first ¶, as amended by PL 1999, c. 401, Pt. X, §1 and affected by §5, is further amended to read:
-
-A tax is imposed on the value of all tangible personal property and taxable services sold at retail in this State. The rate of tax is 7% on the value of liquor sold in licensed establishments as defined in Title 28-A, section 2, subsection 15, in accordance with Title 28-A, chapter 43; 7% on the value of rental of living quarters in any hotel, rooming house , or tourist or trailer camp; 10% on the value of rental for a period of less than one year of an automobile; 7% on the value of prepared food sold in establishments that are licensed for on-premises consumption of liquor pursuant to Title 28-A, chapter 43 ; and 5% on the value of all other tangible personal property and taxable services. Value is measured by the sale price, except as otherwise provided.
-
-Sec. TTTT-3. Application. Those sections of this Part that repeal and replace the Maine Revised Statutes, Title 36, section 1752, subsection 8-A and amend Title 36, section 1811 apply to sales occurring on or after October 1, 2001.
+Effective September 21, 2001, unless otherwise indicated.
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
