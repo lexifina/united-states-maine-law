@@ -1,74 +1,70 @@
-### RESOLVES First Regular Session of the 119th
+### PUBLIC LAWS OF MAINE First Regular Session of the 119th
 
-CHAPTER 65
+PART II
 
-H.P. 1017 - L.D. 1428
+Sec. II-1. 37-B MRSA §504, as amended by PL 1997, c. 783, §2, is further amended to read:
 
-Resolve, to Create the Commission to Study the Enhancement of Fire Protection Services throughout the State
+§504. Maine Veterans' Memorial Cemetery System
 
-Emergency preamble. Whereas, Acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+1. Land acquisition. The director may acquire by eminent domain in accordance with Title 35-A, chapter 65 and with approval of the Governor, or by purchase, gift or otherwise, real estate in fee simple, or any interest therein, for use as a Maine Veterans' Memorial Cemetery System . The land for at least one cemetery must be located near the center of population of the State.
 
-Whereas, firefighters provide the State with many valuable services and training, and incentives are crucial to the continued provision of these services; and
+2. Superintendent. The director, with approval of the appointing authority, shall appoint a competent and trustworthy cemetery superintendent and shall arrange for personnel, material and equipment necessary for adequate maintenance of the cemetery cemeteries . The superintendent must be an honorably discharged war veteran or a war veteran currently a member of the armed services in nonactive or reserve status.
 
-Whereas, public safety and public health will be improved for all Maine residents by enhancing fire protection services across the State;
+3. Monuments, buildings and markers. The director shall erect a suitable monument in the center of the each cemetery.
 
-Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore, be it
+A. The monument must be suited to the topography of the land and display, on suitable flag poles, the national emblem and the state flag in accordance with the Flag Code. B. The immediate area surrounding the monument must be prepared and reserved as a suitable place for commemorating Memorial Day and other appropriate observances. The remaining grounds must be laid out in a wheel-like pattern around the monument, expanding from the center as required. Suitable buildings may be erected for purposes the director determines necessary. C. All grave markers must be flat-type granite, as furnished by the United States Department of the Army, Memorial Division, or flat-type granite facsimiles of a marker. All boxes used for burial must be protected with permanent vaults or grave liners. Stones and vaults may not be provided at state expense.
 
-Sec. 1. Commission established. Resolved: That the Commission to Study the Enhancement of Fire Protection Services throughout the State, referred to in this resolve as the "commission," is established; and be it further
+4. Burials. Burials in the cemetery shall cemeteries must be as follows.
 
-Sec. 2. Commission membership. Resolved: That the commission consists of 6 members appointed as follows:
+A-1. As used in this subsection, unless the context indicates otherwise, the following terms have the following meanings.
 
-1. The President of the Maine Fire Chiefs Association or the president's designee;
+(1) "Eligible dependent" means the wife, husband, surviving spouse, unmarried minor child, unmarried dependent child enrolled in secondary school or unmarried adult child who became incapable of self-support before reaching 18 years of age on account of mental or physical defects.
 
-2. The President of the Professional Firefighters of Maine or the president's designee;
+(2) "Eligible veteran" means any person who:
 
-3. The President of the Maine State Federation of Firefighters or the president's designee;
+(a) Served on active duty in the United States Armed Forces during any federally recognized period of conflict, served on active duty in the United States Armed Forces at any time during the period December 22, 1961 to August 5, 1964 or was eligible for an Armed Forces Expeditionary Medal or campaign medal, and who:
 
-4. Two members of the House of Representatives who serve on the Joint Standing Committee on Criminal Justice, appointed by the Speaker of the House; and
+(i) If discharged, received an honorable discharge or a general discharge under honorable conditions, provided that the discharge was not upgraded through a program of general amnesty; and
 
-5. One member of the Senate who serves on the Joint Standing Committee on Criminal Justice, appointed by the President of the Senate; and be it further
+(ii) Was a resident of the State at the time of entering military service, death or the death of an eligible dependent;
 
-Sec. 3. Chairs. Resolved: That the Senate member serves as the Senate chair and the first House member appointed serves as House chair; and be it further
+(b) Served in the Maine National Guard and died as a result of injury, disease or illness sustained while serving on state active duty as provided in chapter 3, subchapter III; or
 
-Sec. 4. Appointments. Resolved: That all appointments must be made no later than 30 days following the effective date of this resolve. The appointing authorities shall notify the Executive Director of the Legislative Council upon making their appointments. When the appointment of all members is complete, the chairs of the commission shall call and convene the first meeting of the commission no later than 15 days after the final member is appointed; and be it further
+(c) Served in the Armed Forces in the United States at any time and was killed or died as a result of hostile action and was a resident of the State at the time of entering military service, at the time of death or at the time of the death of an eligible dependent.
 
-Sec. 5. Duties. Resolved: That the commission shall examine and make recommendations concerning:
+(3) "Federally recognized period of conflict" means World War I, April 6, 1917 to November 11, 1918, or March 31, 1920 if service was in Russia; World War II, December 7, 1941 to December 3l, 1946; Korean Conflict, June 27, 1950 to January 31, 1955; the Vietnam War, August 5, 1964 to May 7, 1975; and the Persian Gulf War, August 7, 1990 to April 11, 1991.
 
-1. Proposals to strengthen the Office of the State Fire Marshal, including, but not limited to: employing additional fire investigators; providing additional public fire safety education resources; enhancing education opportunities in code management for local public officials and private sector professionals; developing a statewide fire data information system; and promoting the application of the latest investigative technologies;
+B. The director must allow the earth burial in one of the cemetery cemeteries of any eligible veteran who requests burial in the cemetery system . The director must allow the veteran the option of crypt burial if crypt space exists. All burials must be without charge. C. At the dependent's request, the director must allow an eligible dependent of a veteran to be buried in one of the cemetery cemeteries if, at the date of the dependent's death, the veteran would be eligible for burial. Dependents may be buried in the earth or placed in a crypt adjacent to the veteran without charge, provided that so long as :
 
-2. Incentives for more citizens to join and remain active in volunteer and on-call fire departments and to encourage volunteer and on-call firefighters to become better trained and to maintain higher levels of life-saving skills;
+(1) If the veteran dies first, the dependents specify in writing their intention to be so buried;
 
-3. Approaches to enhance the safety of and reduce the health risk to career firefighters, including, but not limited to: providing insurance coverage for retired firefighters' health care costs; creating opportunities for communities to hire younger firefighters; and providing a mechanism to lower firefighter injury rates and the benefit costs to local communities; and
+(2) If the dependent dies first, the veteran specifies in writing the intention to be buried in one of the cemetery cemeteries ; or
 
-4. Proposals for strengthening firefighter training and education in Maine communities, including, but not limited to: training more firefighters than are currently trained in local communities statewide; increasing grant funds available to local communities to support construction of specialized training facilities; providing all firefighters with the opportunity for fire science education and leadership education; providing current training and education materials to local fire departments; providing a one-stop resource center for all firefighters; and supporting the development of fire and emergency leaders throughout the State.
+(3) Eligible family members of members of the armed services or veterans who are permanently buried overseas, buried at sea, missing in action and declared dead, or whose bodies are inaccessible for other reasons, may be buried in this cemetery, provided that one of the cemeteries if the deceased member of the armed services or veteran was eligible for the burial at the time of death.
 
-In carrying out its duties, the commission may seek the expertise of the Department of Public Safety, Office of the State Fire Marshal; the Maine Technical College System, Maine Fire Training and Education Program; the Maine State Retirement System; the State Employee Health Commission; the Bureau of Revenue Services; the Bureau of Insurance; the Maine Association of Insurance Companies; and the Maine Municipal Association; and be it further
+D. The plots shall must be reserved as necessary and a permanent record of all burials shall must be kept. E. Remains of eligible veterans previously buried in other locations may be reinterred in one of the cemetery cemeteries upon request, provided that no cost other than that which would be incurred in an original burial is borne by the State. F. This subsection shall may not be construed to obligate the State beyond the furnishing of a grave site, opening and closing of the grave and maintenance of the grave and the cemetery cemeteries thereafter in perpetuity.
 
-Sec. 6. Staff assistance. Resolved: That, upon approval of the Legislative Council, the Office of Policy and Legal Analysis shall provide necessary staffing services to the committee; and be it further
+5. Weekend visitation. The superintendent shall arrange visiting hours to provide public access to the cemetery cemeteries at least one Saturday or Sunday each month. Regularly scheduled weekly visiting hours may be adjusted to provide for the weekend hours.
 
-Sec. 7. Compensation. Resolved: That legislative members are entitled to receive legislative per diem and reimbursement of necessary expenses for their attendance at authorized meetings of the commission. Public members not otherwise compensated by their employers or other entities whom they represent are entitled to receive reimbursement of necessary expenses for their attendance at authorized meetings of the commission; and be it further
-
-Sec. 8. Reporting date established. Resolved: That the commission shall submit a report with recommendations and any accompanying legislation to the Joint Standing Committee on Criminal Justice by December 1, 1999. If the commission requires a limited extension of time to conclude its work, it may apply to the Legislative Council, which may grant the extension. Following receipt of the report, the Joint Standing Committee on Criminal Justice may report out a bill to the Second Regular Session of the 119th Legislature; and be it further
-
-Sec. 9. Budget. Resolved: That the chairs of the commission, with assistance from the commission staff, shall administer the commission budget. Within 10 days after its first meeting, the commission shall present its work plan and proposed budget to the Legislative Council for approval. The commission may not incur expenses that would result in the commission exceeding its approved budget. Upon request from the commission, the Executive Director of the Legislative Council shall promptly provide the commission chairs and staff with a status report on the study budget, expenditures incurred and paid and available funds; and be it further
-
-Sec. 10. Appropriation. Resolved: That the following funds are appropriated from the General Fund to carry out the purposes of this resolve.
+Sec. II-2. Appropriation. The following funds are appropriated from the General Fund to carry out the purposes of this Part.
 
 1999-00
 
-LEGISLATURE
+DEFENSE, VETERANS AND EMERGENCY MANAGEMENT, DEPARTMENT OF
 
-Commission to Study the Enhancement of Fire Protection Services throughout the State
+Veterans Services
 
-Personal Services $825 All Other 1,250
+Capital Expenditures $300,000
 
-Provides funds for the per diem and expenses of legislative members for 5 meetings of the Commission to Study the Enhancement of Fire Protection Services throughout the State and to print the required report.
+Provides for the appropriation of funds for architectural and engineering services and construction associated with the expansion of the Veterans' Memorial Cemetery. The amount must be repaid in full by a transfer of revenue from the Veterans Services program, Federal Expenditures Fund to the General Fund on or before June 30, 2001. Any balance of this appropriation remaining on June 30, 2000 may not lapse, but must be carried forward to June 30, 2001 to be used for the same purposes.
 
-LEGISLATURE ____________ TOTAL $2,075
+Veterans Services
 
-Emergency clause. In view of the emergency cited in the preamble, this resolve takes effect when approved.
+All Other 15,000
 
-Effective June 10, 1999.
+Provides for the appropriation of funds for the development of property in Caribou that will be used as a veterans' cemetery.
+
+DEPARTMENT OF DEFENSE, VETERANS AND EMERGENCY MANAGEMENT ____________ TOTAL $315,000
 
 Revisor of Statutes Homepage | Subject Index | Search | Laws of Maine | Maine Legislature
 
