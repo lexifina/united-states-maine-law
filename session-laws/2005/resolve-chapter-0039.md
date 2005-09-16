@@ -1,0 +1,83 @@
+# Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials
+
+LD 552 pg. 1 | RESOLVE Chapter 39 Download Chapter Text |  | RESOLVE Chapter 39 |  | Download Chapter Text | LR 1892 Item 1
+
+ | RESOLVE Chapter 39 | 
+
+Download Chapter Text
+
+CHAPTER 39 H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1.   Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials.  Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials.  Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A. |  | CHAPTER 39 | CHAPTER 39 |  | H.P. 407 - L.D. 552 | H.P. 407 - L.D. 552 |  | Resolve, Directing the Board of Dental Examiners To | Resolve, Directing the Board of Dental Examiners To |  | Establish by Rule Protocols To Allow Dental Hygienists | Establish by Rule Protocols To Allow Dental Hygienists |  | Practicing under Public Health Supervision Status To | Practicing under Public Health Supervision Status To |  | Administer Fluoride or Other Antimicrobials | Administer Fluoride or Other Antimicrobials |  | Sec. 1.   Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials.  Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials.  Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A. |  | Sec. 1.   Board of Dental Examiners directed to establish protocols to allow dental hygienists to | administer fluoride or other antimicrobials.  Resolved: That the Department of Professional | and Financial Regulation, Board of Dental Examiners shall by rule | establish written protocols that describe the conditions under which | dental hygienists with public health supervision status are authorized to | administer fluoride or other antimicrobials.  Rules adopted pursuant to | this section are routine technical rules as defined in the Maine Revised | Statutes, Title 5, chapter 375, subchapter 2-A.
+
+CHAPTER 39 H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+CHAPTER 39 H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+CHAPTER 39 H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+CHAPTER 39 H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+CHAPTER 39 H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | CHAPTER 39 | CHAPTER 39
+
+CHAPTER 39
+
+H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+H.P. 407 - L.D. 552 Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | H.P. 407 - L.D. 552 | H.P. 407 - L.D. 552
+
+H.P. 407 - L.D. 552
+
+Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+Resolve, Directing the Board of Dental Examiners To Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | Resolve, Directing the Board of Dental Examiners To | Resolve, Directing the Board of Dental Examiners To
+
+Resolve, Directing the Board of Dental Examiners To
+
+Establish by Rule Protocols To Allow Dental Hygienists Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | Establish by Rule Protocols To Allow Dental Hygienists | Establish by Rule Protocols To Allow Dental Hygienists
+
+Establish by Rule Protocols To Allow Dental Hygienists
+
+Practicing under Public Health Supervision Status To Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | Practicing under Public Health Supervision Status To | Practicing under Public Health Supervision Status To
+
+Practicing under Public Health Supervision Status To
+
+Administer Fluoride or Other Antimicrobials Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | Administer Fluoride or Other Antimicrobials | Administer Fluoride or Other Antimicrobials
+
+Administer Fluoride or Other Antimicrobials
+
+Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+Sec. 1. Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials. Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials. Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | Sec. 1.   Board of Dental Examiners directed to establish protocols to allow dental hygienists to administer fluoride or other antimicrobials.  Resolved: That the Department of Professional and Financial Regulation, Board of Dental Examiners shall by rule establish written protocols that describe the conditions under which dental hygienists with public health supervision status are authorized to administer fluoride or other antimicrobials.  Rules adopted pursuant to this section are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A. |  | Sec. 1.   Board of Dental Examiners directed to establish protocols to allow dental hygienists to | administer fluoride or other antimicrobials.  Resolved: That the Department of Professional | and Financial Regulation, Board of Dental Examiners shall by rule | establish written protocols that describe the conditions under which | dental hygienists with public health supervision status are authorized to | administer fluoride or other antimicrobials.  Rules adopted pursuant to | this section are routine technical rules as defined in the Maine Revised | Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ | Sec. 1.   Board of Dental Examiners directed to establish protocols to allow dental hygienists to
+
+administer fluoride or other antimicrobials.  Resolved: That the Department of Professional
+
+and Financial Regulation, Board of Dental Examiners shall by rule
+
+establish written protocols that describe the conditions under which
+
+dental hygienists with public health supervision status are authorized to
+
+administer fluoride or other antimicrobials.  Rules adopted pursuant to
+
+this section are routine technical rules as defined in the Maine Revised
+
+Statutes, Title 5, chapter 375, subchapter 2-A.
+
+ |
