@@ -1,0 +1,137 @@
+# An Act Concerning Invasive Species and Water Quality Standards
+
+LD 1304 pg. 1 | PUBLIC Law Chapter 182 Download Chapter Text |  | PUBLIC Law Chapter 182 |  | Download Chapter Text | LR 1071 Item 1
+
+ | PUBLIC Law Chapter 182 | 
+
+Download Chapter Text
+
+CHAPTER 182 H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1.  38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A.  Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1)  Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a)  Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b)  Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and |  | CHAPTER 182 | CHAPTER 182 |  | H.P. 901 - L.D. 1304 | H.P. 901 - L.D. 1304 |  | An Act Concerning Invasive Species and Water Quality | An Act Concerning Invasive Species and Water Quality |  | Standards | Standards |  | Be it enacted by the People of the State of Maine as follows: | Be it enacted by the People of the State of Maine as follows: |  | Sec. 1.  38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: |  | Sec. 1.  38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, | is further amended to read: |  | A.  Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: | A.  Notwithstanding section 414-A, the department may not | issue a water discharge license for any of the following | discharges: |  | (1)  Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: | (1)  Direct discharge of pollutants to waters having a | drainage area of less than 10 square miles, except | that: |  | (a)  Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and | (a)  Discharges into these waters that were | licensed prior to January 1, 1986 are allowed to | continue only until practical alternatives exist; | and |  | (b)  Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; | (b)  Storm water discharges in compliance with | state and local requirements are exempt from this | subparagraph; |  | (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and | (c)__Aquatic pesticide or chemical discharges | approved by the department and conducted by the | department, the Department of Inland Fisheries and | Wildlife or an agent of either agency for the | purpose of restoring biological communities | affected by an invasive species are exempt from | this subparagraph; and
+
+CHAPTER 182 H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+CHAPTER 182 H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+CHAPTER 182 H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+CHAPTER 182 H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+CHAPTER 182 H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | CHAPTER 182 | CHAPTER 182
+
+CHAPTER 182
+
+H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+H.P. 901 - L.D. 1304 An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | H.P. 901 - L.D. 1304 | H.P. 901 - L.D. 1304
+
+H.P. 901 - L.D. 1304
+
+An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+An Act Concerning Invasive Species and Water Quality Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | An Act Concerning Invasive Species and Water Quality | An Act Concerning Invasive Species and Water Quality
+
+An Act Concerning Invasive Species and Water Quality
+
+Standards Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | Standards | Standards
+
+Standards
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | Be it enacted by the People of the State of Maine as follows: | Be it enacted by the People of the State of Maine as follows:
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+Sec. 1. 38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | Sec. 1.  38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, is further amended to read: |  | Sec. 1.  38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3, | is further amended to read:
+
+ | Sec. 1.  38 MRSA §464, sub-§4, ¶A, as amended by PL 2003, c. 650, §3,
+
+is further amended to read:
+
+A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+A. Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: (1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | A.  Notwithstanding section 414-A, the department may not issue a water discharge license for any of the following discharges: | A.  Notwithstanding section 414-A, the department may not | issue a water discharge license for any of the following | discharges:
+
+A.  Notwithstanding section 414-A, the department may not
+
+issue a water discharge license for any of the following
+
+discharges:
+
+(1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+(1) Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: (a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | (1)  Direct discharge of pollutants to waters having a drainage area of less than 10 square miles, except that: | (1)  Direct discharge of pollutants to waters having a | drainage area of less than 10 square miles, except | that:
+
+(1)  Direct discharge of pollutants to waters having a
+
+drainage area of less than 10 square miles, except
+
+that:
+
+(a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+(a) Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and (b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | (a)  Discharges into these waters that were licensed prior to January 1, 1986 are allowed to continue only until practical alternatives exist; and | (a)  Discharges into these waters that were | licensed prior to January 1, 1986 are allowed to | continue only until practical alternatives exist; | and
+
+(a)  Discharges into these waters that were
+
+licensed prior to January 1, 1986 are allowed to
+
+continue only until practical alternatives exist;
+
+and
+
+(b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+(b) Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | (b)  Storm water discharges in compliance with state and local requirements are exempt from this subparagraph; | (b)  Storm water discharges in compliance with | state and local requirements are exempt from this | subparagraph;
+
+(b)  Storm water discharges in compliance with
+
+state and local requirements are exempt from this
+
+subparagraph;
+
+(c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+(c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and
+
+ | (c)__Aquatic pesticide or chemical discharges approved by the department and conducted by the department, the Department of Inland Fisheries and Wildlife or an agent of either agency for the purpose of restoring biological communities affected by an invasive species are exempt from this subparagraph; and | (c)__Aquatic pesticide or chemical discharges | approved by the department and conducted by the | department, the Department of Inland Fisheries and | Wildlife or an agent of either agency for the | purpose of restoring biological communities | affected by an invasive species are exempt from | this subparagraph; and
+
+(c)__Aquatic pesticide or chemical discharges
+
+approved by the department and conducted by the
+
+department, the Department of Inland Fisheries and
+
+Wildlife or an agent of either agency for the
+
+purpose of restoring biological communities
+
+affected by an invasive species are exempt from
+
+this subparagraph; and
+
+ |
