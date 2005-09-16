@@ -1,0 +1,141 @@
+# An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources
+
+LD 1560 pg. 1 | PUBLIC Law Chapter 147 Download Chapter Text |  | PUBLIC Law Chapter 147 |  | Download Chapter Text | LR 368 Item 1
+
+ | PUBLIC Law Chapter 147 | 
+
+Download Chapter Text
+
+CHAPTER 147 H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1.  7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect |  | CHAPTER 147 | CHAPTER 147 |  | H.P. 1098 - L.D. 1560 | H.P. 1098 - L.D. 1560 |  | An Act To Transfer the Pest Control Compact from the | An Act To Transfer the Pest Control Compact from the |  | Department of Conservation to the Department of | Department of Conservation to the Department of |  | Agriculture, Food and Rural Resources | Agriculture, Food and Rural Resources |  | Be it enacted by the People of the State of Maine as follows: | Be it enacted by the People of the State of Maine as follows: |  | Sec. 1.  7 MRSA c. 410 is enacted to read: |  | Sec. 1.  7 MRSA c. 410 is enacted to read: |  | CHAPTER 410 | CHAPTER 410 |  | PEST CONTROL COMPACT | PEST CONTROL COMPACT |  | §2311. Pest Control Compact | §2311. Pest Control Compact |  | The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. |  | The Pest Control Compact is enacted into law and entered into | with all other jurisdictions legally joining the compact in the | form substantially as provided in this chapter. |  | §2312. Findings -- Article I | §2312. Findings -- Article I |  | The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. |  | The party states find that in the absence of the higher degree | of cooperation among them possible under this compact, the annual | loss of approximately $137,000,000,000 from the depredations of | pests is virtually certain to continue, if not to increase. |  | Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect |  | Because of varying climatic, geographic and economic factors, | each state may be affected differently by particular species of | pests, but all states share the inability to protect
+
+CHAPTER 147 H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+CHAPTER 147 H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+CHAPTER 147 H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+CHAPTER 147 H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+CHAPTER 147 H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | CHAPTER 147 | CHAPTER 147
+
+CHAPTER 147
+
+H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+H.P. 1098 - L.D. 1560 An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | H.P. 1098 - L.D. 1560 | H.P. 1098 - L.D. 1560
+
+H.P. 1098 - L.D. 1560
+
+An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+An Act To Transfer the Pest Control Compact from the Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | An Act To Transfer the Pest Control Compact from the | An Act To Transfer the Pest Control Compact from the
+
+An Act To Transfer the Pest Control Compact from the
+
+Department of Conservation to the Department of Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | Department of Conservation to the Department of | Department of Conservation to the Department of
+
+Department of Conservation to the Department of
+
+Agriculture, Food and Rural Resources Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | Agriculture, Food and Rural Resources | Agriculture, Food and Rural Resources
+
+Agriculture, Food and Rural Resources
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+Be it enacted by the People of the State of Maine as follows: Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | Be it enacted by the People of the State of Maine as follows: | Be it enacted by the People of the State of Maine as follows:
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+Sec. 1. 7 MRSA c. 410 is enacted to read: CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | Sec. 1.  7 MRSA c. 410 is enacted to read: |  | Sec. 1.  7 MRSA c. 410 is enacted to read:
+
+ | Sec. 1.  7 MRSA c. 410 is enacted to read:
+
+CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+CHAPTER 410 PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | CHAPTER 410 | CHAPTER 410
+
+CHAPTER 410
+
+PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+PEST CONTROL COMPACT §2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | PEST CONTROL COMPACT | PEST CONTROL COMPACT
+
+PEST CONTROL COMPACT
+
+§2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+§2311. Pest Control Compact The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | §2311. Pest Control Compact | §2311. Pest Control Compact
+
+§2311. Pest Control Compact
+
+The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. §2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | The Pest Control Compact is enacted into law and entered into with all other jurisdictions legally joining the compact in the form substantially as provided in this chapter. |  | The Pest Control Compact is enacted into law and entered into | with all other jurisdictions legally joining the compact in the | form substantially as provided in this chapter.
+
+ | The Pest Control Compact is enacted into law and entered into
+
+with all other jurisdictions legally joining the compact in the
+
+form substantially as provided in this chapter.
+
+§2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+§2312. Findings -- Article I The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | §2312. Findings -- Article I | §2312. Findings -- Article I
+
+§2312. Findings -- Article I
+
+The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | The party states find that in the absence of the higher degree of cooperation among them possible under this compact, the annual loss of approximately $137,000,000,000 from the depredations of pests is virtually certain to continue, if not to increase. |  | The party states find that in the absence of the higher degree | of cooperation among them possible under this compact, the annual | loss of approximately $137,000,000,000 from the depredations of | pests is virtually certain to continue, if not to increase.
+
+ | The party states find that in the absence of the higher degree
+
+of cooperation among them possible under this compact, the annual
+
+loss of approximately $137,000,000,000 from the depredations of
+
+pests is virtually certain to continue, if not to increase.
+
+Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect
+
+ | Because of varying climatic, geographic and economic factors, each state may be affected differently by particular species of pests, but all states share the inability to protect |  | Because of varying climatic, geographic and economic factors, | each state may be affected differently by particular species of | pests, but all states share the inability to protect
+
+ | Because of varying climatic, geographic and economic factors,
+
+each state may be affected differently by particular species of
+
+pests, but all states share the inability to protect
+
+ |
