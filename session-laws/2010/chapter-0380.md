@@ -1,0 +1,32564 @@
+# An Act Making Unified
+
+CHAPTER 380
+ H.P. 778 - L.D. 1043 
+An Act Making Unified  
+Appropriations and Allocations 
+for the Expenditures of State 
+Government, General Fund 
+and Other Funds, and  
+Changing Certain Provisions of 
+the Law Necessary to the 
+Proper Operations of State 
+Government for the Fiscal 
+Years Ending June 30, 2011, 
+June 30, 2012 and June 30, 
+2013 
+Emergency preamble. Whereas, acts and re-
+solves of the Legislature do  not become effective until 
+90 days after adjournment unless enacted as emergen-
+cies; and 
+Whereas, the 90-day period may not terminate 
+until after the beginning of the next fiscal year; and 
+Whereas, certain obligations and expenses inci-
+dent to the operation of state departments and institu-
+tions will become due and payable immediately; and 
+Whereas, in the judgment of the Legislature, 
+these facts create an emerge ncy within the meaning of 
+the Constitution of Maine and require the following 
+legislation as immediately necessary for the preserva-
+tion of the public peace, hea lth and safety; now, there-
+fore, 
+Be it enacted by the People of the State of Maine as 
+follows: 
+PART A 
+Sec. A-1.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ADMINISTRATIVE AND FINANCIAL 
+SERVICES, DEPARTMENT OF 
+Accident - Sickness - Health Insurance 0455 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.500 0.500 
+Personal Services $20,507 $21,607 
+All Other $780,638 $780,638 
+ 
+  
+GENERAL FUND TOTAL $801,145 $802,245 
+ 
+RETIREE HEALTH 
+INSURANCE FUND 
+2011-12 2012-13 
+All Other $48,400,235 $48,400,235 
+ 
+  
+RETIREE HEALTH 
+INSURANCE FUND TOTAL 
+$48,400,235 $48,400,235 
+ 
+ACCIDENT, SICKNESS 
+AND HEALTH 
+INSURANCE INTERNAL 
+SERVICE FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $939,761 $969,705 
+All Other $935,213 $935,213 
+ 
+  
+ACCIDENT, SICKNESS 
+AND HEALTH INSURANCE 
+INTERNAL SERVICE FUND 
+TOTAL 
+$1,874,974 $1,904,918 
+ 
+FIREFIGHTERS AND 
+LAW ENFORCEMENT 
+OFFICERS HEALTH 
+INSURANCE PROGRAM 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $59,827 $61,250 
+All Other $53,821 $53,821 
+ 
+  
+FIREFIGHTERS AND LAW 
+ENFORCEMENT OFFICERS 
+HEALTH INSURANCE 
+PROGRAM FUND TOTAL 
+$113,648 $115,071 
+ 
+ACCIDENT - SICKNESS - HEALTH 
+INSURANCE 0455 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.500 0.500 
+Personal Services $20,507 $21,607 
+All Other $780,638 $780,638 
+ 
+  
+GENERAL FUND TOTAL $801,145 $802,245 
+ 
+RETIREE HEALTH 
+INSURANCE FUND 
+2011-12 2012-13 
+All Other $48,400,235 $48,400,235 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 583
+ 
+  
+RETIREE HEALTH 
+INSURANCE FUND TOTAL 
+$48,400,235 $48,400,235 
+ 
+ACCIDENT, SICKNESS 
+AND HEALTH 
+INSURANCE INTERNAL 
+SERVICE FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $939,761 $969,705 
+All Other $935,213 $935,213 
+ 
+  
+ACCIDENT, SICKNESS 
+AND HEALTH INSURANCE 
+INTERNAL SERVICE FUND 
+TOTAL 
+$1,874,974 $1,904,918 
+ 
+FIREFIGHTERS AND 
+LAW ENFORCEMENT 
+OFFICERS HEALTH 
+INSURANCE PROGRAM 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $59,827 $61,250 
+All Other $53,821 $53,821 
+ 
+  
+FIREFIGHTERS AND LAW 
+ENFORCEMENT OFFICERS 
+HEALTH INSURANCE 
+PROGRAM FUND TOTAL 
+$113,648 $115,071 
+ 
+Administration - Human Resources 0038 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.500 21.500 
+Personal Services $1,782,102 $1,835,127 
+All Other $300,434 $300,434 
+ 
+  
+GENERAL FUND TOTAL $2,082,536 $2,135,561 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.500 2.500 
+Personal Services $245,427 $254,595 
+All Other $256,271 $256,271 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$501,698 $510,866 
+ 
+Administration - Human Resources 0038 
+Initiative: Eliminates 3 Public Service Coordinator I 
+positions, 2 part-time Public Service Coordinator I 
+positions, one Public Service Manager II position and 
+one Office Associate II position to reorganize the state 
+training and development office. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.500) (3.500) 
+Personal Services ($244,637) ($253,505) 
+ 
+  
+GENERAL FUND TOTAL ($244,637) ($253,505) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(2.500) (2.500) 
+Personal Services ($245,427) ($254,595) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($245,427) ($254,595) 
+ 
+Administration - Human Resources 0038 
+Initiative: Establishes 3 Public Service Coordinator I 
+positions to reorganize the state training and develop-
+ment office. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $165,416 $227,188 
+ 
+  
+GENERAL FUND TOTAL $165,416 $227,188 
+ 
+Administration - Human Resources 0038 
+Initiative: Provides funding for All Other costs associ-
+ated with the reorganizati on of the state training and 
+development office to support an Adult Education 
+Consultant for program evaluation. 
+ 
+GENERAL FUND 2011-12 2012-13 
+All Other $79,221 $26,317 
+ 
+  
+GENERAL FUND TOTAL $79,221 $26,317 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 584
+ADMINISTRATION - HUMAN RESOURCES 
+0038 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.000 21.000 
+Personal Services $1,702,881 $1,808,810 
+All Other $379,655 $326,751 
+ 
+  
+GENERAL FUND TOTAL $2,082,536 $2,135,561 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $256,271 $256,271 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$256,271 $256,271 
+ 
+Budget - Bureau of the 0055 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,226,519 $1,257,472 
+All Other $87,233 $87,233 
+ 
+  
+GENERAL FUND TOTAL $1,313,752 $1,344,705 
+ 
+BUDGET - BUREAU OF THE 0055 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,226,519 $1,257,472 
+All Other $87,233 $87,233 
+ 
+  
+GENERAL FUND TOTAL $1,313,752 $1,344,705 
+ 
+Buildings and Grounds Operations 0080 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+102.000 102.000 
+Personal Services $5,682,702 $5,885,563 
+All Other $6,966,192 $6,966,192 
+ 
+  
+GENERAL FUND TOTAL $12,648,894 $12,851,755 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $464,400 $464,400 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$464,400 $464,400 
+ 
+REAL PROPERTY LEASE 
+INTERNAL SERVICE 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $269,736 $278,528 
+All Other $25,596,603 $25,596,603 
+ 
+  
+REAL PROPERTY LEASE 
+INTERNAL SERVICE FUND 
+TOTAL 
+$25,866,339 $25,875,131 
+ 
+BUILDINGS AND GROUNDS OPERATIONS 
+0080 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+102.000 102.000 
+Personal Services $5,682,702 $5,885,563 
+All Other $6,966,192 $6,966,192 
+ 
+  
+GENERAL FUND TOTAL $12,648,894 $12,851,755 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $464,400 $464,400 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$464,400 $464,400 
+ 
+REAL PROPERTY LEASE 
+INTERNAL SERVICE 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $269,736 $278,528 
+All Other $25,596,603 $25,596,603 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 585
+ 
+  
+REAL PROPERTY LEASE 
+INTERNAL SERVICE FUND 
+TOTAL 
+$25,866,339 $25,875,131 
+ 
+Bureau of General Services - Capital Construction 
+and Improvement Reserve Fund 0883 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $15,000 $15,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$15,000 $15,000 
+ 
+Bureau of General Services - Capital Construction 
+and Improvement Reserve Fund 0883 
+Initiative: Reduces funding to zero for several inactive 
+accounts within the Departme nt of Administrative and 
+Financial Services, Bureau of General Services. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($10,000) ($10,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($10,000) ($10,000) 
+ 
+BUREAU OF GENERAL SERVICES - CAPITAL 
+CONSTRUCTION AND IMPROVEMENT 
+RESERVE FUND 0883 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,000 $5,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,000 $5,000 
+ 
+Bureau of Revenue Services Fund 0885 
+Initiative: BASELINE BUDGET 
+BUREAU OF REVENUE 
+SERVICES FUND 
+2011-12 2012-13 
+All Other $151,720 $151,720 
+ 
+  
+BUREAU OF REVENUE 
+SERVICES FUND TOTAL 
+$151,720 $151,720 
+ 
+BUREAU OF REVENUE SERVICES FUND 0885 
+PROGRAM SUMMARY 
+BUREAU OF REVENUE 
+SERVICES FUND 
+2011-12 2012-13 
+All Other $151,720 $151,720 
+ 
+  
+BUREAU OF REVENUE 
+SERVICES FUND TOTAL 
+$151,720 $151,720 
+ 
+Capital Construction/Repairs/Improvements - 
+Administration 0059 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $94,405 $94,405 
+ 
+  
+GENERAL FUND TOTAL $94,405 $94,405 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $948,359 $948,359 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$948,359 $948,359 
+ 
+CAPITAL CONSTRUCTION/REPAIRS/ 
+IMPROVEMENTS - ADMINISTRATION 0059 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $94,405 $94,405 
+ 
+  
+GENERAL FUND TOTAL $94,405 $94,405 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $948,359 $948,359 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$948,359 $948,359 
+ 
+Central Fleet Management 0703 
+Initiative: BASELINE BUDGET 
+CENTRAL MOTOR POOL 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+17.000 17.000 
+Personal Services $1,046,074 $1,086,368 
+All Other $8,443,893 $8,443,893 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 586
+ 
+  
+CENTRAL MOTOR POOL 
+TOTAL 
+$9,489,967 $9,530,261 
+ 
+Central Fleet Management 0703 
+Initiative: Provides funding for increased costs associ-
+ated with invoices paid to the Office of Information 
+Technology related to Centralized Integrated Man-
+agement System (CIMS) interfaces. 
+CENTRAL MOTOR POOL 2011-12 2012-13 
+All Other $4,653 $0 
+ 
+  
+CENTRAL MOTOR POOL 
+TOTAL 
+$4,653 $0 
+ 
+CENTRAL FLEET MANAGEMENT 0703 
+PROGRAM SUMMARY 
+CENTRAL MOTOR POOL 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+17.000 17.000 
+Personal Services $1,046,074 $1,086,368 
+All Other $8,448,546 $8,443,893 
+ 
+  
+CENTRAL MOTOR POOL 
+TOTAL 
+$9,494,620 $9,530,261 
+ 
+Central Services - Purchases 0004 
+Initiative: BASELINE BUDGET 
+POSTAL, PRINTING AND 
+SUPPLY FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+40.000 40.000 
+POSITIONS - FTE 
+COUNT 
+0.375 0.375 
+Personal Services $2,280,663 $2,383,502 
+All Other $1,554,913 $1,554,913 
+ 
+  
+POSTAL, PRINTING AND 
+SUPPLY FUND TOTAL 
+$3,835,576 $3,938,415 
+ 
+Central Services - Purchases 0004 
+Initiative: Provides funding for increased costs associ-
+ated with invoices paid to the Office of Information 
+Technology related to Centralized Integrated Man-
+agement System (CIMS) interfaces. 
+POSTAL, PRINTING AND 
+SUPPLY FUND 
+2011-12 2012-13 
+All Other $35,106 $0 
+ 
+  
+POSTAL, PRINTING AND 
+SUPPLY FUND TOTAL 
+$35,106 $0 
+ 
+Central Services - Purchases 0004 
+Initiative: Eliminates one vacant Central Services Su-
+pervisor position and one v acant intermittent Office 
+Assistant II position and reduces funding for All Other 
+funds associated with these positions in the Bureau of 
+General Services, Central Services Internal Service 
+Fund. 
+POSTAL, PRINTING AND 
+SUPPLY FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+POSITIONS - FTE 
+COUNT 
+(0.375) (0.375) 
+Personal Services ($58,405) ($62,092) 
+All Other ($3,817) ($3,817) 
+ 
+  
+POSTAL, PRINTING AND 
+SUPPLY FUND TOTAL 
+($62,222) ($65,909) 
+ 
+CENTRAL SERVICES - PURCHASES 0004 
+PROGRAM SUMMARY 
+POSTAL, PRINTING AND 
+SUPPLY FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+39.000 39.000 
+POSITIONS - FTE 
+COUNT 
+0.000 0.000 
+Personal Services $2,222,258 $2,321,410 
+All Other $1,586,202 $1,551,096 
+ 
+  
+POSTAL, PRINTING AND 
+SUPPLY FUND TOTAL 
+$3,808,460 $3,872,506 
+ 
+County Tax Reimbursement 0263 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,243,895 $1,243,895 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,243,895 $1,243,895 
+ 
+County Tax Reimbursement 0263 
+Initiative: Provides funding for anticipated excise tax 
+reimbursements. 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 587
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $127,505 $196,105 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$127,505 $196,105 
+ 
+COUNTY TAX REIMBURSEMENT 0263 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,371,400 $1,440,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,371,400 $1,440,000 
+ 
+Debt Service - Government Facilities Authority 
+0893 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $19,745,063 $19,745,063 
+ 
+  
+GENERAL FUND TOTAL $19,745,063 $19,745,063 
+ 
+Debt Service - Government Facilities Authority 
+0893 
+Initiative: Reduces funding as a result of the Maine 
+Governmental Facilities Authority refinancing efforts 
+in fiscal year 2010-11. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,455,000) ($2,078,000) 
+ 
+  
+GENERAL FUND TOTAL ($1,455,000) ($2,078,000) 
+ 
+DEBT SERVICE - GOVERN MENT FACILITIES 
+AUTHORITY 0893 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $18,290,063 $17,667,063 
+ 
+  
+GENERAL FUND TOTAL $18,290,063 $17,667,063 
+ 
+Elderly Tax Deferral Program 0650 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $28,000 $28,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$28,000 $28,000 
+ 
+Elderly Tax Deferral Program 0650 
+Initiative: Reduces funding to an anticipated level for 
+the Elderly Tax Deferral Program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($6,000) ($6,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($6,000) ($6,000) 
+ 
+ELDERLY TAX DEFERRAL PROGRAM 0650 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $22,000 $22,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$22,000 $22,000 
+ 
+Financial and Personnel Services - Division of 0713 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $497,302 $497,302 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$497,302 $497,302 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $30,000 $30,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$30,000 $30,000 
+ 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+299.000 299.000 
+Personal Services $20,739,589 $21,515,111 
+All Other $1,942,811 $1,942,811 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 588
+ 
+  
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND TOTAL 
+$22,682,400 $23,457,922 
+ 
+Financial and Personnel Services - Division of 0713 
+Initiative: Transfers one Public Service Coordinator I 
+position and one Planning and Research Associate I 
+position to the Department of Administrative and Fi-
+nancial Services, Transportation Service Center ac-
+count from the Department of Transportation to reflect 
+the work the individuals are performing in the most 
+appropriate organizational structure. 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $137,586 $140,720 
+ 
+  
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND TOTAL 
+$137,586 $140,720 
+ 
+Financial and Personnel Services - Division of 0713 
+Initiative: Provides funding in fiscal year 2011-12 only 
+for anticipated expenses of interfacing invoices proc-
+essed by the Centralized Integrated Management Sys-
+tem (CIMS) to the Advantage accounting system. 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+2011-12 2012-13 
+All Other $84,592 $0 
+ 
+  
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND TOTAL 
+$84,592 $0 
+ 
+FINANCIAL AND PERSONNEL SERVICES - 
+DIVISION OF 0713 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $497,302 $497,302 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$497,302 $497,302 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $30,000 $30,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$30,000 $30,000 
+ 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+301.000 301.000 
+Personal Services $20,877,175 $21,655,831 
+All Other $2,027,403 $1,942,811 
+ 
+  
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND TOTAL 
+$22,904,578 $23,598,642 
+ 
+Homestead Property Tax Exemption  
+Reimbursement 0886 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $16,157,593 $16,157,593 
+ 
+  
+GENERAL FUND TOTAL $16,157,593 $16,157,593 
+ 
+Homestead Property Tax Exemption  
+Reimbursement 0886 
+Initiative: Provides funding to an anticipated level for 
+reimbursements for homestead property tax exemp-
+tions. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,442,407 $8,042,407 
+ 
+  
+GENERAL FUND TOTAL $7,442,407 $8,042,407 
+ 
+HOMESTEAD PROPERTY TAX EXEMPTION 
+REIMBURSEMENT 0886 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $23,600,000 $24,200,000 
+ 
+  
+GENERAL FUND TOTAL $23,600,000 $24,200,000 
+ 
+Information Services 0155 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,705,328 $7,705,328 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 589
+ 
+  
+GENERAL FUND TOTAL $7,705,328 $7,705,328 
+ 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+503.500 503.500 
+Personal Services $45,648,262 $47,131,357 
+All Other $15,791,217 $16,263,378 
+ 
+  
+OFFICE OF INFORMATION 
+SERVICES FUND TOTAL 
+$61,439,479 $63,394,735 
+ 
+Information Services 0155 
+Initiative: Provides funding to cover the increased cost 
+of technology expenditures that are necessary to pro-
+vide ongoing state central se rvices to departments and 
+agencies statewide and is net of annual savings of 
+$300,000 from managing vacancies and reduced data 
+storage costs. 
+GENERAL FUND 2011-12 2012-13 
+All Other $3,457,446 $3,534,341 
+ 
+  
+GENERAL FUND TOTAL $3,457,446 $3,534,341 
+ 
+Information Services 0155 
+Initiative: Provides funding for increased costs associ-
+ated with invoices paid to the Office of Information 
+Technology related to Centralized Integrated Man-
+agement System (CIMS) interfaces. 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+2011-12 2012-13 
+All Other $9,677 $0 
+ 
+  
+OFFICE OF INFORMATION 
+SERVICES FUND TOTAL 
+$9,677 $0 
+ 
+Information Services 0155 
+Initiative: Continues one limited-period Information 
+Technology Consultant position that was previously 
+authorized by financial order and continued in Public 
+Law 2007, chapter 539 and Public Law 2009, chapter 
+571.  This position ends on June 9, 2012. 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+2011-12 2012-13 
+Personal Services $111,750 $0 
+ 
+  
+OFFICE OF INFORMATION 
+SERVICES FUND TOTAL 
+$111,750 $0 
+ 
+INFORMATION SERVICES 0155 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $11,162,774 $11,239,669 
+ 
+  
+GENERAL FUND TOTAL $11,162,774 $11,239,669 
+ 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+503.500 503.500 
+Personal Services $45,760,012 $47,131,357 
+All Other $15,800,894 $16,263,378 
+ 
+  
+OFFICE OF INFORMATION 
+SERVICES FUND TOTAL 
+$61,560,906 $63,394,735 
+ 
+Lottery Operations 0023 
+Initiative: BASELINE BUDGET 
+STATE LOTTERY FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $1,828,973 $1,889,064 
+All Other $2,332,139 $2,332,139 
+ 
+  
+STATE LOTTERY FUND 
+TOTAL 
+$4,161,112 $4,221,203 
+ 
+Lottery Operations 0023 
+Initiative: Deallocates funds to recognize savings as-
+sociated with rebidding the current lottery contract.  
+This deallocation will increase General Fund revenue 
+by $2,200,000 in fiscal year 2012-13. 
+STATE LOTTERY FUND 2011-12 2012-13 
+All Other $0 ($2,200,000) 
+ 
+  
+STATE LOTTERY FUND 
+TOTAL 
+$0 ($2,200,000) 
+ 
+Lottery Operations 0023 
+Initiative: Deallocates funds to recognize savings in 
+administrative costs associated with extending the 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 590
+lottery contract.  This deallocation will increase Gen-
+eral Fund revenue by $350,000 in fiscal year 2011-12. 
+STATE LOTTERY FUND 2011-12 2012-13 
+All Other ($350,000) $0 
+ 
+  
+STATE LOTTERY FUND 
+TOTAL 
+($350,000) $0 
+ 
+LOTTERY OPERATIONS 0023 
+PROGRAM SUMMARY 
+STATE LOTTERY FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $1,828,973 $1,889,064 
+All Other $1,982,139 $132,139 
+ 
+  
+STATE LOTTERY FUND 
+TOTAL 
+$3,811,112 $2,021,203 
+ 
+Mandate BETE - Reimburse Municipalities Z065 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $35,000 $35,000 
+ 
+  
+GENERAL FUND TOTAL $35,000 $35,000 
+ 
+Mandate BETE - Reimburse Municipalities Z065 
+Initiative: Reduces funding to reflect the anticipated 
+claims by municipalities. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($25,000) ($25,000) 
+ 
+  
+GENERAL FUND TOTAL ($25,000) ($25,000) 
+ 
+MANDATE BETE - REIMBURSE 
+MUNICIPALITIES Z065 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $10,000 $10,000 
+ 
+  
+GENERAL FUND TOTAL $10,000 $10,000 
+ 
+Office of the Commissioner - Administrative and 
+Financial Services 0718 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $444,816 $458,526 
+All Other $20,582 $20,582 
+ 
+  
+GENERAL FUND TOTAL $465,398 $479,108 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,000 $5,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,000 $5,000 
+ 
+OFFICE OF THE COMMISSIONER - 
+ADMINISTRATIVE AND FINANCIAL 
+SERVICES 0718 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $444,816 $458,526 
+All Other $20,582 $20,582 
+ 
+  
+GENERAL FUND TOTAL $465,398 $479,108 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,000 $5,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,000 $5,000 
+ 
+Public Improvements - Planning/Construction - 
+Administration 0057 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,128,780 $1,167,678 
+All Other $138,174 $138,174 
+ 
+  
+GENERAL FUND TOTAL $1,266,954 $1,305,852 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $31,000 $31,000 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 591
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$31,000 $31,000 
+ 
+PUBLIC IMPROVEMENTS - 
+PLANNING/CONSTRUCTION - 
+ADMINISTRATION 0057 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,128,780 $1,167,678 
+All Other $138,174 $138,174 
+ 
+  
+GENERAL FUND TOTAL $1,266,954 $1,305,852 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $31,000 $31,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$31,000 $31,000 
+ 
+Purchases - Division of 0007 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $500,590 $512,633 
+All Other $209,510 $209,510 
+ 
+  
+GENERAL FUND TOTAL $710,100 $722,143 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,000 $4,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,000 $4,000 
+ 
+PURCHASES - DIVISION OF 0007 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $500,590 $512,633 
+All Other $209,510 $209,510 
+ 
+  
+GENERAL FUND TOTAL $710,100 $722,143 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,000 $4,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,000 $4,000 
+ 
+Revenue Services - Bureau of 0002 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+319.000 319.000 
+Personal Services $22,370,619 $23,180,265 
+All Other $14,246,613 $14,246,613 
+ 
+  
+GENERAL FUND TOTAL $36,617,232 $37,426,878 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $5,000 $5,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,000 $5,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $9,232,569 $9,232,569 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$9,232,569 $9,232,569 
+ 
+Revenue Services - Bureau of 0002 
+Initiative: Reduces funding for postage associated with 
+the proposed changes in st atute to the notice and as-
+sessments provisions in this Act. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($188,360) ($188,360) 
+ 
+  
+GENERAL FUND TOTAL ($188,360) ($188,360) 
+ 
+Revenue Services - Bureau of 0002 
+Initiative: Provides funding for All Other costs associ-
+ated with programming of Maine Revenue Services 
+computer systems to generate another category of 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 592
+cardholders, create certificat es, revise refund forms 
+and process refunds. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,000 $0 
+ 
+  
+GENERAL FUND TOTAL $7,000 $0 
+ 
+REVENUE SERVICES - BUREAU OF 0002 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+319.000 319.000 
+Personal Services $22,370,619 $23,180,265 
+All Other $14,065,253 $14,058,253 
+ 
+  
+GENERAL FUND TOTAL $36,435,872 $37,238,518 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $5,000 $5,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,000 $5,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $9,232,569 $9,232,569 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$9,232,569 $9,232,569 
+ 
+Risk Management - Claims 0008 
+Initiative: BASELINE BUDGET 
+RISK MANAGEMENT 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $404,147 $415,088 
+All Other $3,535,988 $3,535,988 
+ 
+  
+RISK MANAGEMENT 
+FUND TOTAL 
+$3,940,135 $3,951,076 
+ 
+STATE-ADMINISTERED 
+FUND 
+2011-12 2012-13 
+All Other $2,043,128 $2,043,128 
+ 
+  
+STATE-ADMINISTERED 
+FUND TOTAL 
+$2,043,128 $2,043,128 
+ 
+Risk Management - Claims 0008 
+Initiative: Provides funding for increased costs associ-
+ated with invoices paid to the Office of Information 
+Technology related to Centralized Integrated Man-
+agement System interfaces. 
+RISK MANAGEMENT 
+FUND 
+2011-12 2012-13 
+All Other $1,269 $0 
+ 
+  
+RISK MANAGEMENT 
+FUND TOTAL 
+$1,269 $0 
+ 
+RISK MANAGEMENT - CLAIMS 0008 
+PROGRAM SUMMARY 
+RISK MANAGEMENT 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $404,147 $415,088 
+All Other $3,537,257 $3,535,988 
+ 
+  
+RISK MANAGEMENT 
+FUND TOTAL 
+$3,941,404 $3,951,076 
+ 
+STATE-ADMINISTERED 
+FUND 
+2011-12 2012-13 
+All Other $2,043,128 $2,043,128 
+ 
+  
+STATE-ADMINISTERED 
+FUND TOTAL 
+$2,043,128 $2,043,128 
+ 
+Snow Grooming Property Tax Exemption  
+Reimbursement Z024 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $19,500 $19,500 
+ 
+  
+GENERAL FUND TOTAL $19,500 $19,500 
+ 
+SNOW GROOMING PROPERTY TAX 
+EXEMPTION REIMBURSEMENT Z024 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 593
+All Other $19,500 $19,500 
+ 
+  
+GENERAL FUND TOTAL $19,500 $19,500 
+ 
+Solid Waste Management Fund 0659 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $10,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,000 $10,000 
+ 
+SOLID WASTE MANAGEMENT FUND 0659 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $10,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,000 $10,000 
+ 
+State Controller - Office of the 0056 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $2,237,299 $2,309,486 
+All Other $213,297 $213,297 
+ 
+  
+GENERAL FUND TOTAL $2,450,596 $2,522,783 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,000 $1,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,000 $1,000 
+ 
+STATE CONTROLLER - OFFICE OF THE 0056 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $2,237,299 $2,309,486 
+All Other $213,297 $213,297 
+ 
+  
+GENERAL FUND TOTAL $2,450,596 $2,522,783 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,000 $1,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,000 $1,000 
+ 
+Statewide Radio Network System 0112 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,331,700 $5,331,700 
+ 
+  
+GENERAL FUND TOTAL $5,331,700 $5,331,700 
+ 
+Statewide Radio Network System 0112 
+Initiative: Provides funding to meet the required debt 
+service payments related to the Statewide Radio and 
+Network System project. 
+GENERAL FUND 2011-12 2012-13 
+All Other $375,154 $2,967,451 
+ 
+  
+GENERAL FUND TOTAL $375,154 $2,967,451 
+ 
+STATEWIDE RADIO NETWORK SYSTEM 0112 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,706,854 $8,299,151 
+ 
+  
+GENERAL FUND TOTAL $5,706,854 $8,299,151 
+ 
+Trade Adjustment Assistance Health Insurance 
+Z001 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $8,385 $8,385 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$8,385 $8,385 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $75,000 $75,000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 594
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$75,000 $75,000 
+ 
+TRADE ADJUSTMENT ASSISTANCE HEALTH 
+INSURANCE Z001 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $8,385 $8,385 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$8,385 $8,385 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $75,000 $75,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$75,000 $75,000 
+ 
+Tree Growth Tax Reimbursement 0261 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,937,500 $5,937,500 
+ 
+  
+GENERAL FUND TOTAL $5,937,500 $5,937,500 
+ 
+Tree Growth Tax Reimbursement 0261 
+Initiative: Provides funding for tree growth tax reim-
+bursements for cities and towns. 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,712,500 $2,011,500 
+ 
+  
+GENERAL FUND TOTAL $2,712,500 $2,011,500 
+ 
+TREE GROWTH TAX REIMBURSEMENT 0261 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,650,000 $7,949,000 
+ 
+  
+GENERAL FUND TOTAL $8,650,000 $7,949,000 
+ 
+Unorganized Territory Education and Services 
+Fund - Finance 0573 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $13,885,930 $13,885,930 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$13,885,930 $13,885,930 
+ 
+Unorganized Territory Education and Services 
+Fund - Finance 0573 
+Initiative: Reduces funding to an anticipated level for 
+grant payments to counties serving the unorganized 
+territories. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($452,580) $199,420 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($452,580) $199,420 
+ 
+Unorganized Territory Education and Services 
+Fund - Finance 0573 
+Initiative: Provides funding at an anticipated level for 
+reimbursement of taxes paid on commercial wind 
+farms located in the unorganized territories. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $660,000 $600,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$660,000 $600,000 
+ 
+UNORGANIZED TERRITORY EDUCATION 
+AND SERVICES FUND - FINANCE 0573 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $14,093,350 $14,685,350 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,093,350 $14,685,350 
+ 
+Veterans' Organization Tax Reimbursement Z062 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $322,892 $322,892 
+ 
+  
+GENERAL FUND TOTAL $322,892 $322,892 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 595
+Veterans' Organization Tax Reimbursement Z062 
+Initiative: Reduces funding to reflect anticipated reim-
+bursements to veterans' organizations. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($292,892) ($287,892) 
+ 
+  
+GENERAL FUND TOTAL ($292,892) ($287,892) 
+ 
+VETERANS' ORGANIZATION TAX 
+REIMBURSEMENT Z062 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $30,000 $35,000 
+ 
+  
+GENERAL FUND TOTAL $30,000 $35,000 
+ 
+Veterans Tax Reimbursement 0407 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,095,211 $1,095,211 
+ 
+  
+GENERAL FUND TOTAL $1,095,211 $1,095,211 
+ 
+Veterans Tax Reimbursement 0407 
+Initiative: Reduces funding in fiscal year 2011-12 and 
+increases funding in fiscal year 2012-13 to reflect the 
+anticipated funding level for veterans' tax reimburse-
+ments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($20,211) $29,789 
+ 
+  
+GENERAL FUND TOTAL ($20,211) $29,789 
+ 
+VETERANS TAX REIMBURSEMENT 0407 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,075,000 $1,125,000 
+ 
+  
+GENERAL FUND TOTAL $1,075,000 $1,125,000 
+ 
+Waste Facility Tax Reimbursement 0907 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $12,000 $12,000 
+ 
+  
+GENERAL FUND TOTAL $12,000 $12,000 
+ 
+WASTE FACILITY TAX REIMBURSEMENT 
+0907 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $12,000 $12,000 
+ 
+  
+GENERAL FUND TOTAL $12,000 $12,000 
+ 
+Workers' Compensation Management Fund  
+Program 0802 
+Initiative: BASELINE BUDGET 
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,217,237 $1,248,126 
+All Other $18,112,182 $18,112,182 
+ 
+  
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+TOTAL 
+$19,329,419 $19,360,308 
+ 
+Workers' Compensation Management Fund  
+Program 0802 
+Initiative: Provides funding for increased costs associ-
+ated with invoices paid to the Office of Information 
+Technology related to Centralized Integrated Man-
+agement System (CIMS) interfaces. 
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+2011-12 2012-13 
+All Other $33,888 $0 
+ 
+  
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+TOTAL 
+$33,888 $0 
+ 
+WORKERS' COMPENSATION MANAGEMENT 
+FUND PROGRAM 0802 
+PROGRAM SUMMARY 
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 596
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,217,237 $1,248,126 
+All Other $18,146,070 $18,112,182 
+ 
+  
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+TOTAL 
+$19,363,307 $19,360,308 
+ 
+ADMINISTRATIVE AND 
+FINANCIAL SERVICES, 
+DEPARTMENT OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $126,825,843 $130,053,458 
+FEDERAL 
+EXPENDITURES FUND 
+$510,687 $510,687 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$26,549,349 $27,209,949 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+$22,904,578 $23,598,642 
+POSTAL, PRINTING 
+AND SUPPLY FUND 
+$3,808,460 $3,872,506 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+$61,560,906 $63,394,735 
+RISK MANAGEMENT 
+FUND 
+$3,941,404 $3,951,076 
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+$19,363,307 $19,360,308 
+CENTRAL MOTOR 
+POOL 
+$9,494,620 $9,530,261 
+REAL PROPERTY 
+LEASE INTERNAL 
+SERVICE FUND 
+$25,866,339 $25,875,131 
+BUREAU OF REVENUE 
+SERVICES FUND 
+$151,720 $151,720 
+RETIREE HEALTH 
+INSURANCE FUND 
+$48,400,235 $48,400,235 
+ACCIDENT, SICKNESS 
+AND HEALTH 
+INSURANCE 
+INTERNAL SERVICE 
+FUND 
+$1,874,974 $1,904,918 
+STATE-
+ADMINISTERED FUND 
+$2,043,128 $2,043,128 
+STATE LOTTERY 
+FUND 
+$3,811,112 $2,021,203 
+FIREFIGHTERS AND 
+LAW ENFORCEMENT 
+OFFICERS HEALTH 
+INSURANCE 
+PROGRAM FUND 
+$113,648 $115,071 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$357,220,310 $361,993,028 
+ 
+EFFICIENCY MAINE TRUST 
+Efficiency Maine Trust Z100 
+Initiative: Provides funding for the reorganization of 
+one Planner II position to one Public Service Coordi-
+nator II position and one Office Specialist I position to 
+one Secretary position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $10,314 $16,003 
+All Other ($10,314) ($16,003) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+EFFICIENCY MAINE TRUST Z100 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $10,314 $16,003 
+All Other ($10,314) ($16,003) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+EFFICIENCY MAINE 
+TRUST 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+OTHER SPECIAL 
+REVENUE FUNDS 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+ 
+TREASURER OF STATE, OFFICE OF 
+Debt Service - Treasury 0021 
+Initiative: Reduces funding for debt service based on 
+the issuance of approximately $96 million of General 
+Fund bonds in June versus $155 million as previously 
+estimated. 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 597
+GENERAL FUND 2011-12 2012-13 
+All Other ($6,149,962) $37,181 
+ 
+  
+GENERAL FUND TOTAL ($6,149,962) $37,181 
+ 
+DEBT SERVICE - TREASURY 0021 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other ($6,149,962) $37,181 
+ 
+  
+GENERAL FUND TOTAL ($6,149,962) $37,181 
+ 
+TREASURER OF STATE, 
+OFFICE OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND ($6,149,962) $37,181 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+($6,149,962) $37,181 
+ 
+SECTION TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $120,675,881 $130,090,639 
+FEDERAL 
+EXPENDITURES FUND 
+$510,687 $510,687 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$26,549,349 $27,209,949 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+$22,904,578 $23,598,642 
+POSTAL, PRINTING 
+AND SUPPLY FUND 
+$3,808,460 $3,872,506 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+$61,560,906 $63,394,735 
+RISK MANAGEMENT 
+FUND 
+$3,941,404 $3,951,076 
+WORKERS' 
+COMPENSATION 
+MANAGEMENT FUND 
+$19,363,307 $19,360,308 
+CENTRAL MOTOR 
+POOL 
+$9,494,620 $9,530,261 
+REAL PROPERTY 
+LEASE INTERNAL 
+SERVICE FUND 
+$25,866,339 $25,875,131 
+BUREAU OF REVENUE 
+SERVICES FUND 
+$151,720 $151,720 
+RETIREE HEALTH 
+INSURANCE FUND 
+$48,400,235 $48,400,235 
+ACCIDENT, SICKNESS 
+AND HEALTH 
+INSURANCE 
+INTERNAL SERVICE 
+FUND 
+$1,874,974 $1,904,918 
+STATE-
+ADMINISTERED FUND 
+$2,043,128 $2,043,128 
+STATE LOTTERY 
+FUND 
+$3,811,112 $2,021,203 
+FIREFIGHTERS AND 
+LAW ENFORCEMENT 
+OFFICERS HEALTH 
+INSURANCE 
+PROGRAM FUND 
+$113,648 $115,071 
+ 
+  
+SECTION TOTAL - ALL 
+FUNDS 
+$351,070,348 $362,030,209 
+ 
+Sec. A-2.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+AGRICULTURE, FOOD AND RURAL 
+RESOURCES, DEPARTMENT OF 
+Animal Welfare Fund 0946 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.500 10.500 
+POSITIONS - FTE 
+COUNT 
+0.238 0.238 
+Personal Services $778,064 $815,154 
+All Other $719,740 $719,740 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,497,804 $1,534,894 
+ 
+Animal Welfare Fund 0946 
+Initiative: Provides funding for expenses related to 
+animal welfare funded by th e animal welfare registra-
+tion plate revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $50,520 $50,520 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$50,520 $50,520 
+ 
+ANIMAL WELFARE FUND 0946 
+PROGRAM SUMMARY 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 598
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.500 10.500 
+POSITIONS - FTE 
+COUNT 
+0.238 0.238 
+Personal Services $778,064 $815,154 
+All Other $770,260 $770,260 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,548,324 $1,585,414 
+ 
+Beverage Container Enforcement Fund 0971 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.500 2.500 
+Personal Services $171,883 $182,470 
+All Other $108,520 $108,520 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$280,403 $290,990 
+ 
+Beverage Container Enforcement Fund 0971 
+Initiative: Reallocates the cost of one Office Associate 
+II position from 50% Other Special Revenue Funds in 
+the Beverage Container Enforcement Fund program 
+and 50% Other Special Revenue Funds in the Division 
+of Quality Assurance and Regulation program to 
+100% Other Special Revenue Funds in the Beverage 
+Container Enforcement Fund program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $22,866 $24,334 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$22,866 $24,334 
+ 
+BEVERAGE CONTAINER ENFORCEMENT 
+FUND 0971 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.500 3.500 
+Personal Services $194,749 $206,804 
+All Other $108,520 $108,520 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$303,269 $315,324 
+ 
+Certified Seed Fund 0787 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+POSITIONS - FTE 
+COUNT 
+1.894 1.894 
+Personal Services $505,997 $519,646 
+All Other $372,051 $372,051 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$878,048 $891,697 
+ 
+CERTIFIED SEED FUND 0787 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+POSITIONS - FTE 
+COUNT 
+1.894 1.894 
+Personal Services $505,997 $519,646 
+All Other $372,051 $372,051 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$878,048 $891,697 
+ 
+Division of Agricultural Resource Development 
+0833 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $399,572 $413,593 
+All Other $139,470 $139,470 
+ 
+  
+GENERAL FUND TOTAL $539,042 $553,063 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 599
+Personal Services $91,832 $96,032 
+All Other $1,457,301 $1,457,301 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,549,133 $1,553,333 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.500 4.500 
+Personal Services $312,495 $322,430 
+All Other $455,084 $455,084 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$767,579 $777,514 
+ 
+Division of Agricultural Resource Development 
+0833 
+Initiative: Transfers one Agricultural Promotional Co-
+ordinator position and related All Other from the Divi-
+sion of Agricultural Resource Development program 
+to the Office of the Commissioner program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($83,487) ($85,689) 
+All Other ($10,000) ($10,000) 
+ 
+  
+GENERAL FUND TOTAL ($93,487) ($95,689) 
+ 
+Division of Agricultural Resource Development 
+0833 
+Initiative: Transfers one Agricultural Compliance Su-
+pervisor position, one Agricultural Compliance Officer 
+position, one Nutrient Management Coordinator posi-
+tion and one Public Service Coordinator I position and 
+related All Other from the Division of Animal Health 
+and Industry program to the Division of Agricultural 
+Resource Development program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $349,868 $364,669 
+All Other $324,207 $324,207 
+ 
+  
+GENERAL FUND TOTAL $674,075 $688,876 
+ 
+Division of Agricultural Resource Development 
+0833 
+Initiative: Transfers one Agricultural Resource Man-
+agement Coordinator position and related All Other 
+from the Division of Animal Health and Industry pro-
+gram to the Division of Agricultural Resource Devel-
+opment program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $91,013 $93,128 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$91,013 $93,128 
+ 
+Division of Agricultural Resource Development 
+0833 
+Initiative: Transfers one Agricultural Promotional Co-
+ordinator position and related All Other from the Divi-
+sion of Agricultural Resource Development program 
+to the Harness Racing Commission program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($76,057) ($77,696) 
+All Other ($41,774) ($41,774) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($117,831) ($119,470) 
+ 
+Division of Agricultural Resource Development 
+0833 
+Initiative: Transfers one Public Service Coordinator II 
+position and reallocates the cost from 50% Division of 
+Agricultural Resource Development program, Other 
+Special Revenue Funds and 50% Harness Racing 
+Commission program, Other Special Revenue Funds 
+to 100% Harness Racing Commission program, Other 
+Special Revenue Funds, and reorganizes the position 
+from a range 31 part-time position to a range 29 
+30-week seasonal position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(0.500) (0.500) 
+Personal Services ($24,661) ($24,994) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($24,661) ($24,994) 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 600
+Division of Agricultural Resource Development 
+0833 
+Initiative: Transfers one Plan ning and Research Asso-
+ciate II position from the Division of Agricultural Re-
+source Development progra m to the Office of the 
+Commissioner program and reorganizes it to a Public 
+Service Coordinator I position. Eliminates a Planning 
+and Research Associate I position in the Milk Com-
+mission program. Current tr ansfers into this account 
+are sufficient to fund this position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($70,388) ($75,024) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($70,388) ($75,024) 
+ 
+Division of Agricultural Resource Development 
+0833 
+Initiative: Transfers funding in the All Other line cate-
+gory related to the Agricultural Promotional Coordina-
+tor position from the Division of Agricultural Re-
+source Development progra m to the Office of the 
+Commissioner program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($99,359) ($99,359) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($99,359) ($99,359) 
+ 
+DIVISION OF AGRICULTURAL RESOURCE 
+DEVELOPMENT 0833 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $665,953 $692,573 
+All Other $453,677 $453,677 
+ 
+  
+GENERAL FUND TOTAL $1,119,630 $1,146,250 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $91,832 $96,032 
+All Other $1,457,301 $1,457,301 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,549,133 $1,553,333 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $232,402 $237,844 
+All Other $313,951 $313,951 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$546,353 $551,795 
+ 
+Division of Animal Health and Industry 0394 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.500 9.500 
+Personal Services $765,737 $794,353 
+All Other $431,421 $431,421 
+ 
+  
+GENERAL FUND TOTAL $1,197,158 $1,225,774 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $261,180 $275,313 
+All Other $892,201 $892,823 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,153,381 $1,168,136 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $123,201 $127,257 
+All Other $193,497 $193,497 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$316,698 $320,754 
+ 
+Division of Animal Health and Industry 0394 
+Initiative: Transfers one Agricultural Compliance Su-
+pervisor position, one Agricultural Compliance Officer 
+position, one Nutrient Management Coordinator posi-
+tion and one Public Service Coordinator I position and 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 601
+related All Other from the Division of Animal Health 
+and Industry program to the Division of Agricultural 
+Resource Development program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(4.000) (4.000) 
+Personal Services ($349,868) ($364,669) 
+All Other ($324,207) ($324,207) 
+ 
+  
+GENERAL FUND TOTAL ($674,075) ($688,876) 
+ 
+Division of Animal Health and Industry 0394 
+Initiative: Transfers one Agricultural Resource Man-
+agement Coordinator position and related All Other 
+from the Division of Animal Health and Industry pro-
+gram to the Division of Agricultural Resource Devel-
+opment program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($91,013) ($93,128) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($91,013) ($93,128) 
+ 
+Division of Animal Health and Industry 0394 
+Initiative: Transfers one Chemist II position and one 
+part-time Laboratory Technician III position and re-
+lated All Other from the Division of Animal Health 
+and Industry program to the Division of Quality As-
+surance and Regulation program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.500) (1.500) 
+Personal Services ($107,567) ($110,722) 
+All Other ($18,795) ($18,795) 
+ 
+  
+GENERAL FUND TOTAL ($126,362) ($129,517) 
+ 
+Division of Animal Health and Industry 0394 
+Initiative: Transfers one Laboratory Technician III 
+position and related All Other from the Division of 
+Animal Health and Industry program, 50% General 
+Fund and 50% Other Special Revenue Funds to the 
+Division of Quality Assurance and Regulation pro-
+gram, 50% General Fund and 50% Other Special 
+Revenue Funds. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($32,192) ($34,134) 
+ 
+  
+GENERAL FUND TOTAL ($32,192) ($34,134) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($32,188) ($34,129) 
+All Other ($11,795) ($11,795) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($43,983) ($45,924) 
+ 
+DIVISION OF ANIMAL HEALTH AND 
+INDUSTRY 0394 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $276,110 $284,828 
+All Other $88,419 $88,419 
+ 
+  
+GENERAL FUND TOTAL $364,529 $373,247 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $261,180 $275,313 
+All Other $892,201 $892,823 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,153,381 $1,168,136 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $181,702 $181,702 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$181,702 $181,702 
+ 
+Division of Plant Industry 0831 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 602
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+POSITIONS - FTE 
+COUNT 
+0.481 0.481 
+Personal Services $94,011 $97,019 
+All Other $45,233 $45,233 
+ 
+  
+GENERAL FUND TOTAL $139,244 $142,252 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+0.308 0.308 
+Personal Services $93,345 $96,178 
+All Other $530,412 $530,412 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$623,757 $626,590 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $37,657 $38,885 
+All Other $45,970 $45,970 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$83,627 $84,855 
+ 
+DIVISION OF PLANT INDUSTRY 0831 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+POSITIONS - FTE 
+COUNT 
+0.481 0.481 
+Personal Services $94,011 $97,019 
+All Other $45,233 $45,233 
+ 
+  
+GENERAL FUND TOTAL $139,244 $142,252 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+0.308 0.308 
+Personal Services $93,345 $96,178 
+All Other $530,412 $530,412 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$623,757 $626,590 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $37,657 $38,885 
+All Other $45,970 $45,970 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$83,627 $84,855 
+ 
+Division of Quality Assurance and Regulation 0393 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+28.000 28.000 
+Personal Services $1,975,728 $2,043,724 
+All Other $412,588 $412,588 
+ 
+  
+GENERAL FUND TOTAL $2,388,316 $2,456,312 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+POSITIONS - FTE 
+COUNT 
+12.435 12.435 
+Personal Services $1,895,637 $1,969,908 
+All Other $334,696 $334,696 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,230,333 $2,304,604 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $57,378 $59,761 
+All Other $207,646 $207,646 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$265,024 $267,407 
+ 
+Division of Quality Assurance and Regulation 0393 
+Initiative: Transfers one Chemist II position and one 
+part-time Laboratory Technician III position and re-
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 603
+lated All Other from the Division of Animal Health 
+and Industry program to the Division of Quality As-
+surance and Regulation program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.500 1.500 
+Personal Services $107,567 $110,722 
+All Other $18,795 $18,795 
+ 
+  
+GENERAL FUND TOTAL $126,362 $129,517 
+ 
+Division of Quality Assurance and Regulation 0393 
+Initiative: Transfers one Laboratory Technician III 
+position and related All Other from the Division of 
+Animal Health and Industry program, 50% General 
+Fund and 50% Other Special Revenue Funds to the 
+Division of Quality Assurance and Regulation pro-
+gram, 50% General Fund and 50% Other Special 
+Revenue Funds. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $32,192 $34,134 
+ 
+  
+GENERAL FUND TOTAL $32,192 $34,134 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $32,188 $34,129 
+All Other $11,795 $11,795 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$43,983 $45,924 
+ 
+Division of Quality Assurance and Regulation 0393 
+Initiative: Provides funding for the approved range 
+change for one Inspection Program Manager position 
+from range 25 to range 30 and transfers All Other to 
+Personal Services to fund the reorganization. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $15,187 $15,407 
+All Other ($15,187) ($15,407) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Division of Quality Assurance and Regulation 0393 
+Initiative: Reallocates the cost of one Office Associate 
+II position from 50% Other Special Revenue Funds in 
+the Beverage Container Enforcement Fund program 
+and 50% Other Special Revenue Funds in the Division 
+of Quality Assurance and Regulation program to 
+100% Other Special Revenue Funds in the Beverage 
+Container Enforcement Fund program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($22,866) ($24,334) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($22,866) ($24,334) 
+ 
+DIVISION OF QUALITY ASSURANCE AND 
+REGULATION 0393 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+30.500 30.500 
+Personal Services $2,130,674 $2,203,987 
+All Other $416,196 $415,976 
+ 
+  
+GENERAL FUND TOTAL $2,546,870 $2,619,963 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+POSITIONS - FTE 
+COUNT 
+12.435 12.435 
+Personal Services $1,895,637 $1,969,908 
+All Other $334,696 $334,696 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,230,333 $2,304,604 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $66,700 $69,556 
+All Other $219,441 $219,441 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$286,141 $288,997 
+ 
+Food Assistance Program 0816 
+Initiative: BASELINE BUDGET 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 604
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $144,946 $152,661 
+All Other $51,721 $51,721 
+ 
+  
+GENERAL FUND TOTAL $196,667 $204,382 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $271,511 $271,511 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$271,511 $271,511 
+ 
+Food Assistance Program 0816 
+Initiative: Continues one Planning and Research Asso-
+ciate II position that was established by Financial Or-
+der 005754 F0. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $70,388 $75,024 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$70,388 $75,024 
+ 
+FOOD ASSISTANCE PROGRAM 0816 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $144,946 $152,661 
+All Other $51,721 $51,721 
+ 
+  
+GENERAL FUND TOTAL $196,667 $204,382 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $70,388 $75,024 
+All Other $271,511 $271,511 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$341,899 $346,535 
+ 
+Harness Racing Commission 0320 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+POSITIONS - FTE 
+COUNT 
+2.808 2.808 
+Personal Services $521,905 $541,386 
+All Other $14,889,077 $14,889,077 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$15,410,982 $15,430,463 
+ 
+Harness Racing Commission 0320 
+Initiative: Transfers one Agricultural Promotional Co-
+ordinator position and related All Other from the Divi-
+sion of Agricultural Resource Development program 
+to the Harness Racing Commission program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $76,057 $77,696 
+All Other $41,774 $41,774 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$117,831 $119,470 
+ 
+Harness Racing Commission 0320 
+Initiative: Transfers one Public Service Coordinator II 
+position and reallocates the cost from 50% Division of 
+Agricultural Resource Development program, Other 
+Special Revenue Funds and 50% Harness Racing 
+Commission program, Other Special Revenue Funds 
+to 100% Harness Racing Commission program, Other 
+Special Revenue Funds, and reorganizes the position 
+from a range 31 part-time position to a range 29 
+30-week seasonal position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.577 0.577 
+Personal Services $27,046 $27,421 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$27,046 $27,421 
+ 
+Harness Racing Commission 0320 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 605
+Initiative: Reorganizes one Veterinarian position from 
+range 27 to range 29 in the Harness Racing Commis-
+sion program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $4,120 $4,393 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,120 $4,393 
+ 
+Harness Racing Commission 0320 
+Initiative: Reorganizes one Agricultural Program Co-
+ordinator position to an Agricultural Program Supervi-
+sor position, one Agricultural Coordinator position to 
+an Agricultural Program Specialist and 2 State Har-
+ness Racing Technician positions to 2 Veterinarian 
+Technician positions and transfers All Other to Per-
+sonal Services to fund the reorganization. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $611 $1,316 
+All Other ($611) ($1,316) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+HARNESS RACING COMMISSION 0320 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+POSITIONS - FTE 
+COUNT 
+3.385 3.385 
+Personal Services $629,739 $652,212 
+All Other $14,930,240 $14,929,535 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$15,559,979 $15,581,747 
+ 
+Maine Farms for the Future Program 0925 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $245,000 $245,000 
+ 
+  
+GENERAL FUND TOTAL $245,000 $245,000 
+ 
+MAINE FARMS FOR THE FUTURE PROGRAM 
+0925 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $245,000 $245,000 
+ 
+  
+GENERAL FUND TOTAL $245,000 $245,000 
+ 
+Milk Commission 0188 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $230,593 $242,702 
+All Other $4,416,772 $4,416,772 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,647,365 $4,659,474 
+ 
+Milk Commission 0188 
+Initiative: Transfers one Plan ning and Research Asso-
+ciate II position from the Division of Agricultural Re-
+source Development progra m to the Office of the 
+Commissioner program and reorganizes it to a Public 
+Service Coordinator I position. Eliminates a Planning 
+and Research Associate I position in the Milk Com-
+mission program. Current tr ansfers into this account 
+are sufficient to fund this position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($63,766) ($68,115) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($63,766) ($68,115) 
+ 
+Milk Commission 0188 
+Initiative: Provides funding for the estimated milk tier 
+transfer of General Fund undedicated revenue to the 
+Maine Milk Pool, Other Special Revenue Funds pur-
+suant to certification of required amounts by the ad-
+ministrator of the Maine Milk Pool to the State Con-
+troller. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,410,875 $5,410,875 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,410,875 $5,410,875 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 606
+Milk Commission 0188 
+Initiative: Provides funding to more accurately reflect 
+pool payments to the Maine Milk Pool, Other Special 
+Revenue Funds pursuant to certification of required 
+amounts by the Maine Revised Statutes, Title 7, chap-
+ter 611. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,000,000 $4,000,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,000,000 $4,000,000 
+ 
+Milk Commission 0188 
+Initiative: Adjusts funding to bring allocations into 
+line with projected available resources based on the 
+reprojection of revenue by the Revenue Forecasting 
+Committee in December 2010. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $413,260 ($1,176,614) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$413,260 ($1,176,614) 
+ 
+MILK COMMISSION 0188 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $166,827 $174,587 
+All Other $14,240,907 $12,651,033 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,407,734 $12,825,620 
+ 
+Office of the Commissioner 0401 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $418,882 $431,056 
+All Other $916,772 $914,667 
+ 
+  
+GENERAL FUND TOTAL $1,335,654 $1,345,723 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $72,500 $72,500 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$72,500 $72,500 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $240,390 $239,796 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$240,390 $239,796 
+ 
+Office of the Commissioner 0401 
+Initiative: Transfers one Agricultural Promotional Co-
+ordinator position and related All Other from the Divi-
+sion of Agricultural Resource Development program 
+to the Office of the Commissioner program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $83,487 $85,689 
+All Other $10,000 $10,000 
+ 
+  
+GENERAL FUND TOTAL $93,487 $95,689 
+ 
+Office of the Commissioner 0401 
+Initiative: Provides funding to meet the current rates 
+published by the Department of Administrative and 
+Financial Services, Office of Information Technology 
+for the department's share of costs related to the office 
+of the Chief Information Officer. 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,411 $5,411 
+ 
+  
+GENERAL FUND TOTAL $5,411 $5,411 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,526 $1,526 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,526 $1,526 
+ 
+Office of the Commissioner 0401 
+Initiative: Provides funding for geographic informa-
+tion system services provided by the Department of 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 607
+Administrative and Financial Services, Office of In-
+formation Technology. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,498 $1,498 
+ 
+  
+GENERAL FUND TOTAL $1,498 $1,498 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $422 $422 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$422 $422 
+ 
+Office of the Commissioner 0401 
+Initiative: Transfers one Plan ning and Research Asso-
+ciate II position from the Division of Agricultural Re-
+source Development progra m to the Office of the 
+Commissioner program and reorganizes it to a Public 
+Service Coordinator I position. Eliminates a Planning 
+and Research Associate I position in the Milk Com-
+mission program. Current tr ansfers into this account 
+are sufficient to fund this position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $81,553 $86,972 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$81,553 $86,972 
+ 
+Office of the Commissioner 0401 
+Initiative: Provides funding for increased operating 
+expenditures. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $385,245 $398,166 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$385,245 $398,166 
+ 
+Office of the Commissioner 0401 
+Initiative: Transfers funding in the All Other line cate-
+gory related to the Agricultural Promotional Coordina-
+tor position from the Division of Agricultural Re-
+source Development progra m to the Office of the 
+Commissioner program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $99,359 $99,359 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$99,359 $99,359 
+ 
+OFFICE OF THE COMMISSIONER 0401 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $502,369 $516,745 
+All Other $933,681 $931,576 
+ 
+  
+GENERAL FUND TOTAL $1,436,050 $1,448,321 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $72,500 $72,500 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$72,500 $72,500 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $81,553 $86,972 
+All Other $726,942 $739,269 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$808,495 $826,241 
+ 
+Pesticides Control - Board of 0287 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.500 2.500 
+POSITIONS - FTE 
+COUNT 
+2.787 2.787 
+Personal Services $312,650 $331,029 
+All Other $211,630 $211,630 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$524,280 $542,659 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 608
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+POSITIONS - FTE 
+COUNT 
+1.893 1.893 
+Personal Services $1,172,781 $1,211,110 
+All Other $238,351 $238,351 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,411,132 $1,449,461 
+ 
+PESTICIDES CONTROL - BOARD OF 0287 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.500 2.500 
+POSITIONS - FTE 
+COUNT 
+2.787 2.787 
+Personal Services $312,650 $331,029 
+All Other $211,630 $211,630 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$524,280 $542,659 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+POSITIONS - FTE 
+COUNT 
+1.893 1.893 
+Personal Services $1,172,781 $1,211,110 
+All Other $238,351 $238,351 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,411,132 $1,449,461 
+ 
+Potato Quality Control - Reducing Inspection Costs 
+0459 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $75,418 $75,418 
+ 
+  
+GENERAL FUND TOTAL $75,418 $75,418 
+ 
+POTATO QUALITY CONTROL - REDUCING 
+INSPECTION COSTS 0459 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $75,418 $75,418 
+ 
+  
+GENERAL FUND TOTAL $75,418 $75,418 
+ 
+Rural Rehabilitation 0894 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $16,316 $16,316 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$16,316 $16,316 
+ 
+RURAL REHABILITATION 0894 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $16,316 $16,316 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$16,316 $16,316 
+ 
+Seed Potato Board 0397 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $162,501 $162,501 
+ 
+  
+GENERAL FUND TOTAL $162,501 $162,501 
+ 
+SEED POTATO BOARD 
+FUND 
+2011-12 2012-13 
+All Other $227,330 $227,330 
+ 
+  
+SEED POTATO BOARD 
+FUND TOTAL 
+$227,330 $227,330 
+ 
+Seed Potato Board 0397 
+Initiative: Eliminates funding in the enterprise fund for 
+the operations of the Seed Potato Board. 
+SEED POTATO BOARD 
+FUND 
+2011-12 2012-13 
+All Other ($227,330) ($227,330) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 609
+ 
+  
+SEED POTATO BOARD 
+FUND TOTAL 
+($227,330) ($227,330) 
+ 
+SEED POTATO BOARD 0397 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $162,501 $162,501 
+ 
+  
+GENERAL FUND TOTAL $162,501 $162,501 
+ 
+SEED POTATO BOARD 
+FUND 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+SEED POTATO BOARD 
+FUND TOTAL 
+$0 $0 
+ 
+AGRICULTURE, FOOD 
+AND RURAL 
+RESOURCES, 
+DEPARTMENT OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $6,285,909 $6,417,334 
+FEDERAL 
+EXPENDITURES FUND 
+$6,495,283 $6,614,357 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$36,031,120 $34,599,169 
+SEED POTATO BOARD 
+FUND 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$48,812,312 $47,630,860 
+ 
+Sec. A-3.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ARTS COMMISSION, MAINE  
+Arts - Administration 0178 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $494,665 $518,999 
+All Other $244,201 $244,201 
+ 
+  
+GENERAL FUND TOTAL $738,866 $763,200 
+ARTS - ADMINISTRATION 0178 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $494,665 $518,999 
+All Other $244,201 $244,201 
+ 
+  
+GENERAL FUND TOTAL $738,866 $763,200 
+ 
+Arts - General Grants Program 0177 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $357,051 $357,051 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$357,051 $357,051 
+ 
+ARTS - GENERAL GRANTS PROGRAM 0177 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $357,051 $357,051 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$357,051 $357,051 
+ 
+Arts - Sponsored Program 0176 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $276,097 $287,299 
+All Other $168,922 $168,922 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$445,019 $456,221 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $102,168 $102,168 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$102,168 $102,168 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 610
+Arts - Sponsored Program 0176 
+Initiative: Provides funding for statewide grant awards 
+from a grant from the National Endowment for the 
+Arts. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $139,505 $125,500 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$139,505 $125,500 
+ 
+Arts - Sponsored Program 0176 
+Initiative: Continues one limited-period, part-time 
+Office Associate I position within the Maine Arts 
+Commission through June 8, 2013 that was previously 
+established by Financial Order 006483 F1. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $40,276 $43,079 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$40,276 $43,079 
+ 
+ARTS - SPONSORED PROGRAM 0176 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $316,373 $330,378 
+All Other $308,427 $294,422 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$624,800 $624,800 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $102,168 $102,168 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$102,168 $102,168 
+ 
+ARTS COMMISSION, 
+MAINE  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $738,866 $763,200 
+FEDERAL 
+EXPENDITURES FUND 
+$981,851 $981,851 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$102,168 $102,168 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,822,885 $1,847,219 
+ 
+Sec. A-4.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ATLANTIC STATES MARINE FISHERIES 
+COMMISSION 
+Atlantic States Marine Fisheries Commission 0028 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $29,282 $29,282 
+ 
+  
+GENERAL FUND TOTAL $29,282 $29,282 
+ 
+ATLANTIC STATES MARINE FISHERIES 
+COMMISSION 0028 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $29,282 $29,282 
+ 
+  
+GENERAL FUND TOTAL $29,282 $29,282 
+ 
+Sec. A-5.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ATTORNEY GENERAL, DEPARTMENT OF 
+THE 
+Administration - Attorney General 0310 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+50.500 50.500 
+Personal Services $4,598,074 $4,849,625 
+All Other $575,881 $575,881 
+ 
+  
+GENERAL FUND TOTAL $5,173,955 $5,425,506 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.500 15.500 
+Personal Services $1,315,469 $1,387,882 
+All Other $540,108 $540,108 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 611
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,855,577 $1,927,990 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+47.000 47.000 
+Personal Services $5,369,291 $5,684,414 
+All Other $677,840 $677,840 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,047,131 $6,362,254 
+ 
+ADMINISTRATION - ATTORNEY GENERAL 
+0310 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+50.500 50.500 
+Personal Services $4,598,074 $4,849,625 
+All Other $575,881 $575,881 
+ 
+  
+GENERAL FUND TOTAL $5,173,955 $5,425,506 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.500 15.500 
+Personal Services $1,315,469 $1,387,882 
+All Other $540,108 $540,108 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,855,577 $1,927,990 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+47.000 47.000 
+Personal Services $5,369,291 $5,684,414 
+All Other $677,840 $677,840 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,047,131 $6,362,254 
+ 
+Chief Medical Examiner - Office of 0412 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $939,079 $969,628 
+All Other $404,073 $404,073 
+ 
+  
+GENERAL FUND TOTAL $1,343,152 $1,373,701 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $75,000 $75,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$75,000 $75,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $14,993 $14,993 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,993 $14,993 
+ 
+CHIEF MEDICAL EXAMINER - OFFICE OF 
+0412 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $939,079 $969,628 
+All Other $404,073 $404,073 
+ 
+  
+GENERAL FUND TOTAL $1,343,152 $1,373,701 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $75,000 $75,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$75,000 $75,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $14,993 $14,993 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,993 $14,993 
+ 
+Civil Rights 0039 
+Initiative: BASELINE BUDGET 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 612
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $149,123 $158,543 
+All Other $99,309 $99,309 
+ 
+  
+GENERAL FUND TOTAL $248,432 $257,852 
+ 
+CIVIL RIGHTS 0039 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $149,123 $158,543 
+All Other $99,309 $99,309 
+ 
+  
+GENERAL FUND TOTAL $248,432 $257,852 
+ 
+District Attorneys Salaries 0409 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+83.000 83.000 
+Personal Services $8,748,711 $9,239,781 
+ 
+  
+GENERAL FUND TOTAL $8,748,711 $9,239,781 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $66,161 $70,072 
+All Other $8,244 $8,244 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$74,405 $78,316 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,145 $6,145 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,145 $6,145 
+ 
+DISTRICT ATTORNEYS SALARIES 0409 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+83.000 83.000 
+Personal Services $8,748,711 $9,239,781 
+ 
+  
+GENERAL FUND TOTAL $8,748,711 $9,239,781 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $66,161 $70,072 
+All Other $8,244 $8,244 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$74,405 $78,316 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,145 $6,145 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,145 $6,145 
+ 
+FHM - Attorney General 0947 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.500 1.500 
+Personal Services $123,482 $131,168 
+All Other $24,102 $24,263 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$147,584 $155,431 
+ 
+FHM - Attorney General 0947 
+Initiative: Deallocates funds no longer needed to sup-
+port existing positions. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+Personal Services ($35,744) ($35,744) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($35,744) ($35,744) 
+ 
+FHM - ATTORNEY GENERAL 0947 
+PROGRAM SUMMARY 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 613
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.500 1.500 
+Personal Services $87,738 $95,424 
+All Other $24,102 $24,263 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$111,840 $119,687 
+ 
+Human Services Division 0696 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+63.500 63.500 
+Personal Services $5,915,982 $6,258,480 
+All Other $851,473 $851,473 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,767,455 $7,109,953 
+ 
+HUMAN SERVICES DIVISION 0696 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+63.500 63.500 
+Personal Services $5,915,982 $6,258,480 
+All Other $851,473 $851,473 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,767,455 $7,109,953 
+ 
+Victims' Compensation Board 0711 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $225,549 $225,549 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$225,549 $225,549 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $258,123 $274,245 
+All Other $453,767 $453,767 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$711,890 $728,012 
+ 
+VICTIMS' COMPENSATION BOARD 0711 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $225,549 $225,549 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$225,549 $225,549 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $258,123 $274,245 
+All Other $453,767 $453,767 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$711,890 $728,012 
+ 
+ATTORNEY GENERAL, 
+DEPARTMENT OF THE 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $15,514,250 $16,296,840 
+FEDERAL 
+EXPENDITURES FUND 
+$2,230,531 $2,306,855 
+FUND FOR A HEALTHY 
+MAINE 
+$111,840 $119,687 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$13,547,614 $14,221,357 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$31,404,235 $32,944,739 
+ 
+Sec. A-6.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+AUDIT, DEPARTMENT OF 
+Audit - Departmental Bureau 0067 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.000 14.000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 614
+Personal Services $1,351,394 $1,396,719 
+All Other $17,037 $17,037 
+ 
+  
+GENERAL FUND TOTAL $1,368,431 $1,413,756 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+Personal Services $1,569,795 $1,637,923 
+All Other $181,220 $181,220 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,751,015 $1,819,143 
+ 
+AUDIT - DEPARTMENTAL BUREAU 0067 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.000 14.000 
+Personal Services $1,351,394 $1,396,719 
+All Other $17,037 $17,037 
+ 
+  
+GENERAL FUND TOTAL $1,368,431 $1,413,756 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+Personal Services $1,569,795 $1,637,923 
+All Other $181,220 $181,220 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,751,015 $1,819,143 
+ 
+Audit - Unorganized Territory 0075 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $146,316 $154,171 
+All Other $54,559 $54,559 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,875 $208,730 
+ 
+Audit - Unorganized Territory 0075 
+Initiative: Provides funding to bring into line the allo-
+cations, expenditures and transfers for the taxes col-
+lected and refunded to the Passamaquoddy Indian 
+Tribe. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $381 $773 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$381 $773 
+ 
+AUDIT - UNORGANIZED TERRITORY 0075 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $146,316 $154,171 
+All Other $54,940 $55,332 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$201,256 $209,503 
+ 
+AUDIT, DEPARTMENT OF   
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $1,368,431 $1,413,756 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$1,952,271 $2,028,646 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$3,320,702 $3,442,402 
+ 
+Sec. A-7.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+BAXTER STATE PARK AUTHORITY 
+Baxter State Park Authority 0253 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+22.000 22.000 
+POSITIONS - FTE 
+COUNT 
+19.134 19.134 
+Personal Services $2,400,035 $2,505,114 
+All Other $1,070,147 $1,070,147 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 615
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,470,182 $3,575,261 
+ 
+Baxter State Park Authority 0253 
+Initiative: Establishes one project 12-week Office As-
+sistant II position in fiscal year 2011-12 and one  
+project 12-week Office Assistant II position in fiscal 
+year 2012-13 to alleviate th e workload of the reserva-
+tion office. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $11,595 $12,405 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$11,595 $12,405 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for 2 snowmobiles. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $11,000 $11,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$11,000 $11,000 
+ 
+Baxter State Park Authority 0253 
+Initiative: Reorganizes one seasonal 28-week Camp-
+ground Ranger I position to a seasonal 14-week 
+Campground Ranger II position and establishes one 
+seasonal 14-week Campground Ranger II position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $1,087 $1,194 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,087 $1,194 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for increased technology 
+expenses. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $3,578 $7,578 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,578 $7,578 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for building improvements 
+for the 2012-2013 biennium. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $50,000 $50,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$50,000 $50,000 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for quarterly unemploy-
+ment tax payments. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $30,000 $30,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$30,000 $30,000 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for building construction 
+for improvements within the park. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $70,000 $70,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$70,000 $70,000 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for 4 new 4X4 pick up 
+trucks. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $48,000 $50,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$48,000 $50,000 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for one used 4X4 pick up 
+truck. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $25,000 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$25,000 $0 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 616
+Baxter State Park Authority 0253 
+Initiative: Provides funding for one used passenger 
+van. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $20,000 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$20,000 $0 
+ 
+Baxter State Park Authority 0253 
+Initiative: Provides funding for one dump truck. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $0 $45,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $45,000 
+ 
+BAXTER STATE PARK AUTHORITY 0253 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+22.000 22.000 
+POSITIONS - FTE 
+COUNT 
+19.134 19.134 
+Personal Services $2,442,717 $2,548,713 
+All Other $1,073,725 $1,077,725 
+Capital Expenditures $224,000 $226,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,740,442 $3,852,438 
+ 
+BAXTER STATE PARK 
+AUTHORITY 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+OTHER SPECIAL 
+REVENUE FUNDS 
+$3,740,442 $3,852,438 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$3,740,442 $3,852,438 
+ 
+Sec. A-8.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+BLUEBERRY COMMISSION OF MAINE, WILD 
+Blueberry Commission 0375 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,595,000 $1,595,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,595,000 $1,595,000 
+ 
+BLUEBERRY COMMISSION 0375 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,595,000 $1,595,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,595,000 $1,595,000 
+ 
+Sec. A-9.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+CENTERS FOR INNOVATION 
+Centers for Innovation 0911 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $122,429 $122,429 
+ 
+  
+GENERAL FUND TOTAL $122,429 $122,429 
+ 
+CENTERS FOR INNOVATION 0911 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $122,429 $122,429 
+ 
+  
+GENERAL FUND TOTAL $122,429 $122,429 
+ 
+Sec. A-10.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+CHILDREN'S TRUST INCORPORATED, 
+BOARD OF THE MAINE 
+Maine Children's Trust Incorporated 0798 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $48,300 $48,300 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 617
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$48,300 $48,300 
+ 
+MAINE CHILDREN'S TRUST INCORPORATED 
+0798 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $48,300 $48,300 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$48,300 $48,300 
+ 
+Sec. A-11.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+COMMUNITY COLLEGE SYSTEM, BOARD OF 
+TRUSTEES OF THE MAINE 
+Maine Community College System - Board of  
+Trustees 0556 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $54,690,828 $54,690,828 
+ 
+  
+GENERAL FUND TOTAL $54,690,828 $54,690,828 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,701,451 $1,701,451 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,701,451 $1,701,451 
+ 
+Maine Community College System - Board of  
+Trustees 0556 
+Initiative: Provides funding to bring allocations in line 
+with available resources of racino revenue projected 
+by the Revenue Forecasting Committee in December 
+2010. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,676 $12,223 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,676 $12,223 
+ 
+Maine Community College System - Board of  
+Trustees 0556 
+Initiative: Reduces funding in fiscal year 2011-12 to 
+recognize savings from reducing pension costs and 
+provides funding in fiscal year 2012-13 for the operat-
+ing costs of the Kennebec Valley Community College 
+expansion at the Goodwill-Hinckley campus. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($250,000) $250,000 
+ 
+  
+GENERAL FUND TOTAL ($250,000) $250,000 
+ 
+MAINE COMMUNITY COLLEGE SYSTEM - 
+BOARD OF TRUSTEES 0556 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $54,440,828 $54,940,828 
+ 
+  
+GENERAL FUND TOTAL $54,440,828 $54,940,828 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,708,127 $1,713,674 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,708,127 $1,713,674 
+ 
+COMMUNITY COLLEGE 
+SYSTEM, BOARD OF 
+TRUSTEES OF THE 
+MAINE 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $54,440,828 $54,940,828 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$1,708,127 $1,713,674 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$56,148,955 $56,654,502 
+ 
+Sec. A-12.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+CONSERVATION, DEPARTMENT OF  
+Administration - Forestry 0223 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 618
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $184,209 $188,183 
+All Other $30,921 $30,921 
+ 
+  
+GENERAL FUND TOTAL $215,130 $219,104 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $134,048 $140,192 
+All Other $26,493 $26,493 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$160,541 $166,685 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $261,376 $261,376 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$261,376 $261,376 
+ 
+Administration - Forestry 0223 
+Initiative: Transfers one Senior Planner position and 
+reallocates the cost from 100% Federal Expenditures 
+Fund in the Administration - Forestry program to 50% 
+Federal Expenditures Fund, Parks - General Opera-
+tions program and 50% Other Special Revenue Funds, 
+Maine Conservation Corps program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($81,735) ($86,574) 
+All Other ($1,552) ($1,644) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($83,287) ($88,218) 
+ 
+ADMINISTRATION - FORESTRY 0223 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $184,209 $188,183 
+All Other $30,921 $30,921 
+ 
+  
+GENERAL FUND TOTAL $215,130 $219,104 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $52,313 $53,618 
+All Other $24,941 $24,849 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$77,254 $78,467 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $261,376 $261,376 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$261,376 $261,376 
+ 
+Boating Facilities Fund 0226 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+POSITIONS - FTE 
+COUNT 
+1.673 1.673 
+Personal Services $834,880 $833,573 
+All Other $728,991 $728,991 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,563,871 $1,562,564 
+ 
+Boating Facilities Fund 0226 
+Initiative: Continues 2 limited-period seasonal Naviga-
+tional Aide Assistant positions through October 31, 
+2013. These positions were established in Public Law 
+2009, chapter 213. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $0 $14,995 
+All Other $0 $448 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $15,443 
+ 
+Boating Facilities Fund 0226 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 619
+Initiative: Provides funding to acquire and develop 
+public recreational boating facilities. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $338,000 $425,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$338,000 $425,000 
+ 
+Boating Facilities Fund 0226 
+Initiative: Provides funding for increased grant expen-
+ditures. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $44,980 $64,980 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$44,980 $64,980 
+ 
+BOATING FACILITIES FUND 0226 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+POSITIONS - FTE 
+COUNT 
+1.673 1.673 
+Personal Services $834,880 $848,568 
+All Other $773,971 $794,419 
+Capital Expenditures $338,000 $425,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,946,851 $2,067,987 
+ 
+Coastal Island Registry 0241 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $107 $107 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$107 $107 
+ 
+COASTAL ISLAND REGISTRY 0241 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $107 $107 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$107 $107 
+ 
+Division of Forest Protection 0232 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+89.000 89.000 
+POSITIONS - FTE 
+COUNT 
+5.700 5.700 
+Personal Services $7,548,159 $7,805,246 
+All Other $1,895,625 $1,895,625 
+ 
+  
+GENERAL FUND TOTAL $9,443,784 $9,700,871 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+POSITIONS - FTE 
+COUNT 
+4.122 4.122 
+Personal Services $401,225 $414,637 
+All Other $813,641 $813,641 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,214,866 $1,228,278 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $226,154 $226,154 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$226,154 $226,154 
+ 
+Division of Forest Protection 0232 
+Initiative: Provides funding for increased insurance 
+costs based on rates provided by the Department of 
+Administrative and Financial Services, Bureau of 
+General Services, risk management division. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,296 $2,919 
+ 
+  
+GENERAL FUND TOTAL $1,296 $2,919 
+ 
+Division of Forest Protection 0232 
+Initiative: Provides funding for capital improvements. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 620
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $80,000 $80,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$80,000 $80,000 
+ 
+DIVISION OF FOREST PROTECTION 0232 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+89.000 89.000 
+POSITIONS - FTE 
+COUNT 
+5.700 5.700 
+Personal Services $7,548,159 $7,805,246 
+All Other $1,896,921 $1,898,544 
+ 
+  
+GENERAL FUND TOTAL $9,445,080 $9,703,790 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+POSITIONS - FTE 
+COUNT 
+4.122 4.122 
+Personal Services $401,225 $414,637 
+All Other $813,641 $813,641 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,214,866 $1,228,278 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $226,154 $226,154 
+Capital Expenditures $80,000 $80,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$306,154 $306,154 
+ 
+Forest Fire Control - Municipal Assistance Grants 
+0300 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $47,356 $47,356 
+ 
+  
+GENERAL FUND TOTAL $47,356 $47,356 
+ 
+FOREST FIRE CONTROL - MUNICIPAL 
+ASSISTANCE GRANTS 0300 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $47,356 $47,356 
+ 
+  
+GENERAL FUND TOTAL $47,356 $47,356 
+ 
+Forest Health and Monitoring 0233 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $824,033 $852,780 
+All Other $96,191 $96,191 
+ 
+  
+GENERAL FUND TOTAL $920,224 $948,971 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+5.889 5.889 
+Personal Services $716,039 $743,334 
+All Other $230,187 $230,187 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$946,226 $973,521 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $56,171 $56,171 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$56,171 $56,171 
+ 
+Forest Health and Monitoring 0233 
+Initiative: Provides funding for increased insurance 
+costs based on rates provided by the Department of 
+Administrative and Financial Services, Bureau of 
+General Services, risk management division. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $738 
+ 
+  
+GENERAL FUND TOTAL $0 $738 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 621
+FOREST HEALTH AND MONITORING 0233 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $824,033 $852,780 
+All Other $96,191 $96,929 
+ 
+  
+GENERAL FUND TOTAL $920,224 $949,709 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+5.889 5.889 
+Personal Services $716,039 $743,334 
+All Other $230,187 $230,187 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$946,226 $973,521 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $56,171 $56,171 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$56,171 $56,171 
+ 
+Forest Policy and Management - Division of 0240 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+Personal Services $1,531,778 $1,581,532 
+All Other $341,514 $341,514 
+ 
+  
+GENERAL FUND TOTAL $1,873,292 $1,923,046 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $534,684 $561,954 
+All Other $1,344,676 $1,344,676 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,879,360 $1,906,630 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $110,258 $110,258 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$110,258 $110,258 
+ 
+Forest Policy and Management - Division of 0240 
+Initiative: Provides funding for increased insurance 
+costs based on rates provided by the Department of 
+Administrative and Financial Services, Bureau of 
+General Services, risk management division. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $782 
+ 
+  
+GENERAL FUND TOTAL $0 $782 
+ 
+FOREST POLICY AND MANAGEMENT - 
+DIVISION OF 0240 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+Personal Services $1,531,778 $1,581,532 
+All Other $341,514 $342,296 
+ 
+  
+GENERAL FUND TOTAL $1,873,292 $1,923,828 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $534,684 $561,954 
+All Other $1,344,676 $1,344,676 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,879,360 $1,906,630 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $110,258 $110,258 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$110,258 $110,258 
+ 
+Forest Recreation Resource Fund 0354 
+Initiative: BASELINE BUDGET 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 622
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+1.058 1.058 
+Personal Services $56,629 $57,880 
+All Other $3,352 $3,352 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$59,981 $61,232 
+ 
+FOREST RECREATION RESOURCE FUND 
+0354 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+1.058 1.058 
+Personal Services $56,629 $57,880 
+All Other $3,352 $3,352 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$59,981 $61,232 
+ 
+Geological Survey 0237 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $804,489 $823,201 
+All Other $29,442 $29,442 
+ 
+  
+GENERAL FUND TOTAL $833,931 $852,643 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $167,528 $167,528 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$167,528 $167,528 
+ 
+Geological Survey 0237 
+Initiative: Transfers one Senior Geologist position, one 
+Marine Geologist position and related All Other from 
+the Mining Operations program, Other Special Reve-
+nue Funds to the Geological Survey program, Other 
+Special Revenue Funds. Also transfers 40% of the cost 
+of one GIS Coordinator position from the Mining Op-
+erations program, Other Special Revenue Funds to the 
+Geological Survey program, Other Special Revenue 
+Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $197,352 $201,618 
+All Other $93,502 $93,502 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$290,854 $295,120 
+ 
+GEOLOGICAL SURVEY 0237 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $804,489 $823,201 
+All Other $29,442 $29,442 
+ 
+  
+GENERAL FUND TOTAL $833,931 $852,643 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $167,528 $167,528 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$167,528 $167,528 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $197,352 $201,618 
+All Other $93,502 $93,502 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$290,854 $295,120 
+ 
+Land Management and Planning 0239 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $37,557 $37,557 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$37,557 $37,557 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 623
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+43.000 43.000 
+POSITIONS - FTE 
+COUNT 
+2.962 2.962 
+Personal Services $3,563,628 $3,686,734 
+All Other $1,564,718 $1,564,718 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,128,346 $5,251,452 
+ 
+Land Management and Planning 0239 
+Initiative: Provides funding for increased legal fees 
+and contract expenses. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $56,643 $56,643 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$56,643 $56,643 
+ 
+Land Management and Planning 0239 
+Initiative: Provides funding for increased grant ex-
+penses. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $80,000 $80,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$80,000 $80,000 
+ 
+Land Management and Planning 0239 
+Initiative: Provides funding for land acquisitions and 
+related closing costs. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $900,000 $900,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$900,000 $900,000 
+ 
+Land Management and Planning 0239 
+Initiative: Provides funding for increased insurance 
+costs based on rates provided by the Department of 
+Administrative and Financial Services, Bureau of 
+General Services, risk management division. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $571 $1,285 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$571 $1,285 
+ 
+Land Management and Planning 0239 
+Initiative: Provides funding for capital improvements. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $255,000 $255,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$255,000 $255,000 
+ 
+LAND MANAGEMENT AND PLANNING 0239 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $37,557 $37,557 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$37,557 $37,557 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+43.000 43.000 
+POSITIONS - FTE 
+COUNT 
+2.962 2.962 
+Personal Services $3,563,628 $3,686,734 
+All Other $1,701,932 $1,702,646 
+Capital Expenditures $1,155,000 $1,155,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,420,560 $6,544,380 
+ 
+Land Use Regulation Commission 0236 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+24.500 24.500 
+Personal Services $1,909,410 $1,976,044 
+All Other $135,452 $135,452 
+ 
+  
+GENERAL FUND TOTAL $2,044,862 $2,111,496 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 624
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $2,310 $2,310 
+All Other $308,178 $308,178 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$310,488 $310,488 
+ 
+Land Use Regulation Commission 0236 
+Initiative: Provides funding for increased insurance 
+costs based on rates provided by the Department of 
+Administrative and Financial Services, Bureau of 
+General Services, risk management division. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $697 
+ 
+  
+GENERAL FUND TOTAL $0 $697 
+ 
+LAND USE REGULATION COMMISSION 0236 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+24.500 24.500 
+Personal Services $1,909,410 $1,976,044 
+All Other $135,452 $136,149 
+ 
+  
+GENERAL FUND TOTAL $2,044,862 $2,112,193 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $2,310 $2,310 
+All Other $308,178 $308,178 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$310,488 $310,488 
+ 
+Maine Conservation Corps Z030 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $79,016 $80,705 
+All Other $3,135 $3,135 
+ 
+  
+GENERAL FUND TOTAL $82,151 $83,840 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $127,189 $134,812 
+All Other $343,267 $343,267 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$470,456 $478,079 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $69,924 $73,944 
+All Other $626,323 $626,323 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$696,247 $700,267 
+ 
+Maine Conservation Corps Z030 
+Initiative: Transfers one Senior Planner position and 
+reallocates the cost from 100% Federal Expenditures 
+Fund in the Administration - Forestry program to 50% 
+Federal Expenditures Fund, Parks - General Opera-
+tions program and 50% Other Special Revenue Funds, 
+Maine Conservation Corps program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $40,865 $43,285 
+All Other $1,220 $1,293 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$42,085 $44,578 
+ 
+MAINE CONSERVATION CORPS Z030 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $79,016 $80,705 
+All Other $3,135 $3,135 
+ 
+  
+GENERAL FUND TOTAL $82,151 $83,840 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $127,189 $134,812 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 625
+All Other $343,267 $343,267 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$470,456 $478,079 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $110,789 $117,229 
+All Other $627,543 $627,616 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$738,332 $744,845 
+ 
+Maine State Parks Development Fund 0342 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+POSITIONS - FTE 
+COUNT 
+4.499 4.499 
+Personal Services $382,574 $400,840 
+All Other $387,059 $387,059 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$769,633 $787,899 
+ 
+Maine State Parks Development Fund 0342 
+Initiative: Provides funding for Recreational Trails 
+Program grants. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $95,000 $95,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$95,000 $95,000 
+ 
+Maine State Parks Development Fund 0342 
+Initiative: Provides funding for increased insurance 
+costs based on rates provided by the Department of 
+Administrative and Financial Services, Bureau of 
+General Services, risk management division. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,172 $4,895 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,172 $4,895 
+Maine State Parks Development Fund 0342 
+Initiative: Provides funding for capital improvements. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $100,000 $100,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$100,000 $100,000 
+ 
+Maine State Parks Development Fund 0342 
+Initiative: Transfers one Recreation Trails Coordinator 
+position from 100% Maine State Parks Development 
+Fund program, Other Special Revenue Funds to 50% 
+Snowmobile Trail Fund account, Other Special Reve-
+nue Funds and 50% ATV Recreation Management 
+Fund account, Other Special Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($60,621) ($62,046) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($60,621) ($62,046) 
+ 
+MAINE STATE PARKS DEVELOPMENT FUND 
+0342 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+POSITIONS - FTE 
+COUNT 
+4.499 4.499 
+Personal Services $321,953 $338,794 
+All Other $484,231 $486,954 
+Capital Expenditures $100,000 $100,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$906,184 $925,748 
+ 
+Maine State Parks Program 0746 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $380,483 $380,483 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 626
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$380,483 $380,483 
+ 
+Maine State Parks Program 0746 
+Initiative: Provides funding for Recreational Trails 
+Program grants. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $95,000 $95,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$95,000 $95,000 
+ 
+Maine State Parks Program 0746 
+Initiative: Provides funding for capital improvements. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $100,000 $100,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$100,000 $100,000 
+ 
+MAINE STATE PARKS PROGRAM 0746 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $475,483 $475,483 
+Capital Expenditures $100,000 $100,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$575,483 $575,483 
+ 
+Mining Operations 0230 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $197,352 $201,618 
+All Other $93,502 $93,502 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$290,854 $295,120 
+ 
+Mining Operations 0230 
+Initiative: Transfers one Senior Geologist position, one 
+Marine Geologist position and related All Other from 
+the Mining Operations program, Other Special Reve-
+nue Funds to the Geological Survey program, Other 
+Special Revenue Funds. Also transfers 40% of the cost 
+of one GIS Coordinator position from the Mining Op-
+erations program, Other Special Revenue Funds to the 
+Geological Survey program, Other Special Revenue 
+Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(2.000) (2.000) 
+Personal Services ($197,352) ($201,618) 
+All Other ($93,502) ($93,502) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($290,854) ($295,120) 
+ 
+MINING OPERATIONS 0230 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Natural Areas Program 0821 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $97,507 $100,445 
+All Other $14,946 $14,946 
+ 
+  
+GENERAL FUND TOTAL $112,453 $115,391 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $16,858 $17,938 
+All Other $129,725 $129,725 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$146,583 $147,663 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 627
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $457,179 $476,550 
+All Other $166,145 $166,145 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$623,324 $642,695 
+ 
+NATURAL AREAS PROGRAM 0821 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $97,507 $100,445 
+All Other $14,946 $14,946 
+ 
+  
+GENERAL FUND TOTAL $112,453 $115,391 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $16,858 $17,938 
+All Other $129,725 $129,725 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$146,583 $147,663 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $457,179 $476,550 
+All Other $166,145 $166,145 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$623,324 $642,695 
+ 
+Office of the Commissioner 0222 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $273,593 $279,461 
+All Other $1,522,861 $1,507,618 
+ 
+  
+GENERAL FUND TOTAL $1,796,454 $1,787,079 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $337,917 $353,823 
+All Other $817,366 $814,490 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,155,283 $1,168,313 
+ 
+Office of the Commissioner 0222 
+Initiative: Provides funding to meet the current rates 
+published by the Department of Administrative and 
+Financial Services, Office of Information Technology 
+for the department's share of costs related to the office 
+of the Chief Information Of ficer and agency manage-
+ment services. 
+GENERAL FUND 2011-12 2012-13 
+All Other $22,048 $4,756 
+ 
+  
+GENERAL FUND TOTAL $22,048 $4,756 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $3,890 $839 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,890 $839 
+ 
+Office of the Commissioner 0222 
+Initiative: Provides funding for geographic informa-
+tion system services provided by the Department of 
+Administrative and Financial Services, Office of In-
+formation Technology. 
+GENERAL FUND 2011-12 2012-13 
+All Other $34,704 $35,079 
+ 
+  
+GENERAL FUND TOTAL $34,704 $35,079 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,124 $6,191 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,124 $6,191 
+ 
+OFFICE OF THE COMMISSIONER 0222 
+PROGRAM SUMMARY 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 628
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $273,593 $279,461 
+All Other $1,579,613 $1,547,453 
+ 
+  
+GENERAL FUND TOTAL $1,853,206 $1,826,914 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $337,917 $353,823 
+All Other $827,380 $821,520 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,165,297 $1,175,343 
+ 
+Off-road Recreational Vehicles Program 0224 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+POSITIONS - FTE 
+COUNT 
+3.530 3.530 
+Personal Services $573,956 $589,866 
+All Other $5,535,576 $5,535,576 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,109,532 $6,125,442 
+ 
+Off-road Recreational Vehicles Program 0224 
+Initiative: Provides funding for Recreational Trails 
+Program grants. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $103,000 $103,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$103,000 $103,000 
+ 
+Off-road Recreational Vehicles Program 0224 
+Initiative: Provides funding for increased insurance 
+costs based on rates provided by the Department of 
+Administrative and Financial Services, Bureau of 
+General Services, risk management division. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,517 $3,412 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,517 $3,412 
+ 
+Off-road Recreational Vehicles Program 0224 
+Initiative: Transfers one Recreation Trails Coordinator 
+position from 100% Maine State Parks Development 
+Fund program, Other Special Revenue Funds to 50% 
+Snowmobile Trail Fund account, Other Special Reve-
+nue Funds and 50% ATV Recreation Management 
+Fund account, Other Special Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $60,621 $62,046 
+All Other $1,810 $1,852 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$62,431 $63,898 
+ 
+OFF-ROAD RECREATIONAL VEHICLES 
+PROGRAM 0224 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+POSITIONS - FTE 
+COUNT 
+3.530 3.530 
+Personal Services $634,577 $651,912 
+All Other $5,641,903 $5,643,840 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,276,480 $6,295,752 
+ 
+Parks - General Operations 0221 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+47.000 47.000 
+POSITIONS - FTE 
+COUNT 
+79.637 79.637 
+Personal Services $6,650,032 $6,892,336 
+All Other $692,706 $692,706 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 629
+ 
+  
+GENERAL FUND TOTAL $7,342,738 $7,585,042 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $58,920 $62,444 
+All Other $1,247,833 $1,247,833 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,306,753 $1,310,277 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.923 0.923 
+Personal Services $59,871 $62,469 
+All Other $428,628 $428,628 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$488,499 $491,097 
+ 
+Parks - General Operations 0221 
+Initiative: Transfers one Senior Planner position and 
+reallocates the cost from 100% Federal Expenditures 
+Fund in the Administration - Forestry program to 50% 
+Federal Expenditures Fund, Parks - General Opera-
+tions program and 50% Other Special Revenue Funds, 
+Maine Conservation Corps program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $40,870 $43,289 
+All Other $1,220 $1,293 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$42,090 $44,582 
+ 
+Parks - General Operations 0221 
+Initiative: Provides funding for utility expenditures at 
+new facilities. 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,400 $8,400 
+ 
+  
+GENERAL FUND TOTAL $8,400 $8,400 
+ 
+Parks - General Operations 0221 
+Initiative: Provides funding for increased grants for the 
+Recreational Trails Program and Land and Water Con-
+servation Fund. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $235,000 $235,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$235,000 $235,000 
+ 
+PARKS - GENERAL OPERATIONS 0221 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+47.000 47.000 
+POSITIONS - FTE 
+COUNT 
+79.637 79.637 
+Personal Services $6,650,032 $6,892,336 
+All Other $701,106 $701,106 
+ 
+  
+GENERAL FUND TOTAL $7,351,138 $7,593,442 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $99,790 $105,733 
+All Other $1,484,053 $1,484,126 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,583,843 $1,589,859 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.923 0.923 
+Personal Services $59,871 $62,469 
+All Other $428,628 $428,628 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$488,499 $491,097 
+ 
+CONSERVATION, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $24,778,823 $25,428,210 
+FEDERAL 
+EXPENDITURES FUND 
+$6,523,673 $6,607,582 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 630
+OTHER SPECIAL 
+REVENUE FUNDS 
+$20,536,399 $20,864,236 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$51,838,895 $52,900,028 
+ 
+Sec. A-13.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+CORRECTIONS, DEPARTMENT OF  
+Administration - Corrections 0141 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.000 21.000 
+Personal Services $1,946,094 $2,006,306 
+All Other $6,304,691 $6,304,691 
+ 
+  
+GENERAL FUND TOTAL $8,250,785 $8,310,997 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $264,070 $282,078 
+All Other $883,620 $883,620 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,147,690 $1,165,698 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $92,554 $98,556 
+All Other $494,379 $494,379 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$586,933 $592,935 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $500,000 $500,000 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$500,000 $500,000 
+ 
+Administration - Corrections 0141 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $202 $411 
+ 
+  
+GENERAL FUND TOTAL $202 $411 
+ 
+Administration - Corrections 0141 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,741,954 $1,741,954 
+ 
+  
+GENERAL FUND TOTAL $1,741,954 $1,741,954 
+ 
+Administration - Corrections 0141 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other $20,088 $20,088 
+ 
+  
+GENERAL FUND TOTAL $20,088 $20,088 
+ 
+ADMINISTRATION - CORRECTIONS 0141 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.000 21.000 
+Personal Services $1,946,094 $2,006,306 
+All Other $8,066,935 $8,067,144 
+ 
+  
+GENERAL FUND TOTAL $10,013,029 $10,073,450 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 631
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $264,070 $282,078 
+All Other $883,620 $883,620 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,147,690 $1,165,698 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $92,554 $98,556 
+All Other $494,379 $494,379 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$586,933 $592,935 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $500,000 $500,000 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$500,000 $500,000 
+ 
+Adult Community Corrections 0124 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+93.500 93.500 
+Personal Services $8,135,026 $8,395,394 
+All Other $1,312,750 $1,312,750 
+ 
+  
+GENERAL FUND TOTAL $9,447,776 $9,708,144 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $184,094 $189,451 
+All Other $656,101 $656,101 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$840,195 $845,552 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $49,289 $49,289 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$49,289 $49,289 
+ 
+Adult Community Corrections 0124 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $902 $1,838 
+ 
+  
+GENERAL FUND TOTAL $902 $1,838 
+ 
+Adult Community Corrections 0124 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($4,644) ($4,644) 
+ 
+  
+GENERAL FUND TOTAL ($4,644) ($4,644) 
+ 
+ADULT COMMUNITY CORRECTIONS 0124 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+93.500 93.500 
+Personal Services $8,135,026 $8,395,394 
+All Other $1,309,008 $1,309,944 
+ 
+  
+GENERAL FUND TOTAL $9,444,034 $9,705,338 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $184,094 $189,451 
+All Other $656,101 $656,101 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 632
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$840,195 $845,552 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $49,289 $49,289 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$49,289 $49,289 
+ 
+Capital Construction/Repairs/Improvements - 
+Corrections 0432 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$500 $500 
+ 
+CAPITAL CONSTRUCTION/REPAIRS/ 
+IMPROVEMENTS - CORRECTIONS 0432 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$500 $500 
+ 
+Central Maine Pre-release Center 0392 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+20.000 20.000 
+Personal Services $1,570,319 $1,624,422 
+All Other $189,524 $189,524 
+ 
+  
+GENERAL FUND TOTAL $1,759,843 $1,813,946 
+ 
+Central Maine Pre-release Center 0392 
+Initiative: Provides funding for the increased cost of 
+food. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,097 $1,097 
+ 
+  
+GENERAL FUND TOTAL $1,097 $1,097 
+ 
+Central Maine Pre-release Center 0392 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $192 $391 
+ 
+  
+GENERAL FUND TOTAL $192 $391 
+ 
+Central Maine Pre-release Center 0392 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($108) ($108) 
+ 
+  
+GENERAL FUND TOTAL ($108) ($108) 
+ 
+Central Maine Pre-release Center 0392 
+Initiative: Provides funding for the approved range 
+change for 65 Correctional Sergeant positions from 
+range 18 to range 19. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $7,687 $7,866 
+ 
+  
+GENERAL FUND TOTAL $7,687 $7,866 
+ 
+CENTRAL MAINE PRE-RELEASE CENTER 
+0392 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+20.000 20.000 
+Personal Services $1,578,006 $1,632,288 
+All Other $190,705 $190,904 
+ 
+  
+GENERAL FUND TOTAL $1,768,711 $1,823,192 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 633
+Charleston Correctional Facility 0400 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+44.000 44.000 
+Personal Services $3,372,685 $3,523,626 
+All Other $576,586 $576,586 
+ 
+  
+GENERAL FUND TOTAL $3,949,271 $4,100,212 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $160,664 $167,340 
+All Other $200,815 $200,815 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$361,479 $368,155 
+ 
+Charleston Correctional Facility 0400 
+Initiative: Provides funding for the increased cost of 
+food. 
+GENERAL FUND 2011-12 2012-13 
+All Other $15,298 $15,298 
+ 
+  
+GENERAL FUND TOTAL $15,298 $15,298 
+ 
+Charleston Correctional Facility 0400 
+Initiative: Provides funding for the increased cost of 
+fuel. 
+GENERAL FUND 2011-12 2012-13 
+All Other $4,690 $4,690 
+ 
+  
+GENERAL FUND TOTAL $4,690 $4,690 
+ 
+Charleston Correctional Facility 0400 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $422 $860 
+ 
+  
+GENERAL FUND TOTAL $422 $860 
+ 
+Charleston Correctional Facility 0400 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($216) ($216) 
+ 
+  
+GENERAL FUND TOTAL ($216) ($216) 
+ 
+Charleston Correctional Facility 0400 
+Initiative: Provides funding for the approved range 
+change for 65 Correctional Sergeant positions from 
+range 18 to range 19. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $13,203 $13,650 
+ 
+  
+GENERAL FUND TOTAL $13,203 $13,650 
+ 
+Charleston Correctional Facility 0400 
+Initiative: Transfers one Voca tional Trades Instructor 
+position from the State Prison program to the Charles-
+ton Correctional Facility program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $72,902 $77,254 
+ 
+  
+GENERAL FUND TOTAL $72,902 $77,254 
+ 
+CHARLESTON CORRECTIONAL FACILITY 
+0400 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+45.000 45.000 
+Personal Services $3,458,790 $3,614,530 
+All Other $596,780 $597,218 
+ 
+  
+GENERAL FUND TOTAL $4,055,570 $4,211,748 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 634
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $160,664 $167,340 
+All Other $200,815 $200,815 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$361,479 $368,155 
+ 
+Correctional Center 0162 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+247.500 247.500 
+POSITIONS - FTE 
+COUNT 
+0.488 0.488 
+Personal Services $19,275,529 $20,009,952 
+All Other $3,573,426 $3,573,426 
+ 
+  
+GENERAL FUND TOTAL $22,848,955 $23,583,378 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.488 0.488 
+Personal Services $41,290 $42,476 
+All Other $38,920 $38,920 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$80,210 $81,396 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $138,880 $144,457 
+All Other $489,495 $489,495 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$628,375 $633,952 
+ 
+Correctional Center 0162 
+Initiative: Provides funding for the increased cost of 
+food. 
+GENERAL FUND 2011-12 2012-13 
+All Other $194,403 $194,403 
+ 
+  
+GENERAL FUND TOTAL $194,403 $194,403 
+ 
+Correctional Center 0162 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,381 $4,848 
+ 
+  
+GENERAL FUND TOTAL $2,381 $4,848 
+ 
+Correctional Center 0162 
+Initiative: Provides funding for the increase in waste-
+water treatment charges by the local municipal sani-
+tary district. 
+GENERAL FUND 2011-12 2012-13 
+All Other $96,395 $96,395 
+ 
+  
+GENERAL FUND TOTAL $96,395 $96,395 
+ 
+Correctional Center 0162 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($446,604) ($446,604) 
+ 
+  
+GENERAL FUND TOTAL ($446,604) ($446,604) 
+ 
+Correctional Center 0162 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($5,616) ($5,616) 
+ 
+  
+GENERAL FUND TOTAL ($5,616) ($5,616) 
+ 
+Correctional Center 0162 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 635
+Initiative: Provides funding for the approved range 
+change for 65 Correctional Sergeant positions from 
+range 18 to range 19. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $40,034 $41,346 
+ 
+  
+GENERAL FUND TOTAL $40,034 $41,346 
+ 
+Correctional Center 0162 
+Initiative: Provides funding for the approved reclassi-
+fication for one Public Service Manager III position 
+from range 36 to range 37. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $5,845 $5,931 
+ 
+  
+GENERAL FUND TOTAL $5,845 $5,931 
+ 
+CORRECTIONAL CENTER 0162 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+247.500 247.500 
+POSITIONS - FTE 
+COUNT 
+0.488 0.488 
+Personal Services $19,321,408 $20,057,229 
+All Other $3,414,385 $3,416,852 
+ 
+  
+GENERAL FUND TOTAL $22,735,793 $23,474,081 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.488 0.488 
+Personal Services $41,290 $42,476 
+All Other $38,920 $38,920 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$80,210 $81,396 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $138,880 $144,457 
+All Other $489,495 $489,495 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$628,375 $633,952 
+Correctional Medical Services Fund 0286 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $17,303,460 $17,303,460 
+ 
+  
+GENERAL FUND TOTAL $17,303,460 $17,303,460 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $518,377 $518,377 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$518,377 $518,377 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $11,914 $11,914 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$11,914 $11,914 
+ 
+Correctional Medical Services Fund 0286 
+Initiative: Eliminates one Nurse II position and one 
+Correctional Licensed Practical Nurse position in the 
+State Prison program and one Psychologist IV position 
+in the Long Creek Youth Development Center pro-
+gram and transfers the savings to All Other in the Cor-
+rectional Medical Services Fund program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $269,825 $281,163 
+ 
+  
+GENERAL FUND TOTAL $269,825 $281,163 
+ 
+Correctional Medical Services Fund 0286 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($96,207) ($96,207) 
+ 
+  
+GENERAL FUND TOTAL ($96,207) ($96,207) 
+ 
+CORRECTIONAL MEDICAL SERVICES FUND 
+0286 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 636
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $17,477,078 $17,488,416 
+ 
+  
+GENERAL FUND TOTAL $17,477,078 $17,488,416 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $518,377 $518,377 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$518,377 $518,377 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $11,914 $11,914 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$11,914 $11,914 
+ 
+Departmentwide - Overtime 0032 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $1,171,677 $1,171,677 
+ 
+  
+GENERAL FUND TOTAL $1,171,677 $1,171,677 
+ 
+DEPARTMENTWIDE - OVERTIME 0032 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $1,171,677 $1,171,677 
+ 
+  
+GENERAL FUND TOTAL $1,171,677 $1,171,677 
+ 
+Downeast Correctional Facility 0542 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+68.000 68.000 
+Personal Services $5,359,784 $5,563,260 
+All Other $774,716 $774,716 
+ 
+  
+GENERAL FUND TOTAL $6,134,500 $6,337,976 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $47,814 $47,814 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$47,814 $47,814 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $97,026 $97,026 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$97,026 $97,026 
+ 
+Downeast Correctional Facility 0542 
+Initiative: Provides funding for the increased cost of 
+food. 
+GENERAL FUND 2011-12 2012-13 
+All Other $45,156 $45,156 
+ 
+  
+GENERAL FUND TOTAL $45,156 $45,156 
+ 
+Downeast Correctional Facility 0542 
+Initiative: Provides funding for the increased cost of 
+fuel. 
+GENERAL FUND 2011-12 2012-13 
+All Other $20,707 $20,707 
+ 
+  
+GENERAL FUND TOTAL $20,707 $20,707 
+ 
+Downeast Correctional Facility 0542 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $653 $1,329 
+ 
+  
+GENERAL FUND TOTAL $653 $1,329 
+ 
+Downeast Correctional Facility 0542 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($66,693) ($66,693) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 637
+ 
+  
+GENERAL FUND TOTAL ($66,693) ($66,693) 
+ 
+Downeast Correctional Facility 0542 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($540) ($540) 
+ 
+  
+GENERAL FUND TOTAL ($540) ($540) 
+ 
+Downeast Correctional Facility 0542 
+Initiative: Provides funding for the approved range 
+change for 65 Correctional Sergeant positions from 
+range 18 to range 19. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $15,552 $15,857 
+ 
+  
+GENERAL FUND TOTAL $15,552 $15,857 
+ 
+DOWNEAST CORRECTIONAL FACILITY 0542 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+68.000 68.000 
+Personal Services $5,375,336 $5,579,117 
+All Other $773,999 $774,675 
+ 
+  
+GENERAL FUND TOTAL $6,149,335 $6,353,792 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $47,814 $47,814 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$47,814 $47,814 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $97,026 $97,026 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$97,026 $97,026 
+ 
+Justice - Planning, Projects and Statistics 0502 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $42,228 $43,389 
+All Other $1,988 $1,988 
+ 
+  
+GENERAL FUND TOTAL $44,216 $45,377 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $106,478 $112,019 
+All Other $688,760 $688,760 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$795,238 $800,779 
+ 
+JUSTICE - PLANNING, PROJECTS AND 
+STATISTICS 0502 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $42,228 $43,389 
+All Other $1,988 $1,988 
+ 
+  
+GENERAL FUND TOTAL $44,216 $45,377 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $106,478 $112,019 
+All Other $688,760 $688,760 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$795,238 $800,779 
+ 
+Juvenile Community Corrections 0892 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+72.000 72.000 
+Personal Services $6,391,842 $6,604,988 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 638
+All Other $4,501,799 $4,501,799 
+ 
+  
+GENERAL FUND TOTAL $10,893,641 $11,106,787 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $90,032 $90,032 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$90,032 $90,032 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $109,031 $111,640 
+All Other $223,622 $223,622 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$332,653 $335,262 
+ 
+Juvenile Community Corrections 0892 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $691 $1,408 
+ 
+  
+GENERAL FUND TOTAL $691 $1,408 
+ 
+Juvenile Community Corrections 0892 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($3,456) ($3,456) 
+ 
+  
+GENERAL FUND TOTAL ($3,456) ($3,456) 
+ 
+JUVENILE COMMUNITY CORRECTIONS 0892 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+72.000 72.000 
+Personal Services $6,391,842 $6,604,988 
+All Other $4,499,034 $4,499,751 
+ 
+  
+GENERAL FUND TOTAL $10,890,876 $11,104,739 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $90,032 $90,032 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$90,032 $90,032 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $109,031 $111,640 
+All Other $223,622 $223,622 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$332,653 $335,262 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+188.000 188.000 
+POSITIONS - FTE 
+COUNT 
+3.467 3.467 
+Personal Services $15,052,699 $15,650,824 
+All Other $1,890,886 $1,890,886 
+ 
+  
+GENERAL FUND TOTAL $16,943,585 $17,541,710 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $76,549 $80,484 
+All Other $89,547 $89,547 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$166,096 $170,031 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 639
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $38,694 $38,694 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$38,694 $38,694 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Provides funding for the increased cost of 
+food. 
+GENERAL FUND 2011-12 2012-13 
+All Other $55,874 $55,874 
+ 
+  
+GENERAL FUND TOTAL $55,874 $55,874 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Provides funding for the increased cost of 
+utilities. 
+GENERAL FUND 2011-12 2012-13 
+All Other $21,731 $21,731 
+ 
+  
+GENERAL FUND TOTAL $21,731 $21,731 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,834 $3,734 
+ 
+  
+GENERAL FUND TOTAL $1,834 $3,734 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Eliminates one Psychologist IV position in 
+the Long Creek Youth Development Center program 
+and transfers the savings to All Other in the Correc-
+tional Medical Services Fund program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($114,683) ($117,040) 
+ 
+  
+GENERAL FUND TOTAL ($114,683) ($117,040) 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($260,240) ($260,240) 
+ 
+  
+GENERAL FUND TOTAL ($260,240) ($260,240) 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($2,160) ($2,160) 
+ 
+  
+GENERAL FUND TOTAL ($2,160) ($2,160) 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Provides funding for the approved range 
+change for 37 Juvenile Program Specialist positions 
+from range 18 to range 19. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $48,111 $50,382 
+ 
+  
+GENERAL FUND TOTAL $48,111 $50,382 
+ 
+Long Creek Youth Development Center 0163 
+Initiative: Provides funding for the approved bargain-
+ing unit change of one Psychologist IV position from 
+the Professional and Technical Services Bargaining 
+Unit to the Supervisory Services Bargaining Unit. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $8,357 $8,480 
+ 
+  
+GENERAL FUND TOTAL $8,357 $8,480 
+ 
+LONG CREEK YOUTH DEVELOPMENT 
+CENTER 0163 
+PROGRAM SUMMARY 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 640
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+187.000 187.000 
+POSITIONS - FTE 
+COUNT 
+3.467 3.467 
+Personal Services $14,994,484 $15,592,646 
+All Other $1,707,925 $1,709,825 
+ 
+  
+GENERAL FUND TOTAL $16,702,409 $17,302,471 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $76,549 $80,484 
+All Other $89,547 $89,547 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$166,096 $170,031 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $38,694 $38,694 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$38,694 $38,694 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+165.000 165.000 
+POSITIONS - FTE 
+COUNT 
+1.200 1.200 
+Personal Services $13,428,549 $13,934,798 
+All Other $1,707,408 $1,707,408 
+ 
+  
+GENERAL FUND TOTAL $15,135,957 $15,642,206 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $159,112 $167,535 
+All Other $73,408 $73,408 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$232,520 $240,943 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $51,540 $51,540 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$51,540 $51,540 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: Provides funding for the increased cost of 
+food. 
+GENERAL FUND 2011-12 2012-13 
+All Other $26,124 $26,124 
+ 
+  
+GENERAL FUND TOTAL $26,124 $26,124 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: Provides funding for the increased cost of 
+fuel. 
+GENERAL FUND 2011-12 2012-13 
+All Other $50,096 $50,096 
+ 
+  
+GENERAL FUND TOTAL $50,096 $50,096 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,594 $3,245 
+ 
+  
+GENERAL FUND TOTAL $1,594 $3,245 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($277,876) ($277,876) 
+ 
+  
+GENERAL FUND TOTAL ($277,876) ($277,876) 
+ 
+Mountain View Youth Development Center 0857 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 641
+Initiative: Reduces funding for Central Fleet Manage-
+ment for 3 cars that were returned. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($5,009) ($4,230) 
+ 
+  
+GENERAL FUND TOTAL ($5,009) ($4,230) 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($540) ($540) 
+ 
+  
+GENERAL FUND TOTAL ($540) ($540) 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: Provides funding for the approved range 
+change for 37 Juvenile Program Specialist positions 
+from range 18 to range 19. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $43,893 $44,923 
+ 
+  
+GENERAL FUND TOTAL $43,893 $44,923 
+ 
+Mountain View Youth Development Center 0857 
+Initiative: Provides funding for the approved bargain-
+ing unit change of one Psychologist IV position from 
+the Professional and Technical Services Bargaining 
+Unit to the Supervisory Services Bargaining Unit. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $8,891 $9,023 
+ 
+  
+GENERAL FUND TOTAL $8,891 $9,023 
+ 
+MOUNTAIN VIEW YOUTH DEVELOPMENT 
+CENTER 0857 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+165.000 165.000 
+POSITIONS - FTE 
+COUNT 
+1.200 1.200 
+Personal Services $13,481,333 $13,988,744 
+All Other $1,501,797 $1,504,227 
+ 
+  
+GENERAL FUND TOTAL $14,983,130 $15,492,971 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $159,112 $167,535 
+All Other $73,408 $73,408 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$232,520 $240,943 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $51,540 $51,540 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$51,540 $51,540 
+ 
+Office of Victim Services 0046 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $158,421 $162,273 
+All Other $67,143 $67,143 
+ 
+  
+GENERAL FUND TOTAL $225,564 $229,416 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $14,974 $14,974 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,974 $14,974 
+ 
+Office of Victim Services 0046 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $19 $39 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 642
+ 
+  
+GENERAL FUND TOTAL $19 $39 
+ 
+Office of Victim Services 0046 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($55,256) ($55,256) 
+ 
+  
+GENERAL FUND TOTAL ($55,256) ($55,256) 
+ 
+Office of Victim Services 0046 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($108) ($108) 
+ 
+  
+GENERAL FUND TOTAL ($108) ($108) 
+ 
+OFFICE OF VICTIM SERVICES 0046 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $158,421 $162,273 
+All Other $11,798 $11,818 
+ 
+  
+GENERAL FUND TOTAL $170,219 $174,091 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $14,974 $14,974 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,974 $14,974 
+Parole Board 0123 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $1,650 $1,650 
+All Other $2,856 $2,856 
+ 
+  
+GENERAL FUND TOTAL $4,506 $4,506 
+ 
+PAROLE BOARD 0123 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $1,650 $1,650 
+All Other $2,856 $2,856 
+ 
+  
+GENERAL FUND TOTAL $4,506 $4,506 
+ 
+Prisoner Boarding Program Z086 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $957,030 $957,030 
+ 
+  
+GENERAL FUND TOTAL $957,030 $957,030 
+ 
+PRISONER BOARDING PROGRAM Z086 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $957,030 $957,030 
+ 
+  
+GENERAL FUND TOTAL $957,030 $957,030 
+ 
+State Prison 0144 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+421.000 421.000 
+Personal Services $33,042,000 $34,361,546 
+All Other $7,003,782 $7,003,782 
+ 
+  
+GENERAL FUND TOTAL $40,045,782 $41,365,328 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $20,181 $20,181 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 643
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$20,181 $20,181 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $75,645 $80,108 
+All Other $42,374 $42,374 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$118,019 $122,482 
+ 
+PRISON INDUSTRIES 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $218,796 $226,385 
+All Other $914,082 $914,082 
+ 
+  
+PRISON INDUSTRIES 
+FUND TOTAL 
+$1,132,878 $1,140,467 
+ 
+State Prison 0144 
+Initiative: Provides funding for the increased cost of 
+food. 
+GENERAL FUND 2011-12 2012-13 
+All Other $320,172 $320,172 
+ 
+  
+GENERAL FUND TOTAL $320,172 $320,172 
+ 
+State Prison 0144 
+Initiative: Provides funding for the increased cost of 
+fuel. 
+GENERAL FUND 2011-12 2012-13 
+All Other $199,615 $199,615 
+ 
+  
+GENERAL FUND TOTAL $199,615 $199,615 
+ 
+State Prison 0144 
+Initiative: Provides funding for risk management costs 
+to ensure adequate insurance rates based on the State's 
+most recent actuarial review, March 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $4,042 $8,231 
+ 
+  
+GENERAL FUND TOTAL $4,042 $8,231 
+ 
+State Prison 0144 
+Initiative: Provides funding for the increase in waste-
+water treatment charges by the local municipal sani-
+tary district. 
+GENERAL FUND 2011-12 2012-13 
+All Other $178,987 $195,046 
+ 
+  
+GENERAL FUND TOTAL $178,987 $195,046 
+ 
+State Prison 0144 
+Initiative: Transfers funding from the Office of Victim 
+Services, State Prison, Correctional Center, Downeast 
+Correctional Facility, Mountain View Youth Devel-
+opment Center, Correctional Medical Services Fund 
+and Long Creek Youth Development Center programs 
+to the Administration - Corrections program in an ef-
+fort to centralize all service center funding and all ser-
+vice center payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($539,078) ($539,078) 
+ 
+  
+GENERAL FUND TOTAL ($539,078) ($539,078) 
+ 
+State Prison 0144 
+Initiative: Reduces funding for Central Fleet Manage-
+ment for 3 cars that were returned. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($3,583) ($3,583) 
+ 
+  
+GENERAL FUND TOTAL ($3,583) ($3,583) 
+ 
+State Prison 0144 
+Initiative: Transfers funding from the Office of Victim 
+Services, Adult Community Corrections, Juvenile 
+Community Corrections, State Prison, Charleston Cor-
+rectional Facility, Correctional Center, Central Maine 
+Pre-release Center, Downea st Correctional Facility, 
+Mountain View Youth Development Center and Long 
+Creek Youth Development Center programs to the 
+Administration - Corrections program to move all 
+pager funding for the department into a centralized 
+account. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($2,700) ($2,700) 
+ 
+  
+GENERAL FUND TOTAL ($2,700) ($2,700) 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 644
+ 
+State Prison 0144 
+Initiative: Provides funding for the approved range 
+change for 65 Correctional Sergeant positions from 
+range 18 to range 19. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $96,166 $98,468 
+ 
+  
+GENERAL FUND TOTAL $96,166 $98,468 
+ 
+State Prison 0144 
+Initiative: Eliminates one Nurse II position and one 
+Correctional Licensed Practical Nurse position in the 
+State Prison program and one Psychologist IV position 
+in the Long Creek Youth Development Center pro-
+gram and transfers the savings to All Other in the Cor-
+rectional Medical Services Fund program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(2.000) (2.000) 
+Personal Services ($155,142) ($164,123) 
+ 
+  
+GENERAL FUND TOTAL ($155,142) ($164,123) 
+ 
+State Prison 0144 
+Initiative: Transfers one Voca tional Trades Instructor 
+position from the State Prison program to the Charles-
+ton Correctional Facility program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($72,902) ($77,254) 
+ 
+  
+GENERAL FUND TOTAL ($72,902) ($77,254) 
+ 
+STATE PRISON 0144 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+418.000 418.000 
+Personal Services $32,910,122 $34,218,637 
+All Other $7,161,237 $7,181,485 
+ 
+  
+GENERAL FUND TOTAL $40,071,359 $41,400,122 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $20,181 $20,181 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$20,181 $20,181 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $75,645 $80,108 
+All Other $42,374 $42,374 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$118,019 $122,482 
+ 
+PRISON INDUSTRIES 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $218,796 $226,385 
+All Other $914,082 $914,082 
+ 
+  
+PRISON INDUSTRIES 
+FUND TOTAL 
+$1,132,878 $1,140,467 
+ 
+CORRECTIONS, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $156,638,972 $160,783,001 
+FEDERAL 
+EXPENDITURES FUND 
+$3,938,853 $3,981,303 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$2,290,896 $2,316,223 
+FEDERAL BLOCK 
+GRANT FUND 
+$500,000 $500,000 
+PRISON INDUSTRIES 
+FUND 
+$1,132,878 $1,140,467 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$164,501,599 $168,720,994 
+ 
+Sec. A-14.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+CORRECTIONS, STATE BOARD OF 
+State Board of Corrections Investment Fund Z087 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 645
+All Other $9,150,240 $9,150,240 
+ 
+  
+GENERAL FUND TOTAL $9,150,240 $9,150,240 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $949,259 $949,259 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$949,259 $949,259 
+ 
+State Board of Corrections Investment Fund Z087 
+Initiative: Provides funding to support county jail 
+costs. 
+GENERAL FUND 2011-12 2012-13 
+All Other $3,500,000 $3,500,000 
+ 
+  
+GENERAL FUND TOTAL $3,500,000 $3,500,000 
+ 
+STATE BOARD OF CORRECTIONS 
+INVESTMENT FUND Z087 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $12,650,240 $12,650,240 
+ 
+  
+GENERAL FUND TOTAL $12,650,240 $12,650,240 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $949,259 $949,259 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$949,259 $949,259 
+ 
+CORRECTIONS, STATE 
+BOARD OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $12,650,240 $12,650,240 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$949,259 $949,259 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$13,599,499 $13,599,499 
+ 
+Sec. A-15.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+CULTURAL AFFAIRS COUNCIL, MAINE 
+STATE  
+New Century Program Fund 0904 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $40,922 $40,922 
+ 
+  
+GENERAL FUND TOTAL $40,922 $40,922 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $65,424 $65,424 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$65,424 $65,424 
+ 
+NEW CENTURY PROGRAM FUND 0904 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $40,922 $40,922 
+ 
+  
+GENERAL FUND TOTAL $40,922 $40,922 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $65,424 $65,424 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$65,424 $65,424 
+ 
+Sec. A-16.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+DEFENSE, VETERANS AND EMERGENCY 
+MANAGEMENT, DEPARTMENT OF  
+Administration - Defense, Veterans and Emergency 
+Management 0109 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $174,009 $175,424 
+All Other $59,585 $59,585 
+ 
+  
+GENERAL FUND TOTAL $233,594 $235,009 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 646
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $100 $100 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$100 $100 
+ 
+ADMINISTRATION - DEFENSE, VETERANS 
+AND EMERGENCY MANAGEMENT 0109 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $174,009 $175,424 
+All Other $59,585 $59,585 
+ 
+  
+GENERAL FUND TOTAL $233,594 $235,009 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $100 $100 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$100 $100 
+ 
+Administration - Maine Emergency Management 
+Agency 0214 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $472,860 $492,948 
+All Other $111,827 $111,827 
+ 
+  
+GENERAL FUND TOTAL $584,687 $604,775 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.000 14.000 
+Personal Services $1,519,845 $1,560,213 
+All Other $31,475,569 $31,475,569 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$32,995,414 $33,035,782 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $138,276 $144,688 
+All Other $475,732 $475,732 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$614,008 $620,420 
+ 
+Administration - Maine Emergency Management 
+Agency 0214 
+Initiative: Continues one limited-period Planning and 
+Research Associate I position created by Financial 
+Order 005147 F1.  This position ends on June 8, 2013. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $32,371 $34,706 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$32,371 $34,706 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $32,366 $34,705 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$32,366 $34,705 
+ 
+Administration - Maine Emergency Management 
+Agency 0214 
+Initiative: Continues one limited-period Planning and 
+Research Associate II position through June 8, 2013.  
+This position was established by Financial Order 
+004385 F9, continued by Financial Order 005146 F10 
+and continued in Public Law 2009, chapter 571, Part 
+A, section 12 through September 30, 2011. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $61,465 $85,677 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$61,465 $85,677 
+ 
+ADMINISTRATION - MAINE EMERGENCY 
+MANAGEMENT AGENCY 0214 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $472,860 $492,948 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 647
+All Other $111,827 $111,827 
+ 
+  
+GENERAL FUND TOTAL $584,687 $604,775 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.000 14.000 
+Personal Services $1,613,681 $1,680,596 
+All Other $31,475,569 $31,475,569 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$33,089,250 $33,156,165 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $170,642 $179,393 
+All Other $475,732 $475,732 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$646,374 $655,125 
+ 
+Emergency Response Operations 0918 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $51,834 $52,999 
+All Other $17,310 $17,310 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$69,144 $70,309 
+ 
+EMERGENCY RESPONSE OPERATIONS 0918 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $51,834 $52,999 
+All Other $17,310 $17,310 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$69,144 $70,309 
+ 
+Loring Rebuild Facility 0843 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $49,586,066 $49,586,066 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$49,586,066 $49,586,066 
+ 
+LORING REBUILD FACILITY 0843 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $49,586,066 $49,586,066 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$49,586,066 $49,586,066 
+ 
+Military Educational Benefits 0922 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $410,000 $410,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$410,000 $410,000 
+ 
+MILITARY EDUCATIONAL BENEFITS 0922 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $410,000 $410,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$410,000 $410,000 
+ 
+Military Training and Operations 0108 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+25.000 25.000 
+Personal Services $1,660,407 $1,725,118 
+All Other $951,550 $951,550 
+ 
+  
+GENERAL FUND TOTAL $2,611,957 $2,676,668 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 648
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+88.000 88.000 
+Personal Services $6,099,194 $6,347,211 
+All Other $10,557,509 $10,557,509 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$16,656,703 $16,904,720 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,137 $77,659 
+All Other $563,809 $563,809 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$636,946 $641,468 
+ 
+MAINE MILITARY 
+AUTHORITY 
+ENTERPRISE FUND 
+2011-12 2012-13 
+Personal Services $46,031,314 $48,479,344 
+All Other $44,508,103 $44,508,103 
+ 
+  
+MAINE MILITARY 
+AUTHORITY ENTERPRISE 
+FUND TOTAL 
+$90,539,417 $92,987,447 
+ 
+Military Training and Operations 0108 
+Initiative: Continues one Engineering Technician III 
+position, one Civil Engineer III position, one Senior 
+Planner position and one Groundskeeper I position 
+created by Financial Order 005975 F1. Also continues 
+one Planner II position created by Financial Order 
+005976 F1. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $365,017 $389,424 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$365,017 $389,424 
+ 
+Military Training and Operations 0108 
+Initiative: Continues 6 Military Firefighter positions 
+created by financial order. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $464,874 $494,664 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$464,874 $494,664 
+ 
+MILITARY TRAINING AND OPERATIONS 
+0108 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+25.000 25.000 
+Personal Services $1,660,407 $1,725,118 
+All Other $951,550 $951,550 
+ 
+  
+GENERAL FUND TOTAL $2,611,957 $2,676,668 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+99.000 99.000 
+Personal Services $6,929,085 $7,231,299 
+All Other $10,557,509 $10,557,509 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$17,486,594 $17,788,808 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,137 $77,659 
+All Other $563,809 $563,809 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$636,946 $641,468 
+ 
+MAINE MILITARY 
+AUTHORITY 
+ENTERPRISE FUND 
+2011-12 2012-13 
+Personal Services $46,031,314 $48,479,344 
+All Other $44,508,103 $44,508,103 
+ 
+  
+MAINE MILITARY 
+AUTHORITY ENTERPRISE 
+FUND TOTAL 
+$90,539,417 $92,987,447 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 649
+Stream Gaging Cooperative Program 0858 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $131,934 $131,934 
+ 
+  
+GENERAL FUND TOTAL $131,934 $131,934 
+ 
+STREAM GAGING COOPERATIVE PROGRAM 
+0858 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $131,934 $131,934 
+ 
+  
+GENERAL FUND TOTAL $131,934 $131,934 
+ 
+Veterans Services 0110 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+30.000 30.000 
+POSITIONS - FTE 
+COUNT 
+1.500 1.500 
+Personal Services $1,949,632 $2,044,560 
+All Other $559,441 $559,441 
+ 
+  
+GENERAL FUND TOTAL $2,509,073 $2,604,001 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $130,952 $130,952 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$130,952 $130,952 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $215,395 $215,395 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$215,395 $215,395 
+ 
+Veterans Services 0110 
+Initiative: Creates the Fund for Women Veterans and 
+provides an allocation for a contracted Maine Women 
+Veterans Coordinator position and related costs. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $20,000 $12,500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$20,000 $12,500 
+ 
+VETERANS SERVICES 0110 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+30.000 30.000 
+POSITIONS - FTE 
+COUNT 
+1.500 1.500 
+Personal Services $1,949,632 $2,044,560 
+All Other $559,441 $559,441 
+ 
+  
+GENERAL FUND TOTAL $2,509,073 $2,604,001 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $130,952 $130,952 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$130,952 $130,952 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $235,395 $227,895 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$235,395 $227,895 
+ 
+DEFENSE, VETERANS 
+AND EMERGENCY 
+MANAGEMENT, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $6,071,245 $6,252,387 
+FEDERAL 
+EXPENDITURES FUND 
+$100,292,962 $100,662,091 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$1,997,859 $2,004,797 
+MAINE MILITARY 
+AUTHORITY 
+ENTERPRISE FUND 
+$90,539,417 $92,987,447 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$198,901,483 $201,906,722 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 650
+Sec. A-17.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+DEVELOPMENT FOUNDATION, MAINE  
+Development Foundation 0198 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $35,633 $35,633 
+ 
+  
+GENERAL FUND TOTAL $35,633 $35,633 
+ 
+DEVELOPMENT FOUNDATION 0198 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $35,633 $35,633 
+ 
+  
+GENERAL FUND TOTAL $35,633 $35,633 
+ 
+Sec. A-18.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+DIRIGO HEALTH 
+Dirigo Health Fund 0988 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $8,025,915 $8,025,915 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$8,025,915 $8,025,915 
+ 
+DIRIGO HEALTH FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $1,329,604 $1,369,836 
+All Other $70,641,652 $70,641,652 
+ 
+  
+DIRIGO HEALTH FUND 
+TOTAL 
+$71,971,256 $72,011,488 
+ 
+Dirigo Health Fund 0988 
+Initiative: Provides funding to align allocations with 
+projected available resources. 
+DIRIGO HEALTH FUND 2011-12 2012-13 
+All Other $3,017,835 $5,049,763 
+ 
+  
+DIRIGO HEALTH FUND 
+TOTAL 
+$3,017,835 $5,049,763 
+ 
+Dirigo Health Fund 0988 
+Initiative: Reduces funding to align allocations for the 
+federal Health Resource and Services Administration 
+grant with existing resources. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($1,362,011) ($1,362,011) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($1,362,011) ($1,362,011) 
+ 
+Dirigo Health Fund 0988 
+Initiative: Provides funding for health insurance cov-
+erage for certain individuals with preexisting condi-
+tions. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $4,857,143 $4,857,143 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,857,143 $4,857,143 
+ 
+Dirigo Health Fund 0988 
+Initiative: Reduces funding as a result of reduced 
+revenue from access payments. 
+DIRIGO HEALTH FUND 2011-12 2012-13 
+All Other ($5,496,637) ($10,529,590) 
+ 
+  
+DIRIGO HEALTH FUND 
+TOTAL 
+($5,496,637) ($10,529,590) 
+ 
+DIRIGO HEALTH FUND 0988 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $11,521,047 $11,521,047 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$11,521,047 $11,521,047 
+ 
+DIRIGO HEALTH FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $1,329,604 $1,369,836 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 651
+All Other $68,162,850 $65,161,825 
+ 
+  
+DIRIGO HEALTH FUND 
+TOTAL 
+$69,492,454 $66,531,661 
+ 
+FHM - Dirigo Health Z070 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $4,291,311 $4,291,311 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$4,291,311 $4,291,311 
+ 
+FHM - Dirigo Health Z070 
+Initiative: Reduces funding to reflect a redistribution 
+of funding and the reduction of revenue available in 
+the Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other ($3,129,664) ($3,129,664) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($3,129,664) ($3,129,664) 
+ 
+FHM - DIRIGO HEALTH Z070 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $1,161,647 $1,161,647 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$1,161,647 $1,161,647 
+ 
+DIRIGO HEALTH   
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+FEDERAL 
+EXPENDITURES FUND 
+$11,521,047 $11,521,047 
+FUND FOR A HEALTHY 
+MAINE 
+$1,161,647 $1,161,647 
+DIRIGO HEALTH FUND $69,492,454 $66,531,661 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$82,175,148 $79,214,355 
+ 
+Sec. A-19.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+DISABILITY RIGHTS CENTER 
+Disability Rights Center 0523 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $130,766 $130,766 
+ 
+  
+GENERAL FUND TOTAL $130,766 $130,766 
+ 
+DISABILITY RIGHTS CENTER 0523 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $130,766 $130,766 
+ 
+  
+GENERAL FUND TOTAL $130,766 $130,766 
+ 
+Sec. A-20.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+DOWNEAST INSTITUTE FOR APPLIED 
+MARINE RESEARCH AND EDUCATION 
+Downeast Institute for Applied Marine Research 
+and Education 0993 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $13,024 $13,024 
+ 
+  
+GENERAL FUND TOTAL $13,024 $13,024 
+ 
+DOWNEAST INSTITUTE FOR APPLIED 
+MARINE RESEARCH AND EDUCATION 0993 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $13,024 $13,024 
+ 
+  
+GENERAL FUND TOTAL $13,024 $13,024 
+ 
+Sec. A-21.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ECONOMIC AND COMMUNITY 
+DEVELOPMENT, DEPARTMENT OF  
+Administration - Economic and Community  
+Development 0069 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 652
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $505,635 $516,937 
+All Other $1,058,360 $1,058,360 
+ 
+  
+GENERAL FUND TOTAL $1,563,995 $1,575,297 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $70,000 $70,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$70,000 $70,000 
+ 
+Administration - Economic and Community  
+Development 0069 
+Initiative: Provides funding in the Administration - 
+Economic and Community Development program for 
+contractual expenses relating to the domestic and in-
+ternational business development and recruitment in 
+Maine. 
+GENERAL FUND 2011-12 2012-13 
+All Other $100,000 $100,000 
+ 
+  
+GENERAL FUND TOTAL $100,000 $100,000 
+ 
+ADMINISTRATION - ECONOMIC AND 
+COMMUNITY DEVELOPMENT 0069 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $505,635 $516,937 
+All Other $1,158,360 $1,158,360 
+ 
+  
+GENERAL FUND TOTAL $1,663,995 $1,675,297 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $70,000 $70,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$70,000 $70,000 
+ 
+Applied Technology Development Center System 
+0929 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $187,250 $187,250 
+ 
+  
+GENERAL FUND TOTAL $187,250 $187,250 
+ 
+APPLIED TECHNOLOGY DEVELOPMENT 
+CENTER SYSTEM 0929 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $187,250 $187,250 
+ 
+  
+GENERAL FUND TOTAL $187,250 $187,250 
+ 
+Business Development 0585 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $597,495 $610,568 
+All Other $729,762 $729,762 
+ 
+  
+GENERAL FUND TOTAL $1,327,257 $1,340,330 
+ 
+BUSINESS DEVELOPMENT 0585 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $597,495 $610,568 
+All Other $729,762 $729,762 
+ 
+  
+GENERAL FUND TOTAL $1,327,257 $1,340,330 
+ 
+Communities for Maine's Future Fund Z108 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+COMMUNITIES FOR MAINE'S FUTURE FUND 
+Z108 
+PROGRAM SUMMARY 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 653
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Community Development Block Grant Program 
+0587 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $199,100 $206,425 
+All Other $75,930 $75,930 
+ 
+  
+GENERAL FUND TOTAL $275,030 $282,355 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,068,011 $1,068,011 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,068,011 $1,068,011 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $620,310 $641,773 
+All Other $21,274,829 $21,274,829 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$21,895,139 $21,916,602 
+ 
+Community Development Block Grant Program 
+0587 
+Initiative: Eliminates funding in the Business Assis-
+tance Fund account. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($52,000) ($52,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($52,000) ($52,000) 
+ 
+COMMUNITY DEVELOPMENT BLOCK 
+GRANT PROGRAM 0587 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $199,100 $206,425 
+All Other $75,930 $75,930 
+ 
+  
+GENERAL FUND TOTAL $275,030 $282,355 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,016,011 $1,016,011 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,016,011 $1,016,011 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $620,310 $641,773 
+All Other $21,274,829 $21,274,829 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$21,895,139 $21,916,602 
+ 
+International Commerce 0674 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $112,328 $113,704 
+All Other $521,852 $521,852 
+ 
+  
+GENERAL FUND TOTAL $634,180 $635,556 
+ 
+INTERNATIONAL COMMERCE 0674 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $112,328 $113,704 
+All Other $521,852 $521,852 
+ 
+  
+GENERAL FUND TOTAL $634,180 $635,556 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 654
+Leadership and Entrepreneurial Development Pro-
+gram Z071 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+LEADERSHIP AND ENTREPRENEURIAL 
+DEVELOPMENT PROGRAM Z071 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Maine Economic Development Evaluation Fund 
+Z057 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $200,000 $200,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,000 $200,000 
+ 
+MAINE ECONOMIC DEVELOPMENT 
+EVALUATION FUND Z057 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $200,000 $200,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,000 $200,000 
+ 
+Maine Economic Growth Council 0727 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $58,000 $58,000 
+ 
+  
+GENERAL FUND TOTAL $58,000 $58,000 
+ 
+MAINE ECONOMIC GROWTH COUNCIL 0727 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $58,000 $58,000 
+ 
+  
+GENERAL FUND TOTAL $58,000 $58,000 
+ 
+Maine Research and Development Evaluation 
+Fund 0985 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $80,000 $80,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$80,000 $80,000 
+ 
+Maine Research and Development Evaluation 
+Fund 0985 
+Initiative: Provides funding in the Maine Research and 
+Development Evaluation Fund as provided for by  
+Public Law 2009, chapter 337.    
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $120,000 $120,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$120,000 $120,000 
+ 
+MAINE RESEARCH AND DEVELOPMENT 
+EVALUATION FUND 0985 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $200,000 $200,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,000 $200,000 
+ 
+Maine Small Business and Entrepreneurship 
+Commission 0675 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $690,478 $690,478 
+ 
+  
+GENERAL FUND TOTAL $690,478 $690,478 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 655
+MAINE SMALL BUSINESS AND 
+ENTREPRENEURSHIP COMMISSION 0675 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $690,478 $690,478 
+ 
+  
+GENERAL FUND TOTAL $690,478 $690,478 
+ 
+Maine State Film Office 0590 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $10,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,000 $10,000 
+ 
+MAINE STATE FILM OFFICE 0590 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $10,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,000 $10,000 
+ 
+Office of Innovation 0995 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $213,508 $216,041 
+All Other $7,103,320 $7,103,320 
+ 
+  
+GENERAL FUND TOTAL $7,316,828 $7,319,361 
+ 
+OFFICE OF INNOVATION 0995 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $213,508 $216,041 
+All Other $7,103,320 $7,103,320 
+ 
+  
+GENERAL FUND TOTAL $7,316,828 $7,319,361 
+ 
+Office of Tourism 0577 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $711,373 $729,153 
+All Other $5,836,024 $6,174,494 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,547,397 $6,903,647 
+ 
+Office of Tourism 0577 
+Initiative: Adjusts funding to bring allocations in line 
+with projected available resources based on revenue 
+changes approved by th e Revenue Forecasting Com-
+mittee. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,861,631 $2,861,631 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,861,631 $2,861,631 
+ 
+OFFICE OF TOURISM 0577 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $711,373 $729,153 
+All Other $8,697,655 $9,036,125 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$9,409,028 $9,765,278 
+ 
+Renewable Energy Resources Fund Z072 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $645,441 $645,441 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$645,441 $645,441 
+ 
+Renewable Energy Resources Fund Z072 
+Initiative: Adjusts funding and allocations to reflect 
+actual anticipated receipt of revenue. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 656
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($357,441) ($357,441) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($357,441) ($357,441) 
+ 
+RENEWABLE ENERGY RESOURCES FUND 
+Z072 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $288,000 $288,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$288,000 $288,000 
+ 
+ECONOMIC AND 
+COMMUNITY 
+DEVELOPMENT, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $12,153,018 $12,188,627 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$11,194,039 $11,550,289 
+FEDERAL BLOCK 
+GRANT FUND 
+$21,895,139 $21,916,602 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$45,242,196 $45,655,518 
+ 
+Sec. A-22.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+EDUCATION, DEPARTMENT OF  
+Adult Education 0364 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,973,729 $5,973,729 
+ 
+  
+GENERAL FUND TOTAL $5,973,729 $5,973,729 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $88,976 $90,844 
+All Other $1,978,541 $1,978,541 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,067,517 $2,069,385 
+ 
+Adult Education 0364 
+Initiative: Adjusts funding for the reorganization of 
+programs and accounts to improve the financial  
+management and reporting of funds in the Department 
+of Education.  Position detail is on file in the Bureau 
+of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $231,318 $240,015 
+ 
+  
+GENERAL FUND TOTAL $231,318 $240,015 
+ 
+Adult Education 0364 
+Initiative: Transfers one Office Assistant II position 
+from the Leadership Team program, General Fund to 
+the Adult Education program, Federal Expenditures 
+Fund, reorganizes the position from an Office  
+Assistant II position to an Education Specialist III  
+position and transfers All Other to Personal Services to 
+fund the reorganization.  
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $76,832 $81,659 
+All Other ($76,832) ($81,659) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+ADULT EDUCATION 0364 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $231,318 $240,015 
+All Other $5,973,729 $5,973,729 
+ 
+  
+GENERAL FUND TOTAL $6,205,047 $6,213,744 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 657
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $165,808 $172,503 
+All Other $1,901,709 $1,896,882 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,067,517 $2,069,385 
+ 
+Child Development Services 0449 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $14,913,391 $14,913,391 
+ 
+  
+GENERAL FUND TOTAL $14,913,391 $14,913,391 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $57,720 $59,146 
+All Other $5,066,658 $5,066,658 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,124,378 $5,125,804 
+ 
+Child Development Services 0449 
+Initiative: Transfers funding from the General Purpose 
+Aid for Local Schools program to the Child Develop-
+ment Services program in order to reflect expenditures 
+in the appropriate program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,700,000 $5,700,000 
+ 
+  
+GENERAL FUND TOTAL $5,700,000 $5,700,000 
+ 
+Child Development Services 0449 
+Initiative: Provides funding for services to children 
+from birth to 5 years of age as a result of MaineCare 
+rule changes effective September 1, 2010. 
+GENERAL FUND 2011-12 2012-13 
+All Other $4,000,000 $4,000,000 
+ 
+  
+GENERAL FUND TOTAL $4,000,000 $4,000,000 
+ 
+CHILD DEVELOPMENT SERVICES 0449 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $24,613,391 $24,613,391 
+ 
+  
+GENERAL FUND TOTAL $24,613,391 $24,613,391 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $57,720 $59,146 
+All Other $5,066,658 $5,066,658 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,124,378 $5,125,804 
+ 
+Criminal History Record Check Fund Z014 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $102,490 $104,102 
+All Other $375,765 $375,765 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$478,255 $479,867 
+ 
+CRIMINAL HISTORY RECORD CHECK FUND 
+Z014 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $102,490 $104,102 
+All Other $375,765 $375,765 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$478,255 $479,867 
+ 
+Education in Unorganized Territory 0220 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+23.500 23.500 
+POSITIONS - FTE 
+COUNT 
+28.162 28.162 
+Personal Services $3,036,569 $3,154,392 
+All Other $9,279,543 $9,279,543 
+ 
+  
+GENERAL FUND TOTAL $12,316,112 $12,433,935 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 658
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+POSITIONS - FTE 
+COUNT 
+1.111 1.111 
+Personal Services $182,965 $189,279 
+All Other $224,451 $224,451 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$407,416 $413,730 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $8,135 $8,135 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$8,135 $8,135 
+ 
+Education in Unorganized Territory 0220 
+Initiative: Reduces funding for operational expendi-
+tures due to the anticipated closing of the Sinclair 
+Elementary School. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($52,487) ($52,487) 
+ 
+  
+GENERAL FUND TOTAL ($52,487) ($52,487) 
+ 
+Education in Unorganized Territory 0220 
+Initiative: Eliminates one seasonal part-time Cook II 
+position as a result of the anticipated closing of the 
+Sinclair Elementary School. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+(0.707) (0.707) 
+Personal Services ($33,651) ($35,469) 
+ 
+  
+GENERAL FUND TOTAL ($33,651) ($35,469) 
+ 
+Education in Unorganized Territory 0220 
+Initiative: Reduces funding to bring expenditures in 
+line with projected revenue. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($33,644) ($46,958) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($33,644) ($46,958) 
+EDUCATION IN UNORGANIZED TERRITORY 
+0220 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+23.500 23.500 
+POSITIONS - FTE 
+COUNT 
+27.455 27.455 
+Personal Services $3,002,918 $3,118,923 
+All Other $9,227,056 $9,227,056 
+ 
+  
+GENERAL FUND TOTAL $12,229,974 $12,345,979 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+POSITIONS - FTE 
+COUNT 
+1.111 1.111 
+Personal Services $182,965 $189,279 
+All Other $190,807 $177,493 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$373,772 $366,772 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $8,135 $8,135 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$8,135 $8,135 
+ 
+Federal and State Program Services Z079 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $804,978 $837,850 
+All Other $70,206 $70,206 
+ 
+  
+GENERAL FUND TOTAL $875,184 $908,056 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.500 8.500 
+POSITIONS - FTE 
+COUNT 
+0.576 0.576 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 659
+Personal Services $642,043 $661,412 
+All Other $45,342,649 $45,342,649 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$45,984,692 $46,004,061 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $92,666 $95,392 
+All Other $18,594 $18,594 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$111,260 $113,986 
+ 
+Federal and State Program Services Z079 
+Initiative: Adjusts funding for the reorganization of 
+programs and accounts to improve the financial  
+management and reporting of funds in the Department 
+of Education.  Position detail is on file in the Bureau 
+of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(11.000) (11.000) 
+Personal Services ($804,978) ($837,850) 
+All Other ($60,398) ($59,885) 
+ 
+  
+GENERAL FUND TOTAL ($865,376) ($897,735) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(8.500) (8.500) 
+POSITIONS - FTE 
+COUNT 
+(0.576) (0.576) 
+Personal Services ($642,043) ($661,412) 
+All Other ($45,309,871) ($45,309,659) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($45,951,914) ($45,971,071) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($73,458) ($74,978) 
+All Other ($15,978) ($15,827) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($89,436) ($90,805) 
+ 
+Federal and State Program Services Z079 
+Initiative: Transfers information technology expendi-
+tures from the Federal and State Program Services 
+program to the School Finance and Operations pro-
+gram and the PK-20 Curriculum, Instruction and  
+Assessment program within the same fund. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($9,808) ($10,321) 
+ 
+  
+GENERAL FUND TOTAL ($9,808) ($10,321) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($32,778) ($32,990) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($32,778) ($32,990) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($1,330) ($1,481) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($1,330) ($1,481) 
+ 
+Federal and State Program Services Z079 
+Initiative: Reallocates the cost of one Education  
+Specialist III position from 25% in the Federal and 
+State Program Services program, Other Special Reve-
+nue Funds to 25% in the Le adership Team program, 
+General Fund and eliminates All Other funding in the 
+Federal and State Program Services program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($19,208) ($20,414) 
+All Other ($1,286) ($1,286) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($20,494) ($21,700) 
+ 
+FEDERAL AND STATE PROGRAM SERVICES 
+Z079 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 660
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+POSITIONS - FTE 
+COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+FHM - School Breakfast Program Z068 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $152,068 $152,068 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$152,068 $152,068 
+ 
+FHM - School Breakfast Program Z068 
+Initiative: Provides funding to reimburse those public 
+schools that are providing breakfast for the cost of 
+providing free breakfast to eligible students. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $61,652 $61,652 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$61,652 $61,652 
+FHM - SCHOOL BREAKFAST PROGRAM Z068 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $213,720 $213,720 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$213,720 $213,720 
+ 
+FHM - School Nurse Consultant 0949 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $95,304 $97,678 
+All Other $7,724 $7,724 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$103,028 $105,402 
+ 
+FHM - School Nurse Consultant 0949 
+Initiative: Eliminates one Education Specialist III posi-
+tion and related All Other to reflect a redistribution of 
+funding and the reduction of revenue available in the 
+Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($95,304) ($97,678) 
+All Other ($7,724) ($7,724) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($103,028) ($105,402) 
+ 
+FHM - SCHOOL NURSE CONSULTANT 0949 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$0 $0 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 661
+General Purpose Aid for Local Schools 0308 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+23.000 23.000 
+Personal Services $1,821,943 $1,883,386 
+All Other $948,053,784 $948,053,784 
+ 
+  
+GENERAL FUND TOTAL $949,875,727 $949,937,170 
+ 
+General Purpose Aid for Local Schools 0308 
+Initiative: Reduces funding in the General Purpose Aid 
+for Local Schools program to recognize the loss of 
+one-time federal American Recovery and Reinvest-
+ment Act of 2009 funds. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($71,520,550) ($71,581,993) 
+ 
+  
+GENERAL FUND TOTAL ($71,520,550) ($71,581,993) 
+ 
+General Purpose Aid for Local Schools 0308 
+Initiative: Transfers funding from the General Purpose 
+Aid for Local Schools program to the Child Develop-
+ment Services program in order to reflect expenditures 
+in the appropriate program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($5,700,000) ($5,700,000) 
+ 
+  
+GENERAL FUND TOTAL ($5,700,000) ($5,700,000) 
+ 
+General Purpose Aid for Local Schools 0308 
+Initiative: Provides additional funding for the General 
+Purpose Aid for Local Schools program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $22,344,823 $41,344,823 
+ 
+  
+GENERAL FUND TOTAL $22,344,823 $41,344,823 
+ 
+General Purpose Aid for Local Schools 0308 
+Initiative: Provides funding for the reorganization of 
+one Director, Planning and Management Information 
+position, range 34 to a Director, Policy and Programs 
+position, range 36 and reallocates the cost from 100% 
+General Purpose Aid for Local Schools program to 
+50% General Purpose Aid for Local Schools program 
+and 50% Leadership Team program. Also reallocates 
+the cost of a Deputy Commissioner position from 
+100% Leadership Team program to 50% Leadership 
+Team program and 50% General Purpose Aid for  
+Local Schools program all in the General Fund. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $11,657 $11,593 
+All Other ($9,515) ($9,647) 
+ 
+  
+GENERAL FUND TOTAL $2,142 $1,946 
+ 
+General Purpose Aid for Local Schools 0308 
+Initiative: Reduces funding for the Center for Excel-
+lence for At-Risk Students in  fiscal year 2011-12 and 
+fiscal year 2012-13. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($400,000) ($200,000) 
+ 
+  
+GENERAL FUND TOTAL ($400,000) ($200,000) 
+ 
+GENERAL PURPOSE AID FOR LOCAL 
+SCHOOLS 0308 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+23.000 23.000 
+Personal Services $1,833,600 $1,894,979 
+All Other $892,768,542 $911,906,967 
+ 
+  
+GENERAL FUND TOTAL $894,602,142 $913,801,946 
+ 
+Leadership Team Z077 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $1,022,197 $1,050,808 
+All Other $491,707 $491,707 
+ 
+  
+GENERAL FUND TOTAL $1,513,904 $1,542,515 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.500 1.500 
+Personal Services $121,765 $125,664 
+All Other $162,602 $162,602 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$284,367 $288,266 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 662
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $188,927 $192,537 
+All Other $1,594,203 $1,594,203 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,783,130 $1,786,740 
+ 
+Leadership Team Z077 
+Initiative: Provides funding for the federal English 
+Language Acquisition grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $622,942 $619,019 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$622,942 $619,019 
+ 
+Leadership Team Z077 
+Initiative: Provides funding for the federal Refugee 
+School Impact grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $34,593 $34,406 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$34,593 $34,406 
+ 
+Leadership Team Z077 
+Initiative: Transfers one Office Assistant II position 
+from the Leadership Team program, General Fund to 
+the Adult Education program, Federal Expenditures 
+Fund, reorganizes the position from an Office  
+Assistant II position to an Education Specialist III  
+position and transfers All Other to Personal Services to 
+fund the reorganization. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($50,910) ($54,436) 
+ 
+  
+GENERAL FUND TOTAL ($50,910) ($54,436) 
+ 
+Leadership Team Z077 
+Initiative:  Reallocates the cost of one Education  
+Specialist III position, one part-time Office Associate 
+II position and All Other from the Leadership Team 
+program to the PK-20 Curriculum, Instruction and 
+Assessment program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.500) (1.500) 
+Personal Services ($117,315) ($121,122) 
+All Other ($141,104) ($140,917) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($258,419) ($262,039) 
+ 
+Leadership Team Z077 
+Initiative: Reallocates the cost of one Education  
+Specialist III position from 25% in the Federal and 
+State Program Services program, Other Special Reve-
+nue Funds to 25% in the Le adership Team program, 
+General Fund and eliminates All Other funding in the 
+Federal and State Program Services program. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $19,208 $20,414 
+ 
+  
+GENERAL FUND TOTAL $19,208 $20,414 
+ 
+Leadership Team Z077 
+Initiative: Provides funding for the reorganization of 
+one Director, Planning and Management Information 
+position, range 34 to a Director, Policy and Programs 
+position, range 36 and reallocates the cost from 100% 
+General Purpose Aid for Local Schools program to 
+50% General Purpose Aid for Local Schools program 
+and 50% Leadership Team program. Also reallocates 
+the cost of a Deputy Commissioner position from 
+100% Leadership Team program to 50% Leadership 
+Team program and 50% General Purpose Aid for  
+Local Schools program all in the General Fund. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($2,142) ($1,946) 
+ 
+  
+GENERAL FUND TOTAL ($2,142) ($1,946) 
+ 
+Leadership Team Z077 
+Initiative: Provides funding from the National Board 
+for Professional Teaching St andards for professional 
+development and mentoring. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,984,600 $3,439,399 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 663
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,984,600 $3,439,399 
+ 
+LEADERSHIP TEAM Z077 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $988,353 $1,014,840 
+All Other $491,707 $491,707 
+ 
+  
+GENERAL FUND TOTAL $1,480,060 $1,506,547 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $4,450 $4,542 
+All Other $679,033 $675,110 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$683,483 $679,652 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $188,927 $192,537 
+All Other $4,578,803 $5,033,602 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,767,730 $5,226,139 
+ 
+Learning Through Technology Z029 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,265,318 $1,265,318 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,265,318 $1,265,318 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,526,566 $1,526,566 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,526,566 $1,526,566 
+ 
+Learning Through Technology Z029 
+Initiative: Provides funding for payment for laptop 
+computers. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,070,249 $4,570,249 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,070,249 $4,570,249 
+ 
+Learning Through Technology Z029 
+Initiative: Provides funding for the federal Educational 
+Technology State Grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,721 $10,721 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,721 $10,721 
+ 
+Learning Through Technology Z029 
+Initiative: Eliminates funding in the Title V Media 
+account as the grant has ended. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($2,613) ($2,613) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($2,613) ($2,613) 
+ 
+Learning Through Technology Z029 
+Initiative: Provides funding to support a contracted 
+Digital Citizenship Program Manager to work on  
+digital citizenship matters with education leaders and 
+policy makers. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $35,000 $35,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$35,000 $35,000 
+ 
+LEARNING THROUGH TECHNOLOGY Z029 
+PROGRAM SUMMARY 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 664
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,273,426 $1,273,426 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,273,426 $1,273,426 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $7,631,815 $6,131,815 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,631,815 $6,131,815 
+ 
+Obesity and Chronic Disease Fund Z111 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+OBESITY AND CHRONIC DISEASE FUND Z111 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.500 14.500 
+Personal Services $1,357,176 $1,394,594 
+All Other $3,312,246 $3,312,246 
+ 
+  
+GENERAL FUND TOTAL $4,669,422 $4,706,840 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.500 15.500 
+Personal Services $1,247,368 $1,281,664 
+All Other $28,123,162 $28,123,162 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$29,370,530 $29,404,826 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $54,640 $54,640 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$54,640 $54,640 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Eliminates funding for the federal Advanced 
+Placement grant.  The grant has ended. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($489,021) ($489,021) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($489,021) ($489,021) 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Adjusts funding for the reorganization of 
+programs and accounts to improve the financial  
+management and reporting of funds in the Department 
+of Education.  Position detail is on file in the Bureau 
+of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,010 $7,010 
+ 
+  
+GENERAL FUND TOTAL $7,010 $7,010 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.500 8.500 
+POSITIONS - FTE 
+COUNT 
+0.576 0.576 
+Personal Services $642,043 $661,412 
+All Other $45,309,871 $45,309,659 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$45,951,914 $45,971,071 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 665
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,458 $74,978 
+All Other $15,978 $15,827 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$89,436 $90,805 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative:  Reallocates the cost of one Education  
+Specialist III position from 100% Federal Expendi-
+tures Fund to 75% Federal Expenditures Fund and 
+25% General Fund effective October 1, 2011, transfers 
+All Other to Personal Services in the General Fund to 
+cover the cost of the transfer and eliminates All Other 
+funding in the Reading First account. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $13,349 $25,025 
+All Other ($13,349) ($25,025) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services ($13,349) ($25,025) 
+All Other ($1,945) ($1,226,955) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($15,294) ($1,251,980) 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Reorganizes one Education Specialist III 
+position to an Education Specialist II position,  
+transfers the position from th e Special Services Team 
+program to the PK-20 Curriculum, Instruction and 
+Assessment program and eliminates All Other funding 
+in the Drug Free Schools account. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $72,123 $76,878 
+All Other $3,719 $3,964 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$75,842 $80,842 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Provides funding for federal Title I grants to 
+local education agencies. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $12,000,000 $12,000,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$12,000,000 $12,000,000 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Transfers information technology expendi-
+tures from the Federal and State Program Services 
+program to the School Finance and Operations pro-
+gram and the PK-20 Curriculum, Instruction and  
+Assessment program within the same fund. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $32,778 $32,990 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$32,778 $32,990 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,330 $1,481 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,330 $1,481 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Eliminates funding for the federal Robert C. 
+Byrd Honors Scholarship Program grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($189,024) ($189,024) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($189,024) ($189,024) 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 666
+Initiative: Reallocates the cost of one Education  
+Specialist III position, one part-time Office Associate 
+II position and All Other from the Leadership Team 
+program to the PK-20 Curriculum, Instruction and 
+Assessment program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.500 1.500 
+Personal Services $117,315 $121,122 
+All Other $141,104 $140,917 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$258,419 $262,039 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Provides funding to develop a state literacy 
+team and plan. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $150,000 $150,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$150,000 $150,000 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Reorganizes one Office Assistant II position 
+to an Office Associate II position. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $5,223 $5,571 
+All Other $269 $287 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,492 $5,858 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: Provides funding for Accuplacer testing for 
+high school students for use in admissions and place-
+ment by community colleges and universities. 
+GENERAL FUND 2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+GENERAL FUND TOTAL $25,000 $25,000 
+ 
+PK-20 CURRICULUM, INSTRUCTION AND 
+ASSESSMENT  Z081 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.500 14.500 
+Personal Services $1,370,525 $1,419,619 
+All Other $3,330,907 $3,319,231 
+ 
+  
+GENERAL FUND TOTAL $4,701,432 $4,738,850 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.500 26.500 
+POSITIONS - FTE 
+COUNT 
+0.576 0.576 
+Personal Services $2,070,723 $2,121,622 
+All Other $85,080,913 $83,855,979 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$87,151,636 $85,977,601 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,458 $74,978 
+All Other $71,948 $71,948 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$145,406 $146,926 
+ 
+Retired Teachers Group Life Insurance Z033 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,531,951 $2,531,951 
+ 
+  
+GENERAL FUND TOTAL $2,531,951 $2,531,951 
+ 
+Retired Teachers Group Life Insurance Z033 
+Initiative: Provides funding for group life insurance 
+for retired teachers. 
+GENERAL FUND 2011-12 2012-13 
+All Other $426,573 $567,103 
+ 
+  
+GENERAL FUND TOTAL $426,573 $567,103 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 667
+RETIRED TEACHERS GROUP LIFE 
+INSURANCE Z033 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,958,524 $3,099,054 
+ 
+  
+GENERAL FUND TOTAL $2,958,524 $3,099,054 
+ 
+Retired Teachers' Health Insurance 0854 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $19,800,684 $19,800,684 
+ 
+  
+GENERAL FUND TOTAL $19,800,684 $19,800,684 
+ 
+Retired Teachers' Health Insurance 0854 
+Initiative: Provides funding for increased retired 
+teachers' health insurance costs. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,584,055 $3,294,834 
+ 
+  
+GENERAL FUND TOTAL $1,584,055 $3,294,834 
+ 
+Retired Teachers' Health Insurance 0854 
+Initiative: Adjusts funding to reflect projected savings 
+from changes to future retiree health obligations. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,615,261 ($95,518) 
+ 
+  
+GENERAL FUND TOTAL $1,615,261 ($95,518) 
+ 
+RETIRED TEACHERS' HEALTH INSURANCE 
+0854 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $23,000,000 $23,000,000 
+ 
+  
+GENERAL FUND TOTAL $23,000,000 $23,000,000 
+ 
+School Finance and Operations Z078 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $239,631 $255,796 
+All Other $1,748,816 $1,748,816 
+ 
+  
+GENERAL FUND TOTAL $1,988,447 $2,004,612 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $469,222 $481,155 
+All Other $29,935,324 $29,935,324 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$30,404,546 $30,416,479 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $347,502 $359,249 
+All Other $131,569 $131,569 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$479,071 $490,818 
+ 
+School Finance and Operations Z078 
+Initiative: Provides funding for a maintenance and 
+capital improvement program for school buildings. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $118,295 $118,295 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$118,295 $118,295 
+ 
+School Finance and Operations Z078 
+Initiative: Provides funding to purchase heaters for 
+buses. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $50,000 $50,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$50,000 $50,000 
+ 
+School Finance and Operations Z078 
+Initiative: Adjusts funding for the reorganization of 
+programs and accounts to improve the financial man-
+agement and reporting of funds in the Department of 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 668
+Education.  Position detail is on file in the Bureau of 
+the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $573,660 $597,835 
+All Other $53,388 $52,875 
+ 
+  
+GENERAL FUND TOTAL $627,048 $650,710 
+ 
+School Finance and Operations Z078 
+Initiative: Provides funding for the federal School  
+Nutrition Administration grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $16,901,488 $16,901,488 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$16,901,488 $16,901,488 
+ 
+School Finance and Operations Z078 
+Initiative: Provides funding for information technol-
+ogy expenditures. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $145,360 $145,360 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$145,360 $145,360 
+ 
+School Finance and Operations Z078 
+Initiative: Transfers information technology expendi-
+tures from the Federal and State Program Services 
+program to the School Finance and Operations  
+program and the PK-20 Curriculum, Instruction and 
+Assessment program within the same fund. 
+GENERAL FUND 2011-12 2012-13 
+All Other $9,808 $10,321 
+ 
+  
+GENERAL FUND TOTAL $9,808 $10,321 
+ 
+School Finance and Operations Z078 
+Initiative: Reduces funding for Tools for Educational 
+Achievement in Maine as the federal grant has ended. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($332,938) ($332,938) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($332,938) ($332,938) 
+ 
+School Finance and Operations Z078 
+Initiative: Continues one limited-period Education 
+Specialist II position through November 30, 2012 and 
+provides funding to save and create education jobs. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $91,475 $40,633 
+All Other $33,590,127 $2,095 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$33,681,602 $42,728 
+ 
+SCHOOL FINANCE AND OPERATIONS Z078 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $813,291 $853,631 
+All Other $1,812,012 $1,812,012 
+ 
+  
+GENERAL FUND TOTAL $2,625,303 $2,665,643 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $560,697 $521,788 
+All Other $80,144,001 $46,555,969 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$80,704,698 $47,077,757 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $347,502 $359,249 
+All Other $395,224 $395,224 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$742,726 $754,473 
+ 
+Special Services Team Z080 
+Initiative: BASELINE BUDGET 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 669
+GENERAL FUND 2011-12 2012-13 
+All Other $342,921 $342,921 
+ 
+  
+GENERAL FUND TOTAL $342,921 $342,921 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+33.000 33.000 
+Personal Services $2,564,650 $2,644,031 
+All Other $65,295,497 $65,295,497 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$67,860,147 $67,939,528 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $188,532 $193,546 
+All Other $57,083 $57,083 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$245,615 $250,629 
+ 
+Special Services Team Z080 
+Initiative: Eliminates funding in the Rape Crisis ac-
+count as the federal grant has ended. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($60,000) ($60,000) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($60,000) ($60,000) 
+ 
+Special Services Team Z080 
+Initiative: Provides funding for the federal State Per-
+sonnel Development grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $122,151 $122,151 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$122,151 $122,151 
+ 
+Special Services Team Z080 
+Initiative: Reorganizes one Education Specialist III 
+position to an Education Specialist II position, trans-
+fers the position from the Special Services Team  
+program to the PK-20 Curriculum, Instruction and 
+Assessment program and eliminates All Other funding 
+in the Drug Free Schools account. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($76,832) ($81,659) 
+All Other ($2,641) ($2,765) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($79,473) ($84,424) 
+ 
+Special Services Team Z080 
+Initiative: Provides funding for the federal After 
+School Learning Center Formula Award grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $209,000 $209,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$209,000 $209,000 
+ 
+SPECIAL SERVICES TEAM Z080 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $342,921 $342,921 
+ 
+  
+GENERAL FUND TOTAL $342,921 $342,921 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+32.000 32.000 
+Personal Services $2,487,818 $2,562,372 
+All Other $65,564,007 $65,563,883 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$68,051,825 $68,126,255 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $188,532 $193,546 
+All Other $57,083 $57,083 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 670
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$245,615 $250,629 
+ 
+Teacher Retirement 0170 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $196,728,565 $196,728,565 
+ 
+  
+GENERAL FUND TOTAL $196,728,565 $196,728,565 
+ 
+Teacher Retirement 0170 
+Initiative: Provides funding for teacher retirement 
+costs based upon actuarial estimates for inflation and 
+general salary increases from the Maine Public Em-
+ployees Retirement System. 
+GENERAL FUND 2011-12 2012-13 
+All Other $71,119,535 $83,842,320 
+ 
+  
+GENERAL FUND TOTAL $71,119,535 $83,842,320 
+ 
+Teacher Retirement 0170 
+Initiative: Reduces funding to reflect savings from 
+recalculating the baseline pension budget using up-
+dated actuarial assumptions. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($19,386,505) ($28,277,286) 
+ 
+  
+GENERAL FUND TOTAL ($19,386,505) ($28,277,286) 
+ 
+Teacher Retirement 0170 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future pension obligations. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($101,827,271) ($103,459,761) 
+ 
+  
+GENERAL FUND TOTAL ($101,827,271) ($103,459,761) 
+ 
+TEACHER RETIREMENT 0170 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $146,634,324 $148,833,838 
+ 
+  
+GENERAL FUND TOTAL $146,634,324 $148,833,838 
+ 
+EDUCATION, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $1,119,393,118 $1,141,161,913 
+FEDERAL 
+EXPENDITURES FUND 
+$245,430,735 $210,696,652 
+FUND FOR A HEALTHY 
+MAINE 
+$213,720 $213,720 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$13,774,567 $12,747,855 
+FEDERAL BLOCK 
+GRANT FUND 
+$245,615 $250,629 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,379,057,755 $1,365,070,769 
+ 
+Sec. A-23.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+EDUCATION, STATE BOARD OF  
+State Board of Education 0614 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $21,192 $21,192 
+All Other $79,169 $79,169 
+ 
+  
+GENERAL FUND TOTAL $100,361 $100,361 
+ 
+STATE BOARD OF EDUCATION 0614 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $21,192 $21,192 
+All Other $79,169 $79,169 
+ 
+  
+GENERAL FUND TOTAL $100,361 $100,361 
+ 
+Sec. A-24.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+EFFICIENCY MAINE TRUST 
+Conservation Administration Fund Z098 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $432,774 $432,774 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 671
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$432,774 $432,774 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,200,000 $1,200,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,200,000 $1,200,000 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $4,576,500 $4,576,500 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$4,576,500 $4,576,500 
+ 
+FEDERAL BLOCK 
+GRANT FUND ARRA 
+2011-12 2012-13 
+All Other $557,725 $557,725 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND ARRA TOTAL 
+$557,725 $557,725 
+ 
+Conservation Administration Fund Z098 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($432,774) ($432,774) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($432,774) ($432,774) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($1,200,000) ($1,200,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($1,200,000) ($1,200,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other ($4,576,500) ($4,576,500) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+($4,576,500) ($4,576,500) 
+ 
+FEDERAL BLOCK 
+GRANT FUND ARRA 
+2011-12 2012-13 
+All Other ($557,725) ($557,725) 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND ARRA TOTAL 
+($557,725) ($557,725) 
+ 
+CONSERVATION ADMINISTRATION FUND 
+Z098 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$0 $0 
+ 
+FEDERAL BLOCK 
+GRANT FUND ARRA 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND ARRA TOTAL 
+$0 $0 
+ 
+Conservation Program Fund Z099 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $14,135,334 $14,135,334 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 672
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,135,334 $14,135,334 
+ 
+Conservation Program Fund Z099 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($14,135,334) ($14,135,334) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($14,135,334) ($14,135,334) 
+ 
+CONSERVATION PROGRAM FUND Z099 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Efficiency Maine Trust Z100 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $263,400 $263,400 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$263,400 $263,400 
+ 
+Efficiency Maine Trust Z100 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $13,521,632 $13,505,164 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$13,521,632 $13,505,164 
+ 
+Efficiency Maine Trust Z100 
+Initiative: Continues one Planner II position, one  
+Office Specialist I position, one Public Service Coor-
+dinator II position and one Public Service Coordinator 
+III position to provide funding for the Efficiency 
+Maine Trust employees who have elected to remain 
+state employees in accordance  with Public Law 2009, 
+chapter 372, Part C.  These positions were established 
+in fiscal year 2010-11 by Financial Order 006168 F1. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $340,838 $356,978 
+All Other $6,919 $7,247 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$347,757 $364,225 
+ 
+EFFICIENCY MAINE TRUST Z100 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $340,838 $356,978 
+All Other $13,791,951 $13,775,811 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,132,789 $14,132,789 
+ 
+Energy and Carbon Savings Trust Fund Z101 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $30,000,000 $30,000,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$30,000,000 $30,000,000 
+ 
+Energy and Carbon Savings Trust Fund Z101 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($30,000,000) ($30,000,000) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 673
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($30,000,000) ($30,000,000) 
+ 
+ENERGY AND CARBON SAVINGS TRUST 
+FUND Z101 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Energy Conservation Small Business Revolving 
+Loan Fund Z102 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $410,000 $410,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$410,000 $410,000 
+ 
+Energy Conservation Small Business Revolving 
+Loan Fund Z102 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($410,000) ($410,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($410,000) ($410,000) 
+ 
+ENERGY CONSERVATION  SMALL BUSINESS 
+REVOLVING LOAN FUND Z102 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Heating Fuels Efficiency and Weatherization Fund 
+Z103 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Heating Fuels Efficiency and Weatherization Fund 
+Z103 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($500) ($500) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($500) ($500) 
+ 
+HEATING FUELS EFFICIENCY AND 
+WEATHERIZATION FUND Z103 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Natural Gas Conservation Fund Z104 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $891,000 $891,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$891,000 $891,000 
+ 
+Natural Gas Conservation Fund Z104 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($891,000) ($891,000) 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 674
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($891,000) ($891,000) 
+ 
+NATURAL GAS CONSERVATION FUND Z104 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Renewable Resource Fund Z107 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $75,000 $75,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$75,000 $75,000 
+ 
+Renewable Resource Fund Z107 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($75,000) ($75,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($75,000) ($75,000) 
+ 
+RENEWABLE RESOURCE FUND Z107 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Solar Rebate Program Fund Z105 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $750,000 $750,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$750,000 $750,000 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $500,000 $500,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$500,000 $500,000 
+ 
+Solar Rebate Program Fund Z105 
+Initiative: Adjusts funding to correctly reflect financial 
+activity associated with Ef ficiency Maine Trust pro-
+gram accounts based on Public Law 2009, chapter 
+372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($750,000) ($750,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($750,000) ($750,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other ($500,000) ($500,000) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+($500,000) ($500,000) 
+ 
+SOLAR REBATE PROGRAM FUND Z105 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$0 $0 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 675
+EFFICIENCY MAINE 
+TRUST 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+FEDERAL 
+EXPENDITURES FUND 
+$0 $0 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$14,132,789 $14,132,789 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+$0 $0 
+FEDERAL BLOCK 
+GRANT FUND ARRA 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$14,132,789 $14,132,789 
+ 
+Sec. A-25.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ENVIRONMENTAL PROTECTION, 
+DEPARTMENT OF 
+Administration - Environmental Protection 0251 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $271,704 $278,768 
+All Other $497,416 $497,416 
+ 
+  
+GENERAL FUND TOTAL $769,120 $776,184 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+27.000 27.000 
+Personal Services $2,106,861 $2,170,878 
+All Other $3,804,799 $3,804,799 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,911,660 $5,975,677 
+ 
+Administration - Environmental Protection 0251 
+Initiative: Transfers one Environmental Specialist III 
+position from the Performance Partnership Grant pro-
+gram, Federal Expenditures Fund to the Administra-
+tion - Environmental Protection program, Other Spe-
+cial Revenue Funds and transfers All Other to Personal 
+Services to fund the transfer and to maintain alloca-
+tions within projections.  
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,082 $74,735 
+All Other ($100,773) ($103,546) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($27,691) ($28,811) 
+ 
+ADMINISTRATION - ENVIRONMENTAL 
+PROTECTION 0251 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $271,704 $278,768 
+All Other $497,416 $497,416 
+ 
+  
+GENERAL FUND TOTAL $769,120 $776,184 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+28.000 28.000 
+Personal Services $2,179,943 $2,245,613 
+All Other $3,704,026 $3,701,253 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,883,969 $5,946,866 
+ 
+Air Quality 0250 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.000 15.000 
+Personal Services $1,196,208 $1,231,102 
+All Other $59,883 $59,883 
+ 
+  
+GENERAL FUND TOTAL $1,256,091 $1,290,985 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $285,887 $291,985 
+All Other $2,084,010 $2,084,010 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 676
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,369,897 $2,375,995 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $450,000 $450,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$450,000 $450,000 
+ 
+Air Quality 0250 
+Initiative: Provides funding for grants available on an 
+ongoing basis from the United States Environmental 
+Protection Agency for the purpose of implementing 
+the National Clean Diesel Funding Assistance Pro-
+gram. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $600,000 $600,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$600,000 $600,000 
+ 
+AIR QUALITY 0250 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.000 15.000 
+Personal Services $1,196,208 $1,231,102 
+All Other $59,883 $59,883 
+ 
+  
+GENERAL FUND TOTAL $1,256,091 $1,290,985 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $285,887 $291,985 
+All Other $2,684,010 $2,684,010 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,969,897 $2,975,995 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $450,000 $450,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$450,000 $450,000 
+ 
+Board of Environmental Protection Fund 0025 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $196,236 $200,220 
+All Other $109,889 $109,889 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$306,125 $310,109 
+ 
+BOARD OF ENVIRONM ENTAL PROTECTION 
+FUND 0025 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $196,236 $200,220 
+All Other $109,889 $109,889 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$306,125 $310,109 
+ 
+Land and Water Quality 0248 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+45.000 45.000 
+POSITIONS - FTE 
+COUNT 
+0.308 0.308 
+Personal Services $3,639,928 $3,765,034 
+All Other $587,772 $587,772 
+ 
+  
+GENERAL FUND TOTAL $4,227,700 $4,352,806 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $577,479 $598,930 
+All Other $376,901 $376,901 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 677
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$954,380 $975,831 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,025,324 $1,052,177 
+All Other $843,946 $843,946 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,869,270 $1,896,123 
+ 
+Land and Water Quality 0248 
+Initiative: Reorganizes 2 16-week seasonal Conserva-
+tion Aide positions and one 19-week seasonal Conser-
+vation Aide position to one full-time Conservation 
+Aide position funded 70% in the Performance Partner-
+ship Grant program, Federal Expenditures Fund and 
+30% in the Land and Water Quality program, General 
+Fund.  
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+(0.308) (0.308) 
+Personal Services ($351) ($373) 
+ 
+  
+GENERAL FUND TOTAL ($351) ($373) 
+ 
+Land and Water Quality 0248 
+Initiative: Provides funding for a state match for fed-
+eral funds allocated to the state revolving loan fund 
+established in the Maine Revised Statutes, Title 30-A, 
+section 6006-A. 
+GENERAL FUND 2011-12 2012-13 
+All Other $850,000 $0 
+ 
+  
+GENERAL FUND TOTAL $850,000 $0 
+ 
+LAND AND WATER QUALITY 0248 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+45.000 45.000 
+POSITIONS - FTE 
+COUNT 
+0.000 0.000 
+Personal Services $3,639,577 $3,764,661 
+All Other $1,437,772 $587,772 
+ 
+  
+GENERAL FUND TOTAL $5,077,349 $4,352,433 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $577,479 $598,930 
+All Other $376,901 $376,901 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$954,380 $975,831 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,025,324 $1,052,177 
+All Other $843,946 $843,946 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,869,270 $1,896,123 
+ 
+Maine Environmental Protection Fund 0421 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+70.000 70.000 
+POSITIONS - FTE 
+COUNT 
+2.192 2.192 
+Personal Services $5,690,897 $5,894,752 
+All Other $1,331,366 $1,331,366 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,022,263 $7,226,118 
+ 
+Maine Environmental Protection Fund 0421 
+Initiative: Transfers one Conservation Aide position 
+from the Maine Environmental Protection Fund pro-
+gram, Other Special Revenue Funds to the Perform-
+ance Partnership Grant program, Federal Expenditures 
+Fund. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+(0.327) (0.327) 
+Personal Services ($9,555) ($9,692) 
+All Other ($284) ($288) 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 678
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($9,839) ($9,980) 
+ 
+Maine Environmental Protection Fund 0421 
+Initiative: Provides funding for equipment purchases 
+that are essential for the State to meet its obligation to 
+monitor and maintain baseline data about ambient air 
+quality. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $150,000 $150,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$150,000 $150,000 
+ 
+MAINE ENVIRONMENTAL PROTECTION 
+FUND 0421 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+70.000 70.000 
+POSITIONS - FTE 
+COUNT 
+1.865 1.865 
+Personal Services $5,681,342 $5,885,060 
+All Other $1,331,082 $1,331,078 
+Capital Expenditures $150,000 $150,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,162,424 $7,366,138 
+ 
+Performance Partnership Grant 0851 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+72.500 72.500 
+POSITIONS - FTE 
+COUNT 
+0.942 0.942 
+Personal Services $5,971,816 $6,153,746 
+All Other $3,555,722 $3,555,722 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$9,527,538 $9,709,468 
+ 
+Performance Partnership Grant 0851 
+Initiative: Reorganizes 2 16-week seasonal Conserva-
+tion Aide positions and one 19-week seasonal Conser-
+vation Aide position to one full-time Conservation 
+Aide position funded 70% in the Performance Partner-
+ship Grant program, Federal Expenditures Fund and 
+30% in the Land and Water Quality program, General 
+Fund.  
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+(0.673) (0.673) 
+Personal Services $5,198 $5,915 
+All Other $154 $176 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,352 $6,091 
+ 
+Performance Partnership Grant 0851 
+Initiative: Transfers one Conservation Aide position 
+from the Maine Environmental Protection Fund pro-
+gram, Other Special Revenue Funds to the Perform-
+ance Partnership Grant program, Federal Expenditures 
+Fund. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.327 0.327 
+Personal Services $9,555 $9,692 
+All Other $284 $288 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$9,839 $9,980 
+ 
+Performance Partnership Grant 0851 
+Initiative: Transfers one Environmental Specialist III 
+position from the Performance Partnership Grant pro-
+gram, Federal Expenditures Fund to the Administra-
+tion - Environmental Protection program, Other Spe-
+cial Revenue Funds and transfers All Other to Personal 
+Services to fund the transfer and to maintain alloca-
+tions within projections. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($73,082) ($74,735) 
+All Other ($2,172) ($2,221) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 679
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($75,254) ($76,956) 
+ 
+Performance Partnership Grant 0851 
+Initiative: Provides funding for equipment purchases 
+that are essential for the State to meet its obligation to 
+monitor and maintain baseline data about surface  
+water quality. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Capital Expenditures $42,000 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$42,000 $0 
+ 
+PERFORMANCE PARTNERSHIP GRANT 0851 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+72.500 72.500 
+POSITIONS - FTE 
+COUNT 
+0.596 0.596 
+Personal Services $5,913,487 $6,094,618 
+All Other $3,553,988 $3,553,965 
+Capital Expenditures $42,000 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$9,509,475 $9,648,583 
+ 
+Remediation and Waste Management 0247 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $159,882 $164,143 
+All Other $219,911 $219,911 
+ 
+  
+GENERAL FUND TOTAL $379,793 $384,054 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $2,177,184 $2,242,209 
+All Other $2,394,484 $2,394,484 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,571,668 $4,636,693 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+120.000 120.000 
+POSITIONS - FTE 
+COUNT 
+0.924 0.924 
+Personal Services $10,875,723 $11,183,414 
+All Other $25,254,816 $25,262,166 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$36,130,539 $36,445,580 
+ 
+Remediation and Waste Management 0247 
+Initiative: Transfers 2 Environmental Specialist III 
+positions from Other Special Revenue Funds to Gen-
+eral Fund within the same program and transfers All 
+Other to Personal Services to fund the transfer. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $154,215 $158,179 
+All Other ($154,215) ($158,179) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(2.000) (2.000) 
+Personal Services ($154,215) ($158,179) 
+All Other ($4,583) ($4,701) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($158,798) ($162,880) 
+ 
+Remediation and Waste Management 0247 
+Initiative: Provides funding for equipment purchases 
+that are essential for the State to meet its obligation for 
+investigating and cleaning up spilled hazardous ma-
+terials and petroleum products. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Capital Expenditures $20,000 $20,000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 680
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$20,000 $20,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $603,000 $471,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$603,000 $471,000 
+ 
+Remediation and Waste Management 0247 
+Initiative: Provides funding on a one-time basis that is 
+essential for funding remediation activities that must 
+occur in fiscal year 2011-12 at locations that pose im-
+mediate and substantial threats to public health and the 
+environment. 
+GENERAL FUND 2011-12 2012-13 
+All Other $500,000 $0 
+ 
+  
+GENERAL FUND TOTAL $500,000 $0 
+ 
+REMEDIATION AND WASTE MANAGEMENT 
+0247 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $314,097 $322,322 
+All Other $565,696 $61,732 
+ 
+  
+GENERAL FUND TOTAL $879,793 $384,054 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $2,177,184 $2,242,209 
+All Other $2,394,484 $2,394,484 
+Capital Expenditures $20,000 $20,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,591,668 $4,656,693 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+118.000 118.000 
+POSITIONS - FTE 
+COUNT 
+0.924 0.924 
+Personal Services $10,721,508 $11,025,235 
+All Other $25,250,233 $25,257,465 
+Capital Expenditures $603,000 $471,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$36,574,741 $36,753,700 
+ 
+ENVIRONMENTAL 
+PROTECTION, 
+DEPARTMENT OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $7,982,353 $6,803,656 
+FEDERAL 
+EXPENDITURES FUND 
+$18,025,420 $18,257,102 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$52,246,529 $52,722,936 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$78,254,302 $77,783,694 
+ 
+Sec. A-26.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ETHICS AND ELECTION PRACTICES, 
+COMMISSION ON GOVERNMENTAL  
+Governmental Ethics and Election Practices - 
+Commission on 0414 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $127,403 $131,811 
+All Other $9,615 $9,615 
+ 
+  
+GENERAL FUND TOTAL $137,018 $141,426 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $391,153 $405,654 
+All Other $1,195,247 $1,195,247 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,586,400 $1,600,901 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 681
+Governmental Ethics and Election Practices - 
+Commission on 0414 
+Initiative: Provides funding for the development and 
+implementation of an online system for the filing of 
+financial statements by Le gislators and certain execu-
+tive branch officials. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,000 $0 
+ 
+Governmental Ethics and Election Practices - 
+Commission on 0414 
+Initiative: Establishes one project Planning and Re-
+search Assistant position needed to administer the 
+2012 election.  This position begins on January 1, 
+2012 and ends on December 31, 2012. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $30,674 $31,711 
+All Other ($30,674) ($31,711) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+GOVERNMENTAL ETHICS AND ELECTION 
+PRACTICES - COMMISSION ON 0414 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $127,403 $131,811 
+All Other $9,615 $9,615 
+ 
+  
+GENERAL FUND TOTAL $137,018 $141,426 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $421,827 $437,365 
+All Other $1,174,573 $1,163,536 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,596,400 $1,600,901 
+ 
+ETHICS AND ELECTION 
+PRACTICES, 
+COMMISSION ON 
+GOVERNMENTAL  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $137,018 $141,426 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$1,596,400 $1,600,901 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,733,418 $1,742,327 
+ 
+Sec. A-27.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+EXECUTIVE DEPARTMENT 
+Administration - Executive - Governor's Office 
+0165 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+22.500 22.500 
+Personal Services $2,170,014 $2,296,024 
+All Other $433,965 $433,965 
+ 
+  
+GENERAL FUND TOTAL $2,603,979 $2,729,989 
+ 
+FEDERAL EXPENDITURES 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $214,618 $222,368 
+All Other $599,986 $599,986 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$814,604 $822,354 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Administration - Executive - Governor's Office 
+0165 
+Initiative: Continues one limited-period Governor's 
+Special Assistant position through June 9, 2012.  This 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 682
+position was previously authorized to continue in Pub-
+lic Law 2007, chapter 240. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $107,101 $0 
+All Other $768 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$107,869 $0 
+ 
+Administration - Executive - Governor's Office 
+0165 
+Initiative: Eliminates one seasonal Governor's Special 
+Assistant position and changes one seasonal Gover-
+nor's Special Assistant position to permanent full-time 
+in the Blaine House program and eliminates one Gov-
+ernor's Special Assistant position funded 19% General 
+Fund and 81% Federal Expenditures Fund and reduces 
+the hours of one part-time Governor's Special Assis-
+tant position in the Administration - Executive - Gov-
+ernor's Office program to offset the cost and the legis-
+lative headcount in the Blaine House program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($30,161) ($31,822) 
+ 
+  
+GENERAL FUND TOTAL ($30,161) ($31,822) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($79,552) ($83,487) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($79,552) ($83,487) 
+ 
+Administration - Executive - Governor's Office 
+0165 
+Initiative: Transfers one Governor's Special Assistant 
+position from the Governor's Office program to the 
+Governor's Office of Communications program and 
+reorganizes it to a Director, Office of Communications 
+position. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($110,127) ($117,118) 
+ 
+  
+GENERAL FUND TOTAL ($110,127) ($117,118) 
+ 
+ADMINISTRATION - EXECUTIVE - 
+GOVERNOR'S OFFICE 0165 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+20.500 20.500 
+Personal Services $2,029,726 $2,147,084 
+All Other $433,965 $433,965 
+ 
+  
+GENERAL FUND TOTAL $2,463,691 $2,581,049 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $242,167 $138,881 
+All Other $600,754 $599,986 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$842,921 $738,867 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Blaine House 0072 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+POSITIONS - FTE 
+COUNT 
+1.315 1.315 
+Personal Services $466,740 $495,251 
+All Other $52,773 $52,773 
+ 
+  
+GENERAL FUND TOTAL $519,513 $548,024 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,240 $5,240 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,240 $5,240 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 683
+Blaine House 0072 
+Initiative: Eliminates one seasonal Governor's Special 
+Assistant position and changes one seasonal Gover-
+nor's Special Assistant position to permanent full-time 
+in the Blaine House program and eliminates one Gov-
+ernor's Special Assistant position funded 19% General 
+Fund and 81% Federal Expenditures Fund and reduces 
+the hours of one part-time Governor's Special Assis-
+tant position in the Administration - Executive - Gov-
+ernor's Office program to offset the cost and the legis-
+lative headcount in the Blaine House program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+(0.631) (0.631) 
+Personal Services $27,033 $30,296 
+ 
+  
+GENERAL FUND TOTAL $27,033 $30,296 
+ 
+BLAINE HOUSE 0072 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+POSITIONS - FTE 
+COUNT 
+0.684 0.684 
+Personal Services $493,773 $525,547 
+All Other $52,773 $52,773 
+ 
+  
+GENERAL FUND TOTAL $546,546 $578,320 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,240 $5,240 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,240 $5,240 
+ 
+Floodplain Mapping Fund Z116 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+FLOODPLAIN MAPPING FUND Z116 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Governor's Office of Communications Z127 
+Initiative: Transfers one Governor's Special Assistant 
+position from the Governor's Office program to the 
+Governor's Office of Communications program and 
+reorganizes it to a Director, Office of Communications 
+position. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $110,127 $117,118 
+ 
+  
+GENERAL FUND TOTAL $110,127 $117,118 
+ 
+GOVERNOR'S OFFICE OF 
+COMMUNICATIONS Z127 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $110,127 $117,118 
+ 
+  
+GENERAL FUND TOTAL $110,127 $117,118 
+ 
+Governor's Office of Energy Independence and 
+Security Z122 
+Initiative: Provides funding for the federal State En-
+ergy Program grant. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $250,000 $250,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$250,000 $250,000 
+ 
+GOVERNOR'S OFFICE OF ENERGY 
+INDEPENDENCE AND SECURITY Z122 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $250,000 $250,000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 684
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$250,000 $250,000 
+ 
+Land for Maine's Future Fund 0060 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $79,201 $80,989 
+All Other $5,000 $5,000 
+ 
+  
+GENERAL FUND TOTAL $84,201 $85,989 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $49,707 $49,707 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$49,707 $49,707 
+ 
+LAND FOR MAINE'S FUTURE FUND 0060 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $79,201 $80,989 
+All Other $5,000 $5,000 
+ 
+  
+GENERAL FUND TOTAL $84,201 $85,989 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $49,707 $49,707 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$49,707 $49,707 
+ 
+Maine Code Enforcement Training and  
+Certification Fund Z093 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $133,505 $142,024 
+All Other $9,008 $9,008 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$142,513 $151,032 
+ 
+MAINE CODE ENFORCEMENT TRAINING 
+AND CERTIFICATION FUND Z093 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $133,505 $142,024 
+All Other $9,008 $9,008 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$142,513 $151,032 
+ 
+Ombudsman Program 0103 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $117,697 $117,697 
+ 
+  
+GENERAL FUND TOTAL $117,697 $117,697 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $57,150 $57,150 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$57,150 $57,150 
+ 
+OMBUDSMAN PROGRAM 0103 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $117,697 $117,697 
+ 
+  
+GENERAL FUND TOTAL $117,697 $117,697 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $57,150 $57,150 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$57,150 $57,150 
+ 
+Planning Office 0082 
+Initiative: BASELINE BUDGET 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 685
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.000 14.000 
+Personal Services $1,254,921 $1,299,027 
+All Other $368,326 $368,326 
+ 
+  
+GENERAL FUND TOTAL $1,623,247 $1,667,353 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+18.000 18.000 
+Personal Services $1,322,932 $1,371,115 
+All Other $3,533,621 $3,533,621 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,856,553 $4,904,736 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $968,732 $1,014,652 
+All Other $1,923,944 $1,923,944 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,892,676 $2,938,596 
+ 
+Planning Office 0082 
+Initiative: Transfers one Senior Planner position and 
+reallocates the cost of one Senior Planner position and 
+associated All Other costs from the Other Special 
+Revenue Funds to the Federal Expenditures Fund 
+within the same program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $102,957 $104,743 
+All Other $85,363 $83,577 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$188,320 $188,320 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($102,957) ($104,743) 
+All Other ($85,363) ($83,577) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($188,320) ($188,320) 
+ 
+Planning Office 0082 
+Initiative: Reduces funding based on projected avail-
+able resources. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($194,434) ($196,220) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($194,434) ($196,220) 
+ 
+Planning Office 0082 
+Initiative: Eliminates one vacant Economist position, 
+one vacant Public Service Manager II position, one 
+vacant Public Service Coordinator position, one Senior 
+Planner position and one Office Associate position. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.000) (3.000) 
+Personal Services ($278,358) ($291,751) 
+All Other ($2,262) ($2,262) 
+ 
+  
+GENERAL FUND TOTAL ($280,620) ($294,013) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(2.000) (2.000) 
+Personal Services ($120,840) ($128,428) 
+All Other ($1,113) ($1,113) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($121,953) ($129,541) 
+ 
+PLANNING OFFICE 0082 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $976,563 $1,007,276 
+All Other $366,064 $366,064 
+ 
+  
+GENERAL FUND TOTAL $1,342,627 $1,373,340 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 686
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+Personal Services $1,425,889 $1,475,858 
+All Other $3,618,984 $3,617,198 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,044,873 $5,093,056 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $744,935 $781,481 
+All Other $1,643,034 $1,643,034 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,387,969 $2,424,515 
+ 
+Public Advocate 0410 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $1,133,242 $1,157,513 
+All Other $567,081 $567,081 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,700,323 $1,724,594 
+ 
+PUBLIC ADVOCATE 0410 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $1,133,242 $1,157,513 
+All Other $567,081 $567,081 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,700,323 $1,724,594 
+ 
+EXECUTIVE 
+DEPARTMENT 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $4,664,889 $4,853,513 
+FEDERAL 
+EXPENDITURES FUND 
+$6,194,944 $6,139,073 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$4,286,752 $4,356,088 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$15,146,585 $15,348,674 
+ 
+Sec. A-28.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+FINANCE AUTHORITY OF MAINE 
+Clean Fuel Vehicle Fund Z115 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$25,000 $25,000 
+ 
+CLEAN FUEL VEHICLE FUND Z115 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$25,000 $25,000 
+ 
+Doctors For Maine's Future Scholarship Fund 
+Z090 
+Initiative: Provides one-time funding for the Doctors 
+for Maine's Future Scholarship Program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $125,445 
+ 
+  
+GENERAL FUND TOTAL $0 $125,445 
+ 
+DOCTORS FOR MAINE'S FUTURE 
+SCHOLARSHIP FUND Z090 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $125,445 
+ 
+  
+GENERAL FUND TOTAL $0 $125,445 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 687
+FHM - Dental Education 0951 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $237,740 $237,740 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$237,740 $237,740 
+ 
+FHM - DENTAL EDUCATION 0951 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $237,740 $237,740 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$237,740 $237,740 
+ 
+FHM - Health Education Centers 0950 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $100,353 $100,353 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$100,353 $100,353 
+ 
+FHM - HEALTH EDUCATION CENTERS 0950 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $100,353 $100,353 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$100,353 $100,353 
+ 
+FHM - Quality Child Care 0952 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $143,629 $143,629 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$143,629 $143,629 
+ 
+FHM - Quality Child Care 0952 
+Initiative: Reduces funding to reflect a redistribution 
+of funding and the reduction of revenue available in 
+the Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other ($143,629) ($143,629) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($143,629) ($143,629) 
+ 
+FHM - QUALITY CHILD CARE 0952 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$0 $0 
+ 
+Student Financial Assistance Programs 0653 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $10,973,453 $10,973,453 
+ 
+  
+GENERAL FUND TOTAL $10,973,453 $10,973,453 
+ 
+Student Financial Assistance Programs 0653 
+Initiative: Provides funding to allow the authority to 
+award need-based grants for the Maine State Grant 
+Program and student loans in the Educators for Maine 
+Program and the Health Professions Loan Program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $100,000 $100,000 
+ 
+  
+GENERAL FUND TOTAL $100,000 $100,000 
+ 
+STUDENT FINANCIAL ASSISTANCE 
+PROGRAMS 0653 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $11,073,453 $11,073,453 
+ 
+  
+GENERAL FUND TOTAL $11,073,453 $11,073,453 
+ 
+Waste Motor Oil Disposal Site Remediation  
+Program Z060 
+Initiative: BASELINE BUDGET 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 688
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,925,000 $2,925,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,925,000 $2,925,000 
+ 
+Waste Motor Oil Disposal Site Remediation  
+Program Z060 
+Initiative: Provides funding for the Waste Motor Oil 
+Revenue Fund account to bring allocations in line with 
+projected available resources. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,075,000 $2,075,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,075,000 $2,075,000 
+ 
+WASTE MOTOR OIL DISPOSAL SITE 
+REMEDIATION PROGRAM Z060 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,000,000 $5,000,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,000,000 $5,000,000 
+ 
+FINANCE AUTHORITY 
+OF MAINE 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $11,073,453 $11,198,898 
+FUND FOR A HEALTHY 
+MAINE 
+$338,093 $338,093 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$5,025,000 $5,025,000 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$16,436,546 $16,561,991 
+ 
+Sec. A-29.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+FIRE PROTECTION SERVICES COMMISSION, 
+MAINE  
+Maine Fire Protection Services Commission 0936 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+GENERAL FUND TOTAL $500 $500 
+ 
+MAINE FIRE PROTECTION SERVICES 
+COMMISSION 0936 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+GENERAL FUND TOTAL $500 $500 
+ 
+Sec. A-30.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+FOUNDATION FOR BLOOD RESEARCH 
+ScienceWorks for ME 0908 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $54,130 $54,130 
+ 
+  
+GENERAL FUND TOTAL $54,130 $54,130 
+ 
+SCIENCEWORKS FOR ME 0908 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $54,130 $54,130 
+ 
+  
+GENERAL FUND TOTAL $54,130 $54,130 
+ 
+Sec. A-31.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HARNESS RACING PROMOTIONAL BOARD 
+Harness Racing Promotional Board 0873 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $188,651 $188,651 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$188,651 $188,651 
+ 
+HARNESS RACING PROMOTIONAL BOARD 
+0873 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 689
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $188,651 $188,651 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$188,651 $188,651 
+ 
+Sec. A-32.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HEALTH AND HUMAN SERVICES, 
+DEPARTMENT OF (FORMERLY BDS) 
+Brain Injury Z041 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $112,335 $114,901 
+All Other $5,095 $5,095 
+ 
+  
+GENERAL FUND TOTAL $117,430 $119,996 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $150,000 $150,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$150,000 $150,000 
+ 
+BRAIN INJURY Z041 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $112,335 $114,901 
+All Other $5,095 $5,095 
+ 
+  
+GENERAL FUND TOTAL $117,430 $119,996 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $150,000 $150,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$150,000 $150,000 
+ 
+Consumer-directed Services Z043 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $59,621 $63,439 
+All Other $2,168,198 $2,168,198 
+ 
+  
+GENERAL FUND TOTAL $2,227,819 $2,231,637 
+ 
+CONSUMER-DIRECTED SERVICES Z043 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $59,621 $63,439 
+All Other $2,168,198 $2,168,198 
+ 
+  
+GENERAL FUND TOTAL $2,227,819 $2,231,637 
+ 
+Developmental Services - Community 0122 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+235.500 235.500 
+Personal Services $16,937,563 $17,504,772 
+All Other $9,553,357 $9,553,357 
+ 
+  
+GENERAL FUND TOTAL $26,490,920 $27,058,129 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $437,122 $437,122 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$437,122 $437,122 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $400,747 $400,747 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$400,747 $400,747 
+ 
+Developmental Services - Community 0122 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 690
+Initiative: Transfers funding from the Medical Care - 
+Payments to Providers program to the Long Term Care 
+- Human Services program and the Developmental 
+Services - Community program based on the unbun-
+dling of rates as required by the Maine Integrated 
+Health Management Solution (MIHMS) system. 
+GENERAL FUND 2011-12 2012-13 
+All Other $171,000 $171,000 
+ 
+  
+GENERAL FUND TOTAL $171,000 $171,000 
+ 
+Developmental Services - Community 0122 
+Initiative: Transfers one Mental Health Caseworker 
+Supervisor position from the Mental Health Services - 
+Community program to the Developmental Services - 
+Community program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $83,831 $85,620 
+All Other $3,644 $3,644 
+ 
+  
+GENERAL FUND TOTAL $87,475 $89,264 
+ 
+Developmental Services - Community 0122 
+Initiative: Reduces funding to align allocations with 
+current resources. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($387,122) ($387,122) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($387,122) ($387,122) 
+ 
+Developmental Services - Community 0122 
+Initiative: Reduces funding for legal services. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($199,673) ($199,673) 
+ 
+  
+GENERAL FUND TOTAL ($199,673) ($199,673) 
+ 
+DEVELOPMENTAL SERVICES - COMMUNITY 
+0122 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+236.500 236.500 
+Personal Services $17,021,394 $17,590,392 
+All Other $9,528,328 $9,528,328 
+ 
+  
+GENERAL FUND TOTAL $26,549,722 $27,118,720 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $50,000 $50,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$50,000 $50,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $400,747 $400,747 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$400,747 $400,747 
+ 
+Developmental Services Waiver - MaineCare 0987 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $78,644,569 $78,644,569 
+ 
+  
+GENERAL FUND TOTAL $78,644,569 $78,644,569 
+ 
+Developmental Services Waiver - MaineCare 0987 
+Initiative: Provides funding for Medicaid services as 
+the result of a decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $4,298,131 $4,656,873 
+ 
+  
+GENERAL FUND TOTAL $4,298,131 $4,656,873 
+ 
+DEVELOPMENTAL SERVICES WAIVER - 
+MAINECARE 0987 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $82,942,700 $83,301,442 
+ 
+  
+GENERAL FUND TOTAL $82,942,700 $83,301,442 
+ 
+Developmental Services Waiver - Supports Z006 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 691
+All Other $4,768,976 $4,768,976 
+ 
+  
+GENERAL FUND TOTAL $4,768,976 $4,768,976 
+ 
+Developmental Services Waiver - Supports Z006 
+Initiative: Adjusts funding to distribute a portion of the 
+funding provided to adjust and restore MaineCare 
+rates for services that were subject to a 10% reduction 
+in accordance with Public Law 2009, chapter 571, Part 
+RRRR. 
+GENERAL FUND 2011-12 2012-13 
+All Other $290,523 $290,523 
+ 
+  
+GENERAL FUND TOTAL $290,523 $290,523 
+ 
+Developmental Services Waiver - Supports Z006 
+Initiative: Provides funding for Medicaid services as 
+the result of a decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $277,887 $301,081 
+ 
+  
+GENERAL FUND TOTAL $277,887 $301,081 
+ 
+Developmental Services Waiver - Supports Z006 
+Initiative: Provides funding to offset a one-time reduc-
+tion related to the enhanced Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $923,182 $923,182 
+ 
+  
+GENERAL FUND TOTAL $923,182 $923,182 
+ 
+DEVELOPMENTAL SERVICES WAIVER - 
+SUPPORTS Z006 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,260,568 $6,283,762 
+ 
+  
+GENERAL FUND TOTAL $6,260,568 $6,283,762 
+ 
+Disproportionate Share - Dorothea Dix Psychiatric 
+Center 0734 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $7,589,841 $7,849,561 
+All Other $323,018 $323,018 
+ 
+  
+GENERAL FUND TOTAL $7,912,859 $8,172,579 
+ 
+Disproportionate Share - Dorothea Dix Psychiatric 
+Center 0734 
+Initiative: Adjusts funding for Medicaid services as a 
+result of the decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $344,561 $385,594 
+All Other $14,670 $15,870 
+ 
+  
+GENERAL FUND TOTAL $359,231 $401,464 
+ 
+Disproportionate Share - Dorothea Dix Psychiatric 
+Center 0734 
+Initiative: Reduces funding from savings to be 
+achieved from the review of the future role and struc-
+ture of the Dorothea Dix Ps ychiatric Center by the 
+working group established in this Act.  The State 
+Budget Officer is authorized to distribute these savings 
+among the various line categ ories and accounts of the 
+center by financial order upon the approval of the 
+Governor.  Any such transfers are considered adjust-
+ments to appropriations. 
+GENERAL FUND 2011-12 2012-13 
+Unallocated $0 ($2,500,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($2,500,000) 
+ 
+Disproportionate Share - Dorothea Dix Psychiatric 
+Center 0734 
+Initiative: Eliminates one Physician III position and 
+transfers the Personal Services savings to All Other in 
+order to contract for physician services. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($70,519) ($75,430) 
+All Other $70,519 $75,430 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Disproportionate Share - Dorothea Dix Psychiatric 
+Center 0734 
+Initiative: Adjusts funding to reflect correct reim-
+bursements to Riverview Psychiatric Center and Doro-
+thea Dix Psychiatric Center from Medicare and other 
+third-party payers and to ensure that sufficient re-
+sources are available to pr ovide the appropriate level 
+of General Fund match. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 692
+GENERAL FUND 2011-12 2012-13 
+All Other ($295,000) $0 
+ 
+  
+GENERAL FUND TOTAL ($295,000) $0 
+ 
+DISPROPORTIONATE SHARE - DOROTHEA 
+DIX PSYCHIATRIC CENTER 0734 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $7,863,883 $8,159,725 
+All Other $113,207 $414,318 
+Unallocated $0 ($2,500,000) 
+ 
+  
+GENERAL FUND TOTAL $7,977,090 $6,074,043 
+ 
+Disproportionate Share - Riverview Psychiatric 
+Center 0733 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $7,647,083 $7,920,478 
+All Other $2,921,988 $2,921,988 
+ 
+  
+GENERAL FUND TOTAL $10,569,071 $10,842,466 
+ 
+Disproportionate Share - Riverview Psychiatric 
+Center 0733 
+Initiative: Adjusts funding for Medicaid services as a 
+result of the decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $347,211 $389,106 
+All Other $111,251 $119,027 
+ 
+  
+GENERAL FUND TOTAL $458,462 $508,133 
+ 
+Disproportionate Share - Riverview Psychiatric 
+Center 0733 
+Initiative: Eliminates one Accounting Assistant posi-
+tion, one Inventory and Property Associate I position, 
+one Office Associate II position, one Planning and 
+Research Assistant position, one Public Service Man-
+ager III position and one Qu ality Assurance Director 
+position and establishes 5 Hospital Nurse III positions, 
+one Intensive Case Manager position and 15 Hospital 
+Nurse II positions.  The cost of these positions is allo-
+cated between the General Fund and Other Special 
+Revenue Funds in accordance with MaineCare match 
+rates, and the additional net General Fund cost is offset 
+by a reduction in All Other. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $472,369 $499,244 
+All Other ($472,369) ($499,244) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Disproportionate Share - Riverview Psychiatric 
+Center 0733 
+Initiative: Eliminates one part-time Physician III posi-
+tion and transfers the Personal  Services savings to All 
+Other in order to contract for physician services. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($45,331) ($46,344) 
+All Other $45,331 $46,344 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Disproportionate Share - Riverview Psychiatric 
+Center 0733 
+Initiative: Adjusts funding to reflect correct reim-
+bursements to Riverview Psychiatric Center and Doro-
+thea Dix Psychiatric Center from Medicare and other 
+third-party payers and to ensure that sufficient re-
+sources are available to pr ovide the appropriate level 
+of General Fund match. 
+GENERAL FUND 2011-12 2012-13 
+All Other $217,000 $284,000 
+ 
+  
+GENERAL FUND TOTAL $217,000 $284,000 
+ 
+DISPROPORTIONATE SHARE - RIVERVIEW 
+PSYCHIATRIC CENTER 0733 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $8,421,332 $8,762,484 
+All Other $2,823,201 $2,872,115 
+ 
+  
+GENERAL FUND TOTAL $11,244,533 $11,634,599 
+ 
+Dorothea Dix Psychiatric Center 0120 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,318,501 $2,318,501 
+ 
+  
+GENERAL FUND TOTAL $2,318,501 $2,318,501 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 693
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+286.000 286.000 
+POSITIONS - FTE 
+COUNT 
+0.240 0.240 
+Personal Services $14,089,052 $14,570,858 
+All Other $4,624,325 $4,624,325 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$18,713,377 $19,195,183 
+ 
+Dorothea Dix Psychiatric Center 0120 
+Initiative: Adjusts funding for Medicaid services as a 
+result of the decrease of the Federal Medical Assis-
+tance Percentage. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($344,561) ($385,594) 
+All Other ($14,670) ($15,870) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($359,231) ($401,464) 
+ 
+Dorothea Dix Psychiatric Center 0120 
+Initiative: Eliminates one Physician III position and 
+transfers the Personal Services savings to All Other in 
+order to contract for physician services. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($122,154) ($129,929) 
+All Other $122,154 $129,929 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Dorothea Dix Psychiatric Center 0120 
+Initiative: Adjusts funding to reflect correct reim-
+bursements to Riverview Psychiatric Center and Doro-
+thea Dix Psychiatric Center from Medicare and other 
+third-party payers and to ensure that sufficient re-
+sources are available to pr ovide the appropriate level 
+of General Fund match. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,400,000 $0 
+ 
+  
+GENERAL FUND TOTAL $1,400,000 $0 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($1,105,000) $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($1,105,000) $0 
+ 
+DOROTHEA DIX PSYCHIATRIC CENTER 0120 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $3,718,501 $2,318,501 
+ 
+  
+GENERAL FUND TOTAL $3,718,501 $2,318,501 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+285.000 285.000 
+POSITIONS - FTE 
+COUNT 
+0.240 0.240 
+Personal Services $13,622,337 $14,055,335 
+All Other $3,626,809 $4,738,384 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$17,249,146 $18,793,719 
+ 
+Driver Education and Evaluation Program -  
+Substance Abuse 0700 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $632,510 $657,561 
+All Other $1,109,728 $1,109,728 
+ 
+  
+GENERAL FUND TOTAL $1,742,238 $1,767,289 
+ 
+Driver Education and Evaluation Program -  
+Substance Abuse 0700 
+Initiative: Reduces funding to ensure that annual ap-
+propriations do not exceed  $1,700,000 in accordance 
+with the provisions of the Maine Revised Statutes, 
+Title 5, section 20072-A. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($42,248) ($67,309) 
+ 
+  
+GENERAL FUND TOTAL ($42,248) ($67,309) 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 694
+DRIVER EDUCATION AND EVALUATION 
+PROGRAM - SUBSTANCE ABUSE 0700 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $632,510 $657,561 
+All Other $1,067,480 $1,042,419 
+ 
+  
+GENERAL FUND TOTAL $1,699,990 $1,699,980 
+ 
+FHM - Substance Abuse 0948 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $5,605,972 $5,605,972 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$5,605,972 $5,605,972 
+ 
+FHM - Substance Abuse 0948 
+Initiative: Deallocates funds to segregate Medicaid 
+match from match for other grant programs within the 
+FHM - Substance Abuse program. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other ($1,257,666) ($1,257,666) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($1,257,666) ($1,257,666) 
+ 
+FHM - Substance Abuse 0948 
+Initiative: Allocates funds to segregate Medicaid 
+match from match for other grant programs within the 
+FHM - Substance Abuse program. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $1,257,666 $1,257,666 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$1,257,666 $1,257,666 
+ 
+FHM - Substance Abuse 0948 
+Initiative: Reduces funding to reflect a redistribution 
+of funding and the reduction of revenue available in 
+the Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other ($2,500,000) ($2,500,000) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($2,500,000) ($2,500,000) 
+ 
+FHM - SUBSTANCE ABUSE 0948 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $3,105,972 $3,105,972 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$3,105,972 $3,105,972 
+ 
+Forensic Services Z123 
+Initiative: Transfers one Psychiatric Social Worker II 
+position, one Secretary position, one Public Service 
+Coordinator II position and one Public Service Man-
+ager III position from the Office of Management and 
+Budget program to the Forensic Services program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $402,729 $411,374 
+All Other $16,086 $16,086 
+ 
+  
+GENERAL FUND TOTAL $418,815 $427,460 
+ 
+FORENSIC SERVICES Z123 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $402,729 $411,374 
+All Other $16,086 $16,086 
+ 
+  
+GENERAL FUND TOTAL $418,815 $427,460 
+ 
+Medicaid Services - Developmental Services 0705 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $15,224,135 $15,224,135 
+ 
+  
+GENERAL FUND TOTAL $15,224,135 $15,224,135 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 695
+All Other $16,326,687 $16,326,687 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$16,326,687 $16,326,687 
+ 
+Medicaid Services - Developmental Services 0705 
+Initiative: Provides funding for Medicaid services as 
+the result of a decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $863,941 $936,049 
+ 
+  
+GENERAL FUND TOTAL $863,941 $936,049 
+ 
+Medicaid Services - Developmental Services 0705 
+Initiative: Provides funding for the growth in the 
+MaineCare program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,320,412 $7,320,412 
+ 
+  
+GENERAL FUND TOTAL $7,320,412 $7,320,412 
+ 
+Medicaid Services - Developmental Services 0705 
+Initiative: Adjusts funding in the various MaineCare 
+accounts to reflect modifications to projections of 
+MaineCare-dedicated tax re venues to comport with 
+Revenue Forecasting Committee reprojections. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($375,005) ($375,005) 
+ 
+  
+GENERAL FUND TOTAL ($375,005) ($375,005) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $69,286 $69,286 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$69,286 $69,286 
+ 
+MEDICAID SERVICES - DEVELOPMENTAL 
+SERVICES 0705 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $23,033,483 $23,105,591 
+ 
+  
+GENERAL FUND TOTAL $23,033,483 $23,105,591 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $16,395,973 $16,395,973 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$16,395,973 $16,395,973 
+ 
+Mental Health Services - Child Medicaid 0731 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $21,368,634 $21,368,634 
+ 
+  
+GENERAL FUND TOTAL $21,368,634 $21,368,634 
+ 
+Mental Health Services - Child Medicaid 0731 
+Initiative: Adjusts funding to distribute a portion of the 
+funding provided to adjust and restore MaineCare 
+rates for services that were subject to a 10% reduction 
+in accordance with Public Law 2009, chapter 571, Part 
+RRRR. 
+GENERAL FUND 2011-12 2012-13 
+All Other $537,530 $537,530 
+ 
+  
+GENERAL FUND TOTAL $537,530 $537,530 
+ 
+Mental Health Services - Child Medicaid 0731 
+Initiative: Transfers funding for interpretation and 
+translation services from th e Mental Health Services - 
+Child Medicaid program and the Mental Health Ser-
+vices - Community Medicaid program to the Medical 
+Care - Payments to Providers program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($31,890) ($31,890) 
+ 
+  
+GENERAL FUND TOTAL ($31,890) ($31,890) 
+ 
+Mental Health Services - Child Medicaid 0731 
+Initiative: Adjusts funding related to the rate reduction 
+for outpatient services under the MaineCare Benefits 
+Manual, Chapters II and III, Section 65, Behavioral 
+Health Services included in Public Law 2009, chapter 
+571. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($343,401) ($343,401) 
+ 
+  
+GENERAL FUND TOTAL ($343,401) ($343,401) 
+ 
+Mental Health Services - Child Medicaid 0731 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 696
+Initiative: Provides funding for Medicaid services as 
+the result of a decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $993,788 $1,076,734 
+ 
+  
+GENERAL FUND TOTAL $993,788 $1,076,734 
+ 
+Mental Health Services - Child Medicaid 0731 
+Initiative: Provides funding for the growth in the 
+MaineCare program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $10,327,204 $10,327,204 
+ 
+  
+GENERAL FUND TOTAL $10,327,204 $10,327,204 
+ 
+MENTAL HEALTH SERVICES - CHILD 
+MEDICAID 0731 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $32,851,865 $32,934,811 
+ 
+  
+GENERAL FUND TOTAL $32,851,865 $32,934,811 
+ 
+Mental Health Services - Children 0136 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+61.000 61.000 
+Personal Services $4,990,660 $5,141,010 
+All Other $12,565,151 $12,565,151 
+ 
+  
+GENERAL FUND TOTAL $17,555,811 $17,706,161 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $2,447,182 $2,447,182 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,447,182 $2,447,182 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $960,388 $960,388 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$960,388 $960,388 
+Mental Health Services - Children 0136 
+Initiative: Continues one part-time, limited-period 
+Public Service Manager II position originally estab-
+lished by financial order and provides related All 
+Other funding to manage a federal grant that serves 
+youth with mental health needs as they transition from 
+children's behavioral health systems to adulthood. This 
+position will end on September 30, 2014. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $48,345 $51,441 
+All Other $431,655 $428,559 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$480,000 $480,000 
+ 
+MENTAL HEALTH SERVICES - CHILDREN 
+0136 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+61.000 61.000 
+Personal Services $4,990,660 $5,141,010 
+All Other $12,565,151 $12,565,151 
+ 
+  
+GENERAL FUND TOTAL $17,555,811 $17,706,161 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $48,345 $51,441 
+All Other $2,878,837 $2,875,741 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,927,182 $2,927,182 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $960,388 $960,388 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$960,388 $960,388 
+ 
+Mental Health Services - Community 0121 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+90.000 90.000 
+Personal Services $7,195,889 $7,441,810 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 697
+All Other $23,820,443 $23,820,443 
+ 
+  
+GENERAL FUND TOTAL $31,016,332 $31,262,253 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,977,731 $10,977,731 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,977,731 $10,977,731 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $960,388 $960,388 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$960,388 $960,388 
+ 
+Mental Health Services - Community 0121 
+Initiative: Transfers one Social Services Manager I 
+position and one Integrated Systems Manager position 
+from the Office of Management and Budget program 
+to the Mental Health Services - Community program 
+within the General Fund. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $206,004 $210,662 
+ 
+  
+GENERAL FUND TOTAL $206,004 $210,662 
+ 
+Mental Health Services - Community 0121 
+Initiative: Transfers one Public Service Manager II 
+position from the Mental Health Services - Commu-
+nity program to Office of Management and Budget 
+program within the General Fund. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($85,368) ($86,706) 
+All Other ($2,413) ($2,413) 
+ 
+  
+GENERAL FUND TOTAL ($87,781) ($89,119) 
+ 
+Mental Health Services - Community 0121 
+Initiative: Transfers one Mental Health Caseworker 
+Supervisor position from the Mental Health Services - 
+Community program to the Developmental Services - 
+Community program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($83,831) ($85,620) 
+All Other ($3,644) ($3,644) 
+ 
+  
+GENERAL FUND TOTAL ($87,475) ($89,264) 
+ 
+Mental Health Services - Community 0121 
+Initiative: Provides funding for mental health services 
+for individuals not eligible for MaineCare and for 
+housing services in order to conform with the consent 
+decree. 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,659,250 $995,000 
+ 
+  
+GENERAL FUND TOTAL $5,659,250 $995,000 
+ 
+Mental Health Services - Community 0121 
+Initiative: Reduces funding in the Office of Manage-
+ment and Budget program and provides funding in the 
+Mental Health Services - Community program to 
+properly account for the Olmstead Grant. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $20,000 $20,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$20,000 $20,000 
+ 
+Mental Health Services - Community 0121 
+Initiative: Transfers 4 Social Services Program Spe-
+cialist I positions and one Office Associate II position 
+from the FHM - Service Center program to the Divi-
+sion of Licensing and Regulatory Services program, 
+funded 35% General Fund and 65% Other Special 
+Revenue Funds. The additional General Fund costs are 
+offset by the elimination of one Office Associate II 
+position in the Mental Health Services - Community 
+program, one Office Assistant II position in the OMB 
+Division of Regional Operations program and one 
+Social Services Program Specialist I position in the 
+Division of Licensing and Regulatory Services pro-
+gram as well as the realloca tion of costs of 2 Health 
+Care Financial Analyst positions from 50% General 
+Fund and 50% Other Special Revenue Funds to 35% 
+General Fund and 65% Other Special Revenue Funds 
+in the Division of Licensing and Regulatory Services 
+program. Additional position detail is available in the 
+Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 698
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($56,450) ($60,324) 
+ 
+  
+GENERAL FUND TOTAL ($56,450) ($60,324) 
+ 
+Mental Health Services - Community 0121 
+Initiative: Transfers one Intensive Case Manager posi-
+tion from the Mental Health Services - Community 
+program to the Office of El der Services Adult Protec-
+tive Services program and reorganizes the position to a 
+Human Services Caseworker position. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($69,856) ($74,492) 
+ 
+  
+GENERAL FUND TOTAL ($69,856) ($74,492) 
+ 
+MENTAL HEALTH SERVICES - COMMUNITY 
+0121 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+88.000 88.000 
+Personal Services $7,106,388 $7,345,330 
+All Other $29,473,636 $24,809,386 
+ 
+  
+GENERAL FUND TOTAL $36,580,024 $32,154,716 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,977,731 $10,977,731 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,977,731 $10,977,731 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $20,000 $20,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$20,000 $20,000 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $960,388 $960,388 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$960,388 $960,388 
+ 
+Mental Health Services - Community Medicaid 
+0732 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $35,242,859 $35,242,859 
+ 
+  
+GENERAL FUND TOTAL $35,242,859 $35,242,859 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,262,557 $5,262,557 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,262,557 $5,262,557 
+ 
+Mental Health Services - Community Medicaid 
+0732 
+Initiative: Transfers funding for interpretation and 
+translation services from th e Mental Health Services - 
+Child Medicaid program and the Mental Health Ser-
+vices - Community Medicaid program to the Medical 
+Care - Payments to Providers program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($6,375) ($6,375) 
+ 
+  
+GENERAL FUND TOTAL ($6,375) ($6,375) 
+ 
+Mental Health Services - Community Medicaid 
+0732 
+Initiative: Adjusts funding related to the rate reduction 
+for outpatient services under the MaineCare Benefits 
+Manual, Chapters II and III, Section 65, Behavioral 
+Health Services included in Public Law 2009, chapter 
+571. 
+GENERAL FUND 2011-12 2012-13 
+All Other $451,719 $451,719 
+ 
+  
+GENERAL FUND TOTAL $451,719 $451,719 
+ 
+Mental Health Services - Community Medicaid 
+0732 
+Initiative: Provides funding for Medicaid services as 
+the result of a decrease of the Federal Medical Assis-
+tance Percentage. 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 699
+GENERAL FUND 2011-12 2012-13 
+All Other $1,877,661 $2,034,379 
+ 
+  
+GENERAL FUND TOTAL $1,877,661 $2,034,379 
+ 
+Mental Health Services - Community Medicaid 
+0732 
+Initiative: Adjusts funding in the various MaineCare 
+accounts to reflect modifications to projections of 
+MaineCare-dedicated tax re venues to comport with 
+Revenue Forecasting Committee reprojections. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($166,228) ($166,228) 
+ 
+  
+GENERAL FUND TOTAL ($166,228) ($166,228) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $166,228 $166,228 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$166,228 $166,228 
+ 
+MENTAL HEALTH SERVICES - COMMUNITY 
+MEDICAID 0732 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $37,399,636 $37,556,354 
+ 
+  
+GENERAL FUND TOTAL $37,399,636 $37,556,354 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,428,785 $5,428,785 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,428,785 $5,428,785 
+ 
+Office of Advocacy - BDS 0632 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.500 7.500 
+Personal Services $576,480 $595,761 
+All Other $38,596 $38,596 
+ 
+  
+GENERAL FUND TOTAL $615,076 $634,357 
+OFFICE OF ADVOCACY - BDS 0632 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.500 7.500 
+Personal Services $576,480 $595,761 
+All Other $38,596 $38,596 
+ 
+  
+GENERAL FUND TOTAL $615,076 $634,357 
+ 
+Office of Substance Abuse 0679 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $860,858 $890,823 
+All Other $6,778,619 $6,778,619 
+ 
+  
+GENERAL FUND TOTAL $7,639,477 $7,669,442 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $380,333 $386,751 
+All Other $10,748,373 $10,748,373 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$11,128,706 $11,135,124 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $532,902 $532,902 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$532,902 $532,902 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $471,153 $491,647 
+All Other $6,569,954 $6,569,954 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$7,041,107 $7,061,601 
+ 
+Office of Substance Abuse 0679 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 700
+Initiative: Reduces funding to align allocations with 
+current resources. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($2,648,190) ($2,648,190) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($2,648,190) ($2,648,190) 
+ 
+Office of Substance Abuse 0679 
+Initiative: Adjusts allocations to align with current 
+resources. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($1,449,000) ($1,449,000) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($1,449,000) ($1,449,000) 
+ 
+Office of Substance Abuse 0679 
+Initiative: Continues one limited-period Education 
+Specialist I position originally established by financial 
+order to continue work with Healthy Maine Partner-
+ships.  The position will end on June 15, 2013. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+Personal Services $85,893 $91,012 
+All Other $4,000 $4,000 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$89,893 $95,012 
+ 
+Office of Substance Abuse 0679 
+Initiative: Provides funding for gambling addiction 
+analysis, prevention and treatment services. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $50,000 $50,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$50,000 $50,000 
+ 
+Office of Substance Abuse 0679 
+Initiative: Provides funding for grants as a partial res-
+toration of Fund for a Healthy Maine reductions. 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,500,000 $2,500,000 
+ 
+  
+GENERAL FUND TOTAL $2,500,000 $2,500,000 
+ 
+OFFICE OF SUBSTANCE ABUSE 0679 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $860,858 $890,823 
+All Other $9,278,619 $9,278,619 
+ 
+  
+GENERAL FUND TOTAL $10,139,477 $10,169,442 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $380,333 $386,751 
+All Other $6,651,183 $6,651,183 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$7,031,516 $7,037,934 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $582,902 $582,902 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$582,902 $582,902 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $557,046 $582,659 
+All Other $6,573,954 $6,573,954 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$7,131,000 $7,156,613 
+ 
+Office of Substance Abuse - Medicaid Seed 0844 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,171,370 $2,171,370 
+ 
+  
+GENERAL FUND TOTAL $2,171,370 $2,171,370 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 701
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $636,083 $636,083 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$636,083 $636,083 
+ 
+Office of Substance Abuse - Medicaid Seed 0844 
+Initiative: Adjusts funding related to the rate reduction 
+for outpatient services under the MaineCare Benefits 
+Manual, Chapters II and III, Section 65, Behavioral 
+Health Services included in Public Law 2009, chapter 
+571. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($108,318) ($108,318) 
+ 
+  
+GENERAL FUND TOTAL ($108,318) ($108,318) 
+ 
+Office of Substance Abuse - Medicaid Seed 0844 
+Initiative: Provides funding for Medicaid services as 
+the result of a decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $152,996 $165,766 
+ 
+  
+GENERAL FUND TOTAL $152,996 $165,766 
+ 
+Office of Substance Abuse - Medicaid Seed 0844 
+Initiative: Provides funding for the growth in the 
+MaineCare program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $384,458 $384,458 
+ 
+  
+GENERAL FUND TOTAL $384,458 $384,458 
+ 
+Office of Substance Abuse - Medicaid Seed 0844 
+Initiative: Adjusts funding in the various MaineCare 
+accounts to reflect modifications to projections of 
+MaineCare-dedicated tax re venues to comport with 
+Revenue Forecasting Committee reprojections. 
+GENERAL FUND 2011-12 2012-13 
+All Other $21,763 $21,763 
+ 
+  
+GENERAL FUND TOTAL $21,763 $21,763 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($21,763) ($21,763) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($21,763) ($21,763) 
+ 
+Office of Substance Abuse - Medicaid Seed 0844 
+Initiative: Provides funding to offset a one-time reduc-
+tion related to the enhanced Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $510,970 $510,970 
+ 
+  
+GENERAL FUND TOTAL $510,970 $510,970 
+ 
+OFFICE OF SUBSTANCE ABUSE - MEDICAID 
+SEED 0844 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $3,133,239 $3,146,009 
+ 
+  
+GENERAL FUND TOTAL $3,133,239 $3,146,009 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $614,320 $614,320 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$614,320 $614,320 
+ 
+Residential Treatment Facilities Assessment 0978 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,553,655 $1,553,655 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,553,655 $1,553,655 
+ 
+Residential Treatment Facilities Assessment 0978 
+Initiative: Adjusts funding in the various MaineCare 
+accounts to reflect modifications to projections of 
+MaineCare-dedicated tax re venues to comport with 
+Revenue Forecasting Committee reprojections. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $305,719 $305,719 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 702
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$305,719 $305,719 
+ 
+RESIDENTIAL TREATMENT FACILITIES 
+ASSESSMENT 0978 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,859,374 $1,859,374 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,859,374 $1,859,374 
+ 
+Riverview Psychiatric Center 0105 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $459,504 $475,871 
+All Other $180,903 $180,903 
+ 
+  
+GENERAL FUND TOTAL $640,407 $656,774 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+304.000 304.000 
+POSITIONS - FTE 
+COUNT 
+0.360 0.360 
+Personal Services $14,195,552 $14,702,755 
+All Other $8,750,718 $8,750,718 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$22,946,270 $23,453,473 
+ 
+Riverview Psychiatric Center 0105 
+Initiative: Adjusts funding for Medicaid services as a 
+result of the decrease of the Federal Medical Assis-
+tance Percentage. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($347,211) ($389,106) 
+All Other ($111,251) ($119,027) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($458,462) ($508,133) 
+ 
+Riverview Psychiatric Center 0105 
+Initiative: Eliminates one Accounting Assistant posi-
+tion, one Inventory and Property Associate I position, 
+one Office Associate II position, one Planning and 
+Research Assistant position, one Public Service Man-
+ager III position and one Qu ality Assurance Director 
+position and establishes 5 Hospital Nurse III positions, 
+one Intensive Case Manager position and 15 Hospital 
+Nurse II positions.  The cost of these positions is allo-
+cated between the General Fund and Other Special 
+Revenue Funds in accordance with MaineCare match 
+rates, and the additional net General Fund cost is offset 
+by a reduction in All Other. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.000 15.000 
+Personal Services $818,240 $859,923 
+All Other $9,163 $9,665 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$827,403 $869,588 
+ 
+Riverview Psychiatric Center 0105 
+Initiative: Eliminates one part-time Physician III posi-
+tion and transfers the Personal  Services savings to All 
+Other in order to contract for physician services. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(0.500) (0.500) 
+Personal Services ($78,526) ($79,829) 
+All Other $78,526 $79,829 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Riverview Psychiatric Center 0105 
+Initiative: Adjusts funding to reflect correct reim-
+bursements to Riverview Psychiatric Center and Doro-
+thea Dix Psychiatric Center from Medicare and other 
+third-party payers and to ensure that sufficient re-
+sources are available to pr ovide the appropriate level 
+of General Fund match. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,500,000 $1,500,000 
+ 
+  
+GENERAL FUND TOTAL $1,500,000 $1,500,000 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 703
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($1,717,000) ($1,784,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($1,717,000) ($1,784,000) 
+ 
+RIVERVIEW PSYCHIATRIC CENTER 0105 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $459,504 $475,871 
+All Other $1,680,903 $1,680,903 
+ 
+  
+GENERAL FUND TOTAL $2,140,407 $2,156,774 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+318.500 318.500 
+POSITIONS - FTE 
+COUNT 
+0.360 0.360 
+Personal Services $14,588,055 $15,093,743 
+All Other $7,010,156 $6,937,185 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$21,598,211 $22,030,928 
+ 
+Traumatic Brain Injury Seed Z042 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $111,160 $111,160 
+ 
+  
+GENERAL FUND TOTAL $111,160 $111,160 
+ 
+Traumatic Brain Injury Seed Z042 
+Initiative: Provides funding for Medicaid services as 
+the result of a decrease of the Federal Medical Assis-
+tance Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,170 $5,601 
+ 
+  
+GENERAL FUND TOTAL $5,170 $5,601 
+ 
+TRAUMATIC BRAIN INJURY SEED Z042 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $116,330 $116,761 
+ 
+  
+GENERAL FUND TOTAL $116,330 $116,761 
+ 
+HEALTH AND HUMAN 
+SERVICES, 
+DEPARTMENT OF 
+(FORMERLY BDS) 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $306,722,516 $300,891,116 
+FEDERAL 
+EXPENDITURES FUND 
+$21,136,429 $21,142,847 
+FUND FOR A HEALTHY 
+MAINE 
+$3,105,972 $3,105,972 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$64,149,458 $66,126,748 
+FEDERAL BLOCK 
+GRANT FUND 
+$9,051,776 $9,077,389 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$404,166,151 $400,344,072 
+ 
+Sec. A-33.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HEALTH AND HUMAN SERVICES, 
+DEPARTMENT OF (FORMERLY DHS) 
+Additional Support for People in Retraining and 
+Employment 0146 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+33.000 33.000 
+Personal Services $2,167,581 $2,252,784 
+All Other $4,878,041 $4,878,041 
+ 
+  
+GENERAL FUND TOTAL $7,045,622 $7,130,825 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $813,973 $813,973 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$813,973 $813,973 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 704
+POSITIONS - 
+LEGISLATIVE COUNT 
+49.500 49.500 
+Personal Services $3,040,902 $3,161,936 
+All Other $20,724,258 $20,724,258 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$23,765,160 $23,886,194 
+ 
+Additional Support for People in Retraining and 
+Employment 0146 
+Initiative: Transfers one Office Associate II position 
+from Other Special Revenue Funds in the Bureau of 
+Family Independence - Regional program to the Fed-
+eral Block Grant Fund in the Additional Support for 
+People in Retraining and Employment program. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $46,463 $49,626 
+All Other $4,992 $5,077 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$51,455 $54,703 
+ 
+ADDITIONAL SUPPORT FOR PEOPLE IN 
+RETRAINING AND EMPLOYMENT 0146 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+33.000 33.000 
+Personal Services $2,167,581 $2,252,784 
+All Other $4,878,041 $4,878,041 
+ 
+  
+GENERAL FUND TOTAL $7,045,622 $7,130,825 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $813,973 $813,973 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$813,973 $813,973 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+50.500 50.500 
+Personal Services $3,087,365 $3,211,562 
+All Other $20,729,250 $20,729,335 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$23,816,615 $23,940,897 
+ 
+Aids Lodging House 0518 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $37,869 $37,869 
+ 
+  
+GENERAL FUND TOTAL $37,869 $37,869 
+ 
+AIDS LODGING HOUSE 0518 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $37,869 $37,869 
+ 
+  
+GENERAL FUND TOTAL $37,869 $37,869 
+ 
+Bone Marrow Screening Fund 0076 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $10,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,000 $10,000 
+ 
+BONE MARROW SCREENING FUND 0076 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $10,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,000 $10,000 
+ 
+Breast Cancer Services Special Program Fund 
+Z069 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,800 $10,800 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,800 $10,800 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 705
+Breast Cancer Services Special Program Fund 
+Z069 
+Initiative: Provides funding to align allocations with 
+current resources. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $111,528 $111,528 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$111,528 $111,528 
+ 
+BREAST CANCER SERVICES SPECIAL 
+PROGRAM FUND Z069 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $122,328 $122,328 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$122,328 $122,328 
+ 
+Bureau of Child and Family Services - Central 
+0307 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+25.500 25.500 
+Personal Services $1,884,668 $1,946,873 
+All Other $560,811 $560,811 
+ 
+  
+GENERAL FUND TOTAL $2,445,479 $2,507,684 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.500 19.500 
+Personal Services $1,323,704 $1,368,335 
+All Other $3,597,391 $3,597,391 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,921,095 $4,965,726 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $87,054 $92,814 
+All Other $3,653,331 $3,653,331 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,740,385 $3,746,145 
+ 
+Bureau of Child and Family Services - Central 
+0307 
+Initiative: Transfers 26 full-time and 2 part-time posi-
+tions and related All Other between various accounts 
+within programs administered  by the Bureau of Child 
+and Family Services to place them in the proper func-
+tional location. Position detail is on file in the Bureau 
+of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(9.500) (9.500) 
+Personal Services ($655,653) ($680,185) 
+All Other ($31,917) ($31,917) 
+ 
+  
+GENERAL FUND TOTAL ($687,570) ($712,102) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $478,437 $496,411 
+All Other $43,323 $43,955 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$521,760 $540,366 
+ 
+Bureau of Child and Family Services - Central 
+0307 
+Initiative: Transfers one Customer Representative As-
+sociate II - Human Services position from the Bureau 
+of Child and Family Services - Regional program to 
+the Bureau of Child and Family Services - Central 
+program to place the position in the correct functional 
+location and allow proper allocation of position costs. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $53,428 $56,939 
+All Other $3,644 $3,644 
+ 
+  
+GENERAL FUND TOTAL $57,072 $60,583 
+ 
+Bureau of Child and Family Services - Central 
+0307 
+Initiative: Transfers 5 Human Services Caseworker 
+positions, one Human Services Caseworker Supervisor 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 706
+position, 3 Social Services Program Specialist II posi-
+tions and one Secretary Supervisor position from the 
+State-funded Foster Care /Adoption Assistance pro-
+gram to other programs within the Bureau of Child 
+and Family Services based upon changes in federal 
+regulations.  Position detail is on file in the Bureau of 
+the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $248,672 $255,524 
+All Other ($248,672) ($255,524) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $90,963 $93,270 
+All Other $6,986 $7,067 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$97,949 $100,337 
+ 
+Bureau of Child and Family Services - Central 
+0307 
+Initiative: Adjusts funding for Medicaid services as the 
+result of a decrease of the Federal Medical Assistance 
+Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $62,249 $69,184 
+ 
+  
+GENERAL FUND TOTAL $62,249 $69,184 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($86,392) ($94,122) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($86,392) ($94,122) 
+ 
+Bureau of Child and Family Services - Central 
+0307 
+Initiative: Transfers one Public Service Manager III 
+position from the Bureau of Child and Family Ser- 
+vices - Regional program to the Bureau of Child and 
+Family Services - Central program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $126,231 $128,991 
+All Other $3,644 $3,644 
+ 
+  
+GENERAL FUND TOTAL $129,875 $132,635 
+ 
+BUREAU OF CHILD AND FAMILY SERVICES - 
+CENTRAL 0307 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.000 21.000 
+Personal Services $1,657,346 $1,708,142 
+All Other $349,759 $349,842 
+ 
+  
+GENERAL FUND TOTAL $2,007,105 $2,057,984 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+27.500 27.500 
+Personal Services $1,893,104 $1,958,016 
+All Other $3,561,308 $3,554,291 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,454,412 $5,512,307 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $87,054 $92,814 
+All Other $3,653,331 $3,653,331 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,740,385 $3,746,145 
+ 
+Bureau of Child and Family Services - Regional 
+0452 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+462.500 462.500 
+Personal Services $32,767,444 $34,095,178 
+All Other $2,566,588 $2,566,588 
+ 
+  
+GENERAL FUND TOTAL $35,334,032 $36,661,766 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 707
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $21,941 $21,941 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$21,941 $21,941 
+ 
+Bureau of Child and Family Services - Regional 
+0452 
+Initiative: Transfers 26 full-time and 2 part-time posi-
+tions and related All Other between various accounts 
+within programs administered  by the Bureau of Child 
+and Family Services to place them in the proper func-
+tional location. Position detail is on file in the Bureau 
+of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.500 10.500 
+Personal Services $565,340 $589,044 
+All Other $35,562 $35,562 
+ 
+  
+GENERAL FUND TOTAL $600,902 $624,606 
+ 
+Bureau of Child and Family Services - Regional 
+0452 
+Initiative: Transfers one Customer Representative As-
+sociate II - Human Services position from the Bureau 
+of Child and Family Services - Regional program to 
+the Bureau of Child and Family Services - Central 
+program to place the position in the correct functional 
+location and allow proper allocation of position costs. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($53,428) ($56,939) 
+All Other ($3,644) ($3,644) 
+ 
+  
+GENERAL FUND TOTAL ($57,072) ($60,583) 
+ 
+Bureau of Child and Family Services - Regional 
+0452 
+Initiative: Transfers 5 Human Services Caseworker 
+positions, one Human Services Caseworker Supervisor 
+position, 3 Social Services Program Specialist II posi-
+tions and one Secretary Supervisor position from the 
+State-funded Foster Care /Adoption Assistance pro-
+gram to other programs within the Bureau of Child 
+and Family Services based upon changes in federal 
+regulations.  Position detail is on file in the Bureau of 
+the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $406,123 $422,047 
+All Other ($406,123) ($422,047) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Bureau of Child and Family Services - Regional 
+0452 
+Initiative: Transfers one Public Service Manager III 
+position from the Bureau of Child and Family Ser-
+vices - Regional program to the Bureau of Child and 
+Family Services - Central program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($126,231) ($128,991) 
+All Other ($3,644) ($3,644) 
+ 
+  
+GENERAL FUND TOTAL ($129,875) ($132,635) 
+ 
+BUREAU OF CHILD AND FAMILY SERVICES - 
+REGIONAL 0452 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+477.000 477.000 
+Personal Services $33,559,248 $34,920,339 
+All Other $2,188,739 $2,172,815 
+ 
+  
+GENERAL FUND TOTAL $35,747,987 $37,093,154 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $21,941 $21,941 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$21,941 $21,941 
+ 
+Bureau of Family Independence - Regional 0453 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+231.000 231.000 
+Personal Services $14,269,188 $14,930,910 
+All Other $1,902,959 $1,902,959 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 708
+ 
+  
+GENERAL FUND TOTAL $16,172,147 $16,833,869 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+232.500 232.500 
+Personal Services $13,637,765 $14,271,991 
+All Other $2,655,283 $2,655,955 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$16,293,048 $16,927,946 
+ 
+Bureau of Family Independence - Regional 0453 
+Initiative: Reallocates funding for 460 full-time posi-
+tions and 4 part-time positions to 50% General Fund 
+and 50% Other Special Revenue Funds based on the 
+cost allocation plan.  Position detail is on file with the 
+Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($338,958) ($354,272) 
+All Other ($463,127) ($463,127) 
+ 
+  
+GENERAL FUND TOTAL ($802,085) ($817,399) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $338,958 $354,272 
+All Other $7,612 $7,612 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$346,570 $361,884 
+ 
+Bureau of Family Independence - Regional 0453 
+Initiative: Transfers one Office Associate II position 
+from Other Special Revenue Funds in the Bureau of 
+Family Independence - Regional program to the Fed-
+eral Block Grant Fund in the Additional Support for 
+People in Retraining and Employment program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($46,463) ($49,626) 
+All Other ($1,904) ($1,904) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($48,367) ($51,530) 
+ 
+Bureau of Family Independence - Regional 0453 
+Initiative: Continues 6 limited-period Customer Rep-
+resentative Associate II - Human Services positions 
+which were originally established by financial order 
+and continued in Public Law 2009, chapter 213 to tar-
+get the improvement of accuracy for food supplement 
+eligibility and benefits. These positions will end on 
+June 15, 2013. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $169,338 $180,966 
+ 
+  
+GENERAL FUND TOTAL $169,338 $180,966 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $169,362 $180,978 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$169,362 $180,978 
+ 
+Bureau of Family Independence - Regional 0453 
+Initiative: Establishes 15 limited-period Customer 
+Service Representative Associate II positions in the 
+Bureau of Family Independence - Regional program to 
+expedite disability determinations and reduce the time 
+period for determination of disability by an average of 
+15 days and achieve one-time savings by decreasing 
+payments for benefits with state funds. These positions 
+are established through June 15, 2013. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $247,548 $298,548 
+All Other $41,453 $41,453 
+ 
+  
+GENERAL FUND TOTAL $289,001 $340,001 
+ 
+BUREAU OF FAMILY INDEPENDENCE - 
+REGIONAL 0453 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+231.000 231.000 
+Personal Services $14,347,116 $15,056,152 
+All Other $1,481,285 $1,481,285 
+ 
+  
+GENERAL FUND TOTAL $15,828,401 $16,537,437 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 709
+POSITIONS - 
+LEGISLATIVE COUNT 
+231.500 231.500 
+Personal Services $14,099,622 $14,757,615 
+All Other $2,660,991 $2,661,663 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$16,760,613 $17,419,278 
+ 
+Bureau of Medical Services 0129 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+45.000 45.000 
+Personal Services $5,032,079 $5,261,423 
+All Other $25,630,748 $25,630,748 
+ 
+  
+GENERAL FUND TOTAL $30,662,827 $30,892,171 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+131.500 131.500 
+Personal Services $7,794,969 $8,133,804 
+All Other $72,092,004 $72,092,004 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$79,886,973 $80,225,808 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,468,917 $1,468,917 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,468,917 $1,468,917 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $795,334 $795,334 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$795,334 $795,334 
+ 
+Bureau of Medical Services 0129 
+Initiative: Transfers funding from the Medical Care - 
+Payments to Providers program to the Long Term  
+Care - Human Services program and the Developmen-
+tal Services - Community program based on the un-
+bundling of rates as required by the Maine Integrated 
+Health Management Solution (MIHMS) system. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $310,632 $310,632 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$310,632 $310,632 
+ 
+Bureau of Medical Services 0129 
+Initiative: Transfers 2 Public Service Coordinator I 
+positions and one Public Service Manager II position 
+from the Federal Expenditures Fund in the Bureau of 
+Medical Services program to the Office of Manage-
+ment and Budget program and reallocates 50% of the 
+cost from the Federal Expenditures Fund in the Bureau 
+of Medical Services progra m to Other Special Reve-
+nue Funds in the Office of Management and Budget 
+program; reallocates 50% of  the cost of one Manage-
+ment Analyst II position from the General Fund to 
+Other Special Revenue Funds in the Office of Man-
+agement and Budget program; and transfers one Public 
+Service Manager I position from the General Fund to 
+Other Special Revenue Funds in the Office of Man-
+agement and Budget progra m and reallocates 50% of 
+the cost from the Federal Expenditures Fund in the 
+Bureau of Medical Services program to Other Special 
+Revenue Funds in the Office of Management and 
+Budget program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.000) (3.000) 
+Personal Services ($188,763) ($195,146) 
+All Other ($12,548) ($12,717) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($201,311) ($207,863) 
+ 
+Bureau of Medical Services 0129 
+Initiative: Reallocates the portion of the cost of 2 Of-
+fice Associate II positions, one Office Associate II 
+Manager position, one Mental Health Worker III posi-
+tion, one Public Service Manager III position, one 
+Social Services Program Specialist I position, 3 Social 
+Services Program Specialist II positions and one So-
+cial Services Program Manager position currently 
+budgeted in the Bureau of Medical Services program, 
+Federal Expenditures Fund to Other Special Revenue 
+Funds in the Office of Management and Budget pro-
+gram based on the cost allocation plan.  The final allo-
+cation for these positions is 60% General Fund and 
+40% Other Special Revenue Funds.  Position detail is 
+on file in the Bureau of the Budget. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 710
+Personal Services ($239,382) ($247,737) 
+All Other ($5,043) ($5,043) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($244,425) ($252,780) 
+ 
+Bureau of Medical Services 0129 
+Initiative: Reallocates the cost of one Assistant Direc-
+tor Division Medicaid/Medicare Services position, 2 
+Auditor II positions, 4 Comprehensive Health Planner 
+I positions, 2 Comprehensive Health Planner II posi-
+tions, one Medicaid Surveillance and Utilization Su-
+pervisor position, one Management Analyst II position 
+and 2 Planning and Resear ch Associate I positions 
+from the Office of Management and Budget, General 
+Fund and Bureau of Medical Services, Federal Expen-
+ditures Fund accounts to the Office of Management 
+and Budget, General Fund and Office of Management 
+and Budget, Other Special Revenue Funds accounts. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(7.000) (7.000) 
+Personal Services ($473,329) ($492,700) 
+All Other ($10,943) ($10,943) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($484,272) ($503,643) 
+ 
+Bureau of Medical Services 0129 
+Initiative: Reallocates the cost of 10 Comprehensive 
+Health Planner II positions, one Health Services Con-
+sultant position, one Medical Care Coordinator posi-
+tion, one Management Analyst I position, 2 Office 
+Specialist I positions, one Public Service Manager I 
+position and 2 Public Service Manager II positions 
+within the Bureau of Medi cal Services program from 
+25% General Fund and 75% Federal Expenditures 
+Fund to 50% General Fund and 50% Federal Expendi-
+tures Fund to align position funding with projected 
+federal reimbursement. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $359,722 $373,725 
+All Other $16,395 $16,395 
+ 
+  
+GENERAL FUND TOTAL $376,117 $390,120 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($358,860) ($372,863) 
+All Other ($8,565) ($8,565) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($367,425) ($381,428) 
+ 
+Bureau of Medical Services 0129 
+Initiative: Provides funding for the implementation 
+and operation of new standards that regulate the elec-
+tronic transmission of specific health care transactions. 
+GENERAL FUND 2011-12 2012-13 
+All Other $699,382 $346,194 
+ 
+  
+GENERAL FUND TOTAL $699,382 $346,194 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $6,444,686 $3,190,120 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$6,444,686 $3,190,120 
+ 
+Bureau of Medical Services 0129 
+Initiative: Provides funding for the implementation 
+and operation of health information technology incen-
+tive payments. 
+GENERAL FUND 2011-12 2012-13 
+All Other $219,382 $164,382 
+ 
+  
+GENERAL FUND TOTAL $219,382 $164,382 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $1,974,438 $1,479,438 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$1,974,438 $1,479,438 
+ 
+Bureau of Medical Services 0129 
+Initiative: Reallocates 25% of the cost of one Man-
+agement Analyst II position and related All Other from 
+the Office of Elder Services Central Office program, 
+Federal Expenditures Fund to 12.5% in the Bureau of 
+Medical Services program, Federal Expenditures 
+Fund, and 12.5% in the Office of Elder Services pro-
+gram, General Fund.  The additional General Fund 
+Personal Services costs are offset by a reduction in the 
+All Other line category. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 711
+Personal Services $9,051 $9,647 
+All Other $457 $457 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$9,508 $10,104 
+ 
+Bureau of Medical Services 0129 
+Initiative: Adjusts funding as a result of the certifica-
+tion of the Maine Integrated Health Management Solu-
+tion (MIHMS) system by the United States Depart-
+ment of Health and Human Services, Centers for 
+Medicare and Medicaid Services. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 ($4,200,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($4,200,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 $4,200,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $4,200,000 
+ 
+Bureau of Medical Services 0129 
+Initiative: Continues one Public Service Manager III 
+position originally established by financial order to 
+continue the necessary planning for the MaineCare 
+managed care initiative. The cost of this position is 
+offset by the elimination of one Comprehensive Health 
+Planner I position and one Office Associate II Super-
+visor position. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($11,126) ($11,917) 
+ 
+  
+GENERAL FUND TOTAL ($11,126) ($11,917) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($11,129) ($11,920) 
+All Other ($297) ($319) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($11,426) ($12,239) 
+ 
+Bureau of Medical Services 0129 
+Initiative: Provides funding for a grant awarded by the 
+United States Department of Health and Human Ser-
+vices, Centers for Medicare and Medicaid Services 
+under the federal Children's Health Insurance Program 
+Reauthorization Act of 2009. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $2,573,092 $2,571,292 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$2,573,092 $2,571,292 
+ 
+Bureau of Medical Services 0129 
+Initiative: Transfers one Se nior Contract/Grant Spe-
+cialist position from the Bureau of Medical Services 
+program, funded 50% General Fund and 50% Federal 
+Expenditures Fund, to the Division of Purchased Ser-
+vices program, funded 66% General Fund and 34% 
+Other Special Revenue Funds. The additional General 
+Fund Personal Services costs will be offset by a reduc-
+tion in the All Other line category. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($39,240) ($41,495) 
+ 
+  
+GENERAL FUND TOTAL ($39,240) ($41,495) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($39,247) ($41,497) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($39,247) ($41,497) 
+ 
+Bureau of Medical Services 0129 
+Initiative: Establishes a part-time limited-period Medi-
+cal Director position. The position is funded for 20 
+hours per week through September 30, 2012 and for 
+16 hours per week from October 1, 2012 through June 
+15, 2013 and its cost is allocated among several pro-
+grams within the department. General Fund position 
+costs are offset through a reduction in the All Other 
+line category. Additional position detail is on file in 
+the Bureau of the Budget. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $32,393 $39,007 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$32,393 $39,007 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 712
+Bureau of Medical Services 0129 
+Initiative: Adjusts funding on a one-time basis to rec-
+ognize the estimated savings from the retroactive certi-
+fication of the Maine Integrated Health Management 
+Solution (MIHMS) system by the United States De-
+partment of Health and Human Services, Centers for 
+Medicare and Medicaid Services. General Fund sav-
+ings are contingent upon a certification date retroac-
+tive to July 1, 2011 and that the certification occurs 
+within fiscal year 2012-13. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 ($12,600,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($12,600,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 $12,600,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $12,600,000 
+ 
+Bureau of Medical Services 0129 
+Initiative: Establishes 15 limited-period Customer 
+Service Representative Associate II positions in the 
+Bureau of Family Independence - Regional program to 
+expedite disability determinations and reduce the time 
+period for determination of disability by an average of 
+15 days and achieve one-time savings by decreasing 
+payments for benefits with state funds. These positions 
+are established through June 15, 2013. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $247,548 $298,548 
+All Other $41,453 $41,453 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$289,001 $340,001 
+ 
+BUREAU OF MEDICAL SERVICES 0129 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+45.000 45.000 
+Personal Services $5,341,435 $5,581,736 
+All Other $26,565,907 $9,357,719 
+ 
+  
+GENERAL FUND TOTAL $31,907,342 $14,939,455 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+119.500 119.500 
+Personal Services $6,773,251 $7,119,143 
+All Other $78,851,836 $92,397,079 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$85,625,087 $99,516,222 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,468,917 $1,468,917 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,468,917 $1,468,917 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $3,368,426 $3,366,626 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$3,368,426 $3,366,626 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $1,974,438 $1,479,438 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$1,974,438 $1,479,438 
+ 
+Child Care Food Program 0454 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $278,007 $284,636 
+All Other $15,396,199 $15,396,199 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$15,674,206 $15,680,835 
+ 
+CHILD CARE FOOD PROGRAM 0454 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 713
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $278,007 $284,636 
+All Other $15,396,199 $15,396,199 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$15,674,206 $15,680,835 
+ 
+Child Care Services 0563 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $300,000 $300,000 
+ 
+  
+GENERAL FUND TOTAL $300,000 $300,000 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $383,329 $395,244 
+All Other $15,845,368 $15,845,368 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$16,228,697 $16,240,612 
+ 
+Child Care Services 0563 
+Initiative: Continues 8 limited-period Financial Re-
+source Specialist positions and one limited-period So-
+cial Services Program Specialist II position that were 
+originally established by financial order until June 15, 
+2013. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+Personal Services $532,832 $567,199 
+All Other $18,745 $19,954 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$551,577 $587,153 
+ 
+CHILD CARE SERVICES 0563 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $300,000 $300,000 
+ 
+  
+GENERAL FUND TOTAL $300,000 $300,000 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $916,161 $962,443 
+All Other $15,864,113 $15,865,322 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$16,780,274 $16,827,765 
+ 
+Child Support 0100 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+31.500 31.500 
+Personal Services $2,758,146 $2,871,057 
+All Other $850,004 $850,004 
+ 
+  
+GENERAL FUND TOTAL $3,608,150 $3,721,061 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+193.000 193.000 
+Personal Services $9,609,153 $10,006,119 
+All Other $5,313,031 $5,313,031 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$14,922,184 $15,319,150 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $2,039,626 $2,124,631 
+All Other $5,871,584 $5,871,584 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,911,210 $7,996,215 
+ 
+Child Support 0100 
+Initiative: Transfers one Office Assistant II position 
+from Other Special Revenue Funds in the Office of 
+Integrated Access and Support - Central Office pro-
+gram to 34% General Fund and 66% Federal Expendi-
+tures Fund in the Child Support program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $15,706 $16,786 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 714
+All Other $1,239 $1,239 
+ 
+  
+GENERAL FUND TOTAL $16,945 $18,025 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $30,489 $32,583 
+All Other $3,289 $3,345 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$33,778 $35,928 
+ 
+CHILD SUPPORT 0100 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+32.500 32.500 
+Personal Services $2,773,852 $2,887,843 
+All Other $851,243 $851,243 
+ 
+  
+GENERAL FUND TOTAL $3,625,095 $3,739,086 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+193.000 193.000 
+Personal Services $9,639,642 $10,038,702 
+All Other $5,316,320 $5,316,376 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$14,955,962 $15,355,078 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $2,039,626 $2,124,631 
+All Other $5,871,584 $5,871,584 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,911,210 $7,996,215 
+ 
+Community Family Planning 0466 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $225,322 $225,322 
+ 
+  
+GENERAL FUND TOTAL $225,322 $225,322 
+ 
+COMMUNITY FAMILY PLANNING 0466 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $225,322 $225,322 
+ 
+  
+GENERAL FUND TOTAL $225,322 $225,322 
+ 
+Community Services Block Grant 0716 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $67,349 $71,959 
+All Other $4,863,395 $4,863,395 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$4,930,744 $4,935,354 
+ 
+COMMUNITY SERVICES BLOCK GRANT 0716 
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $67,349 $71,959 
+All Other $4,863,395 $4,863,395 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$4,930,744 $4,935,354 
+ 
+Comprehensive Cancer Screening, Detection and 
+Prevention Fund Z054 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+COMPREHENSIVE CANCER SCREENING, 
+DETECTION AND PREVENTION FUND Z054 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 715
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Dental Disease Prevention 0486 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $164,244 $170,661 
+All Other $34,660 $34,660 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$198,904 $205,321 
+ 
+DENTAL DISEASE PREVENTION 0486 
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $164,244 $170,661 
+All Other $34,660 $34,660 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$198,904 $205,321 
+ 
+Disability Determination - Division of 0208 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+65.000 65.000 
+Personal Services $4,361,263 $4,540,428 
+All Other $4,150,509 $4,150,509 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$8,511,772 $8,690,937 
+ 
+Disability Determination - Division of 0208 
+Initiative: Provides  funding necessary due to an in-
+crease in applications for benefits. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,015,791 $1,015,791 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,015,791 $1,015,791 
+ 
+DISABILITY DETERMINATION - DIVISION OF 
+0208 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+65.000 65.000 
+Personal Services $4,361,263 $4,540,428 
+All Other $5,166,300 $5,166,300 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$9,527,563 $9,706,728 
+ 
+Division of Administrative Hearings Z038 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $141,059 $144,533 
+All Other $20,467 $20,467 
+ 
+  
+GENERAL FUND TOTAL $161,526 $165,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $796,385 $820,378 
+All Other $249,182 $249,182 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,045,567 $1,069,560 
+ 
+Division of Administrative Hearings Z038 
+Initiative: Reallocates the cost of one Hearings Exam-
+iner position and one Secretary Legal position from 
+100% General Fund to 42% General Fund and 58% 
+Other Special Revenue Funds and 6 Hearings Exam-
+iner positions, 2 Secretary Legal positions, one Secre-
+tary Associate Legal Supervisor position and one Pub-
+lic Service Manager II position from 100% Other Spe-
+cial Revenue Funds to 58% Other Special Revenue 
+Funds and 42% General Fund based on the cost alloca-
+tion plan.  Position detail is on file with the Bureau of 
+the Budget. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 716
+GENERAL FUND 2011-12 2012-13 
+Personal Services $252,673 $260,729 
+All Other $31,157 $31,157 
+ 
+  
+GENERAL FUND TOTAL $283,830 $291,886 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($252,673) ($260,729) 
+All Other ($4,342) ($4,342) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($257,015) ($265,071) 
+ 
+DIVISION OF ADMINISTRATIVE HEARINGS 
+Z038 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $393,732 $405,262 
+All Other $51,624 $51,624 
+ 
+  
+GENERAL FUND TOTAL $445,356 $456,886 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $543,712 $559,649 
+All Other $244,840 $244,840 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$788,552 $804,489 
+ 
+Division of Data, Research and Vital Statistics Z037 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $473,697 $484,677 
+All Other $885,796 $885,796 
+ 
+  
+GENERAL FUND TOTAL $1,359,493 $1,370,473 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $215,306 $220,155 
+All Other $1,766,739 $1,766,739 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,982,045 $1,986,894 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $564,475 $589,008 
+All Other $2,223,646 $2,223,646 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,788,121 $2,812,654 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $72,956 $74,589 
+All Other $8,387 $8,387 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$81,343 $82,976 
+ 
+DIVISION OF DATA, RESEARCH AND VITAL 
+STATISTICS Z037 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $473,697 $484,677 
+All Other $885,796 $885,796 
+ 
+  
+GENERAL FUND TOTAL $1,359,493 $1,370,473 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $215,306 $220,155 
+All Other $1,766,739 $1,766,739 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,982,045 $1,986,894 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 717
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $564,475 $589,008 
+All Other $2,223,646 $2,223,646 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,788,121 $2,812,654 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $72,956 $74,589 
+All Other $8,387 $8,387 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$81,343 $82,976 
+ 
+Division of Licensing and Regulatory Services Z036 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+30.000 30.000 
+Personal Services $2,942,632 $3,055,839 
+All Other $257,519 $257,519 
+ 
+  
+GENERAL FUND TOTAL $3,200,151 $3,313,358 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $52,644 $56,140 
+All Other $159,056 $159,056 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$211,700 $215,196 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+77.000 77.000 
+Personal Services $4,917,940 $5,097,362 
+All Other $1,122,668 $1,122,668 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,040,608 $6,220,030 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $12,724 $12,724 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$12,724 $12,724 
+ 
+Division of Licensing and Regulatory Services Z036 
+Initiative: Reallocates funding for 105 positions to 
+35% General Fund and 65% Other Special Revenue 
+Funds based on the cost allocation plan.  Position de-
+tail is on file with the Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($148,360) ($157,340) 
+All Other $115,837 $115,837 
+ 
+  
+GENERAL FUND TOTAL ($32,523) ($41,503) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($52,644) ($56,140) 
+All Other ($1,904) ($1,904) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($54,548) ($58,044) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $201,004 $213,480 
+All Other $5,709 $5,709 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$206,713 $219,189 
+ 
+Division of Licensing and Regulatory Services Z036 
+Initiative: Transfers 4 Social Services Program Spe-
+cialist I positions and one Office Associate II position 
+from the FHM - Service Center program to the Divi-
+sion of Licensing and Regulatory Services program, 
+funded 35% General Fund and 65% Other Special 
+Revenue Funds. The additional General Fund costs are 
+offset by the elimination of one Office Associate II 
+position in the Mental Health Services - Community 
+program, one Office Assistant II position in the OMB 
+Division of Regional Operations program and one 
+Social Services Program Specialist I position in the 
+Division of Licensing and Regulatory Services pro-
+gram, as well as the reallocation of costs of 2 Health 
+Care Financial Analyst positions from 50% General 
+Fund and 50% Other Special Revenue Funds to 35% 
+General Fund and 65% Other Special Revenue Funds 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 718
+in the Division of Licensing and Regulatory Services 
+program. Additional position detail is available in the 
+Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services $72,477 $76,120 
+All Other $6,982 $8,771 
+ 
+  
+GENERAL FUND TOTAL $79,459 $84,891 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $205,077 $213,361 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$205,077 $213,361 
+ 
+DIVISION OF LICENSING AND REGULATORY 
+SERVICES Z036 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+29.000 29.000 
+Personal Services $2,866,749 $2,974,619 
+All Other $380,338 $382,127 
+ 
+  
+GENERAL FUND TOTAL $3,247,087 $3,356,746 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $0 $0 
+All Other $157,152 $157,152 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$157,152 $157,152 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+82.000 82.000 
+Personal Services $5,324,021 $5,524,203 
+All Other $1,128,377 $1,128,377 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,452,398 $6,652,580 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $12,724 $12,724 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$12,724 $12,724 
+ 
+Division of Purchased Services Z035 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $2,056,548 $2,133,119 
+All Other $292,013 $292,013 
+ 
+  
+GENERAL FUND TOTAL $2,348,561 $2,425,132 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $690,489 $715,745 
+All Other $81,323 $81,323 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$771,812 $797,068 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $1,015 $1,015 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$1,015 $1,015 
+ 
+Division of Purchased Services Z035 
+Initiative: Reallocates funding for 30 positions to 66% 
+General Fund and 34% Other Special Revenue Funds 
+based on the cost allocation plan.  Position detail is on 
+file with the Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($407,488) ($422,262) 
+All Other ($80,795) ($80,795) 
+ 
+  
+GENERAL FUND TOTAL ($488,283) ($503,057) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $407,488 $422,262 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 719
+All Other $11,419 $11,419 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$418,907 $433,681 
+ 
+Division of Purchased Services Z035 
+Initiative: Transfers one Management Analyst II posi-
+tion from the General Fund and 3 Public Service Co-
+ordinator I positions from Other Special Revenue 
+Funds within the Division of Purchased Services pro-
+gram to the General Fund in the Office of Manage-
+ment and Budget program and reallocates 40% of the 
+cost to Other Special Revenue Funds based on the cost 
+allocation plan. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($75,960) ($78,488) 
+All Other ($4,022) ($4,022) 
+ 
+  
+GENERAL FUND TOTAL ($79,982) ($82,510) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.000) (3.000) 
+Personal Services ($287,587) ($297,103) 
+All Other ($5,709) ($5,709) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($293,296) ($302,812) 
+ 
+Division of Purchased Services Z035 
+Initiative: Reduces funding to align allocation with 
+available resources. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other ($1,015) ($1,015) 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+($1,015) ($1,015) 
+ 
+Division of Purchased Services Z035 
+Initiative: Transfers one Se nior Contract/Grant Spe-
+cialist position from the Bureau of Medical Services 
+program, funded 50% General Fund and 50% Federal 
+Expenditures Fund, to the Division of Purchased Ser-
+vices program, funded 66% General Fund and 34% 
+Other Special Revenue Funds. The additional General 
+Fund Personal Services costs will be offset by a reduc-
+tion in the All Other line category. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $51,803 $54,776 
+All Other ($12,563) ($13,281) 
+ 
+  
+GENERAL FUND TOTAL $39,240 $41,495 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $26,684 $28,216 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$26,684 $28,216 
+ 
+DIVISION OF PURCHASED SERVICES Z035 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+26.000 26.000 
+Personal Services $1,624,903 $1,687,145 
+All Other $194,633 $193,915 
+ 
+  
+GENERAL FUND TOTAL $1,819,536 $1,881,060 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $837,074 $869,120 
+All Other $87,033 $87,033 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$924,107 $956,153 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$0 $0 
+ 
+Drinking Water Enforcement 0728 
+Initiative: BASELINE BUDGET 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 720
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $516,314 $533,616 
+All Other $601,165 $601,165 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,117,479 $1,134,781 
+ 
+Drinking Water Enforcement 0728 
+Initiative: Transfers one Quality Assurance Officer 
+position from 80% Other Special Revenue Funds and 
+20% Federal Expenditures Fund in the Health - Bureau 
+of program to 100% Other Special Revenue Funds in 
+the Drinking Water Enforcement program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $81,941 $83,704 
+All Other $4,284 $4,297 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$86,225 $88,001 
+ 
+Drinking Water Enforcement 0728 
+Initiative: Reallocates 50% of the cost of one Office 
+Associate II position from the Maine Water Well 
+Drilling Program to the Drinking Water Enforcement 
+program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $27,990 $29,926 
+All Other $2,043 $2,058 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$30,033 $31,984 
+ 
+Drinking Water Enforcement 0728 
+Initiative: Provides funding for a state match for fed-
+eral funds allocated to the safe drinking water revolv-
+ing loan fund, pursuant to the Maine Revised Statutes, 
+Title 30-A, section 6006-B. 
+GENERAL FUND 2011-12 2012-13 
+All Other $570,000 $0 
+ 
+  
+GENERAL FUND TOTAL $570,000 $0 
+ 
+DRINKING WATER ENFORCEMENT 0728 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $570,000 $0 
+ 
+  
+GENERAL FUND TOTAL $570,000 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $626,245 $647,246 
+All Other $607,492 $607,520 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,233,737 $1,254,766 
+ 
+FHM - Bone Marrow Screening 0962 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $80,218 $80,218 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$80,218 $80,218 
+ 
+FHM - Bone Marrow Screening 0962 
+Initiative: Reduces funding to reflect a redistribution 
+of funding and the reduction of revenue available in 
+the Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other ($80,218) ($80,218) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($80,218) ($80,218) 
+ 
+FHM - BONE MARROW SCREENING 0962 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$0 $0 
+ 
+FHM - Bureau of Health 0953 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 721
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $929,657 $962,442 
+All Other $20,149,239 $20,149,323 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$21,078,896 $21,111,765 
+ 
+FHM - Bureau of Health 0953 
+Initiative: Reduces funding to reflect a redistribution 
+of funding and the reduction of revenue available in 
+the Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other ($2,278,652) ($2,278,652) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($2,278,652) ($2,278,652) 
+ 
+FHM - BUREAU OF HEALTH 0953 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $929,657 $962,442 
+All Other $17,870,587 $17,870,671 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$18,800,244 $18,833,113 
+ 
+FHM - Bureau of Medical Services 0955 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $1,029 $1,029 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$1,029 $1,029 
+ 
+FHM - Bureau of Medical Services 0955 
+Initiative: Reduces funding to reflect a redistribution 
+of funding and the reduction of revenue available in 
+the Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other ($1,029) ($1,029) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($1,029) ($1,029) 
+ 
+FHM - BUREAU OF MEDICAL SERVICES 0955 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$0 $0 
+ 
+FHM - Donated Dental 0958 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $36,463 $36,463 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$36,463 $36,463 
+ 
+FHM - DONATED DENTAL 0958 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $36,463 $36,463 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$36,463 $36,463 
+ 
+FHM - Drugs for the Elderly and Disabled Z015 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $11,934,230 $11,934,230 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$11,934,230 $11,934,230 
+ 
+FHM - DRUGS FOR THE ELDERLY AND 
+DISABLED Z015 
+PROGRAM SUMMARY 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 722
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $11,934,230 $11,934,230 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$11,934,230 $11,934,230 
+ 
+FHM - Family Planning 0956 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $401,430 $401,430 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$401,430 $401,430 
+ 
+FHM - FAMILY PLANNING 0956 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $401,430 $401,430 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$401,430 $401,430 
+ 
+FHM - Head Start 0959 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $1,354,580 $1,354,580 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$1,354,580 $1,354,580 
+ 
+FHM - HEAD START 0959 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $1,354,580 $1,354,580 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$1,354,580 $1,354,580 
+ 
+FHM - Immunization Z048 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $1,078,884 $1,078,884 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$1,078,884 $1,078,884 
+ 
+FHM - IMMUNIZATION Z048 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $1,078,884 $1,078,884 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$1,078,884 $1,078,884 
+ 
+FHM - Medical Care 0960 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $7,520,177 $7,520,177 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$7,520,177 $7,520,177 
+ 
+FHM - Medical Care 0960 
+Initiative: Adjusts funding for Medicaid services as the 
+result of a decrease of the Federal Medical Assistance 
+Percentage. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $356,500 $386,255 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$356,500 $386,255 
+ 
+FHM - MEDICAL CARE 0960 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $7,876,677 $7,906,432 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$7,876,677 $7,906,432 
+ 
+FHM - Purchased Social Services 0961 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 723
+All Other $3,942,236 $3,942,236 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$3,942,236 $3,942,236 
+ 
+FHM - PURCHASED SOCIAL SERVICES 0961 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+All Other $3,942,236 $3,942,236 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$3,942,236 $3,942,236 
+ 
+FHM - Service Center 0957 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $344,903 $361,440 
+All Other $7,648 $7,648 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$352,551 $369,088 
+ 
+FHM - Service Center 0957 
+Initiative: Transfers 4 Social Services Program Spe-
+cialist I positions and one Office Associate II position 
+from the FHM - Service Center program to the Divi-
+sion of Licensing and Regulatory Services program, 
+funded 35% General Fund and 65% Other Special 
+Revenue Funds. The additional General Fund costs are 
+offset by the elimination of one Office Associate II 
+position in the Mental Health Services - Community 
+program, one Office Assistant II position in the OMB 
+Division of Regional Operations program and one 
+Social Services Program Specialist I position in the 
+Division of Licensing and Regulatory Services pro-
+gram, as well as the reallocation of costs of 2 Health 
+Care Financial Analyst positions from 50% General 
+Fund and 50% Other Special Revenue Funds to 35% 
+General Fund and 65% Other Special Revenue Funds 
+in the Division of Licensing and Regulatory Services 
+program. Additional position detail is available in the 
+Bureau of the Budget. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(5.000) (5.000) 
+Personal Services ($344,903) ($361,440) 
+All Other ($7,648) ($7,648) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($352,551) ($369,088) 
+ 
+FHM - SERVICE CENTER 0957 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$0 $0 
+ 
+Food Supplement Administration Z019 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,178,150 $2,178,150 
+ 
+  
+GENERAL FUND TOTAL $2,178,150 $2,178,150 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $3,359,381 $3,359,381 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,359,381 $3,359,381 
+ 
+Food Supplement Administration Z019 
+Initiative: Reduces funding by freezing enrollment for 
+legal noncitizens for the state-funded food supplement 
+program except for aged and disabled persons, victims 
+of domestic violence and Department defined hardship 
+cases. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($80,000) ($80,000) 
+ 
+  
+GENERAL FUND TOTAL ($80,000) ($80,000) 
+ 
+FOOD SUPPLEMENT ADMINISTRATION Z019 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,098,150 $2,098,150 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 724
+ 
+  
+GENERAL FUND TOTAL $2,098,150 $2,098,150 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $3,359,381 $3,359,381 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,359,381 $3,359,381 
+ 
+General Assistance - Reimbursement to Cities and 
+Towns 0130 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,974,622 $5,974,622 
+ 
+  
+GENERAL FUND TOTAL $5,974,622 $5,974,622 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $276,586 $288,106 
+All Other $627,864 $627,864 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$904,450 $915,970 
+ 
+GENERAL ASSISTANCE - REIMBURSEMENT 
+TO CITIES AND TOWNS 0130 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,974,622 $5,974,622 
+ 
+  
+GENERAL FUND TOTAL $5,974,622 $5,974,622 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $276,586 $288,106 
+All Other $627,864 $627,864 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$904,450 $915,970 
+ 
+Head Start 0545 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,448,875 $2,448,875 
+ 
+  
+GENERAL FUND TOTAL $2,448,875 $2,448,875 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $109,152 $109,152 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$109,152 $109,152 
+ 
+HEAD START 0545 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,448,875 $2,448,875 
+ 
+  
+GENERAL FUND TOTAL $2,448,875 $2,448,875 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $109,152 $109,152 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$109,152 $109,152 
+ 
+Health - Bureau of 0143 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+74.500 74.500 
+Personal Services $6,058,097 $6,238,632 
+All Other $3,553,971 $3,553,971 
+ 
+  
+GENERAL FUND TOTAL $9,612,068 $9,792,603 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+148.000 148.000 
+Personal Services $10,906,207 $11,373,340 
+All Other $57,173,922 $57,173,922 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$68,080,129 $68,547,262 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 725
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+82.000 82.000 
+POSITIONS - FTE 
+COUNT 
+1.500 1.500 
+Personal Services $6,025,230 $6,248,165 
+All Other $8,818,874 $8,818,874 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$14,844,104 $15,067,039 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $197,079 $201,548 
+All Other $98,560 $98,560 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$295,639 $300,108 
+ 
+Health - Bureau of 0143 
+Initiative: Reorganizes one Public Service Coordinator 
+I position to a Public Service Coordinator II position. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $15,281 $15,493 
+All Other ($15,281) ($15,493) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Health - Bureau of 0143 
+Initiative: Transfers one Environmental Specialist III 
+position and related All Other from the Plumbing - 
+Control Over program to the Health - Bureau of pro-
+gram. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $69,856 $74,492 
+All Other $5,619 $5,743 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$75,475 $80,235 
+ 
+Health - Bureau of 0143 
+Initiative: Reorganizes one Planning and Research 
+Associate II position to a Health Program Manager 
+position. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $17,114 $14,936 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$17,114 $14,936 
+ 
+Health - Bureau of 0143 
+Initiative: Reorganizes one Public Health Educator III 
+position to a Comprehensive Health Planner II posi-
+tion. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $4,086 $4,330 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,086 $4,330 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $4,086 $4,330 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,086 $4,330 
+ 
+Health - Bureau of 0143 
+Initiative: Reallocates 25% of the cost of one Senior 
+Health Program Manager position from the Federal 
+Block Grant Fund to the Federal Expenditures Fund 
+within the Health - Bureau of program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $23,082 $23,559 
+All Other $1,555 $1,568 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$24,637 $25,127 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+Personal Services ($23,082) ($23,559) 
+All Other ($395) ($395) 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+($23,477) ($23,954) 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 726
+Health - Bureau of 0143 
+Initiative: Reallocates 25% of the cost of one Compre-
+hensive Health Planner II position from the Risk Re-
+duction program, Federal Block Grant Fund to the 
+Health - Bureau of program, Federal Block Grant 
+Fund. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+Personal Services $20,445 $21,039 
+All Other $547 $563 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$20,992 $21,602 
+ 
+Health - Bureau of 0143 
+Initiative: Transfers one Public Service Coordinator II 
+position and 50% of its cost from the Federal Expendi-
+tures Fund in the Health - Bureau of program to the 
+General Fund in the Maternal and Child Health Block 
+Grant Match program and offsets the additional Per-
+sonal Services cost with a reduction in the All Other 
+line category. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($46,473) ($49,289) 
+All Other ($2,002) ($2,002) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($48,475) ($51,291) 
+ 
+Health - Bureau of 0143 
+Initiative: Reorganizes one Social Services Program 
+Specialist I position and one Comprehensive Health 
+Planner I position to 2 Comprehensive Health Planner 
+II positions. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $18,814 $19,375 
+All Other $503 $518 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$19,317 $19,893 
+ 
+Health - Bureau of 0143 
+Initiative: Reallocates 25% of the cost of one Planning 
+and Research Associate II position from the Federal 
+Expenditures Fund to Other Special Revenue Funds 
+within the Health - Bureau of program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($19,090) ($20,250) 
+All Other ($476) ($476) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($19,566) ($20,726) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $19,090 $20,250 
+All Other $986 $1,017 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$20,076 $21,267 
+ 
+Health - Bureau of 0143 
+Initiative: Reallocates 25% of the cost of one Office 
+Specialist I Manager Supervisor position from Other 
+Special Revenue Funds to the Federal Expenditures 
+Fund within the Health - Bureau of program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $16,196 $17,302 
+All Other $2,756 $2,786 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$18,952 $20,088 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($16,196) ($17,302) 
+All Other ($476) ($476) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($16,672) ($17,778) 
+ 
+Health - Bureau of 0143 
+Initiative: Reallocates 80% of the cost of one Public 
+Health Physician position from the Federal Expendi-
+tures Fund to Other Special Revenue Funds within the 
+Health - Bureau of program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($108,253) ($115,252) 
+All Other ($1,522) ($1,522) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($109,775) ($116,774) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 727
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $108,253 $115,252 
+All Other $5,894 $6,081 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$114,147 $121,333 
+ 
+Health - Bureau of 0143 
+Initiative: Transfers one Quality Assurance Officer 
+position from 80% Other Special Revenue Funds and 
+20% Federal Expenditures Fund in the Health - Bureau 
+of program to 100% Other Special Revenue Funds in 
+the Drinking Water Enforcement program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($16,388) ($16,742) 
+All Other ($300) ($300) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($16,688) ($17,042) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($65,553) ($66,962) 
+All Other ($1,264) ($1,264) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($66,817) ($68,226) 
+ 
+Health - Bureau of 0143 
+Initiative: Reallocates 50% of the cost of one Epide-
+miologist position from the Federal Expenditures  
+Fund to the Other Special Re venue Funds within the  
+Health - Bureau of program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($39,577) ($42,223) 
+All Other ($950) ($950) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($40,527) ($43,173) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $39,577 $42,223 
+All Other $3,855 $3,926 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$43,432 $46,149 
+ 
+Health - Bureau of 0143 
+Initiative: Reorganizes 9 Sanitarian II positions and 
+one Environmental Specialist II position to 10 Public 
+Health Inspector I positions and reorganizes 2 Man-
+agement Analyst II positions to 2 Public Health In-
+spector II positions. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $42,921 $43,896 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$42,921 $43,896 
+ 
+HEALTH - BUREAU OF 0143 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+74.500 74.500 
+Personal Services $6,073,378 $6,254,125 
+All Other $3,538,690 $3,538,478 
+ 
+  
+GENERAL FUND TOTAL $9,612,068 $9,792,603 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+147.000 147.000 
+Personal Services $10,755,718 $11,209,086 
+All Other $57,173,486 $57,173,544 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$67,929,204 $68,382,630 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+82.000 82.000 
+POSITIONS - FTE 
+COUNT 
+1.500 1.500 
+Personal Services $6,227,264 $6,464,344 
+All Other $8,833,488 $8,833,901 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$15,060,752 $15,298,245 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 728
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $194,442 $199,028 
+All Other $98,712 $98,728 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$293,154 $297,756 
+ 
+Homeless Youth Program 0923 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $401,760 $401,760 
+ 
+  
+GENERAL FUND TOTAL $401,760 $401,760 
+ 
+HOMELESS YOUTH PROGRAM 0923 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $401,760 $401,760 
+ 
+  
+GENERAL FUND TOTAL $401,760 $401,760 
+ 
+Hypertension Control 0487 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $26,204 $26,204 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$26,204 $26,204 
+ 
+Hypertension Control 0487 
+Initiative: Provides funding to align allocations with 
+existing resources. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $30,000 $30,000 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$30,000 $30,000 
+ 
+HYPERTENSION CONTROL 0487 
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $56,204 $56,204 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$56,204 $56,204 
+ 
+Independent Housing with Services 0211 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,760,608 $1,760,608 
+ 
+  
+GENERAL FUND TOTAL $1,760,608 $1,760,608 
+ 
+Independent Housing with Services 0211 
+Initiative: Transfers funding for grants for assisted 
+living services from the Long Term Care - Human 
+Services program to the Independent Housing with 
+Services program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,016,000 $1,016,000 
+ 
+  
+GENERAL FUND TOTAL $1,016,000 $1,016,000 
+ 
+INDEPENDENT HOUSING WITH SERVICES 
+0211 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $2,776,608 $2,776,608 
+ 
+  
+GENERAL FUND TOTAL $2,776,608 $2,776,608 
+ 
+IV-E Foster Care/Adoption Assistance 0137 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $13,222,540 $13,222,540 
+ 
+  
+GENERAL FUND TOTAL $13,222,540 $13,222,540 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $526,558 $552,231 
+All Other $37,356,582 $37,356,582 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 729
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$37,883,140 $37,908,813 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,101,863 $6,101,863 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,101,863 $6,101,863 
+ 
+IV-E Foster Care/Adoption Assistance 0137 
+Initiative: Transfers 26 full-time and 2 part-time posi-
+tions and related All Other between various accounts 
+within programs administered  by the Bureau of Child 
+and Family Services to place them in the proper func-
+tional location. Position detail is on file in the Bureau 
+of the Budget. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(10.000) (10.000) 
+Personal Services ($526,558) ($552,231) 
+All Other ($18,386) ($18,386) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($544,944) ($570,617) 
+ 
+IV-E Foster Care/Adoption Assistance 0137 
+Initiative: Transfers funding from the IV-E Foster 
+Care/Adoption Assistance program to the State-funded 
+Foster Care/Adoption Assistance program to properly 
+reflect anticipated earned revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($4,500,000) ($4,500,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($4,500,000) ($4,500,000) 
+ 
+IV-E Foster Care/Adoption Assistance 0137 
+Initiative: Reduces funding based on prior year expen-
+diture trends. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($2,500,000) ($2,500,000) 
+ 
+  
+GENERAL FUND TOTAL ($2,500,000) ($2,500,000) 
+ 
+IV-E Foster Care/Adoption Assistance 0137 
+Initiative: Adjusts funding for Medicaid services as the 
+result of a decrease of the Federal Medical Assistance 
+Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $514,928 $558,082 
+ 
+  
+GENERAL FUND TOTAL $514,928 $558,082 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($714,637) ($759,251) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($714,637) ($759,251) 
+ 
+IV-E FOSTER CARE/ADOPTION ASSISTANCE 
+0137 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $11,237,468 $11,280,622 
+ 
+  
+GENERAL FUND TOTAL $11,237,468 $11,280,622 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $36,623,559 $36,578,945 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$36,623,559 $36,578,945 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,601,863 $1,601,863 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,601,863 $1,601,863 
+ 
+Long Term Care - Human Services 0420 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $58,699 $61,428 
+All Other $13,486,692 $13,486,692 
+ 
+  
+GENERAL FUND TOTAL $13,545,391 $13,548,120 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 730
+Long Term Care - Human Services 0420 
+Initiative: Transfers funding from the Medical Care - 
+Payments to Providers program to the Long Term  
+Care - Human Services program and the Developmen-
+tal Services - Community program based on the un-
+bundling of rates as required by the Maine Integrated 
+Health Management Solution (MIHMS) system. 
+GENERAL FUND 2011-12 2012-13 
+All Other $139,632 $139,632 
+ 
+  
+GENERAL FUND TOTAL $139,632 $139,632 
+ 
+Long Term Care - Human Services 0420 
+Initiative: Transfers funding for grants for assisted 
+living services from the Long Term Care - Human 
+Services program to the Independent Housing with 
+Services program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,016,000) ($1,016,000) 
+ 
+  
+GENERAL FUND TOTAL ($1,016,000) ($1,016,000) 
+ 
+LONG TERM CARE - HUMAN SERVICES 0420 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $58,699 $61,428 
+All Other $12,610,324 $12,610,324 
+ 
+  
+GENERAL FUND TOTAL $12,669,023 $12,671,752 
+ 
+Low-cost Drugs To Maine's Elderly 0202 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $4,962,967 $4,962,967 
+ 
+  
+GENERAL FUND TOTAL $4,962,967 $4,962,967 
+ 
+Low-cost Drugs To Maine's Elderly 0202 
+Initiative: Provides funding to the Medical Care - 
+Payments to Providers program for Medicare Part B 
+payments, which is offset by reducing funding for the 
+Low-cost Drugs To Maine's Elderly program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($500,000) ($500,000) 
+ 
+  
+GENERAL FUND TOTAL ($500,000) ($500,000) 
+ 
+LOW-COST DRUGS TO MAINE'S ELDERLY 
+0202 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $4,462,967 $4,462,967 
+ 
+  
+GENERAL FUND TOTAL $4,462,967 $4,462,967 
+ 
+Maine Asthma and Lung Disease Research Fund 
+(DHHS) Z027 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $42,500 $42,500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$42,500 $42,500 
+ 
+MAINE ASTHMA AND LUNG DISEASE 
+RESEARCH FUND (DHHS) Z027 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $42,500 $42,500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$42,500 $42,500 
+ 
+Maine Children's Growth Council Z074 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,500 $10,500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,500 $10,500 
+ 
+MAINE CHILDREN'S GROWTH COUNCIL 
+Z074 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,500 $10,500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,500 $10,500 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 731
+Maine Rx Plus Program 0927 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $105,815 $105,815 
+ 
+  
+GENERAL FUND TOTAL $105,815 $105,815 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Maine Rx Plus Program 0927 
+Initiative: Adjusts funding to reflect the establishment 
+of a fee to fund the admini strative and other operating 
+costs of the Maine Rx Plus Program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($105,815) ($105,815) 
+ 
+  
+GENERAL FUND TOTAL ($105,815) ($105,815) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $135,315 $135,315 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$135,315 $135,315 
+ 
+MAINE RX PLUS PROGRAM 0927 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $135,815 $135,815 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$135,815 $135,815 
+ 
+Maine School Oral Health Fund Z025 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$25,000 $25,000 
+ 
+MAINE SCHOOL ORAL HEALTH FUND Z025 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$25,000 $25,000 
+ 
+Maine Water Well Drilling Program 0697 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $55,983 $59,854 
+All Other $45,353 $45,353 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$101,336 $105,207 
+ 
+Maine Water Well Drilling Program 0697 
+Initiative: Reallocates 50% of the cost of one Office 
+Associate II position from the Maine Water Well 
+Drilling Program to the Drinking Water Enforcement 
+program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($27,990) ($29,926) 
+All Other ($950) ($950) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($28,940) ($30,876) 
+ 
+MAINE WATER WELL DRILLING PROGRAM 
+0697 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 732
+Personal Services $27,993 $29,928 
+All Other $44,403 $44,403 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$72,396 $74,331 
+ 
+Maternal and Child Health 0191 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $101,107 $103,667 
+All Other $1,078,464 $1,078,464 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,179,571 $1,182,131 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+29.000 29.000 
+Personal Services $2,429,005 $2,514,321 
+All Other $643,363 $643,363 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$3,072,368 $3,157,684 
+ 
+Maternal and Child Health 0191 
+Initiative: Transfers one Health Program Manager 
+position from the Federal Block Grant Fund to the 
+Federal Expenditures Fund within the same program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $90,178 $92,277 
+All Other $2,411 $2,467 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$92,589 $94,744 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($90,178) ($92,277) 
+All Other ($2,411) ($2,467) 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+($92,589) ($94,744) 
+ 
+Maternal and Child Health 0191 
+Initiative: Reorganizes one Comprehensive Health 
+Planner I position to a Comprehensive Health Planner 
+II position. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+Personal Services $7,293 $7,484 
+All Other $195 $200 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$7,488 $7,684 
+ 
+MATERNAL AND CHILD HEALTH 0191 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $191,285 $195,944 
+All Other $1,080,875 $1,080,931 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,272,160 $1,276,875 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+28.000 28.000 
+Personal Services $2,346,120 $2,429,528 
+All Other $641,147 $641,096 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$2,987,267 $3,070,624 
+ 
+Maternal and Child Health Block Grant Match 
+Z008 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $328,085 $344,634 
+All Other $4,341,324 $4,341,324 
+ 
+  
+GENERAL FUND TOTAL $4,669,409 $4,685,958 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 733
+Maternal and Child Health Block Grant Match 
+Z008 
+Initiative: Reduces funding for recruitment and out-
+reach in the Maine breast and cervical health program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($60,000) ($60,000) 
+ 
+  
+GENERAL FUND TOTAL ($60,000) ($60,000) 
+ 
+Maternal and Child Health Block Grant Match 
+Z008 
+Initiative: Reduces funding for specialty medical foods 
+for both children and adults with inborn errors of me-
+tabolism. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($60,000) ($60,000) 
+ 
+  
+GENERAL FUND TOTAL ($60,000) ($60,000) 
+ 
+Maternal and Child Health Block Grant Match 
+Z008 
+Initiative: Transfers one Public Service Coordinator II 
+position and 50% of its cost from the Federal Expendi-
+tures Fund in the Health - Bureau of program to the 
+General Fund in the Maternal and Child Health Block 
+Grant Match program and offsets the additional Per-
+sonal Services cost with a reduction in the All Other 
+line category. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $46,473 $49,289 
+All Other ($46,473) ($49,289) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Maternal and Child Health Block Grant Match 
+Z008 
+Initiative: Reduces funding for screening, assessing, 
+training and consultation for primary care providers in 
+the injury prevention program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($32,000) ($32,000) 
+ 
+  
+GENERAL FUND TOTAL ($32,000) ($32,000) 
+ 
+Maternal and Child Health Block Grant Match 
+Z008 
+Initiative: Appropriates funds for the home visiting 
+network pursuant to 22 MRSA §262, that has demon-
+strated experience meeting state-established home 
+visiting standards of practi ce for evidence-based ser-
+vices delivery. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,000,000 $1,000,000 
+ 
+  
+GENERAL FUND TOTAL $1,000,000 $1,000,000 
+ 
+MATERNAL AND CHILD HEALTH BLOCK 
+GRANT MATCH Z008 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $374,558 $393,923 
+All Other $5,142,851 $5,140,035 
+ 
+  
+GENERAL FUND TOTAL $5,517,409 $5,533,958 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $279,781,173 $279,781,173 
+ 
+  
+GENERAL FUND TOTAL $279,781,173 $279,781,173 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,189,093,780 $1,189,093,780 
+ 
+  
+FEDERAL 
+EXPENDITURES FUND 
+TOTAL 
+$1,189,093,780 $1,189,093,780 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $139,958,791 $139,958,791 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$139,958,791 $139,958,791 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $25,397,323 $25,397,323 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 734
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$25,397,323 $25,397,323 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Transfers funding from the Medical Care - 
+Payments to Providers program to the Long Term  
+Care - Human Services program and the Developmen-
+tal Services - Community program based on the un-
+bundling of rates as required by the Maine Integrated 
+Health Management Solution (MIHMS) system. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($310,632) ($310,632) 
+ 
+  
+GENERAL FUND TOTAL ($310,632) ($310,632) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($310,632) ($310,632) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($310,632) ($310,632) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Adjusts funding to distribute a portion of the 
+funding provided to adjust and restore MaineCare 
+rates for services that were subject to a 10% reduction 
+in accordance with Public Law 2009, chapter 571, Part 
+RRRR. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($828,053) ($828,053) 
+ 
+  
+GENERAL FUND TOTAL ($828,053) ($828,053) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding as a result of establishing 
+15 limited-period Customer Service Representative 
+Associate II positions in th e Bureau of Family Inde-
+pendence - Regional program to expedite disability 
+determinations and reduce the time period for deter-
+mination of disability by an average of 15 days and 
+achieve one-time savings by decreasing payments for 
+benefits with state funds.  
+GENERAL FUND 2011-12 2012-13 
+All Other ($4,296,550) ($5,151,400) 
+ 
+  
+GENERAL FUND TOTAL ($4,296,550) ($5,151,400) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Transfers funding for interpretation and 
+translation services from th e Mental Health Services - 
+Child Medicaid program and the Mental Health Ser-
+vices - Community Medicaid program to the Medical 
+Care - Payments to Providers program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $38,265 $38,265 
+ 
+  
+GENERAL FUND TOTAL $38,265 $38,265 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Provides funding in the MaineCare program 
+to reflect enrollment growth and the conversion of 
+payments to hospitals from a prospective interim pay-
+ment methodology to payments based on diagnosis-
+related groupings and ambulatory patient classifica-
+tions. 
+GENERAL FUND 2011-12 2012-13 
+All Other $83,184,870 $79,792,782 
+ 
+  
+GENERAL FUND TOTAL $83,184,870 $79,792,782 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $172,705,601 $167,522,030 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$172,705,601 $167,522,030 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $2,409,251 $2,409,251 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$2,409,251 $2,409,251 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Provides funding to offset the loss of sup-
+plemental rebates due to the federal Patient Protection 
+and Affordable Care Act. 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,804,095 $4,939,918 
+ 
+  
+GENERAL FUND TOTAL $5,804,095 $4,939,918 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($5,804,095) ($4,939,918) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 735
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($5,804,095) ($4,939,918) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Provides funding to continue the patient-
+centered medical home incentive payment program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $611,797 $646,920 
+ 
+  
+GENERAL FUND TOTAL $611,797 $646,920 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,059,780 $1,114,365 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,059,780 $1,114,365 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Adjusts funding for Medicaid services as the 
+result of a decrease of the Federal Medical Assistance 
+Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $17,060,329 $18,460,893 
+ 
+  
+GENERAL FUND TOTAL $17,060,329 $18,460,893 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($25,999,163) ($28,145,802) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($25,999,163) ($28,145,802) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Provides funding to the Medical Care - 
+Payments to Providers program for Medicare Part B 
+payments, which is offset by reducing funding for the 
+Low-cost Drugs To Maine's Elderly program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $500,000 $500,000 
+ 
+  
+GENERAL FUND TOTAL $500,000 $500,000 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Adjusts funding in the various MaineCare 
+accounts to reflect modifications to projections of 
+MaineCare-dedicated tax re venues to comport with 
+Revenue Forecasting Committee reprojections. 
+GENERAL FUND 2011-12 2012-13 
+All Other $379,606 $379,606 
+ 
+  
+GENERAL FUND TOTAL $379,606 $379,606 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($379,606) ($379,606) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($379,606) ($379,606) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding to reflect the annualized 
+savings associated with th e creation of a children's 
+waiver. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($522,068) ($516,646) 
+ 
+  
+GENERAL FUND TOTAL ($522,068) ($516,646) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($904,347) ($889,959) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($904,347) ($889,959) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding to reflect the establishment 
+of a fee to fund the admini strative and other operating 
+costs of the Maine Rx Plus Program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($29,500) ($29,500) 
+ 
+  
+GENERAL FUND TOTAL ($29,500) ($29,500) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Adjusts funding as a result of increased con-
+tributions beginning January 1, 2012 from the Dirigo 
+Health Fund for Medicaid seed for the MaineCare 
+program for parents of children whose family income 
+levels exceed 133% of the federal poverty level. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,155,211) ($4,914,390) 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 736
+ 
+  
+GENERAL FUND TOTAL ($1,155,211) ($4,914,390) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,155,211 $4,914,390 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,155,211 $4,914,390 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding from the implementation 
+of a managed care strategy effective July 1, 2012. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 ($8,100,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($8,100,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 ($13,952,818) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 ($13,952,818) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding by limiting medical assis-
+tance benefits to certain legal noncitizens except for 
+benefits for children and pregnant women. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($2,559,110) ($2,559,110) 
+ 
+  
+GENERAL FUND TOTAL ($2,559,110) ($2,559,110) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding to reflect appropriate Fed-
+eral Expenditures Fund baseline allocations in the 
+Medical Care - Payments to Providers and Nursing 
+Facilities programs. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($20,000,000) ($10,000,000) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($20,000,000) ($10,000,000) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Adjusts funding to recognize the savings 
+from earned federal revenue.  
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,754,295) ($1,754,295) 
+ 
+  
+GENERAL FUND TOTAL ($1,754,295) ($1,754,295) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,754,295 $1,754,295 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,754,295 $1,754,295 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Provides funding for the federal disallow-
+ance related to targeted case management services 
+provided in 2002 and 2003. The department is author-
+ized to transfer expenditu res from the Medical Care - 
+Payments to Providers, Federal Expenditures Fund 
+account to the Medical Care - Payments to Providers, 
+General Fund account. 
+GENERAL FUND 2011-12 2012-13 
+All Other $29,736,437 $0 
+ 
+  
+GENERAL FUND TOTAL $29,736,437 $0 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding by extending the imple-
+mentation date of the conversion of hospital prospec-
+tive interim payments for hospital outpatient services 
+to an ambulatory patient classification methodology to 
+July 1, 2012. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($18,691,460) $0 
+ 
+  
+GENERAL FUND TOTAL ($18,691,460) $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($32,378,103) $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($32,378,103) $0 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding to recognize savings from 
+unnecessary emergency department utilization. 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 737
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,500,000) $0 
+ 
+  
+GENERAL FUND TOTAL ($1,500,000) $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($2,598,361) $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($2,598,361) $0 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Deappropriates funds resulting from a re-
+covery of overpayments to boarding homes due to 
+errors in calculating cost of care in state fiscal year  
+2010-11. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($4,200,000) $0 
+ 
+  
+GENERAL FUND TOTAL ($4,200,000) $0 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding as a result of savings from 
+pharmaceuticals that are subj ect to patent expiration 
+and can be replaced with generic drugs.  
+GENERAL FUND 2011-12 2012-13 
+All Other ($183,000) ($1,579,390) 
+ 
+  
+GENERAL FUND TOTAL ($183,000) ($1,579,390) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($317,000) ($2,720,610) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($317,000) ($2,720,610) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding as a result of recoveries 
+from Maine's recently approved state plan amendment 
+to use a recovery audit cont ractor to address overpay-
+ments to providers. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 ($1,300,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($1,300,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 ($2,239,341) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 ($2,239,341) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding from reducing reimburse-
+ment for outpatient substance abuse and mental health 
+services to MaineCare Sectio n 65 rates effective July 
+1, 2012. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 ($1,000,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($1,000,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 ($1,722,570) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 ($1,722,570) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding from savings resulting 
+from reductions in reimbursement for hospital ac-
+quired conditions. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($120,000) ($120,000) 
+ 
+  
+GENERAL FUND TOTAL ($120,000) ($120,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($207,869) ($206,708) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($207,869) ($206,708) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding as a result of implementa-
+tion of medication therapy management to decrease 
+inappropriate utilization of prescription drugs.  
+GENERAL FUND 2011-12 2012-13 
+All Other ($600,000) ($1,200,000) 
+ 
+  
+GENERAL FUND TOTAL ($600,000) ($1,200,000) 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 738
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($1,039,344) ($2,067,084) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($1,039,344) ($2,067,084) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding to recognize one-time sav-
+ings during the 2012-2013 biennium from increased 
+recoveries from third-party payers. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,000,000) ($1,000,000) 
+ 
+  
+GENERAL FUND TOTAL ($1,000,000) ($1,000,000) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($1,732,240) ($1,722,570) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($1,732,240) ($1,722,570) 
+ 
+Medical Care - Payments to Providers 0147 
+Initiative: Reduces funding to reflect the proper appli-
+cation of cost of care under the MaineCare Benefits 
+Manual, Chapters II and III, Section 97, Appendix C 
+and F. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($4,200,000) ($4,200,000) 
+ 
+  
+GENERAL FUND TOTAL ($4,200,000) ($4,200,000) 
+ 
+MEDICAL CARE - PAYMENTS TO 
+PROVIDERS 0147 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $375,146,693 $349,976,141 
+ 
+  
+GENERAL FUND TOTAL $375,146,693 $349,976,141 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,277,372,102 $1,293,752,081 
+ 
+  
+FEDERAL 
+EXPENDITURES FUND 
+TOTAL 
+$1,277,372,102 $1,293,752,081 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $136,684,596 $141,307,952 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$136,684,596 $141,307,952 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $27,806,574 $27,806,574 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$27,806,574 $27,806,574 
+ 
+Medical Use of Marijuana Fund Z118 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $134,890 $144,075 
+All Other $73,659 $73,659 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$208,549 $217,734 
+ 
+MEDICAL USE OF MARIJUANA FUND Z118 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $134,890 $144,075 
+All Other $73,659 $73,659 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$208,549 $217,734 
+ 
+MR/Elderly PNMI Room and Board Z009 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,274,174 $6,274,174 
+ 
+  
+GENERAL FUND TOTAL $6,274,174 $6,274,174 
+ 
+MR/Elderly PNMI Room and Board Z009 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 739
+Initiative: Reduces funding from savings by imposing 
+a penalty for certain transfers of assets to qualify for 
+state support for boarding home services. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($216,000) ($216,000) 
+ 
+  
+GENERAL FUND TOTAL ($216,000) ($216,000) 
+ 
+MR/ELDERLY PNMI ROOM AND BOARD Z009 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,058,174 $6,058,174 
+ 
+  
+GENERAL FUND TOTAL $6,058,174 $6,058,174 
+ 
+Multicultural Services Z034 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $92,864 $99,131 
+All Other $10,993 $10,993 
+ 
+  
+GENERAL FUND TOTAL $103,857 $110,124 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $85,047 $81,545 
+All Other $1,469,767 $1,469,767 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,554,814 $1,551,312 
+ 
+MULTICULTURAL SERVICES Z034 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $92,864 $99,131 
+All Other $10,993 $10,993 
+ 
+  
+GENERAL FUND TOTAL $103,857 $110,124 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $85,047 $81,545 
+All Other $1,469,767 $1,469,767 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,554,814 $1,551,312 
+ 
+Nursing Facilities 0148 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $69,509,265 $69,509,265 
+ 
+  
+GENERAL FUND TOTAL $69,509,265 $69,509,265 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $276,068,439 $276,068,439 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$276,068,439 $276,068,439 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $30,162,997 $30,162,997 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$30,162,997 $30,162,997 
+ 
+Nursing Facilities 0148 
+Initiative: Adjusts funding for Medicaid services as the 
+result of a decrease of the Federal Medical Assistance 
+Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $4,600,374 $4,984,343 
+ 
+  
+GENERAL FUND TOTAL $4,600,374 $4,984,343 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($4,600,374) ($4,984,343) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($4,600,374) ($4,984,343) 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 740
+Nursing Facilities 0148 
+Initiative: Adjusts funding in the various MaineCare 
+accounts to reflect modifications to projections of 
+MaineCare-dedicated tax re venues to comport with 
+Revenue Forecasting Committee reprojections. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($2,240,543) ($2,240,543) 
+ 
+  
+GENERAL FUND TOTAL ($2,240,543) ($2,240,543) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,240,543 $2,240,543 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,240,543 $2,240,543 
+ 
+Nursing Facilities 0148 
+Initiative: Reduces funding to reflect appropriate Fed-
+eral Expenditures Fund baseline allocations in the 
+Medical Care - Payments to Providers and Nursing 
+Facilities programs. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($76,000,000) ($77,000,000) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($76,000,000) ($77,000,000) 
+ 
+NURSING FACILITIES 0148 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $71,869,096 $72,253,065 
+ 
+  
+GENERAL FUND TOTAL $71,869,096 $72,253,065 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $195,468,065 $194,084,096 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$195,468,065 $194,084,096 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $32,403,540 $32,403,540 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$32,403,540 $32,403,540 
+ 
+Office of Elder Services Adult Protective Services 
+Z040 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+69.000 69.000 
+Personal Services $5,145,078 $5,317,414 
+All Other $944,930 $944,930 
+ 
+  
+GENERAL FUND TOTAL $6,090,008 $6,262,344 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $126,528 $126,528 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$126,528 $126,528 
+ 
+Office of Elder Services Adult Protective Services 
+Z040 
+Initiative: Transfers one Intensive Case Manager posi-
+tion from the Mental Health Services - Community 
+program to the Office of El der Services Adult Protec-
+tive Services program and reorganizes the position to a 
+Human Services Caseworker position.  
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $67,349 $71,959 
+ 
+  
+GENERAL FUND TOTAL $67,349 $71,959 
+ 
+OFFICE OF ELDER SERVICES ADULT 
+PROTECTIVE SERVICES Z040 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+70.000 70.000 
+Personal Services $5,212,427 $5,389,373 
+All Other $944,930 $944,930 
+ 
+  
+GENERAL FUND TOTAL $6,157,357 $6,334,303 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 741
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $126,528 $126,528 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$126,528 $126,528 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $737,752 $758,171 
+All Other $2,554,555 $2,554,555 
+ 
+  
+GENERAL FUND TOTAL $3,292,307 $3,312,726 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.500 6.500 
+Personal Services $554,408 $575,168 
+All Other $9,114,424 $9,114,424 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$9,668,832 $9,689,592 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $204,000 $204,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$204,000 $204,000 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $415,000 $415,000 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$415,000 $415,000 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: Transfers one Office Specialist I position 
+from the Federal Expenditures Fund to the General 
+Fund within the Office of Elder Services Central Of-
+fice program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $60,674 $62,138 
+All Other $3,644 $3,644 
+ 
+  
+GENERAL FUND TOTAL $64,318 $65,782 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($60,674) ($62,138) 
+All Other ($1,904) ($1,904) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($62,578) ($64,042) 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: Transfers one Office Associate II position 
+from the General Fund to the Federal Expenditures 
+Fund within the Office of Elder Services Central Of-
+fice program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($58,037) ($59,463) 
+All Other ($1,904) ($1,904) 
+ 
+  
+GENERAL FUND TOTAL ($59,941) ($61,367) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $58,037 $59,463 
+All Other $4,315 $4,330 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$62,352 $63,793 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: Continues one limited-period Social Ser-
+vices Program Specialist II position that was originally 
+established by Public Law 2009, chapter 571 until 
+June 15, 2013. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $78,440 $83,751 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 742
+All Other $858 $905 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$79,298 $84,656 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: Transfers one limited-period Public Services 
+Coordinator II position from the Office of Manage-
+ment and Budget program, funded 80% Federal Ex-
+penditures Fund in the Office of Management and 
+Budget program and 20% Federal Expenditures Fund 
+in the Office of Elder Services Central Office pro-
+gram, to the Office of Elde r Services Central Office 
+program, Federal Expenditures Fund, and continues 
+the position through June 15, 2013. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $99,002 $106,382 
+All Other $1,070 $1,150 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$100,072 $107,532 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: Reallocates 25% of the cost of one Man-
+agement Analyst II position and related All Other from 
+the Office of Elder Services Central Office program, 
+Federal Expenditures Fund to 12.5% in the Bureau of 
+Medical Services program, Federal Expenditures Fund 
+and 12.5% in the Office of Elder Services program, 
+General Fund.  The additional General Fund Personal 
+Services costs are offset by a reduction in the All 
+Other line category. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $9,056 $9,650 
+All Other ($9,056) ($9,650) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($18,107) ($19,297) 
+All Other ($476) ($476) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($18,583) ($19,773) 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: Reallocates 20% of the costs of one Social 
+Services Program Manager position and one Social 
+Services Program Specialist II position and related All 
+Other from the Federal Expenditures Fund to the Gen-
+eral Fund within the Office of Elder Services Central 
+Office program. The additional General Fund Personal 
+Services costs are offset by a reduction in the All 
+Other line category.  
+GENERAL FUND 2011-12 2012-13 
+Personal Services $35,078 $36,246 
+All Other ($35,078) ($36,246) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($35,078) ($36,246) 
+All Other ($4,620) ($4,620) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($39,698) ($40,866) 
+ 
+OFFICE OF ELDER SERVICES CENTRAL 
+OFFICE 0140 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $784,523 $806,742 
+All Other $2,512,161 $2,510,399 
+ 
+  
+GENERAL FUND TOTAL $3,296,684 $3,317,141 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.500 6.500 
+Personal Services $676,028 $707,083 
+All Other $9,113,667 $9,113,809 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$9,789,695 $9,820,892 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $204,000 $204,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$204,000 $204,000 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 743
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $415,000 $415,000 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$415,000 $415,000 
+ 
+Office of Integrated Access and Support - Central 
+Office Z020 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.000 21.000 
+Personal Services $1,575,552 $1,637,119 
+All Other $1,708,460 $1,708,460 
+ 
+  
+GENERAL FUND TOTAL $3,284,012 $3,345,579 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $151,217 $149,139 
+All Other $378,986 $378,986 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$530,203 $528,125 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+49.500 49.500 
+Personal Services $3,113,789 $3,226,636 
+All Other $7,832,464 $7,832,464 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,946,253 $11,059,100 
+ 
+Office of Integrated Access and Support - Central 
+Office Z020 
+Initiative: Reallocates funding for 70 positions to 50% 
+General Fund and 50% Other Special Revenue Funds 
+based on the cost allocation plan.  Position detail is on 
+file with the Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $745,965 $770,052 
+All Other $2,994,291 $2,994,291 
+ 
+  
+GENERAL FUND TOTAL $3,740,256 $3,764,343 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($745,965) ($770,052) 
+All Other ($19,032) ($19,032) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($764,997) ($789,084) 
+ 
+Office of Integrated Access and Support - Central 
+Office Z020 
+Initiative: Transfers one Community Services Man-
+ager position and one Office Assistant II position from 
+the General Fund in the OMB Division of Regional 
+Business Operations program to 50% General Fund 
+and 50% Other Special Revenue Funds in the Office 
+of Integrated Access and Support - Central Office pro-
+gram. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $83,078 $85,039 
+All Other $4,446 $4,446 
+ 
+  
+GENERAL FUND TOTAL $87,524 $89,485 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $83,070 $85,032 
+All Other $1,904 $1,904 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$84,974 $86,936 
+ 
+Office of Integrated Access and Support - Central 
+Office Z020 
+Initiative: Transfers one Office Assistant II position 
+from Other Special Revenue Funds in the Office of 
+Integrated Access and Support - Central Office pro-
+gram to 34% General Fund and 66% Federal Expendi-
+tures Fund in the Child Support program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($46,195) ($49,369) 
+All Other ($1,903) ($1,903) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($48,098) ($51,272) 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 744
+OFFICE OF INTEGRATED ACCESS AND 
+SUPPORT - CENTRAL OFFICE Z020 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+23.000 23.000 
+Personal Services $2,404,595 $2,492,210 
+All Other $4,707,197 $4,707,197 
+ 
+  
+GENERAL FUND TOTAL $7,111,792 $7,199,407 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $151,217 $149,139 
+All Other $378,986 $378,986 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$530,203 $528,125 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+48.500 48.500 
+Personal Services $2,404,699 $2,492,247 
+All Other $7,813,433 $7,813,433 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,218,132 $10,305,680 
+ 
+Office of Management and Budget 0142 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+61.000 61.000 
+Personal Services $5,007,263 $5,166,719 
+All Other $10,626,475 $10,626,475 
+ 
+  
+GENERAL FUND TOTAL $15,633,738 $15,793,194 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $20,844 $0 
+All Other $2,625,204 $2,625,204 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,646,048 $2,625,204 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+32.000 32.000 
+Personal Services $2,666,940 $2,759,468 
+All Other $7,366,478 $7,366,478 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,033,418 $10,125,946 
+ 
+Office of Management and Budget 0142 
+Initiative: Reallocates position funding based on the 
+cost allocation plan.  Position detail is on file with the 
+Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $341,125 $356,869 
+All Other ($2,822,872) ($2,840,178) 
+ 
+  
+GENERAL FUND TOTAL ($2,481,747) ($2,483,309) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($341,125) ($356,869) 
+All Other ($7,612) ($7,612) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($348,737) ($364,481) 
+ 
+Office of Management and Budget 0142 
+Initiative: Transfers 2 Public Service Coordinator I 
+positions and one Public Service Manager II position 
+from the Federal Expenditures Fund in the Bureau of 
+Medical Services program to the Office of Manage-
+ment and Budget program and reallocates 50% of the 
+cost from the Federal Expenditures Fund in the Bureau 
+of Medical Services progra m to Other Special Reve-
+nue Funds in the Office of Management and Budget 
+program; reallocates 50% of  the cost of one Manage-
+ment Analyst II position from the General Fund to 
+Other Special Revenue Funds in the Office of Man-
+agement and Budget program; and transfers one Public 
+Service Manager I position from the General Fund to 
+Other Special Revenue Funds in the Office of Man-
+agement and Budget progra m and reallocates 50% of 
+the cost from the Federal Expenditures Fund in the 
+Bureau of Medical Services program to Other Special 
+Revenue Funds in the Office of Management and 
+Budget program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 745
+Personal Services ($41,161) ($42,253) 
+All Other ($2,011) ($2,011) 
+ 
+  
+GENERAL FUND TOTAL ($43,172) ($44,264) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $229,924 $237,399 
+All Other $15,522 $15,722 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$245,446 $253,121 
+ 
+Office of Management and Budget 0142 
+Initiative: Reallocates the portion of the cost of 2 Of-
+fice Associate II positions, one Office Associate II 
+Manager position, one Mental Health Worker III posi-
+tion, one Public Service Manager III position, one 
+Social Services Program Specialist I position, 3 Social 
+Services Program Specialist II positions and one So-
+cial Services Program Manager position currently 
+budgeted in the Bureau of Medical Services program, 
+Federal Expenditures Fund to Other Special Revenue 
+Funds in the Office of Management and Budget pro-
+gram based on the cost allocation plan.  The final allo-
+cation for these positions is 60% General Fund and 
+40% Other Special Revenue Funds.  Position detail is 
+on file in the Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($77,453) ($79,520) 
+All Other ($3,820) ($3,820) 
+ 
+  
+GENERAL FUND TOTAL ($81,273) ($83,340) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $316,835 $327,257 
+All Other $21,238 $21,495 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$338,073 $348,752 
+ 
+Office of Management and Budget 0142 
+Initiative: Transfers one Management Analyst II posi-
+tion from the General Fund and 3 Public Service Co-
+ordinator I positions from Other Special Revenue 
+Funds within the Division of Purchased Services pro-
+gram to the General Fund in the Office of Manage-
+ment and Budget program and reallocates 40% of the 
+cost to Other Special Revenue Funds based on the cost 
+allocation plan. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $218,127 $225,354 
+All Other $9,652 $9,652 
+ 
+  
+GENERAL FUND TOTAL $227,779 $235,006 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $145,420 $150,237 
+All Other $3,045 $3,045 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$148,465 $153,282 
+ 
+Office of Management and Budget 0142 
+Initiative: Reallocates the cost of one Assistant Direc-
+tor Division Medicaid/Medicare Services position, 2 
+Auditor II positions, 4 Comprehensive Health Planner 
+I positions, 2 Comprehensive Health Planner II posi-
+tions, one Medicaid Surveillance and Utilization Su-
+pervisor position, one Management Analyst II position 
+and 2 Planning and Resear ch Associate I positions 
+from the Office of Management and Budget, General 
+Fund and Bureau of Medical Services, Federal Expen-
+ditures Fund accounts to the Office of Management 
+and Budget, General Fund and Office of Management 
+and Budget, Other Special Revenue Funds accounts. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($27,360) ($29,130) 
+All Other ($2,011) ($2,011) 
+ 
+  
+GENERAL FUND TOTAL ($29,371) ($31,141) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $500,689 $521,830 
+All Other $25,277 $25,843 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$525,966 $547,673 
+ 
+Office of Management and Budget 0142 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 746
+Initiative: Transfers one Social Services Manager I 
+position and one Integrated Systems Manager position 
+from the Office of Management and Budget program 
+to the Mental Health Services - Community program 
+within the General Fund. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(2.000) (2.000) 
+Personal Services ($206,004) ($210,662) 
+ 
+  
+GENERAL FUND TOTAL ($206,004) ($210,662) 
+ 
+Office of Management and Budget 0142 
+Initiative: Transfers one Public Service Manager II 
+position from the General Fund in the Mental Health 
+Services - Community program to 60% General Fund 
+and 40% Other Special Revenue Funds in the Office 
+of Management and Budget program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $51,220 $52,023 
+All Other $2,413 $2,413 
+ 
+  
+GENERAL FUND TOTAL $53,633 $54,436 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $34,148 $34,683 
+All Other $762 $762 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$34,910 $35,445 
+ 
+Office of Management and Budget 0142 
+Initiative: Reduces funding to bring allocations into 
+line with projected available resources. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($2,252,363) ($2,252,363) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($2,252,363) ($2,252,363) 
+ 
+Office of Management and Budget 0142 
+Initiative: Transfers one Psychiatric Social Worker II 
+position, one Secretary position, one Public Service 
+Coordinator II position and one Public Service Man-
+ager III position from the Office of Management and 
+Budget program to the Forensic Services program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(4.000) (4.000) 
+Personal Services ($402,729) ($411,374) 
+All Other ($16,086) ($16,086) 
+ 
+  
+GENERAL FUND TOTAL ($418,815) ($427,460) 
+ 
+Office of Management and Budget 0142 
+Initiative: Reduces funding in the Office of Manage-
+ment and Budget program and provides funding in the 
+Mental Health Services - Community program to 
+properly account for the Olmstead Grant. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($512) ($512) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($512) ($512) 
+ 
+Office of Management and Budget 0142 
+Initiative: Transfers one limited-period Public Services 
+Coordinator II position from the Office of Manage-
+ment and Budget program, funded 80% Federal Ex-
+penditures Fund in the Office of Management and 
+Budget program and 20% Federal Expenditures Fund 
+in the Office of Elder Services Central Office pro-
+gram, to the Office of Elde r Services Central Office 
+program, Federal Expenditures Fund, and continues 
+the position through June 15, 2013. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($20,844) $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($20,844) $0 
+ 
+Office of Management and Budget 0142 
+Initiative: Establishes a part-time limited-period Medi-
+cal Director position. The position is funded for 20 
+hours per week through September 30, 2012 and for 
+16 hours per week from October 1, 2012 through June 
+15, 2013 and its cost is allocated among several pro-
+grams within the department. General Fund position 
+costs are offset through a reduction in the All Other 
+line category. Additional position detail is on file in 
+the Bureau of the Budget. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 747
+Personal Services $14,950 $18,247 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$14,950 $18,247 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $19,936 $5,068 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$19,936 $5,068 
+ 
+OFFICE OF MANAGEMENT AND BUDGET 
+0142 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+58.000 58.000 
+Personal Services $4,863,028 $5,028,026 
+All Other $7,791,740 $7,774,434 
+ 
+  
+GENERAL FUND TOTAL $12,654,768 $12,802,460 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $14,950 $18,247 
+All Other $372,841 $372,841 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$387,791 $391,088 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+44.000 44.000 
+Personal Services $3,572,767 $3,679,073 
+All Other $7,424,198 $7,425,221 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,996,965 $11,104,294 
+ 
+OMB Division of Regional Business Operations 
+0196 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+109.500 109.500 
+Personal Services $5,629,785 $5,909,826 
+All Other $7,451,437 $7,451,437 
+ 
+  
+GENERAL FUND TOTAL $13,081,222 $13,361,263 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+98.500 98.500 
+Personal Services $5,393,703 $5,653,909 
+All Other $4,448,304 $4,448,640 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$9,842,007 $10,102,549 
+ 
+OMB Division of Regional Business Operations 
+0196 
+Initiative: Reallocates funding for all positions in the 
+program to 55% General Fund and 45% Other Special 
+Revenue Funds based on the cost allocation plan.  Po-
+sition detail is on file with the Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $507,828 $530,540 
+All Other ($624,006) ($639,616) 
+ 
+  
+GENERAL FUND TOTAL ($116,178) ($109,076) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($507,828) ($530,540) 
+All Other ($13,323) ($13,323) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($521,151) ($543,863) 
+ 
+OMB Division of Regional Business Operations 
+0196 
+Initiative: Transfers one Community Services Man-
+ager position and one Office Assistant II position from 
+the General Fund in the OMB Division of Regional 
+Business Operations program to 50% General Fund 
+and 50% Other Special Revenue Funds in the Office 
+of Integrated Access and Support - Central Office pro-
+gram. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(2.000) (2.000) 
+Personal Services ($166,148) ($170,071) 
+All Other ($8,043) ($8,043) 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 748
+ 
+  
+GENERAL FUND TOTAL ($174,191) ($178,114) 
+ 
+OMB Division of Regional Business Operations 
+0196 
+Initiative: Transfers 4 Social Services Program Spe-
+cialist I positions and one Office Associate II position 
+from the FHM - Service Center program to the Divi-
+sion of Licensing and Regulatory Services program, 
+funded 35% General Fund and 65% Other Special 
+Revenue Funds. The additional General Fund costs are 
+offset by the elimination of one Office Associate II 
+position in the Mental Health Services - Community 
+program, one Office Assistant II position in the OMB 
+Division of Regional Operations program and one 
+Social Services Program Specialist I position in the 
+Division of Licensing and Regulatory Services pro-
+gram, as well as the reallocation of costs of 2 Health 
+Care Financial Analyst positions from 50% General 
+Fund and 50% Other Special Revenue Funds to 35% 
+General Fund and 65% Other Special Revenue Funds 
+in the Division of Licensing and Regulatory Services 
+program. Additional position detail is available in the 
+Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($23,009) ($24,567) 
+ 
+  
+GENERAL FUND TOTAL ($23,009) ($24,567) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($18,826) ($20,101) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($18,826) ($20,101) 
+ 
+OMB DIVISION OF REGIONAL BUSINESS 
+OPERATIONS 0196 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+106.500 106.500 
+Personal Services $5,948,456 $6,245,728 
+All Other $6,819,388 $6,803,778 
+ 
+  
+GENERAL FUND TOTAL $12,767,844 $13,049,506 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+98.500 98.500 
+Personal Services $4,867,049 $5,103,268 
+All Other $4,434,981 $4,435,317 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$9,302,030 $9,538,585 
+ 
+Plumbing - Control Over 0205 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $429,101 $446,040 
+All Other $825,504 $825,504 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,254,605 $1,271,544 
+ 
+Plumbing - Control Over 0205 
+Initiative: Transfers one Environmental Specialist III 
+position and related All Other from the Plumbing - 
+Control Over program to the Health - Bureau of pro-
+gram. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($69,856) ($74,492) 
+All Other ($1,904) ($1,904) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($71,760) ($76,396) 
+ 
+PLUMBING - CONTROL OVER 0205 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $359,245 $371,548 
+All Other $823,600 $823,600 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,182,845 $1,195,148 
+ 
+Prescription Drug Academic Detailing Z055 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 749
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Prescription Drug Academic Detailing Z055 
+Initiative: Provides  funding to reflect the amount of 
+anticipated annual revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $105,753 $105,753 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$105,753 $105,753 
+ 
+PRESCRIPTION DRUG ACADEMIC 
+DETAILING Z055 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $106,253 $106,253 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$106,253 $106,253 
+ 
+Purchased Social Services 0228 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $144,837 $147,500 
+All Other $6,225,659 $6,225,659 
+ 
+  
+GENERAL FUND TOTAL $6,370,496 $6,373,159 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $4,382,844 $4,382,844 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,382,844 $4,382,844 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $289,943 $289,943 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$289,943 $289,943 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $62,196 $63,244 
+All Other $11,413,772 $11,413,772 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$11,475,968 $11,477,016 
+ 
+Purchased Social Services 0228 
+Initiative: Transfers 26 full-time and 2 part-time posi-
+tions and related All Other between various accounts 
+within programs administered  by the Bureau of Child 
+and Family Services to place them in the proper func-
+tional location. Position detail is on file in the Bureau 
+of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $138,434 $146,961 
+All Other $7,287 $7,287 
+ 
+  
+GENERAL FUND TOTAL $145,721 $154,248 
+ 
+Purchased Social Services 0228 
+Initiative: Establishes a part-time limited-period Medi-
+cal Director position. The position is funded for 20 
+hours per week through September 30, 2012 and for 
+16 hours per week from October 1, 2012 through June 
+15, 2013 and its cost is allocated among several pro-
+grams within the department. General Fund position 
+costs are offset through a reduction in the All Other 
+line category. Additional position detail is on file in 
+the Bureau of the Budget. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $32,393 $39,007 
+All Other ($32,393) ($39,007) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Purchased Social Services 0228 
+Initiative: Reduces funding from available funds. 
+GENERAL FUND 2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 750
+All Other ($1,000,000) ($1,000,000) 
+ 
+  
+GENERAL FUND TOTAL ($1,000,000) ($1,000,000) 
+ 
+Purchased Social Services 0228 
+Initiative: Appropriates funds in compliance with the 
+federally approved Child Care Development Fund 
+state plan, for the home visiting program pursuant to 
+the Maine Revised Statutes, Title 22, section 262, that 
+has demonstrated experience meeting state-established 
+home visiting standards of practice. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,000,000 $1,000,000 
+ 
+  
+GENERAL FUND TOTAL $1,000,000 $1,000,000 
+ 
+PURCHASED SOCIAL SERVICES 0228 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $315,664 $333,468 
+All Other $6,200,553 $6,193,939 
+ 
+  
+GENERAL FUND TOTAL $6,516,217 $6,527,407 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $4,382,844 $4,382,844 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,382,844 $4,382,844 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $289,943 $289,943 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$289,943 $289,943 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $62,196 $63,244 
+All Other $11,413,772 $11,413,772 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$11,475,968 $11,477,016 
+ 
+Rape Crisis Control 0488 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $32,720 $32,720 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$32,720 $32,720 
+ 
+RAPE CRISIS CONTROL 0488 
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $32,720 $32,720 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$32,720 $32,720 
+ 
+Risk Reduction 0489 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $208,327 $214,814 
+All Other $180,240 $180,240 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$388,567 $395,054 
+ 
+Risk Reduction 0489 
+Initiative: Reallocates 25% of the cost of one Compre-
+hensive Health Planner II position from the Risk Re-
+duction program, Federal Block Grant Fund to the 
+Health - Bureau of program, Federal Block Grant 
+Fund. 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+Personal Services ($20,445) ($21,039) 
+All Other ($547) ($563) 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+($20,992) ($21,602) 
+ 
+RISK REDUCTION 0489 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 751
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $187,882 $193,775 
+All Other $179,693 $179,677 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$367,575 $373,452 
+ 
+Sexually Transmitted Diseases 0496 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $27,763 $27,763 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$27,763 $27,763 
+ 
+SEXUALLY TRANSMITTED DISEASES 0496 
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $27,763 $27,763 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$27,763 $27,763 
+ 
+Special Children's Services 0204 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $939,153 $975,331 
+All Other $129,403 $129,403 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$1,068,556 $1,104,734 
+ 
+SPECIAL CHILDREN'S SERVICES 0204 
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $939,153 $975,331 
+All Other $129,403 $129,403 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$1,068,556 $1,104,734 
+ 
+State Supplement to Federal Supplemental Secu-
+rity Income 0131 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,945,632 $6,945,632 
+ 
+  
+GENERAL FUND TOTAL $6,945,632 $6,945,632 
+ 
+State Supplement to Federal Supplemental Secu-
+rity Income 0131 
+Initiative: Reduces funding no longer required to meet 
+expenditure requirements of the 2012-2013 biennium. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($700,000) ($480,000) 
+ 
+  
+GENERAL FUND TOTAL ($700,000) ($480,000) 
+ 
+STATE SUPPLEMENT TO FEDERAL 
+SUPPLEMENTAL SECURITY INCOME 0131 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,245,632 $6,465,632 
+ 
+  
+GENERAL FUND TOTAL $6,245,632 $6,465,632 
+ 
+State-funded Foster Care/Adoption Assistance 0139 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+24.000 24.000 
+Personal Services $1,882,594 $1,947,133 
+All Other $35,738,926 $35,738,926 
+ 
+  
+GENERAL FUND TOTAL $37,621,520 $37,686,059 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $745,998 $771,097 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 752
+All Other $2,109,748 $2,109,748 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,855,746 $2,880,845 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,636,131 $1,636,131 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,636,131 $1,636,131 
+ 
+State-funded Foster Care/Adoption Assistance 0139 
+Initiative: Transfers funding from the IV-E Foster 
+Care/Adoption Assistance program to the State-funded 
+Foster Care/Adoption Assistance program to properly 
+reflect anticipated earned revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,500,000 $4,500,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,500,000 $4,500,000 
+ 
+State-funded Foster Care/Adoption Assistance 0139 
+Initiative: Transfers 5 Human Services Caseworker 
+positions, one Human Services Caseworker Supervisor 
+position, 3 Social Services Program Specialist II posi-
+tions and one Secretary Supervisor position from the 
+State-funded Foster Care /Adoption Assistance pro-
+gram to other programs within the Bureau of Child 
+and Family Services based upon changes in federal 
+regulations.  Position detail is on file in the Bureau of 
+the Budget. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(10.000) (10.000) 
+Personal Services ($745,758) ($770,841) 
+All Other ($18,078) ($18,078) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($763,836) ($788,919) 
+ 
+State-funded Foster Care/Adoption Assistance 0139 
+Initiative: Adjusts funding for Medicaid services as the 
+result of a decrease of the Federal Medical Assistance 
+Percentage. 
+GENERAL FUND 2011-12 2012-13 
+All Other $55,731 $60,382 
+ 
+  
+GENERAL FUND TOTAL $55,731 $60,382 
+ 
+STATE-FUNDED FOSTER CARE/ADOPTION 
+ASSISTANCE 0139 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+24.000 24.000 
+Personal Services $1,882,594 $1,947,133 
+All Other $35,794,657 $35,799,308 
+ 
+  
+GENERAL FUND TOTAL $37,677,251 $37,746,441 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $240 $256 
+All Other $2,091,670 $2,091,670 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,091,910 $2,091,926 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,136,131 $6,136,131 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,136,131 $6,136,131 
+ 
+Temporary Assistance for Needy Families 0138 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $25,144,078 $25,144,078 
+ 
+  
+GENERAL FUND TOTAL $25,144,078 $25,144,078 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $124,458,311 $124,458,311 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$124,458,311 $124,458,311 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 753
+All Other $52,303,361 $52,303,361 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$52,303,361 $52,303,361 
+ 
+Temporary Assistance for Needy Families 0138 
+Initiative: Reduces funding by freezing enrollment for 
+legal noncitizens for state-funded Temporary Assis-
+tance for Needy Families except for aged and disabled 
+persons, victims of domestic violence and department-
+defined hardship cases. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($100,000) ($100,000) 
+ 
+  
+GENERAL FUND TOTAL ($100,000) ($100,000) 
+ 
+Temporary Assistance for Needy Families 0138 
+Initiative: Reduces funding for Temporary Assistance 
+for Needy Families assistance by requiring convicted 
+felons to submit to drug testing with a positive test 
+resulting in the loss of benefits. Individuals participat-
+ing in authorized drug treatment will remain eligible. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($50,000) ($50,000) 
+ 
+  
+GENERAL FUND TOTAL ($50,000) ($50,000) 
+ 
+Temporary Assistance for Needy Families 0138 
+Initiative: Reduces funding by requiring Temporary 
+Assistance for Needy Families  recipients to comply 
+with family contracts as a condition of eligibility.  A 
+full family case closure will result upon the second 
+infraction. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,250,000) ($2,000,000) 
+ 
+  
+GENERAL FUND TOTAL ($1,250,000) ($2,000,000) 
+ 
+Temporary Assistance for Needy Families 0138 
+Initiative: Reduces funding by implementing a 
+60-month lifetime limit for r ecipients of assistance 
+under the Temporary Assistance for Needy Families 
+program with the department authorized to approve 
+hardship cases past 60 months. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($1,250,000) ($500,000) 
+ 
+  
+GENERAL FUND TOTAL ($1,250,000) ($500,000) 
+ 
+TEMPORARY ASSISTANCE FOR NEEDY 
+FAMILIES 0138 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $22,494,078 $22,494,078 
+ 
+  
+GENERAL FUND TOTAL $22,494,078 $22,494,078 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $124,458,311 $124,458,311 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$124,458,311 $124,458,311 
+ 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+All Other $52,303,361 $52,303,361 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$52,303,361 $52,303,361 
+ 
+Tuberculosis Control Program 0497 
+Initiative: BASELINE BUDGET 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $144,641 $151,513 
+All Other $44,159 $44,159 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$188,800 $195,672 
+ 
+TUBERCULOSIS CONTROL PROGRAM 0497 
+PROGRAM SUMMARY 
+FEDERAL BLOCK 
+GRANT FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $144,641 $151,513 
+All Other $44,159 $44,159 
+ 
+  
+FEDERAL BLOCK GRANT 
+FUND TOTAL 
+$188,800 $195,672 
+ 
+Universal Childhood Immunization Program Z121 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 754
+Initiative: BASELINE BUDGET 
+PRIVATE TRUST FUNDS 2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+PRIVATE TRUST FUNDS 
+TOTAL 
+$500 $500 
+ 
+Universal Childhood Immunization Program Z121 
+Initiative: Deallocates funds to correct the allocation to 
+an Other Special Revenue Funds allocation from 
+which expenditures of the Childhood Immunization 
+Trust Fund will be expended. 
+PRIVATE TRUST FUNDS 2011-12 2012-13 
+All Other ($500) ($500) 
+ 
+  
+PRIVATE TRUST FUNDS 
+TOTAL 
+($500) ($500) 
+ 
+Universal Childhood Immunization Program Z121 
+Initiative: Provides an allocation to authorize expendi-
+tures from the Childhood Immunization Trust Fund 
+that are authorized by the Maine Vaccine Board. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+UNIVERSAL CHILDHOOD IMMUNIZATION 
+PROGRAM Z121 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+PRIVATE TRUST FUNDS 2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+PRIVATE TRUST FUNDS 
+TOTAL 
+$0 $0 
+ 
+HEALTH AND HUMAN 
+SERVICES, 
+DEPARTMENT OF 
+(FORMERLY DHS) 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $729,464,608 $690,902,093 
+FEDERAL 
+EXPENDITURES 
+FUND 
+$1,735,083,221 $1,765,060,477 
+FUND FOR A 
+HEALTHY MAINE 
+$45,424,744 $45,487,368 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$392,372,467 $398,742,848 
+FEDERAL BLOCK 
+GRANT FUND 
+$146,211,972 $146,532,539 
+FEDERAL 
+EXPENDITURES 
+FUND ARRA 
+$1,974,438 $1,479,438 
+PRIVATE TRUST 
+FUNDS 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$3,050,531,450 $3,048,204,763 
+ 
+Sec. A-34.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HEALTH DATA ORGANIZATION, MAINE  
+Maine Health Data Organization 0848 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $521,750 $537,060 
+All Other $1,631,359 $1,631,359 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,153,109 $2,168,419 
+ 
+Maine Health Data Organization 0848 
+Initiative: Provides funding for the receipt of federal 
+funds from the United States Department of Health 
+and Human Services through the federal Patient Pro-
+tection and Affordable Care Act Grant provided to the 
+insurance regulation federal grants program in the  
+Department of Professional and Financial Regulation. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 755
+All Other $50,000 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$50,000 $0 
+ 
+MAINE HEALTH DATA ORGANIZATION 0848 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $50,000 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$50,000 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $521,750 $537,060 
+All Other $1,631,359 $1,631,359 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,153,109 $2,168,419 
+ 
+HEALTH DATA 
+ORGANIZATION, MAINE  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+FEDERAL 
+EXPENDITURES FUND 
+$50,000 $0 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$2,153,109 $2,168,419 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$2,203,109 $2,168,419 
+ 
+Sec. A-35.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HISTORIC PRESERVATION COMMISSION, 
+MAINE  
+Historic Commercial Rehabilitation Fund Z067 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+HISTORIC COMMERCIAL REHABILITATION 
+FUND Z067 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Historic Preservation Commission 0036 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $287,869 $296,275 
+All Other $13,879 $13,879 
+ 
+  
+GENERAL FUND TOTAL $301,748 $310,154 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $422,272 $433,141 
+All Other $349,595 $349,595 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$771,867 $782,736 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+POSITIONS - FTE 
+COUNT 
+4.731 4.731 
+Personal Services $468,709 $486,782 
+All Other $123,620 $123,620 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$592,329 $610,402 
+ 
+Historic Preservation Commission 0036 
+Initiative: Reduces funding to bring allocations in line 
+with anticipated dedicated revenues. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 756
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($8,986) ($8,986) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($8,986) ($8,986) 
+ 
+HISTORIC PRESERVATION COMMISSION 
+0036 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $287,869 $296,275 
+All Other $13,879 $13,879 
+ 
+  
+GENERAL FUND TOTAL $301,748 $310,154 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $422,272 $433,141 
+All Other $340,609 $340,609 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$762,881 $773,750 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+POSITIONS - FTE 
+COUNT 
+4.731 4.731 
+Personal Services $468,709 $486,782 
+All Other $123,620 $123,620 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$592,329 $610,402 
+ 
+Historic Preservation Revolving Fund Z109 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+HISTORIC PRESERVATION REVOLVING 
+FUND Z109 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+HISTORIC 
+PRESERVATION 
+COMMISSION, MAINE  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $301,748 $310,154 
+FEDERAL 
+EXPENDITURES FUND 
+$762,881 $773,750 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$593,329 $611,402 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,657,958 $1,695,306 
+ 
+Sec. A-36.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HISTORICAL SOCIETY, MAINE  
+Historical Society 0037 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $46,544 $46,544 
+ 
+  
+GENERAL FUND TOTAL $46,544 $46,544 
+ 
+HISTORICAL SOCIETY 0037 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $46,544 $46,544 
+ 
+  
+GENERAL FUND TOTAL $46,544 $46,544 
+ 
+Sec. A-37.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HOSPICE COUNCIL, MAINE  
+Maine Hospice Council 0663 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 757
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $65,884 $65,884 
+ 
+  
+GENERAL FUND TOTAL $65,884 $65,884 
+ 
+MAINE HOSPICE COUNCIL 0663 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $65,884 $65,884 
+ 
+  
+GENERAL FUND TOTAL $65,884 $65,884 
+ 
+Sec. A-38.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HOUSING AUTHORITY, MAINE STATE 
+Housing Authority - State 0442 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $7,182,365 $7,182,365 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,182,365 $7,182,365 
+ 
+HOUSING AUTHORITY - STATE 0442 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $7,182,365 $7,182,365 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,182,365 $7,182,365 
+ 
+Low-income Home Energy Assistance - MSHA 
+0708 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $545 $545 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$545 $545 
+ 
+LOW-INCOME HOME ENERGY ASSISTANCE - 
+MSHA 0708 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $545 $545 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$545 $545 
+ 
+Maine Energy, Housing and Economic Recovery 
+Program Z124 
+Initiative: Provides funding in accordance with Public 
+Law 2009, chapter 372. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,318,041 $4,316,212 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,318,041 $4,316,212 
+ 
+MAINE ENERGY, HOUSING AND ECONOMIC 
+RECOVERY PROGRAM Z124 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,318,041 $4,316,212 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,318,041 $4,316,212 
+ 
+Shelter Operating Subsidy 0661 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $378,298 $378,298 
+ 
+  
+GENERAL FUND TOTAL $378,298 $378,298 
+ 
+SHELTER OPERATING SUBSIDY 0661 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $378,298 $378,298 
+ 
+  
+GENERAL FUND TOTAL $378,298 $378,298 
+ 
+HOUSING AUTHORITY, 
+MAINE STATE 
+  
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 758
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $378,298 $378,298 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$11,500,951 $11,499,122 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$11,879,249 $11,877,420 
+ 
+Sec. A-39.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HUMAN RIGHTS COMMISSION, MAINE 
+Human Rights Commission - Regulation 0150 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $493,092 $513,219 
+All Other $27,268 $27,268 
+ 
+  
+GENERAL FUND TOTAL $520,360 $540,487 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $333,369 $350,451 
+All Other $95,337 $95,337 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$428,706 $445,788 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,698 $5,698 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,698 $5,698 
+ 
+Human Rights Commission - Regulation 0150 
+Initiative: Provides funding for the approved reorgani-
+zation effective June 2010 of one Public Service Co-
+ordinator II position to a Public Service Coordinator 
+III position, 2 Field Investigator positions to 2 Maine 
+Human Rights Investigator positions and one Chief 
+Field Investigator position to one Maine Human 
+Rights Investigation Supervisor position. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $45,517 $25,697 
+ 
+  
+GENERAL FUND TOTAL $45,517 $25,697 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $7,122 $3,445 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$7,122 $3,445 
+ 
+HUMAN RIGHTS COMMISSION - 
+REGULATION 0150 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $538,609 $538,916 
+All Other $27,268 $27,268 
+ 
+  
+GENERAL FUND TOTAL $565,877 $566,184 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $340,491 $353,896 
+All Other $95,337 $95,337 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$435,828 $449,233 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $5,698 $5,698 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,698 $5,698 
+ 
+HUMAN RIGHTS 
+COMMISSION, MAINE 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $565,877 $566,184 
+FEDERAL 
+EXPENDITURES FUND 
+$435,828 $449,233 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$5,698 $5,698 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 759
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,007,403 $1,021,115 
+ 
+Sec. A-40.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+HUMANITIES COUNCIL, MAINE 
+Humanities Council 0942 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $55,355 $55,355 
+ 
+  
+GENERAL FUND TOTAL $55,355 $55,355 
+ 
+HUMANITIES COUNCIL 0942 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $55,355 $55,355 
+ 
+  
+GENERAL FUND TOTAL $55,355 $55,355 
+ 
+Sec. A-41.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+INDIAN TRIBAL-STATE COMMISSION, 
+MAINE  
+Maine Indian Tribal-state Commission 0554 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $78,000 $78,000 
+ 
+  
+GENERAL FUND TOTAL $78,000 $78,000 
+ 
+Maine Indian Tribal-state Commission 0554 
+Initiative: Provides funding to allow for additional 
+staff support for the commission. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,000 $12,000 
+ 
+  
+GENERAL FUND TOTAL $7,000 $12,000 
+ 
+MAINE INDIAN TRIBAL-STATE 
+COMMISSION 0554 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $85,000 $90,000 
+ 
+  
+GENERAL FUND TOTAL $85,000 $90,000 
+ 
+INDIAN TRIBAL-STATE 
+COMMISSION, MAINE  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $85,000 $90,000 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$85,000 $90,000 
+ 
+Sec. A-42.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+INDIGENT LEGAL SERVICES, MAINE 
+COMMISSION ON 
+Maine Commission on Indigent Legal Services 
+Z112 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $646,564 $681,963 
+All Other $9,358,836 $9,358,836 
+ 
+  
+GENERAL FUND TOTAL $10,005,400 $10,040,799 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $506,497 $506,497 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$506,497 $506,497 
+ 
+Maine Commission on Indigent Legal Services 
+Z112 
+Initiative: Provides funding for representation to indi-
+gent persons who are entitled to counsel. 
+GENERAL FUND 2011-12 2012-13 
+All Other $441,164 $441,164 
+ 
+  
+GENERAL FUND TOTAL $441,164 $441,164 
+ 
+MAINE COMMISSION ON INDIGENT LEGAL 
+SERVICES Z112 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 760
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $646,564 $681,963 
+All Other $9,800,000 $9,800,000 
+ 
+  
+GENERAL FUND TOTAL $10,446,564 $10,481,963 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $506,497 $506,497 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$506,497 $506,497 
+ 
+INDIGENT LEGAL 
+SERVICES, MAINE 
+COMMISSION ON 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $10,446,564 $10,481,963 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$506,497 $506,497 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$10,953,061 $10,988,460 
+ 
+Sec. A-43.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+INLAND FISHERIES AND WILDLIFE, 
+DEPARTMENT OF  
+Administrative Services - Inland Fisheries and 
+Wildlife 0530 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $288,799 $297,748 
+All Other $2,514,255 $2,514,255 
+ 
+  
+GENERAL FUND TOTAL $2,803,054 $2,812,003 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $578,308 $578,308 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$578,308 $578,308 
+ 
+Administrative Services - Inland Fisheries and 
+Wildlife 0530 
+Initiative: Continues one limited-period Public Rela-
+tions Representative position funded 39% Other Spe-
+cial Revenue Funds in the Administrative Services - 
+Inland Fisheries and Wildlife program and 61%  
+General Fund in the Public Information and Education, 
+Division of program through June 9, 2012.  This posi-
+tion was changed to limited-period and the headcount 
+was eliminated in Public Law 2009, chapter 213. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $26,383 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$26,383 $0 
+ 
+ADMINISTRATIVE SERVICES - INLAND 
+FISHERIES AND WILDLIFE 0530 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $288,799 $297,748 
+All Other $2,514,255 $2,514,255 
+ 
+  
+GENERAL FUND TOTAL $2,803,054 $2,812,003 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $26,383 $0 
+All Other $578,308 $578,308 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$604,691 $578,308 
+ 
+ATV Safety and Educational Program 0559 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $95,567 $95,567 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$95,567 $95,567 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 761
+ATV Safety and Educational Program 0559 
+Initiative: Transfers funding for support expenses from 
+the Enforcement Operations  - Inland Fisheries and 
+Wildlife program to the ATV Safety and Educational 
+program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $23,170 $23,170 
+ 
+  
+GENERAL FUND TOTAL $23,170 $23,170 
+ 
+ATV SAFETY AND EDUCATIONAL PROGRAM 
+0559 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $23,170 $23,170 
+ 
+  
+GENERAL FUND TOTAL $23,170 $23,170 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $95,567 $95,567 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$95,567 $95,567 
+ 
+Boating Access Sites 0631 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $43,616 $43,616 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$43,616 $43,616 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $59,767 $61,620 
+All Other $93,233 $93,233 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$153,000 $154,853 
+ 
+Boating Access Sites 0631 
+Initiative: Provides funding to purchase and improve 
+land for boat launch facilities throughout the State. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Capital Expenditures $575,000 $575,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$575,000 $575,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $175,000 $175,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$175,000 $175,000 
+ 
+Boating Access Sites 0631 
+Initiative: Provides funding for improvements and 
+maintenance activities at publicly owned boat launch 
+facilities on inland waters. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,000 $4,000 
+Capital Expenditures $90,000 $90,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$94,000 $94,000 
+ 
+BOATING ACCESS SITES 0631 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $43,616 $43,616 
+Capital Expenditures $575,000 $575,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$618,616 $618,616 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $59,767 $61,620 
+All Other $97,233 $97,233 
+Capital Expenditures $265,000 $265,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$422,000 $423,853 
+ 
+Endangered Nongame Operations 0536 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 762
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $19,655 $20,884 
+All Other $4,731 $4,731 
+ 
+  
+GENERAL FUND TOTAL $24,386 $25,615 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $349,001 $363,139 
+All Other $520,464 $520,464 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$869,465 $883,603 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $258,067 $266,387 
+All Other $132,747 $132,747 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$390,814 $399,134 
+ 
+Endangered Nongame Operations 0536 
+Initiative: Continues one limited-period Biology Spe-
+cialist position through June 9, 2012. This position 
+was previously authorized to continue in Public Law 
+2009, chapter 213. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $32,120 $0 
+ 
+  
+GENERAL FUND TOTAL $32,120 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $32,497 $0 
+All Other $760 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$33,257 $0 
+ 
+ENDANGERED NONGAME OPERATIONS 0536 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $51,775 $20,884 
+All Other $4,731 $4,731 
+ 
+  
+GENERAL FUND TOTAL $56,506 $25,615 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $381,498 $363,139 
+All Other $521,224 $520,464 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$902,722 $883,603 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $258,067 $266,387 
+All Other $132,747 $132,747 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$390,814 $399,134 
+ 
+Enforcement Operations - Inland Fisheries and 
+Wildlife 0537 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+123.000 123.000 
+POSITIONS - FTE 
+COUNT 
+0.500 0.500 
+Personal Services $11,296,109 $11,650,129 
+All Other $1,799,773 $1,799,773 
+ 
+  
+GENERAL FUND TOTAL $13,095,882 $13,449,902 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $529,393 $547,053 
+All Other $418,300 $418,311 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$947,693 $965,364 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 763
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $504,617 $520,555 
+All Other $222,076 $222,077 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$726,693 $742,632 
+ 
+Enforcement Operations - Inland Fisheries and 
+Wildlife 0537 
+Initiative: Provides funding for the same level of dis-
+patch services administered by the Department of Pub-
+lic Safety, Bureau of Consolidated Emergency Com-
+munications. 
+GENERAL FUND 2011-12 2012-13 
+All Other $159,540 $171,552 
+ 
+  
+GENERAL FUND TOTAL $159,540 $171,552 
+ 
+Enforcement Operations - Inland Fisheries and 
+Wildlife 0537 
+Initiative: Transfers funding for support expenses from 
+the Enforcement Operations  - Inland Fisheries and 
+Wildlife program to the ATV Safety and Educational 
+program. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($23,170) ($23,170) 
+ 
+  
+GENERAL FUND TOTAL ($23,170) ($23,170) 
+ 
+Enforcement Operations - Inland Fisheries and 
+Wildlife 0537 
+Initiative: Provides funding in the Enforcement Opera-
+tions - Inland Fisheries and Wildlife program by estab-
+lishing allocation for Operation Stonegarden funded 
+by the United States Department of Homeland Secu-
+rity. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $249,297 $254,368 
+All Other $125,000 $125,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$374,297 $379,368 
+ 
+Enforcement Operations - Inland Fisheries and 
+Wildlife 0537 
+Initiative: Provides funding for applications and data-
+base support services to be provided by the Depart-
+ment of Administrative and Financial Services, Office 
+of Information Technology to the Maine Warden Ser-
+vice. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $39,857 $38,980 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$39,857 $38,980 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $61,636 $61,636 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$61,636 $61,636 
+ 
+Enforcement Operations - Inland Fisheries and 
+Wildlife 0537 
+Initiative: Provides funding for increased vehicle lease 
+costs from Central Fleet Management. 
+GENERAL FUND 2011-12 2012-13 
+All Other $270,476 $329,467 
+ 
+  
+GENERAL FUND TOTAL $270,476 $329,467 
+ 
+ENFORCEMENT OPERATIONS - INLAND 
+FISHERIES AND WILDLIFE 0537 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+123.000 123.000 
+POSITIONS - FTE 
+COUNT 
+0.500 0.500 
+Personal Services $11,296,109 $11,650,129 
+All Other $2,206,619 $2,277,622 
+ 
+  
+GENERAL FUND TOTAL $13,502,728 $13,927,751 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $778,690 $801,421 
+All Other $583,157 $582,291 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,361,847 $1,383,712 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 764
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $504,617 $520,555 
+All Other $283,712 $283,713 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$788,329 $804,268 
+ 
+Fisheries and Hatcheries Operations 0535 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+58.000 58.000 
+POSITIONS - FTE 
+COUNT 
+1.731 1.731 
+Personal Services $2,843,951 $2,950,265 
+All Other $970,885 $970,885 
+ 
+  
+GENERAL FUND TOTAL $3,814,836 $3,921,150 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $1,683,236 $1,745,081 
+All Other $1,048,398 $1,048,398 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,731,634 $2,793,479 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.500 2.500 
+Personal Services $79,764 $82,558 
+All Other $75,997 $75,997 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$155,761 $158,555 
+ 
+FISHERIES AND HATCHERIES OPERATIONS 
+0535 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+58.000 58.000 
+POSITIONS - FTE 
+COUNT 
+1.731 1.731 
+Personal Services $2,843,951 $2,950,265 
+All Other $970,885 $970,885 
+ 
+  
+GENERAL FUND TOTAL $3,814,836 $3,921,150 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $1,683,236 $1,745,081 
+All Other $1,048,398 $1,048,398 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,731,634 $2,793,479 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.500 2.500 
+Personal Services $79,764 $82,558 
+All Other $75,997 $75,997 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$155,761 $158,555 
+ 
+Licensing Services - Inland Fisheries and Wildlife 
+0531 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+18.000 18.000 
+Personal Services $1,098,589 $1,141,967 
+All Other $438,638 $438,638 
+ 
+  
+GENERAL FUND TOTAL $1,537,227 $1,580,605 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $76,328 $76,328 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$76,328 $76,328 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $316,484 $316,484 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$316,484 $316,484 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 765
+Licensing Services - Inland Fisheries and Wildlife 
+0531 
+Initiative: Reduces funding to align allocation with 
+revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($79,104) ($79,104) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($79,104) ($79,104) 
+ 
+LICENSING SERVICES - INLAND FISHERIES 
+AND WILDLIFE 0531 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+18.000 18.000 
+Personal Services $1,098,589 $1,141,967 
+All Other $438,638 $438,638 
+ 
+  
+GENERAL FUND TOTAL $1,537,227 $1,580,605 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $76,328 $76,328 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$76,328 $76,328 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $237,380 $237,380 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$237,380 $237,380 
+ 
+Maine Outdoor Heritage Fund 0829 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,144,926 $1,144,926 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,144,926 $1,144,926 
+ 
+MAINE OUTDOOR HERITAGE FUND 0829 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,144,926 $1,144,926 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,144,926 $1,144,926 
+ 
+Office of the Commissioner - Inland Fisheries and 
+Wildlife 0529 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $442,582 $453,802 
+All Other $145,662 $145,662 
+ 
+  
+GENERAL FUND TOTAL $588,244 $599,464 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $105,351 $105,351 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$105,351 $105,351 
+ 
+OFFICE OF THE COMMISSIONER - INLAND 
+FISHERIES AND WILDLIFE 0529 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $442,582 $453,802 
+All Other $145,662 $145,662 
+ 
+  
+GENERAL FUND TOTAL $588,244 $599,464 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $105,351 $105,351 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$105,351 $105,351 
+ 
+Public Information and Education, Division of 0729 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 766
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+POSITIONS - FTE 
+COUNT 
+4.841 4.841 
+Personal Services $613,303 $633,912 
+All Other $274,080 $274,080 
+ 
+  
+GENERAL FUND TOTAL $887,383 $907,992 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $141,944 $144,805 
+All Other $147,843 $147,843 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$289,787 $292,648 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $307,502 $321,386 
+All Other $569,100 $569,100 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$876,602 $890,486 
+ 
+Public Information and Education, Division of 0729 
+Initiative: Continues one limited-period Public Rela-
+tions Representative position funded 39% Other Spe-
+cial Revenue Funds in the Administrative Services - 
+Inland Fisheries and Wildlife program and 61% Gen-
+eral Fund in the Public Information and Education, 
+Division of program through June 9, 2012. This posi-
+tion was changed to limited-period and the headcount 
+was eliminated in Public Law 2009, chapter 213. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $41,397 $0 
+ 
+  
+GENERAL FUND TOTAL $41,397 $0 
+ 
+Public Information and Education, Division of 0729 
+Initiative: Establishes one Public Service Coordinator I 
+position for landowner relations. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+PUBLIC INFORMATION AND EDUCATION, 
+DIVISION OF 0729 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+POSITIONS - FTE 
+COUNT 
+4.841 4.841 
+Personal Services $654,700 $633,912 
+All Other $274,080 $274,080 
+ 
+  
+GENERAL FUND TOTAL $928,780 $907,992 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $141,944 $144,805 
+All Other $147,843 $147,843 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$289,787 $292,648 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $307,502 $321,386 
+All Other $569,100 $569,100 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$876,602 $890,486 
+ 
+Resource Management Servi ces - Inland Fisheries 
+and Wildlife 0534 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $1,289,885 $1,338,680 
+All Other $258,043 $258,043 
+ 
+  
+GENERAL FUND TOTAL $1,547,928 $1,596,723 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 767
+POSITIONS - 
+LEGISLATIVE COUNT 
+37.000 37.000 
+Personal Services $2,456,291 $2,545,015 
+All Other $494,183 $494,183 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,950,474 $3,039,198 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+POSITIONS - FTE 
+COUNT 
+0.991 0.991 
+Personal Services $362,912 $378,865 
+All Other $237,676 $237,676 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$600,588 $616,541 
+ 
+Resource Management Servi ces - Inland Fisheries 
+and Wildlife 0534 
+Initiative: Provides funding for the purchase of land, to 
+construct dams and to construct storage buildings to 
+house equipment used at wildlife management areas. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $95,000 $95,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$95,000 $95,000 
+ 
+Resource Management Servi ces - Inland Fisheries 
+and Wildlife 0534 
+Initiative: Provides funding needed for the department 
+to evaluate and recalibrate its model that estimates 
+Maine's deer population. 
+GENERAL FUND 2011-12 2012-13 
+All Other $21,125 $21,125 
+ 
+  
+GENERAL FUND TOTAL $21,125 $21,125 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $64,125 $64,125 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$64,125 $64,125 
+ 
+Resource Management Servi ces - Inland Fisheries 
+and Wildlife 0534 
+Initiative: Provides funding needed for the department 
+to assess moose populations. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $18,750 
+ 
+  
+GENERAL FUND TOTAL $0 $18,750 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 $56,915 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $56,915 
+ 
+Resource Management Servi ces - Inland Fisheries 
+and Wildlife 0534 
+Initiative: Provides funding needed for the department 
+to evaluate and recalibrate its model that estimates 
+Maine's bear population. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $11,250 
+ 
+  
+GENERAL FUND TOTAL $0 $11,250 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $0 $34,149 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $34,149 
+ 
+Resource Management Servi ces - Inland Fisheries 
+and Wildlife 0534 
+Initiative: Provides funding to expand aerial inventory 
+and survey of deer winterin g areas for d eer population 
+management. 
+GENERAL FUND 2011-12 2012-13 
+All Other $5,000 $5,000 
+ 
+  
+GENERAL FUND TOTAL $5,000 $5,000 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $15,177 $15,177 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 768
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$15,177 $15,177 
+ 
+RESOURCE MANAGEMENT SERVICES - 
+INLAND FISHERIES AND WILDLIFE 0534 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $1,289,885 $1,338,680 
+All Other $284,168 $314,168 
+ 
+  
+GENERAL FUND TOTAL $1,574,053 $1,652,848 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+37.000 37.000 
+Personal Services $2,456,291 $2,545,015 
+All Other $573,485 $664,549 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,029,776 $3,209,564 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+POSITIONS - FTE 
+COUNT 
+0.991 0.991 
+Personal Services $362,912 $378,865 
+All Other $237,676 $237,676 
+Capital Expenditures $95,000 $95,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$695,588 $711,541 
+ 
+Search and Rescue 0538 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $228,923 $234,734 
+All Other $135,220 $135,220 
+ 
+  
+GENERAL FUND TOTAL $364,143 $369,954 
+ 
+SEARCH AND RESCUE 0538 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $228,923 $234,734 
+All Other $135,220 $135,220 
+ 
+  
+GENERAL FUND TOTAL $364,143 $369,954 
+ 
+Sport Hunter Program 0827 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $2,809 $2,848 
+All Other $10,905 $10,905 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$13,714 $13,753 
+ 
+SPORT HUNTER PROGRAM 0827 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $2,809 $2,848 
+All Other $10,905 $10,905 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$13,714 $13,753 
+ 
+Support Landowners Program 0826 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $938 $951 
+All Other $51,357 $51,357 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$52,295 $52,308 
+ 
+SUPPORT LANDOWNERS PROGRAM 0826 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $938 $951 
+All Other $51,357 $51,357 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 769
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$52,295 $52,308 
+ 
+Waterfowl Habitat Acqui sition and Management 
+0561 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$25,000 $25,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $13,085 $13,085 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$13,085 $13,085 
+ 
+Waterfowl Habitat Acqui sition and Management 
+0561 
+Initiative: Provides funding for the federal North 
+American Wetland Conservation Act grants and for 
+coastal wetland grants for the acquisition of wildlife 
+habitat. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,500,000 $1,500,000 
+Capital Expenditures $1,800,000 $1,800,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,300,000 $3,300,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,000 $10,000 
+Capital Expenditures $400,000 $400,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$410,000 $410,000 
+ 
+WATERFOWL HABITAT ACQUISITION AND 
+MANAGEMENT 0561 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,525,000 $1,525,000 
+Capital Expenditures $1,800,000 $1,800,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,325,000 $3,325,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $23,085 $23,085 
+Capital Expenditures $400,000 $400,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$423,085 $423,085 
+ 
+Whitewater Rafting - Inland Fisheries and Wildlife 
+0539 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $74,283 $78,850 
+All Other $43,327 $43,327 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$117,610 $122,177 
+ 
+WHITEWATER RAFTING - INLAND 
+FISHERIES AND WILDLIFE 0539 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $74,283 $78,850 
+All Other $43,327 $43,327 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$117,610 $122,177 
+ 
+Whitewater Rafting Fund 0533 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,904 $10,904 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,904 $10,904 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 770
+WHITEWATER RAFTING FUND 0533 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $10,904 $10,904 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,904 $10,904 
+ 
+INLAND FISHERIES AND 
+WILDLIFE, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $25,192,741 $25,820,552 
+FEDERAL 
+EXPENDITURES FUND 
+$12,335,710 $12,582,950 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$6,134,617 $6,171,596 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$43,663,068 $44,575,098 
+ 
+Sec. A-44.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+JUDICIAL DEPARTMENT 
+Courts - Supreme, Superior and District 0063 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+493.000 493.000 
+Personal Services $36,727,983 $38,524,400 
+All Other $15,127,401 $15,127,401 
+ 
+  
+GENERAL FUND TOTAL $51,855,384 $53,651,801 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.500 1.500 
+Personal Services $1,760,438 $1,856,712 
+All Other $1,090,199 $1,090,199 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,850,637 $2,946,911 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $507,039 $532,207 
+All Other $3,598,601 $3,598,601 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,105,640 $4,130,808 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Provides funding to support judicial branch 
+capital expenditures for courthouse facilities through-
+out the State. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $300,000 $300,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$300,000 $300,000 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Reduces funding for witness fees no longer 
+paid by the judicial branch. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($75,000) ($75,000) 
+ 
+  
+GENERAL FUND TOTAL ($75,000) ($75,000) 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Continues one limited-period Project Coor-
+dinator position through June 15, 2013.  This position 
+was previously authorized by Public Law 2009, chap-
+ter 213. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $84,056 $90,008 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$84,056 $90,008 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Continues one limited-period Project Coor-
+dinator position, one limited-period Court Improve-
+ment Program Project Coordinator position and one 
+limited-period Administrative Assistant position 
+through June 15, 2013.  These positions were previ-
+ously authorized in Public Law 2009, chapter 213. 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 771
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $227,775 $244,295 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$227,775 $244,295 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Continues one limited-period Court Ap-
+pointed Special Advocate Regional Coordinator posi-
+tion through June 15, 2013 and transfers All Other to 
+Personal Services in the General Fund to fund 35% of 
+the position.  This position was previously authorized 
+in Public Law 2009, chapter 213. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $26,495 $32,234 
+All Other ($26,495) ($32,234) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $49,211 $48,352 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$49,211 $48,352 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Continues one limited-period Court Ap-
+pointed Special Advocate Vo lunteer Supervisor posi-
+tion through June 15, 2013.  This position was previ-
+ously authorized on Financial Order JJ1105 F1. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $92,717 $98,530 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$92,717 $98,530 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Deappropriates funds from eliminating 
+merit pay increases during the 2012-2013 biennium. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($259,352) ($530,558) 
+ 
+  
+GENERAL FUND TOTAL ($259,352) ($530,558) 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Deappropriates funds from eliminating lon-
+gevity payments for individuals not eligible on June 
+30, 2011 and maintains the longevity payment level 
+for those eligible on June 30, 2011 to the rate in effect 
+on June 30, 2011 during the 2012-2013 biennium. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($15,136) ($30,271) 
+ 
+  
+GENERAL FUND TOTAL ($15,136) ($30,271) 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Deappropriates funds from eliminating cost-
+of-living increases for judges and law magistrates in 
+the 2012-2013 biennium. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($267,957) ($546,720) 
+ 
+  
+GENERAL FUND TOTAL ($267,957) ($546,720) 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Deappropriates salary savings generated by 
+staggering the hiring of vacant positions. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($250,000) $0 
+ 
+  
+GENERAL FUND TOTAL ($250,000) $0 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future pension obligations. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($1,629,306) ($1,289,554) 
+ 
+  
+GENERAL FUND TOTAL ($1,629,306) ($1,289,554) 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Reduces funding to reflect savings from 
+recalculating the baseline pension budget using up-
+dated actuarial assumptions. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($163,139) ($265,003) 
+ 
+  
+GENERAL FUND TOTAL ($163,139) ($265,003) 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future retiree health obligations. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 772
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($361,302) ($596,949) 
+ 
+  
+GENERAL FUND TOTAL ($361,302) ($596,949) 
+ 
+Courts - Supreme, Superior and District 0063 
+Initiative: Reduces funding to reflect projected savings 
+from maintaining the cost of health insurance at the 
+fiscal year 2010-11 level. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($411,832) ($856,737) 
+ 
+  
+GENERAL FUND TOTAL ($411,832) ($856,737) 
+ 
+COURTS - SUPREME, SUPERIOR AND 
+DISTRICT 0063 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+493.000 493.000 
+Personal Services $33,396,454 $34,440,842 
+All Other $15,025,906 $15,020,167 
+ 
+  
+GENERAL FUND TOTAL $48,422,360 $49,461,009 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.500 1.500 
+Personal Services $2,164,986 $2,289,545 
+All Other $1,090,199 $1,090,199 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,255,185 $3,379,744 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $556,250 $580,559 
+All Other $3,598,601 $3,598,601 
+Capital Expenditures $300,000 $300,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,454,851 $4,479,160 
+ 
+FHM - Judicial Department 0963 
+Initiative: BASELINE BUDGET 
+ 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $113,200 $116,053 
+All Other $2,334 $2,334 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$115,534 $118,387 
+ 
+FHM - Judicial Department 0963 
+Initiative: Eliminates one Diversion and Rehabilitation 
+Coordinator position and related All Other to reflect 
+the redistribution of funding and the reduction of reve-
+nue available in the Fund for a Healthy Maine. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($113,200) ($116,053) 
+All Other ($2,334) ($2,334) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($115,534) ($118,387) 
+ 
+FHM - JUDICIAL DEPARTMENT 0963 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$0 $0 
+ 
+Judicial - Debt Service Z097 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,061,446 $7,061,446 
+ 
+  
+GENERAL FUND TOTAL $7,061,446 $7,061,446 
+ 
+Judicial - Debt Service Z097 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 773
+Initiative: Provides funding for the increase in debt 
+service for the Augusta and Machias courthouse  
+projects. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $1,073,764 
+ 
+  
+GENERAL FUND TOTAL $0 $1,073,764 
+ 
+Judicial - Debt Service Z097 
+Initiative: Reduces funding for debt service required 
+for the Augusta courthouse project. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($307,000) $0 
+ 
+  
+GENERAL FUND TOTAL ($307,000) $0 
+ 
+JUDICIAL - DEBT SERVICE Z097 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,754,446 $8,135,210 
+ 
+  
+GENERAL FUND TOTAL $6,754,446 $8,135,210 
+ 
+JUDICIAL DEPARTMENT   
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $55,176,806 $57,596,219 
+FEDERAL 
+EXPENDITURES FUND 
+$3,255,185 $3,379,744 
+FUND FOR A HEALTHY 
+MAINE 
+$0 $0 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$4,454,851 $4,479,160 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$62,886,842 $65,455,123 
+ 
+Sec. A-45.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+LABOR, DEPARTMENT OF  
+Administration - Bureau of Labor Standards 0158 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $98,491 $100,886 
+All Other $36,716 $36,716 
+ 
+  
+GENERAL FUND TOTAL $135,207 $137,602 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $134,819 $143,112 
+All Other $229,367 $229,367 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$364,186 $372,479 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $200,000 $200,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,000 $200,000 
+ 
+ADMINISTRATION - BUREAU OF LABOR 
+STANDARDS 0158 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $98,491 $100,886 
+All Other $36,716 $36,716 
+ 
+  
+GENERAL FUND TOTAL $135,207 $137,602 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $134,819 $143,112 
+All Other $229,367 $229,367 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$364,186 $372,479 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $200,000 $200,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,000 $200,000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 774
+Administration - Labor 0030 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $56,620 $57,753 
+All Other $139,171 $139,171 
+ 
+  
+GENERAL FUND TOTAL $195,791 $196,924 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $798,541 $824,665 
+All Other $3,938,071 $3,938,071 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$4,736,612 $4,762,736 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $47,785 $48,892 
+All Other $529,584 $529,584 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$577,369 $578,476 
+ 
+Administration - Labor 0030 
+Initiative: Reduces funding to reflect a change in bill-
+ing allocation methods. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($1,373,722) ($1,373,722) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($1,373,722) ($1,373,722) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($111,246) ($111,246) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($111,246) ($111,246) 
+ 
+Administration - Labor 0030 
+Initiative: Transfers one Employment and Training 
+Specialist IV position from the Administration - Labor 
+program to the Employment Services Activity pro-
+gram and reallocates 50% of its cost from the Federal 
+Expenditures Fund in the Administration - Labor pro-
+gram to the Federal Expenditures Fund in the Em-
+ployment Services Activity program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($36,232) ($38,805) 
+All Other ($2,081) ($2,229) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($38,313) ($41,034) 
+ 
+Administration - Labor 0030 
+Initiative: Reallocates funding for the Personal Service 
+costs of various positions and related All Other to 
+newly created accounts to be tter align costs with the 
+appropriate federal funding streams and other funding 
+sources.  Position detail is on file at the Bureau of the 
+Budget. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other ($80,904) ($81,532) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($80,904) ($81,532) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $80,904 $81,532 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$80,904 $81,532 
+ 
+ADMINISTRATION - LABOR 0030 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $56,620 $57,753 
+All Other $139,171 $139,171 
+ 
+  
+GENERAL FUND TOTAL $195,791 $196,924 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $762,309 $785,860 
+All Other $2,481,364 $2,480,588 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 775
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,243,673 $3,266,448 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $47,785 $48,892 
+All Other $499,242 $499,870 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$547,027 $548,762 
+ 
+Blind and Visually Impaired - Division for the 0126 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $629,140 $649,777 
+All Other $2,260,514 $2,260,514 
+ 
+  
+GENERAL FUND TOTAL $2,889,654 $2,910,291 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+25.500 25.500 
+Personal Services $1,774,270 $1,848,998 
+All Other $2,037,122 $2,037,122 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,811,392 $3,886,120 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $130,525 $134,648 
+All Other $108,063 $108,063 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$238,588 $242,711 
+ 
+BLIND AND VISUALLY IMPAIRED - DIVISION 
+FOR THE 0126 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $629,140 $649,777 
+All Other $2,260,514 $2,260,514 
+ 
+  
+GENERAL FUND TOTAL $2,889,654 $2,910,291 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+25.500 25.500 
+Personal Services $1,774,270 $1,848,998 
+All Other $2,037,122 $2,037,122 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,811,392 $3,886,120 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $130,525 $134,648 
+All Other $108,063 $108,063 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$238,588 $242,711 
+ 
+Employment Security Services 0245 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+206.500 206.500 
+POSITIONS - FTE 
+COUNT 
+0.500 0.500 
+Personal Services $13,731,313 $14,403,999 
+All Other $19,885,061 $19,788,116 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$33,616,374 $34,192,115 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $41,465 $42,906 
+All Other $323,655 $323,655 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$365,120 $366,561 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 776
+EMPLOYMENT 
+SECURITY TRUST FUND 
+2011-12 2012-13 
+All Other $128,178,880 $128,178,880 
+ 
+  
+EMPLOYMENT SECURITY 
+TRUST FUND TOTAL 
+$128,178,880 $128,178,880 
+ 
+Employment Security Services 0245 
+Initiative: Establishes one limited-period Hearings 
+Examiner position and one limited-period Policy De-
+velopment Specialist position and continues the fol-
+lowing positions, which were originally established by 
+financial order through June 9, 2012:  7 limited-period 
+Customer Representative Specialist Benefits positions, 
+10 limited-period Customer Representative Associate I 
+Employment positions, 5 limited-period Hearings Ex-
+aminer positions, 4 limited-period Office Assistant II 
+positions, 5 limited-period Claims Adjudicator posi-
+tions and one limited-period Secretary Legal position. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $2,075,911 $0 
+All Other $24,890 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,100,801 $0 
+ 
+Employment Security Services 0245 
+Initiative: Transfers one Public Service Manager I 
+position from 95% Federal Expenditures Fund and 5% 
+Other Special Revenue Funds in the Employment Se-
+curity Services program to 100% Federal Expenditures 
+Fund in the Employment Services Activity program 
+and transfers one CareerCe nter Consultant position 
+from the Employment Services Activity program, 
+Federal Expenditures Fund to the Employment Secu-
+rity Services program, Federal Expenditures Fund. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services ($32,029) ($29,787) 
+All Other ($384) ($357) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($32,413) ($30,144) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($5,006) ($5,129) 
+All Other ($84) ($86) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($5,090) ($5,215) 
+ 
+Employment Security Services 0245 
+Initiative: Provides funding for information technol-
+ogy services. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,971,553 $2,133,505 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,971,553 $2,133,505 
+ 
+Employment Security Services 0245 
+Initiative: Reallocates the funding for one Principal 
+Economic Research Analyst position and one Planning 
+and Research Assistant position from 90% Employ-
+ment Security Services program, Federal Expenditures 
+Fund and 10% Governor's Training Initiative Program, 
+General Fund to 100% Employment Security Services 
+program, Federal Expenditures Fund and eliminates 
+one Labor Program Specialist position and remaining 
+All Other funding in the Governor's Training Initiative 
+Program, General Fund to reflect the elimination of 
+the program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $13,465 $14,404 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$13,465 $14,404 
+ 
+EMPLOYMENT SECURITY SERVICES 0245 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+206.500 206.500 
+POSITIONS - FTE 
+COUNT 
+0.500 0.500 
+Personal Services $15,788,660 $14,388,616 
+All Other $21,881,120 $21,921,264 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$37,669,780 $36,309,880 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $36,459 $37,777 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 777
+All Other $323,571 $323,569 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$360,030 $361,346 
+ 
+EMPLOYMENT 
+SECURITY TRUST FUND 
+2011-12 2012-13 
+All Other $128,178,880 $128,178,880 
+ 
+  
+EMPLOYMENT SECURITY 
+TRUST FUND TOTAL 
+$128,178,880 $128,178,880 
+ 
+Employment Services Activity 0852 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $605,377 $628,424 
+All Other $481,388 $481,388 
+ 
+  
+GENERAL FUND TOTAL $1,086,765 $1,109,812 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+129.000 129.000 
+Personal Services $8,276,417 $8,668,628 
+All Other $21,412,064 $21,412,064 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$29,688,481 $30,080,692 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $488,106 $488,106 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$488,106 $488,106 
+ 
+COMPETITIVE SKILLS 
+SCHOLARSHIP FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $160,735 $166,739 
+All Other $2,836,518 $2,836,518 
+ 
+  
+COMPETITIVE SKILLS 
+SCHOLARSHIP FUND 
+TOTAL 
+$2,997,253 $3,003,257 
+ 
+Employment Services Activity 0852 
+Initiative: Transfers one Employment and Training 
+Specialist IV position from the Administration - Labor 
+program to the Employment Services Activity pro-
+gram and reallocates 50% of its cost from the Federal 
+Expenditures Fund in the Administration - Labor pro-
+gram to the Federal Expenditures Fund in the Em-
+ployment Services Activity program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $36,232 $38,805 
+All Other $607 $650 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$36,839 $39,455 
+ 
+Employment Services Activity 0852 
+Initiative: Provides funding for operating costs to re-
+flect increased activity in the program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $20,597 $20,597 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$20,597 $20,597 
+ 
+Employment Services Activity 0852 
+Initiative: Continues one limited-period Media and 
+Graphics Supervisor position, originally established by 
+financial order, through June 8, 2013. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $85,619 $88,270 
+All Other $1,435 $1,479 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$87,054 $89,749 
+ 
+Employment Services Activity 0852 
+Initiative: Transfers one Public Service Manager I 
+position from 95% Federal Expenditures Fund and 5% 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 778
+Other Special Revenue Funds in the Employment Se-
+curity Services program to 100% Federal Expenditures 
+Fund in the Employment Services Activity program 
+and transfers one CareerCe nter Consultant position 
+from the Employment Services Activity program, 
+Federal Expenditures Fund to the Employment Secu-
+rity Services program, Federal Expenditures Fund. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $37,035 $34,916 
+All Other $621 $585 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$37,656 $35,501 
+ 
+Employment Services Activity 0852 
+Initiative: Reduces funding to reflect actual program 
+activity. 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($365,201) ($365,201) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($365,201) ($365,201) 
+ 
+Employment Services Activity 0852 
+Initiative: Provides funding for expanded information 
+technology applications and new federal mandates. 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $439,040 $447,159 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$439,040 $447,159 
+ 
+Employment Services Activity 0852 
+Initiative: Transfers one CareerCenter Consultant posi-
+tion, one Employment and Training Specialist IV posi-
+tion and one Director, Labo r Outreach and Education 
+position from the Migrant and Immigrant Services 
+program to the Employment Services Activity pro-
+gram and reduces funding for grants in the Migrant 
+and Immigrant Services program to reflect the transfer 
+of program responsibilities to the Employment Ser-
+vices Activity program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $241,043 $253,265 
+All Other $4,040 $4,245 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$245,083 $257,510 
+ 
+Employment Services Activity 0852 
+Initiative: Reallocates the cost of one Labor Program 
+Specialist position from 98% General Fund and 2% 
+Federal Expenditures Fund to 92% General Fund and 
+8% Federal Expenditures Fund and reorganizes the 
+position to a Program Manager Employment and 
+Training position. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($4,100) ($1,540) 
+ 
+  
+GENERAL FUND TOTAL ($4,100) ($1,540) 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $6,612 $7,020 
+All Other $111 $118 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$6,723 $7,138 
+ 
+Employment Services Activity 0852 
+Initiative: Reallocates funding for the Personal Service 
+costs of various positions and related All Other to 
+newly created accounts to be tter align costs with the 
+appropriate federal funding streams and other funding 
+sources.  Position detail is on file at the Bureau of the 
+Budget. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(11.000) (11.000) 
+Personal Services ($724,911) ($757,216) 
+All Other ($991,990) ($992,795) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($1,716,901) ($1,750,011) 
+ 
+Employment Services Activity 0852 
+Initiative: Reallocates funding for the Personal Service 
+costs of various positions and related All Other to 
+newly created accounts to be tter align costs with the 
+appropriate federal funding streams and other funding 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 779
+sources.  Position detail is on file at the Bureau of the 
+Budget. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $828,699 $864,049 
+All Other $991,986 $992,794 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,820,685 $1,856,843 
+ 
+COMPETITIVE SKILLS 
+SCHOLARSHIP FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($103,788) ($106,833) 
+ 
+  
+COMPETITIVE SKILLS 
+SCHOLARSHIP FUND 
+TOTAL 
+($103,788) ($106,833) 
+ 
+Employment Services Activity 0852 
+Initiative: Provides funding to pay overhead expenses 
+associated with the vari ous career centers located 
+throughout the state. Revenue will be collected from 
+the nonprofit agencies who are colocated with the De-
+partment of Labor for their portion of the expendi-
+tures. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $455,955 $455,955 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$455,955 $455,955 
+ 
+EMPLOYMENT SERVICES ACTIVITY 0852 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $601,277 $626,884 
+All Other $481,388 $481,388 
+ 
+  
+GENERAL FUND TOTAL $1,082,665 $1,108,272 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+122.000 122.000 
+Personal Services $7,958,047 $8,333,688 
+All Other $20,886,525 $20,894,102 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$28,844,572 $29,227,790 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $828,699 $864,049 
+All Other $1,570,846 $1,571,654 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,399,545 $2,435,703 
+ 
+COMPETITIVE SKILLS 
+SCHOLARSHIP FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $56,947 $59,906 
+All Other $2,836,518 $2,836,518 
+ 
+  
+COMPETITIVE SKILLS 
+SCHOLARSHIP FUND 
+TOTAL 
+$2,893,465 $2,896,424 
+ 
+Foreign Labor Certification Process Fund Z120 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+FOREIGN LABOR CERTIFICATION PROCESS 
+FUND Z120 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 780
+Governor's Training Initiative Program 0842 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $92,790 $95,696 
+All Other $861,812 $861,812 
+ 
+  
+GENERAL FUND TOTAL $954,602 $957,508 
+ 
+Governor's Training Initiative Program 0842 
+Initiative: Reallocates the funding for one Principal 
+Economic Research Analyst position and one Planning 
+and Research Assistant position from 90% Employ-
+ment Security Services program, Federal Expenditures 
+Fund and 10% Governor's Training Initiative Program, 
+General Fund to 100% Employment Security Services 
+program, Federal Expenditures Fund and eliminates 
+one Labor Program Specialist position and remaining 
+All Other funding in the Governor's Training Initiative 
+Program, General Fund to reflect the elimination of 
+the program. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($92,790) ($95,696) 
+All Other ($861,812) ($861,812) 
+ 
+  
+GENERAL FUND TOTAL ($954,602) ($957,508) 
+ 
+GOVERNOR'S TRAINING INITIATIVE 
+PROGRAM 0842 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Labor Relations Board 0160 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $472,170 $484,452 
+All Other $23,332 $23,332 
+ 
+  
+GENERAL FUND TOTAL $495,502 $507,784 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $47,500 $47,500 
+All Other $34,046 $34,046 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$81,546 $81,546 
+ 
+Labor Relations Board 0160 
+Initiative: Provides funding for STA-CAP charges. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $7,173 $7,173 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,173 $7,173 
+ 
+Labor Relations Board 0160 
+Initiative: Provides funding for additional election 
+expenses. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 $1,500 
+ 
+  
+GENERAL FUND TOTAL $0 $1,500 
+ 
+LABOR RELATIONS BOARD 0160 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $472,170 $484,452 
+All Other $23,332 $24,832 
+ 
+  
+GENERAL FUND TOTAL $495,502 $509,284 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $47,500 $47,500 
+All Other $41,219 $41,219 
+   
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$88,719 $88,719 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 781
+Maine Centers for Women , Work and Community 
+0132 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $880,342 $880,342 
+ 
+  
+GENERAL FUND TOTAL $880,342 $880,342 
+ 
+MAINE CENTERS FOR WOMEN, WORK AND 
+COMMUNITY 0132 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $880,342 $880,342 
+ 
+  
+GENERAL FUND TOTAL $880,342 $880,342 
+ 
+Migrant and Immigrant Services 0920 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $241,043 $253,265 
+All Other $87,520 $87,520 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$328,563 $340,785 
+ 
+Migrant and Immigrant Services 0920 
+Initiative: Transfers one CareerCenter Consultant posi-
+tion, one Employment and Training Specialist IV posi-
+tion and one Director, Labo r Outreach and Education 
+position from the Migrant and Immigrant Services 
+program to the Employment Services Activity pro-
+gram and reduces funding for grants in the Migrant 
+and Immigrant Services program to reflect the transfer 
+of program responsibilities to the Employment Ser-
+vices Activity program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.000) (3.000) 
+Personal Services ($241,043) ($253,265) 
+All Other ($87,520) ($87,520) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+($328,563) ($340,785) 
+ 
+MIGRANT AND IMMIGRANT SERVICES 0920 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+Regulation and Enforcement 0159 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $617,882 $640,136 
+All Other $83,195 $83,195 
+ 
+  
+GENERAL FUND TOTAL $701,077 $723,331 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $367,380 $384,095 
+All Other $148,642 $148,642 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$516,022 $532,737 
+ 
+REGULATION AND ENFORCEMENT 0159 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $617,882 $640,136 
+All Other $83,195 $83,195 
+ 
+  
+GENERAL FUND TOTAL $701,077 $723,331 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $367,380 $384,095 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 782
+All Other $148,642 $148,642 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$516,022 $532,737 
+ 
+Rehabilitation Services 0799 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+17.000 17.000 
+Personal Services $1,150,836 $1,207,850 
+All Other $2,950,281 $2,950,281 
+ 
+  
+GENERAL FUND TOTAL $4,101,117 $4,158,131 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+95.500 95.500 
+Personal Services $6,627,469 $6,909,906 
+All Other $9,811,108 $9,811,108 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$16,438,577 $16,721,014 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $363,146 $363,146 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$363,146 $363,146 
+ 
+REHABILITATION SERVICES 0799 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+17.000 17.000 
+Personal Services $1,150,836 $1,207,850 
+All Other $2,950,281 $2,950,281 
+ 
+  
+GENERAL FUND TOTAL $4,101,117 $4,158,131 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+95.500 95.500 
+Personal Services $6,627,469 $6,909,906 
+All Other $9,811,108 $9,811,108 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$16,438,577 $16,721,014 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $363,146 $363,146 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$363,146 $363,146 
+ 
+Safety Education and Training Programs 0161 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+27.000 27.000 
+Personal Services $2,010,121 $2,104,802 
+All Other $1,137,108 $1,137,108 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,147,229 $3,241,910 
+ 
+SAFETY EDUCATION AND TRAINING 
+PROGRAMS 0161 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+27.000 27.000 
+Personal Services $2,010,121 $2,104,802 
+All Other $1,137,108 $1,137,108 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,147,229 $3,241,910 
+ 
+LABOR, DEPARTMENT 
+OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $10,481,355 $10,624,177 
+FEDERAL 
+EXPENDITURES FUND 
+$90,888,202 $90,316,468 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$7,344,784 $7,482,797 
+EMPLOYMENT 
+SECURITY TRUST 
+FUND 
+$128,178,880 $128,178,880 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 783
+COMPETITIVE SKILLS 
+SCHOLARSHIP FUND 
+$2,893,465 $2,896,424 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$239,786,686 $239,498,746 
+ 
+Sec. A-46.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+LAW AND LEGISLATIVE REFERENCE 
+LIBRARY 
+Law and Legislative Reference Library 0636 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.000 14.000 
+Personal Services $1,236,298 $1,285,266 
+All Other $356,757 $356,757 
+ 
+  
+GENERAL FUND TOTAL $1,593,055 $1,642,023 
+ 
+Law and Legislative Reference Library 0636 
+Initiative: Reduces funding to reflect projected savings 
+from maintaining the cost of health insurance at the 
+fiscal year 2010-11 level. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($11,613) ($24,158) 
+ 
+  
+GENERAL FUND TOTAL ($11,613) ($24,158) 
+ 
+Law and Legislative Reference Library 0636 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future retiree health obligations. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($16,590) ($27,411) 
+ 
+  
+GENERAL FUND TOTAL ($16,590) ($27,411) 
+ 
+Law and Legislative Reference Library 0636 
+Initiative: Reduces funding to reflect savings from 
+recalculating the baseline pension budget using up-
+dated actuarial assumptions. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($7,491) ($12,168) 
+ 
+  
+GENERAL FUND TOTAL ($7,491) ($12,168) 
+ 
+Law and Legislative Reference Library 0636 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future pension obligations. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($63,802) ($65,215) 
+ 
+  
+GENERAL FUND TOTAL ($63,802) ($65,215) 
+ 
+LAW AND LEGISLATIVE REFERENCE 
+LIBRARY 0636 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.000 14.000 
+Personal Services $1,136,802 $1,156,314 
+All Other $356,757 $356,757 
+ 
+  
+GENERAL FUND TOTAL $1,493,559 $1,513,071 
+ 
+LAW AND LEGISLATIVE 
+REFERENCE LIBRARY 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $1,493,559 $1,513,071 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,493,559 $1,513,071 
+ 
+Sec. A-47.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+LEGISLATURE 
+Interstate Cooperation - Commission on 0053 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $219,557 $219,557 
+ 
+  
+GENERAL FUND TOTAL $219,557 $219,557 
+ 
+Interstate Cooperation - Commission on 0053 
+Initiative: Reduces funding for dues to the National 
+Conference of State Legislatures and the Council of 
+State Governments. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($21,942) ($21,942) 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 784
+ 
+  
+GENERAL FUND TOTAL ($21,942) ($21,942) 
+ 
+INTERSTATE COOPERATION - COMMISSION 
+ON 0053 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $197,615 $197,615 
+ 
+  
+GENERAL FUND TOTAL $197,615 $197,615 
+ 
+Legislative Apportionment Commission 0722 
+Initiative: Provides funding in fiscal year 2012-13 due 
+to the constitutional requirement that House and Sen-
+ate districts must be apportioned every 10 years and 
+that the Legislature estab lish a budget for the appor-
+tioning commission to conduct its work. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $0 $24,000 
+All Other $0 $376,000 
+ 
+  
+GENERAL FUND TOTAL $0 $400,000 
+ 
+Legislative Apportionment Commission 0722 
+Initiative: Reduces funding for the apportioning com-
+mission to conduct its work. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 ($120,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($120,000) 
+ 
+LEGISLATIVE APPORTIONMENT 
+COMMISSION 0722 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $0 $24,000 
+All Other $0 $256,000 
+ 
+  
+GENERAL FUND TOTAL $0 $280,000 
+ 
+Legislature 0081 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+146.500 146.500 
+POSITIONS - FTE 
+COUNT 
+35.698 35.698 
+Personal Services $20,505,292 $22,504,432 
+All Other $4,899,453 $4,899,453 
+ 
+  
+GENERAL FUND TOTAL $25,404,745 $27,403,885 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $1,320 $1,320 
+All Other $1,250 $1,250 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,570 $2,570 
+ 
+Legislature 0081 
+Initiative: Reduces funding to reflect operational 
+needs, savings achieved thro ugh more efficient opera-
+tions, including the negotiated publishing rates for 
+advertising and lower printing costs, and the difference 
+in costs between the first and second regular sessions 
+of the Legislature. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($566,970) ($179,135) 
+ 
+  
+GENERAL FUND TOTAL ($566,970) ($179,135) 
+ 
+Legislature 0081 
+Initiative: Reduces funding to reflect projected savings 
+from maintaining the cost of health insurance at the 
+fiscal year 2010-11 level. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($322,325) ($668,726) 
+ 
+  
+GENERAL FUND TOTAL ($322,325) ($668,726) 
+ 
+Legislature 0081 
+Initiative: Reduces funding to reflect projected savings 
+due to a change in the empl oyer share of health insur-
+ance during the interim for session-only employees. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($42,678) ($32,008) 
+ 
+  
+GENERAL FUND TOTAL ($42,678) ($32,008) 
+ 
+Legislature 0081 
+Initiative: Reduces funding to reflect projected savings 
+from a reduction in out-of-state travel. 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 785
+GENERAL FUND 2011-12 2012-13 
+All Other ($32,704) ($32,704) 
+ 
+  
+GENERAL FUND TOTAL ($32,704) ($32,704) 
+ 
+Legislature 0081 
+Initiative: Reduces funding as a result of the suspen-
+sion of the annual cost-of-living increase for legisla-
+tors for the Second Regular Session of the 125th Leg-
+islature and the First Regular Session of the 126th 
+Legislature. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($39,825) ($120,055) 
+ 
+  
+GENERAL FUND TOTAL ($39,825) ($120,055) 
+ 
+Legislature 0081 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future retiree health obligations. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($213,832) ($353,297) 
+ 
+  
+GENERAL FUND TOTAL ($213,832) ($353,297) 
+ 
+Legislature 0081 
+Initiative: Reduces funding to reflect savings from 
+recalculating the baseline pension budget using up-
+dated actuarial assumptions. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($96,552) ($156,838) 
+ 
+  
+GENERAL FUND TOTAL ($96,552) ($156,838) 
+ 
+Legislature 0081 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future pension obligations. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($831,482) ($870,674) 
+ 
+  
+GENERAL FUND TOTAL ($831,482) ($870,674) 
+ 
+LEGISLATURE 0081 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+146.500 146.500 
+POSITIONS - FTE 
+COUNT 
+35.698 35.698 
+Personal Services $18,958,598 $20,302,834 
+All Other $4,299,779 $4,687,614 
+ 
+  
+GENERAL FUND TOTAL $23,258,377 $24,990,448 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $1,320 $1,320 
+All Other $1,250 $1,250 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,570 $2,570 
+ 
+State House and Capitol Park Commission 0615 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $67,834 $67,834 
+ 
+  
+GENERAL FUND TOTAL $67,834 $67,834 
+ 
+STATE HOUSE AND CAPITOL PARK 
+COMMISSION 0615 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $67,834 $67,834 
+ 
+  
+GENERAL FUND TOTAL $67,834 $67,834 
+ 
+Study Commissions - Funding 0444 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $3,725 $3,725 
+All Other $6,275 $6,275 
+ 
+  
+GENERAL FUND TOTAL $10,000 $10,000 
+ 
+STUDY COMMISSIONS - FUNDING 0444 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $3,725 $3,725 
+All Other $6,275 $6,275 
+ 
+  
+GENERAL FUND TOTAL $10,000 $10,000 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 786
+LEGISLATURE   
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $23,533,826 $25,545,897 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$2,570 $2,570 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$23,536,396 $25,548,467 
+ 
+Sec. A-48.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+LIBRARY, MAINE STATE  
+Administration - Library 0215 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $112,699 $114,399 
+All Other $92,937 $92,937 
+ 
+  
+GENERAL FUND TOTAL $205,636 $207,336 
+ 
+ADMINISTRATION - LIBRARY 0215 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $112,699 $114,399 
+All Other $92,937 $92,937 
+ 
+  
+GENERAL FUND TOTAL $205,636 $207,336 
+ 
+Maine State Library 0217 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+31.500 31.500 
+Personal Services $1,935,467 $2,014,165 
+All Other $813,802 $813,802 
+ 
+  
+GENERAL FUND TOTAL $2,749,269 $2,827,967 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $800,725 $839,000 
+All Other $587,578 $587,578 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,388,303 $1,426,578 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $468,072 $468,072 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$468,072 $468,072 
+ 
+Maine State Library 0217 
+Initiative: Provides funding to establish a baseline al-
+location for private support of the Maine State Library 
+as authorized in Public Law 2009, chapter 571, Part 
+YYY. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $221,905 $221,905 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$221,905 $221,905 
+ 
+MAINE STATE LIBRARY 0217 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+31.500 31.500 
+Personal Services $1,935,467 $2,014,165 
+All Other $813,802 $813,802 
+ 
+  
+GENERAL FUND TOTAL $2,749,269 $2,827,967 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+13.000 13.000 
+Personal Services $800,725 $839,000 
+All Other $587,578 $587,578 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,388,303 $1,426,578 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 787
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $689,977 $689,977 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$689,977 $689,977 
+ 
+Statewide Library Information System 0185 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $225,000 $225,000 
+ 
+  
+GENERAL FUND TOTAL $225,000 $225,000 
+ 
+STATEWIDE LIBRARY INFORMATION 
+SYSTEM 0185 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $225,000 $225,000 
+ 
+  
+GENERAL FUND TOTAL $225,000 $225,000 
+ 
+LIBRARY, MAINE STATE    
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $3,179,905 $3,260,303 
+FEDERAL 
+EXPENDITURES FUND 
+$1,388,303 $1,426,578 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$689,977 $689,977 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$5,258,185 $5,376,858 
+ 
+Sec. A-49.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+LICENSURE OF WATER SYSTEM 
+OPERATORS, BOARD OF 
+Water System Operators - Board of Licensure 0104 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $86,539 $86,539 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$86,539 $86,539 
+WATER SYSTEM OPERATORS - BOARD OF 
+LICENSURE 0104 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $86,539 $86,539 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$86,539 $86,539 
+ 
+Sec. A-50.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+LOBSTER PROMOTION COUNCIL 
+Lobster Promotion Fund 0701 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $436,000 $436,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$436,000 $436,000 
+ 
+LOBSTER PROMOTION FUND 0701 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $436,000 $436,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$436,000 $436,000 
+ 
+Sec. A-51.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+MARINE RESOURCES, DEPARTMENT OF  
+Bureau of Resource Management 0027 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+29.000 29.000 
+POSITIONS - FTE 
+COUNT 
+1.500 1.500 
+Personal Services $2,475,669 $2,567,097 
+All Other $856,991 $856,990 
+ 
+  
+GENERAL FUND TOTAL $3,332,660 $3,424,087 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 788
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+16.500 16.500 
+POSITIONS - FTE 
+COUNT 
+0.500 0.500 
+Personal Services $908,403 $940,606 
+All Other $508,682 $508,682 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,417,085 $1,449,288 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+24.000 24.000 
+POSITIONS - FTE 
+COUNT 
+4.000 4.000 
+Personal Services $2,249,762 $2,341,972 
+All Other $1,246,346 $1,246,346 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,496,108 $3,588,318 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers 2 seasonal Conservation Aide 
+positions from the Bureau of Resource Management 
+program, Other Special Revenue Funds to the Sea Run 
+Fisheries and Habitat program, Other Special Revenue 
+Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+(2.000) (2.000) 
+Personal Services ($71,699) ($74,332) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($71,699) ($74,332) 
+ 
+Bureau of Resource Management 0027 
+Initiative: Provides funding for STA-CAP fees calcu-
+lated by the Department of Administrative and Finan-
+cial Services, Office of the State Controller. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $906 $1,045 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$906 $1,045 
+ 
+Bureau of Resource Management 0027 
+Initiative: Reduces funding to align allocation with 
+current revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($319,363) ($324,015) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($319,363) ($324,015) 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers 2 season al Marine Patrol Officer 
+positions and one Marine Patrol Officer position and 
+related support costs from the Bureau of Resource 
+Management program, Other Special Revenue Funds 
+to the Marine Patrol - Bureau of program, Other Spe-
+cial Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+POSITIONS - FTE 
+COUNT 
+(1.000) (1.000) 
+Personal Services ($153,848) ($163,267) 
+All Other ($30,571) ($31,633) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($184,419) ($194,900) 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers 2 Marine Resource Specialist I 
+positions, and one Marine Resource Scientist I posi-
+tion and related support costs from the Bureau of Re-
+source Management program, Other Special Revenue 
+Funds to the Sea Run Fisheries and Habitat program, 
+Other Special Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.000) (3.000) 
+Personal Services ($198,148) ($204,630) 
+All Other ($25,407) ($24,345) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($223,555) ($228,975) 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers 50% of the cost of one Marine 
+Resource Scientist IV position, one Marine Resource 
+Scientist III position and one Marine Specialist I posi-
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 789
+tion, from the Bureau of Resource Management pro-
+gram, Other Special Revenue Funds to the Sea Run 
+Fisheries and Habitat program, Other Special Revenue 
+Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($135,051) ($138,430) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($135,051) ($138,430) 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers 2 Marine Resource Scientist II 
+positions and one Marine Resource Scientist III posi-
+tion from the Division of Community Resource De-
+velopment program, Other Special Revenue Funds to 
+the Bureau of Resource Management program, Other 
+Special Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $258,878 $271,072 
+All Other $6,847 $6,847 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$265,725 $277,919 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers one Plan ning and Research Asso-
+ciate I position and related support costs from the Di-
+vision of Community Resource Development program, 
+General Fund to the Bureau of Resource Management 
+program, General Fund. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $64,954 $66,469 
+All Other $8,098 $8,098 
+ 
+  
+GENERAL FUND TOTAL $73,052 $74,567 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers one Resource Management Coor-
+dinator position and related support costs from the 
+Division of Community Resource Development pro-
+gram, Other Special Revenue  Funds to the Office of 
+the Commissioner program, 50% Other Special Reve-
+nue Funds and the Bureau of Resource Management 
+program, 50% Other Special Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $37,247 $39,591 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$37,247 $39,591 
+ 
+Bureau of Resource Management 0027 
+Initiative: Continues 2 limited-period Marine Resource 
+Scientist I positions, 4 limited-period Marine Resource 
+Specialist I positions, 2 limited-period Marine Re-
+source Specialist II positions  and one limited-period 
+Office Associate I position pr eviously authorized in 
+Public Law 2007, chapter 240 and one limited-period 
+Office Associate I position and one limited-period 
+Marine Resource Specialist I position established by 
+financial order.  These positions will end on June 8, 
+2013.  Also provides funding for related support costs. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $742,368 $780,743 
+All Other $738,576 $337,907 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,480,944 $1,118,650 
+ 
+Bureau of Resource Management 0027 
+Initiative: Reallocates the cost of one Marine Resource 
+Education Coordinator position from 85% Federal 
+Expenditures Fund and 15% Other Special Revenue 
+Funds to 100% Federal Expenditures Fund within the 
+same program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $15,445 $15,824 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$15,445 $15,824 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($15,445) ($15,824) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($15,445) ($15,824) 
+ 
+Bureau of Resource Management 0027 
+Initiative: Transfers funding from the Department of 
+Conservation Submerged Lands Fund to the Depart-
+ment of Marine Resources Shellfish Fund and trans-
+fers Personal Services to All Other within the same 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 790
+program to partially fund 3 positions and related costs 
+in the Public Health Division shellfish program. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($21,581) ($22,910) 
+All Other $21,581 $22,910 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+BUREAU OF RESOURCE MANAGEMENT 0027 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+30.000 30.000 
+POSITIONS - FTE 
+COUNT 
+1.500 1.500 
+Personal Services $2,519,042 $2,610,656 
+All Other $886,670 $887,998 
+ 
+  
+GENERAL FUND TOTAL $3,405,712 $3,498,654 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+16.500 16.500 
+POSITIONS - FTE 
+COUNT 
+0.500 0.500 
+Personal Services $1,666,216 $1,737,173 
+All Other $1,247,258 $846,589 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,913,474 $2,583,762 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+23.000 23.000 
+POSITIONS - FTE 
+COUNT 
+1.000 1.000 
+Personal Services $1,971,696 $2,056,152 
+All Other $878,758 $874,245 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,850,454 $2,930,397 
+ 
+Division of Community Resource Development 
+0043 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $64,954 $66,469 
+All Other $16,197 $16,197 
+ 
+  
+GENERAL FUND TOTAL $81,151 $82,666 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $333,378 $350,254 
+All Other $44,428 $44,428 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$377,806 $394,682 
+ 
+Division of Community Resource Development 
+0043 
+Initiative: Transfers 2 Marine Resource Scientist II 
+positions and one Marine Resource Scientist III posi-
+tion from the Division of Community Resource De-
+velopment program, Other Special Revenue Funds to 
+the Bureau of Resource Management program, Other 
+Special Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.000) (3.000) 
+Personal Services ($258,878) ($271,072) 
+All Other ($6,847) ($6,847) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($265,725) ($277,919) 
+ 
+Division of Community Resource Development 
+0043 
+Initiative: Transfers one Plan ning and Research Asso-
+ciate I position and related support costs from the Di-
+vision of Community Resource Development program, 
+General Fund to the Bureau of Resource Management 
+program, General Fund. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($64,954) ($66,469) 
+All Other ($8,098) ($8,098) 
+ 
+  
+GENERAL FUND TOTAL ($73,052) ($74,567) 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 791
+Division of Community Resource Development 
+0043 
+Initiative: Transfers one Resource Management Coor-
+dinator position and related support costs from the 
+Division of Community Resource Development pro-
+gram, Other Special Revenue  Funds to the Office of 
+the Commissioner program, 50% Other Special Reve-
+nue Funds and the Bureau of Resource Management 
+program, 50% Other Special Revenue Funds. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($8,099) ($8,099) 
+ 
+  
+GENERAL FUND TOTAL ($8,099) ($8,099) 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(1.000) (1.000) 
+Personal Services ($74,500) ($79,182) 
+All Other ($7,915) ($7,915) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($82,415) ($87,097) 
+ 
+Division of Community Resource Development 
+0043 
+Initiative: Eliminates funding for the seafood market 
+development and the publications revolving fund due 
+to lack of revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($29,666) ($29,666) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($29,666) ($29,666) 
+ 
+DIVISION OF COMMUNITY RESOURCE 
+DEVELOPMENT 0043 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Marine Patrol - Bureau of 0029 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+39.000 39.000 
+Personal Services $3,662,478 $3,774,104 
+All Other $512,274 $512,274 
+ 
+  
+GENERAL FUND TOTAL $4,174,752 $4,286,378 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $502,384 $525,520 
+All Other $262,512 $262,512 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$764,896 $788,032 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $897,689 $938,368 
+All Other $766,663 $766,663 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,664,352 $1,705,031 
+ 
+Marine Patrol - Bureau of 0029 
+Initiative: Provides funding for STA-CAP fees calcu-
+lated by the Department of Administrative and Finan-
+cial Services, Office of the State Controller. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,688 $3,243 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,688 $3,243 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 792
+Marine Patrol - Bureau of 0029 
+Initiative: Reduces funding to align allocation with 
+current revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($115,501) ($115,501) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($115,501) ($115,501) 
+ 
+Marine Patrol - Bureau of 0029 
+Initiative: Transfers 2 season al Marine Patrol Officer 
+positions and one Marine Patrol Officer position and 
+related support costs from the Bureau of Resource 
+Management program, Other Special Revenue Funds 
+to the Marine Patrol - Bureau of program, Other Spe-
+cial Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+1.000 1.000 
+Personal Services $153,848 $163,267 
+All Other $30,571 $31,633 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$184,419 $194,900 
+ 
+Marine Patrol - Bureau of 0029 
+Initiative: Continues one limited-period Office Asso-
+ciate II position originally established in Public Law 
+2003, chapter 673. The position will end on June 8, 
+2013. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $66,481 $68,614 
+All Other $1,995 $2,059 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$68,476 $70,673 
+ 
+MARINE PATROL - BUREAU OF 0029 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+39.000 39.000 
+Personal Services $3,662,478 $3,774,104 
+All Other $512,274 $512,274 
+   
+GENERAL FUND TOTAL $4,174,752 $4,286,378 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $568,865 $594,134 
+All Other $264,507 $264,571 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$833,372 $858,705 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+POSITIONS - FTE 
+COUNT 
+1.000 1.000 
+Personal Services $1,051,537 $1,101,635 
+All Other $684,421 $686,038 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,735,958 $1,787,673 
+ 
+Office of the Commissioner 0258 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $624,839 $640,837 
+All Other $1,144,022 $1,144,020 
+ 
+  
+GENERAL FUND TOTAL $1,768,861 $1,784,857 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,086 $73,816 
+All Other $1,109 $1,109 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$74,195 $74,925 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 793
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+Personal Services $749,302 $782,507 
+All Other $621,217 $621,217 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,370,519 $1,403,724 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding for STA-CAP fees calcu-
+lated by the Department of Administrative and Finan-
+cial Services, Office of the State Controller. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $2,716 $2,743 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,716 $2,743 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,848 $3,526 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,848 $3,526 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding to maintain the same level 
+of dispatch services provided by the Department of 
+Public Safety, Bureau of Consolidated Emergency 
+Communications. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,991 $8,741 
+ 
+  
+GENERAL FUND TOTAL $7,991 $8,741 
+ 
+Office of the Commissioner 0258 
+Initiative: Reduces funding to align allocation with 
+current revenue. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($148,810) ($148,810) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($148,810) ($148,810) 
+ 
+Office of the Commissioner 0258 
+Initiative: Transfers one Resource Management Coor-
+dinator position and related support costs from the 
+Division of Community Resource Development pro-
+gram, Other Special Revenue  Funds to the Office of 
+the Commissioner program, 50% Other Special Reve-
+nue Funds and the Bureau of Resource Management 
+program, 50% Other Special Revenue Funds. 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,099 $8,099 
+ 
+  
+GENERAL FUND TOTAL $8,099 $8,099 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $37,253 $39,591 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$37,253 $39,591 
+ 
+Office of the Commissioner 0258 
+Initiative: Continues one limited-period Office Asso-
+ciate II position originally established by financial 
+order. The position will end on June 8, 2013. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $54,796 $58,649 
+All Other $1,644 $1,760 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$56,440 $60,409 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding to meet the current rates 
+published by the Department of Administrative and 
+Financial Services, Office of Information Technology 
+for the replacement of desktop and laptop computers. 
+GENERAL FUND 2011-12 2012-13 
+All Other $43,709 $43,709 
+ 
+  
+GENERAL FUND TOTAL $43,709 $43,709 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding to meet the current rates 
+published by the Department of Administrative and 
+Financial Services, Office of Information Technology 
+for the department's share of costs related to the office 
+of the Chief Information Of ficer and the agency man-
+agement services. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 794
+GENERAL FUND 2011-12 2012-13 
+All Other $10,090 $10,090 
+ 
+  
+GENERAL FUND TOTAL $10,090 $10,090 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding for geographic informa-
+tion system support services provided by the Depart-
+ment of Administrative and Financial Services, Office 
+of Information Technology. 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,600 $12,000 
+ 
+  
+GENERAL FUND TOTAL $6,600 $12,000 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding for the transition to a pub-
+lic alert system for public health notifications to the 
+public. 
+GENERAL FUND 2011-12 2012-13 
+All Other $6,398 $5,090 
+ 
+  
+GENERAL FUND TOTAL $6,398 $5,090 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding for current level of geo-
+graphic information system support services provided 
+by the Department of Administrative and Financial 
+Services, Office of Information Technology. 
+GENERAL FUND 2011-12 2012-13 
+All Other $16,750 $19,625 
+ 
+  
+GENERAL FUND TOTAL $16,750 $19,625 
+ 
+Office of the Commissioner 0258 
+Initiative: Provides funding for the same level of radio 
+support services provided by the Department of Ad-
+ministrative and Financial Services, Office of Informa-
+tion Technology. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,230 $9,271 
+ 
+  
+GENERAL FUND TOTAL $7,230 $9,271 
+ 
+OFFICE OF THE COMMISSIONER 0258 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $624,839 $640,837 
+All Other $1,250,889 $1,260,645 
+ 
+  
+GENERAL FUND TOTAL $1,875,728 $1,901,482 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,086 $73,816 
+All Other $3,825 $3,852 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$76,911 $77,668 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $841,351 $880,747 
+All Other $476,899 $477,693 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,318,250 $1,358,440 
+ 
+Sea Run Fisheries and Habitat Z049 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $420,642 $434,925 
+All Other $107,660 $107,660 
+ 
+  
+GENERAL FUND TOTAL $528,302 $542,585 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+16.000 16.000 
+POSITIONS - FTE 
+COUNT 
+2.500 2.500 
+Personal Services $1,193,000 $1,239,009 
+All Other $256,683 $256,683 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,449,683 $1,495,692 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 795
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+1.250 1.250 
+Personal Services $58,936 $62,384 
+All Other $292,597 $292,597 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$351,533 $354,981 
+ 
+Sea Run Fisheries and Habitat Z049 
+Initiative: Transfers 2 seasonal Conservation Aide 
+positions from the Bureau of Resource Management 
+program, Other Special Revenue Funds to the Sea Run 
+Fisheries and Habitat program, Other Special Revenue 
+Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+2.000 2.000 
+Personal Services $71,699 $74,332 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$71,699 $74,332 
+ 
+Sea Run Fisheries and Habitat Z049 
+Initiative: Transfers 2 Marine Resource Specialist I 
+positions, and one Marine Resource Scientist I posi-
+tion and related support costs from the Bureau of Re-
+source Management program, Other Special Revenue 
+Funds to the Sea Run Fisheries and Habitat program, 
+Other Special Revenue Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $198,148 $204,630 
+All Other $25,407 $24,345 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$223,555 $228,975 
+ 
+Sea Run Fisheries and Habitat Z049 
+Initiative: Transfers 50% of the cost of one Marine 
+Resource Scientist IV position, one Marine Resource 
+Scientist III position and one Marine Specialist I posi-
+tion, from the Bureau of Resource Management pro-
+gram, Other Special Revenue Funds to the Sea Run 
+Fisheries and Habitat program, Other Special Revenue 
+Funds. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $135,051 $138,430 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$135,051 $138,430 
+ 
+SEA RUN FISHERIES AND HABITAT Z049 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $420,642 $434,925 
+All Other $107,660 $107,660 
+ 
+  
+GENERAL FUND TOTAL $528,302 $542,585 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+16.000 16.000 
+POSITIONS - FTE 
+COUNT 
+2.500 2.500 
+Personal Services $1,193,000 $1,239,009 
+All Other $256,683 $256,683 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,449,683 $1,495,692 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+POSITIONS - FTE 
+COUNT 
+3.250 3.250 
+Personal Services $463,834 $479,776 
+All Other $318,004 $316,942 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$781,838 $796,718 
+ 
+MARINE RESOURCES, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $9,984,494 $10,229,099 
+FEDERAL 
+EXPENDITURES FUND 
+$5,273,440 $5,015,827 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 796
+OTHER SPECIAL 
+REVENUE FUNDS 
+$6,686,500 $6,873,228 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$21,944,434 $22,118,154 
+ 
+Sec. A-52.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+MARITIME ACADEMY, MAINE  
+Maritime Academy - Operations 0035 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,611,706 $8,611,706 
+ 
+  
+GENERAL FUND TOTAL $8,611,706 $8,611,706 
+ 
+MARITIME ACADEMY - OPERATIONS 0035 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,611,706 $8,611,706 
+ 
+  
+GENERAL FUND TOTAL $8,611,706 $8,611,706 
+ 
+Sec. A-53.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+MIXED MARTIAL ARTS AUTHORITY OF 
+MAINE 
+Mixed Martial Arts Reserve Fund Z113 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Mixed Martial Arts Reserve Fund Z113 
+Initiative: Eliminates funding that is not needed to 
+carry out the activity enacted in Public Law 2009, 
+chapter 352, section 2. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($500) ($500) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($500) ($500) 
+ 
+MIXED MARTIAL ARTS RESERVE FUND Z113 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+MIXED MARTIAL ARTS 
+AUTHORITY OF MAINE 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+OTHER SPECIAL 
+REVENUE FUNDS 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+ 
+Sec. A-54.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+MUNICIPAL BOND BANK, MAINE  
+Maine Municipal Bond Bank - Maine Rural Water 
+Association 0699 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $71,928 $71,928 
+ 
+  
+GENERAL FUND TOTAL $71,928 $71,928 
+ 
+MAINE MUNICIPAL BOND BANK - MAINE 
+RURAL WATER ASSOCIATION 0699 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $71,928 $71,928 
+ 
+  
+GENERAL FUND TOTAL $71,928 $71,928 
+ 
+Sec. A-55.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+MUSEUM, MAINE STATE 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 797
+Maine State Museum 0180 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+Personal Services $1,388,693 $1,433,495 
+All Other $191,111 $191,111 
+ 
+  
+GENERAL FUND TOTAL $1,579,804 $1,624,606 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+0.839 0.839 
+Personal Services $75,068 $76,663 
+All Other $78,937 $78,937 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$154,005 $155,600 
+ 
+Maine State Museum 0180 
+Initiative: Provides funding to support the Maine State 
+Museum endowment for publishing program. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $15,000 $15,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$15,000 $15,000 
+ 
+Maine State Museum 0180 
+Initiative: Adjusts the hours for 2 intermittent Cus-
+tomer Representative Assistant I positions by increas-
+ing one from 784 hours per year to 980 hours per year 
+and by decreasing one from 480 hours per year to 288 
+per year. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.001 0.001 
+Personal Services $47 $50 
+All Other ($47) ($50) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Maine State Museum 0180 
+Initiative: Provides one-time funds for 2 seasonal Mu-
+seum Technician I positions and related costs to sup-
+port a one-year pilot project to allow the Maine State 
+Museum to be open on Sundays through the summer 
+and fall of 2011.  This initiative is expected to gener-
+ate $3,000 in General Fund revenue in fiscal year 
+2011-12. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - FTE 
+COUNT 
+0.462 0.000 
+Personal Services $24,284 $0 
+All Other $5,716 $0 
+ 
+  
+GENERAL FUND TOTAL $30,000 $0 
+ 
+MAINE STATE MUSEUM 0180 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+19.000 19.000 
+POSITIONS - FTE 
+COUNT 
+0.462 0.000 
+Personal Services $1,412,977 $1,433,495 
+All Other $196,827 $191,111 
+ 
+  
+GENERAL FUND TOTAL $1,609,804 $1,624,606 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+0.840 0.840 
+Personal Services $75,115 $76,713 
+All Other $93,890 $93,887 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$169,005 $170,600 
+ 
+Research and Collection - Museum 0174 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $130,606 $130,606 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$130,606 $130,606 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 798
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $163,238 $163,238 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$163,238 $163,238 
+ 
+RESEARCH AND COLLECTION - MUSEUM 
+0174 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $130,606 $130,606 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$130,606 $130,606 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $163,238 $163,238 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$163,238 $163,238 
+ 
+MUSEUM, MAINE STATE   
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $1,609,804 $1,624,606 
+FEDERAL 
+EXPENDITURES FUND 
+$130,606 $130,606 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$332,243 $333,838 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$2,072,653 $2,089,050 
+ 
+Sec. A-56.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+NEW ENGLAND INTERSTATE WATER 
+POLLUTION CONTROL COMMISSION 
+Maine Joint Environmental Training Coordinating 
+Committee 0980 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,248 $8,248 
+ 
+  
+GENERAL FUND TOTAL $8,248 $8,248 
+MAINE JOINT ENVIRONMENTAL TRAINING 
+COORDINATING COMMITTEE 0980 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,248 $8,248 
+ 
+  
+GENERAL FUND TOTAL $8,248 $8,248 
+ 
+Sec. A-57.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+PINE TREE LEGAL ASSISTANCE 
+Legal Assistance 0553 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $264,345 $264,345 
+ 
+  
+GENERAL FUND TOTAL $264,345 $264,345 
+ 
+LEGAL ASSISTANCE 0553 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $264,345 $264,345 
+ 
+  
+GENERAL FUND TOTAL $264,345 $264,345 
+ 
+Sec. A-58.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+POTATO BOARD, MAINE  
+Potato Board 0429 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,418,026 $1,418,026 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,418,026 $1,418,026 
+ 
+POTATO BOARD 0429 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,418,026 $1,418,026 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 799
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,418,026 $1,418,026 
+ 
+Sec. A-59.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+PROFESSIONAL AND FINANCIAL 
+REGULATION, DEPARTMENT OF  
+Administrative Services - Professional and  
+Financial Regulation 0094 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $461,513 $481,358 
+All Other $3,558,378 $3,558,378 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,019,891 $4,039,736 
+ 
+Administrative Services - Professional and  
+Financial Regulation 0094 
+Initiative: Provides funding to establish baseline allo-
+cation for the Department of Professional and Finan-
+cial Regulation to receive and expend federal funds. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,030 $10,030 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,030 $10,030 
+ 
+Administrative Services - Professional and  
+Financial Regulation 0094 
+Initiative: Provides funding to support program devel-
+opment of an automated licensing management sys-
+tem. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $910,946 $910,946 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$910,946 $910,946 
+ 
+Administrative Services - Professional and  
+Financial Regulation 0094 
+Initiative: Establishes headcount and provides funding 
+for the Commissioner of Professional and Financial 
+Regulation position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $131,457 $134,533 
+All Other $380 $389 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$131,837 $134,922 
+ 
+ADMINISTRATIVE SERVICES - 
+PROFESSIONAL AND FINANCIAL 
+REGULATION 0094 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,030 $10,030 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,030 $10,030 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $592,970 $615,891 
+All Other $4,469,704 $4,469,713 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,062,674 $5,085,604 
+ 
+Bureau of Consumer Credit Protection 0091 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+16.500 16.500 
+Personal Services $1,303,985 $1,359,046 
+All Other $389,795 $389,795 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,693,780 $1,748,841 
+ 
+Bureau of Consumer Credit Protection 0091 
+Initiative: Provides funding to meet foreclosure pre-
+vention obligations. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 800
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $587,815 $587,815 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$587,815 $587,815 
+ 
+Bureau of Consumer Credit Protection 0091 
+Initiative: Reduces funding by freezing one vacant 
+Principal Examiner position and one vacant Secretary 
+Associate Supervisor position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services ($142,742) ($152,584) 
+All Other ($143) ($153) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($142,885) ($152,737) 
+ 
+Bureau of Consumer Credit Protection 0091 
+Initiative: Establishes one limited-period Senior Con-
+sumer Credit Examiner pos ition for the foreclosure 
+prevention program to assist with the foreclosure hot-
+line and case review.  This position ends on June 8, 
+2013. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $72,033 $76,835 
+All Other $72 $77 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$72,105 $76,912 
+ 
+BUREAU OF CONSUMER CREDIT 
+PROTECTION 0091 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+16.500 16.500 
+Personal Services $1,233,276 $1,283,297 
+All Other $977,539 $977,534 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,210,815 $2,260,831 
+ 
+Dental Examiners - Board of 0384 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $183,426 $194,897 
+All Other $202,929 $202,929 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$386,355 $397,826 
+ 
+DENTAL EXAMINERS - BOARD OF 0384 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $183,426 $194,897 
+All Other $202,929 $202,929 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$386,355 $397,826 
+ 
+Engineers - Board of Regist ration for Professional 
+0369 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+0.438 0.438 
+Personal Services $81,094 $82,854 
+All Other $160,478 $160,478 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$241,572 $243,332 
+ 
+ENGINEERS - BOARD OF REGISTRATION 
+FOR PROFESSIONAL 0369 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+POSITIONS - FTE 
+COUNT 
+0.438 0.438 
+Personal Services $81,094 $82,854 
+All Other $160,478 $160,478 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 801
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$241,572 $243,332 
+ 
+Financial Institutions - Bureau of 0093 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.000 21.000 
+Personal Services $1,743,693 $1,801,560 
+All Other $644,377 $644,377 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,388,070 $2,445,937 
+ 
+FINANCIAL INSTITUTIONS - BUREAU OF 
+0093 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+21.000 21.000 
+Personal Services $1,743,693 $1,801,560 
+All Other $644,377 $644,377 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,388,070 $2,445,937 
+ 
+Insurance - Bureau of 0092 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+80.000 80.000 
+Personal Services $6,640,956 $6,865,391 
+All Other $2,013,751 $2,013,751 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$8,654,707 $8,879,142 
+ 
+Insurance - Bureau of 0092 
+Initiative: Provides funding to establish baseline allo-
+cation to receive and expend  federal funds to further 
+purposes of the Bureau of Insurance. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $950,000 $1,000,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$950,000 $1,000,000 
+ 
+INSURANCE - BUREAU OF 0092 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $950,000 $1,000,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$950,000 $1,000,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+80.000 80.000 
+Personal Services $6,640,956 $6,865,391 
+All Other $2,013,751 $2,013,751 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$8,654,707 $8,879,142 
+ 
+Licensing and Enforcement 0352 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+60.500 60.500 
+Personal Services $4,356,601 $4,529,105 
+All Other $2,497,353 $2,497,353 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,853,954 $7,026,458 
+ 
+Licensing and Enforcement 0352 
+Initiative: Reduces funding to more closely reflect 
+anticipated expenditures. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($469,171) ($434,569) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($469,171) ($434,569) 
+ 
+LICENSING AND ENFORCEMENT 0352 
+PROGRAM SUMMARY 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 802
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+60.500 60.500 
+Personal Services $4,356,601 $4,529,105 
+All Other $2,028,182 $2,062,784 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,384,783 $6,591,889 
+ 
+Licensure in Medicine - Board of 0376 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+POSITIONS - FTE 
+COUNT 
+0.770 0.770 
+Personal Services $712,877 $737,108 
+All Other $678,649 $678,649 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,391,526 $1,415,757 
+ 
+Licensure in Medicine - Board of 0376 
+Initiative: Continues one limited-period part-time Phy-
+sician III position through June 8, 2013 and increases 
+the hours of the position from 40 hours to 60 hours 
+biweekly.  This position was previously established in 
+Public Law 2009, chapter 213. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $144,314 $153,879 
+All Other $1,522 $1,479 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$145,836 $155,358 
+ 
+Licensure in Medicine - Board of 0376 
+Initiative: Provides funding for an online licensing 
+application. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $15,191 $15,191 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$15,191 $15,191 
+ 
+Licensure in Medicine - Board of 0376 
+Initiative: Provides funding for education pertaining to 
+prescribing narcotics. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $48,000 $48,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$48,000 $48,000 
+ 
+Licensure in Medicine - Board of 0376 
+Initiative: Reduces funding to maintain allocations 
+within anticipated revenues. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($9,063) ($9,275) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($9,063) ($9,275) 
+ 
+Licensure in Medicine - Board of 0376 
+Initiative: Continues one limited-period Office Asso-
+ciate II position previously authorized to continue in 
+Public Law 2009, chapter 213. The position will end 
+June 8, 2013. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $56,043 $59,964 
+All Other $712 $762 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$56,755 $60,726 
+ 
+LICENSURE IN MEDICINE - BOARD OF 0376 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.000 9.000 
+POSITIONS - FTE 
+COUNT 
+0.770 0.770 
+Personal Services $913,234 $950,951 
+All Other $735,011 $734,806 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,648,245 $1,685,757 
+ 
+Manufactured Housing Board 0351 
+Initiative: BASELINE BUDGET 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 803
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $23,554 $23,554 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$23,554 $23,554 
+ 
+MANUFACTURED HOUSING BOARD 0351 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $23,554 $23,554 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$23,554 $23,554 
+ 
+Nursing - Board of 0372 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $497,741 $514,613 
+All Other $483,690 $483,690 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$981,431 $998,303 
+ 
+Nursing - Board of 0372 
+Initiative: Continues one limited-period Field Investi-
+gator position to enable the State Board of Nursing to 
+investigate filed complaints.  The position will end on 
+June 8, 2013.  This position was previously authorized 
+in Public Law 2009, chapter 213. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $78,623 $80,986 
+All Other $1,013 $1,081 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$79,636 $82,067 
+ 
+Nursing - Board of 0372 
+Initiative: Provides funding to establish baseline allo-
+cation for the Nursing - Board of program to receive 
+and expend federal funds. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,144 $10,144 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,144 $10,144 
+ 
+Nursing - Board of 0372 
+Initiative: Reduces funding to maintain allocations 
+within anticipated revenues. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($8,436) ($8,435) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($8,436) ($8,435) 
+ 
+Nursing - Board of 0372 
+Initiative: Provides funding for the reorganization of 
+one Secretary position to on e Secretary Associate po-
+sition. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $3,174 $3,364 
+All Other $45 $48 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,219 $3,412 
+ 
+NURSING - BOARD OF 0372 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,144 $10,144 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,144 $10,144 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $579,538 $598,963 
+All Other $476,312 $476,384 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,055,850 $1,075,347 
+ 
+Office of Securities 0943 
+Initiative: BASELINE BUDGET 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 804
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $987,117 $1,018,301 
+All Other $431,363 $431,363 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,418,480 $1,449,664 
+ 
+Office of Securities 0943 
+Initiative: Provides funding to support the procurement 
+of expert witnesses necessary for the increase of en-
+forcement cases with the Office of Securities. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $20,020 $20,020 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$20,020 $20,020 
+ 
+Office of Securities 0943 
+Initiative: Provides funding for the increase in legal 
+services provided by the Office of the Attorney Gen-
+eral. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $28,489 $26,192 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$28,489 $26,192 
+ 
+Office of Securities 0943 
+Initiative: Provides funding to establish baseline allo-
+cation for the Office of Secu rities program to receive 
+and expend federal funds. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,113 $10,113 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,113 $10,113 
+ 
+Office of Securities 0943 
+Initiative: Continues one limited-period Senior Securi-
+ties Examiner position and one limited-period Securi-
+ties Examiner-in-Charge position through June 8, 2013 
+that were previously established by Financial Order 
+6425 F11. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $156,608 $166,996 
+All Other $1,762 $1,879 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$158,370 $168,875 
+ 
+OFFICE OF SECURITIES 0943 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $10,113 $10,113 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$10,113 $10,113 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $1,143,725 $1,185,297 
+All Other $481,634 $479,454 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,625,359 $1,664,751 
+ 
+Optometry - Board of 0385 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $48,754 $50,416 
+All Other $19,052 $19,052 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$67,806 $69,468 
+ 
+Optometry - Board of 0385 
+Initiative: Reduces funding to more closely approxi-
+mate anticipated expenditure s for the State Board of 
+Optometry. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($1,578) ($1,578) 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 805
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($1,578) ($1,578) 
+ 
+OPTOMETRY - BOARD OF 0385 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $48,754 $50,416 
+All Other $17,474 $17,474 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$66,228 $67,890 
+ 
+Osteopathic Licensure - Board of 0383 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $72,159 $73,743 
+All Other $125,658 $125,658 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$197,817 $199,401 
+ 
+Osteopathic Licensure - Board of 0383 
+Initiative: Reduces funding to maintain allocations 
+within anticipated revenues. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($596) ($595) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($596) ($595) 
+ 
+OSTEOPATHIC LICENSURE - BOARD OF 0383 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $72,159 $73,743 
+All Other $125,062 $125,063 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$197,221 $198,806 
+ 
+PROFESSIONAL AND 
+FINANCIAL 
+REGULATION, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+FEDERAL 
+EXPENDITURES FUND 
+$1,003,841 $1,053,841 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$29,921,879 $30,597,112 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$30,925,720 $31,650,953 
+ 
+Sec. A-60.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+PROGRAM EVALUATION AND 
+GOVERNMENT ACCOUNTABILITY, OFFICE 
+OF  
+Office of Program Evaluation and Government 
+Accountability 0976 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $754,605 $795,423 
+All Other $126,188 $126,188 
+ 
+  
+GENERAL FUND TOTAL $880,793 $921,611 
+ 
+Office of Program Evaluation and Government 
+Accountability 0976 
+Initiative: Adjusts funding to reflect projected costs 
+and operational needs. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($3,586) $0 
+ 
+  
+GENERAL FUND TOTAL ($3,586) $0 
+ 
+Office of Program Evaluation and Government 
+Accountability 0976 
+Initiative: Reduces funding to reflect projected savings 
+from maintaining the cost of health insurance at the 
+fiscal year 2010-11 level. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 806
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($5,730) ($11,920) 
+ 
+  
+GENERAL FUND TOTAL ($5,730) ($11,920) 
+ 
+Office of Program Evaluation and Government 
+Accountability 0976 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future retiree health obligations. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($10,446) ($17,259) 
+ 
+  
+GENERAL FUND TOTAL ($10,446) ($17,259) 
+ 
+Office of Program Evaluation and Government 
+Accountability 0976 
+Initiative: Reduces funding to reflect savings from 
+recalculating the baseline pension budget using up-
+dated actuarial assumptions. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($4,717) ($7,662) 
+ 
+  
+GENERAL FUND TOTAL ($4,717) ($7,662) 
+ 
+Office of Program Evaluation and Government 
+Accountability 0976 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future pension obligations. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($40,472) ($42,024) 
+ 
+  
+GENERAL FUND TOTAL ($40,472) ($42,024) 
+ 
+OFFICE OF PROGRAM EVALUATION AND 
+GOVERNMENT ACCOUNTABILITY 0976 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+7.000 7.000 
+Personal Services $693,240 $716,558 
+All Other $122,602 $126,188 
+ 
+  
+GENERAL FUND TOTAL $815,842 $842,746 
+ 
+PROGRAM EVALUATION 
+AND GOVERNMENT 
+ACCOUNTABILITY, 
+OFFICE OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $815,842 $842,746 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$815,842 $842,746 
+ 
+Sec. A-61.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+PROPERTY TAX REVIEW, STATE BOARD OF  
+Property Tax Review - State Board of 0357 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $6,099 $6,099 
+All Other $83,611 $83,611 
+ 
+  
+GENERAL FUND TOTAL $89,710 $89,710 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $3,000 $3,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,000 $3,000 
+ 
+PROPERTY TAX REVIEW - STATE BOARD OF 
+0357 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $6,099 $6,099 
+All Other $83,611 $83,611 
+ 
+  
+GENERAL FUND TOTAL $89,710 $89,710 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $3,000 $3,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,000 $3,000 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 807
+Sec. A-62.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+PUBLIC BROADCASTING CORPORATION, 
+MAINE  
+Maine Public Broadcasting Corporation 0033 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,954,235 $1,954,235 
+ 
+  
+GENERAL FUND TOTAL $1,954,235 $1,954,235 
+ 
+Maine Public Broadcasting Corporation 0033 
+Initiative: Reduces funding to maintain costs within 
+available resources. 
+GENERAL FUND 2011-12 2012-13 
+All Other $0 ($200,000) 
+ 
+  
+GENERAL FUND TOTAL $0 ($200,000) 
+ 
+MAINE PUBLIC BROADCASTING 
+CORPORATION 0033 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,954,235 $1,754,235 
+ 
+  
+GENERAL FUND TOTAL $1,954,235 $1,754,235 
+ 
+PUBLIC BROADCASTING 
+CORPORATION, MAINE  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $1,954,235 $1,754,235 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,954,235 $1,754,235 
+ 
+Sec. A-63.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+PUBLIC SAFETY, DEPARTMENT OF  
+Administration - Public Safety 0088 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $139,703 $140,756 
+All Other $214,300 $214,300 
+ 
+  
+GENERAL FUND TOTAL $354,003 $355,056 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $151,715 $158,090 
+All Other $1,399,111 $1,399,111 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,550,826 $1,557,201 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $150,069 $153,067 
+All Other $104,051 $104,051 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$254,120 $257,118 
+ 
+ADMINISTRATION - PUBLIC SAFETY 0088 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $139,703 $140,756 
+All Other $214,300 $214,300 
+ 
+  
+GENERAL FUND TOTAL $354,003 $355,056 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $151,715 $158,090 
+All Other $1,399,111 $1,399,111 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,550,826 $1,557,201 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 808
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $150,069 $153,067 
+All Other $104,051 $104,051 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$254,120 $257,118 
+ 
+Background Checks - Certified Nursing Assistants 
+0992 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $56,526 $59,815 
+All Other $11,996 $11,996 
+ 
+  
+GENERAL FUND TOTAL $68,522 $71,811 
+ 
+BACKGROUND CHECKS - CERTIFIED 
+NURSING ASSISTANTS 0992 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $56,526 $59,815 
+All Other $11,996 $11,996 
+ 
+  
+GENERAL FUND TOTAL $68,522 $71,811 
+ 
+Bureau of Building Codes and Standards Z073 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $154,435 $164,681 
+All Other $130,639 $130,639 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$285,074 $295,320 
+ 
+Bureau of Building Codes and Standards Z073 
+Initiative: Provides funding for the increased cost of 
+building rent. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $161 $323 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$161 $323 
+ 
+Bureau of Building Codes and Standards Z073 
+Initiative: Reduces funding for the Bureau of Building 
+Codes and Standards program to reflect revised reve-
+nue projections. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($54,000) ($54,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($54,000) ($54,000) 
+ 
+BUREAU OF BUILDING CODES AND 
+STANDARDS Z073 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $154,435 $164,681 
+All Other $76,800 $76,962 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$231,235 $241,643 
+ 
+Capitol Police - Bureau of 0101 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+9.500 9.500 
+Personal Services $614,641 $633,220 
+All Other $48,760 $48,760 
+ 
+  
+GENERAL FUND TOTAL $663,401 $681,980 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $6,000 $6,000 
+All Other $100 $100 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,100 $6,100 
+ 
+Capitol Police - Bureau of 0101 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 809
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,111 $2,055 
+ 
+  
+GENERAL FUND TOTAL $1,111 $2,055 
+ 
+Capitol Police - Bureau of 0101 
+Initiative: Provides  funding for mandated recertifica-
+tion training. 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,500 $300 
+ 
+  
+GENERAL FUND TOTAL $1,500 $300 
+ 
+Capitol Police - Bureau of 0101 
+Initiative: Provides funding for 2 computers to provide 
+a hot site back-up location for the Capitol Police - Bu-
+reau of program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $3,162 $3,162 
+ 
+  
+GENERAL FUND TOTAL $3,162 $3,162 
+ 
+Capitol Police - Bureau of 0101 
+Initiative: Provides funding for software maintenance 
+and the communication connection between the Bu-
+reau of Capitol Police and the Augusta Police Depart-
+ment. 
+GENERAL FUND 2011-12 2012-13 
+All Other $7,393 $7,393 
+ 
+  
+GENERAL FUND TOTAL $7,393 $7,393 
+ 
+Capitol Police - Bureau of 0101 
+Initiative: Provides funding for the reorganization of 
+one Watchman position to a Capitol Police Officer 
+position due to Capitol Police assuming duties previ-
+ously performed by the Augusta Police Department. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $2,657 $4,585 
+ 
+  
+GENERAL FUND TOTAL $2,657 $4,585 
+ 
+Capitol Police - Bureau of 0101 
+Initiative: Provides funding for one Capitol Police 
+Officer position and 4 Security Officer positions effec-
+tive September 1, 2011 and related All Other for the 
+express purpose of fully providing security screening 
+and law enforcement presen ce on a full-time basis in 
+and in the immediate vicinity of the State House. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $233,974 $292,149 
+All Other $11,000 $9,000 
+ 
+  
+GENERAL FUND TOTAL $244,974 $301,149 
+ 
+CAPITOL POLICE - BUREAU OF 0101 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+14.500 14.500 
+Personal Services $851,272 $929,954 
+All Other $72,926 $70,670 
+ 
+  
+GENERAL FUND TOTAL $924,198 $1,000,624 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $6,000 $6,000 
+All Other $100 $100 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,100 $6,100 
+ 
+Computer Crimes 0048 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $103,551 $109,918 
+All Other $6,000 $6,000 
+ 
+  
+GENERAL FUND TOTAL $109,551 $115,918 
+ 
+COMPUTER CRIMES 0048 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 810
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $103,551 $109,918 
+All Other $6,000 $6,000 
+ 
+  
+GENERAL FUND TOTAL $109,551 $115,918 
+ 
+Consolidated Emergency Communications Z021 
+Initiative: BASELINE BUDGET 
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+77.000 77.000 
+Personal Services $6,071,734 $6,329,340 
+All Other $646,028 $646,028 
+ 
+  
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS FUND 
+TOTAL 
+$6,717,762 $6,975,368 
+ 
+Consolidated Emergency Communications Z021 
+Initiative: Eliminates 5 Emergency Communications 
+Technician positions. 
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(5.000) (5.000) 
+Personal Services ($308,555) ($327,275) 
+ 
+  
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS FUND 
+TOTAL 
+($308,555) ($327,275) 
+ 
+Consolidated Emergency Communications Z021 
+Initiative: Provides funding for the increased cost of 
+building rent. 
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS 
+FUND 
+2011-12 2012-13 
+All Other $3,556 $5,009 
+ 
+  
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS FUND 
+TOTAL 
+$3,556 $5,009 
+ 
+Consolidated Emergency Communications Z021 
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS 
+FUND 
+2011-12 2012-13 
+All Other $1,009 $2,514 
+ 
+  
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS FUND 
+TOTAL 
+$1,009 $2,514 
+ 
+CONSOLIDATED EMERGENCY 
+COMMUNICATIONS Z021 
+PROGRAM SUMMARY 
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS 
+FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+72.000 72.000 
+Personal Services $5,763,179 $6,002,065 
+All Other $650,593 $653,551 
+ 
+  
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS FUND 
+TOTAL 
+$6,413,772 $6,655,616 
+ 
+Criminal Justice Academy 0290 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$25,000 $25,000 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 811
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $801,850 $822,262 
+All Other $964,232 $964,232 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,766,082 $1,786,494 
+ 
+Criminal Justice Academy 0290 
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $477 $1,096 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$477 $1,096 
+ 
+CRIMINAL JUSTICE ACADEMY 0290 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $25,000 $25,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$25,000 $25,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+11.000 11.000 
+Personal Services $801,850 $822,262 
+All Other $964,709 $965,328 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,766,559 $1,787,590 
+ 
+Drug Enforcement Agency 0388 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $194,577 $199,808 
+All Other $2,239,010 $2,239,010 
+ 
+  
+GENERAL FUND TOTAL $2,433,587 $2,438,818 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $933,432 $933,432 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$933,432 $933,432 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $398,344 $398,344 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$398,344 $398,344 
+ 
+Drug Enforcement Agency 0388 
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+GENERAL FUND 2011-12 2012-13 
+All Other $8,368 $16,759 
+ 
+  
+GENERAL FUND TOTAL $8,368 $16,759 
+ 
+Drug Enforcement Agency 0388 
+Initiative: Provides funding to continue contracting for 
+approximately 17 drug enforcement agents. 
+GENERAL FUND 2011-12 2012-13 
+All Other $747,129 $747,129 
+ 
+  
+GENERAL FUND TOTAL $747,129 $747,129 
+ 
+DRUG ENFORCEMENT AGENCY 0388 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $194,577 $199,808 
+All Other $2,994,507 $3,002,898 
+ 
+  
+GENERAL FUND TOTAL $3,189,084 $3,202,706 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 812
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $933,432 $933,432 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$933,432 $933,432 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $398,344 $398,344 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$398,344 $398,344 
+ 
+Emergency Medical Services 0485 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $371,039 $382,689 
+All Other $605,889 $606,339 
+ 
+  
+GENERAL FUND TOTAL $976,928 $989,028 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $71,132 $75,666 
+All Other $309,805 $309,805 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$380,937 $385,471 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $80,640 $82,754 
+All Other $77,370 $72,415 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$158,010 $155,169 
+ 
+Emergency Medical Services 0485 
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $284 $628 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$284 $628 
+ 
+EMERGENCY MEDICAL SERVICES 0485 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $371,039 $382,689 
+All Other $605,889 $606,339 
+ 
+  
+GENERAL FUND TOTAL $976,928 $989,028 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $71,132 $75,666 
+All Other $309,805 $309,805 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$380,937 $385,471 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $80,640 $82,754 
+All Other $77,654 $73,043 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$158,294 $155,797 
+ 
+FHM - Fire Marshal 0964 
+Initiative: BASELINE BUDGET 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $237,456 $243,902 
+All Other $12,963 $12,963 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$250,419 $256,865 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 813
+FHM - Fire Marshal 0964 
+Initiative: Transfers 3 full-time Public Safety Inspector 
+II positions and reallocates 50% of the cost of one 
+Office Assistant II position from the FHM - Fire Mar-
+shal program along with related All Other funding to 
+the Fire Marshal - Office of program, General Fund, to 
+reflect a redistribution of funding and the reduction of 
+revenue available in the F und for Healthy Maine pro-
+gram. 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+(3.000) (3.000) 
+Personal Services ($237,456) ($243,902) 
+All Other ($12,963) ($12,963) 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+($250,419) ($256,865) 
+ 
+FHM - FIRE MARSHAL 0964 
+PROGRAM SUMMARY 
+FUND FOR A HEALTHY 
+MAINE 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+0.000 0.000 
+Personal Services $0 $0 
+All Other $0 $0 
+ 
+  
+FUND FOR A HEALTHY 
+MAINE TOTAL 
+$0 $0 
+ 
+Fire Marshal - Office of 0327 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+39.000 39.000 
+Personal Services $3,637,840 $3,736,554 
+All Other $886,231 $886,231 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,524,071 $4,622,785 
+ 
+Fire Marshal - Office of 0327 
+Initiative: Provides funding for the increased cost of 
+building rent. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $222 $1,177 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$222 $1,177 
+ 
+Fire Marshal - Office of 0327 
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,759 $9,400 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,759 $9,400 
+ 
+Fire Marshal - Office of 0327 
+Initiative: Provides funding for the replacement of 
+vehicles. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $106,730 $112,066 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$106,730 $112,066 
+ 
+Fire Marshal - Office of 0327 
+Initiative: Provides funding for the increased cost of 
+STA-CAP. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $663 $722 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$663 $722 
+ 
+Fire Marshal - Office of 0327 
+Initiative: Transfers 3 full-time Public Safety Inspector 
+II positions and reallocates 50% of the cost of one 
+Office Assistant II position from the FHM - Fire Mar-
+shal program along with related All Other funding to 
+the Fire Marshal - Office of program, General Fund, to 
+reflect a redistribution of funding and the reduction of 
+revenue available in the F und for Healthy Maine pro-
+gram. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 814
+Personal Services $237,456 $243,902 
+All Other $11,359 $11,359 
+ 
+  
+GENERAL FUND TOTAL $248,815 $255,261 
+ 
+FIRE MARSHAL - OFFICE OF 0327 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+3.000 3.000 
+Personal Services $237,456 $243,902 
+All Other $11,359 $11,359 
+ 
+  
+GENERAL FUND TOTAL $248,815 $255,261 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+39.000 39.000 
+Personal Services $3,637,840 $3,736,554 
+All Other $891,875 $897,530 
+Capital Expenditures $106,730 $112,066 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,636,445 $4,746,150 
+ 
+Gambling Control Board Z002 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+6.000 6.000 
+Personal Services $472,865 $485,094 
+All Other $599,213 $599,213 
+ 
+  
+GENERAL FUND TOTAL $1,072,078 $1,084,307 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $572,967 $572,967 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$572,967 $572,967 
+ 
+Gambling Control Board Z002 
+Initiative: Continues one Office Specialist I position 
+and one Public Safety Inspector I position established 
+in fiscal year 2010-11 and contractual services for le-
+gal counsel to meet immedi ate needs associated with 
+the Oxford County casino. 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+2.000 2.000 
+Personal Services $124,547 $132,685 
+All Other $134,357 $142,368 
+ 
+  
+GENERAL FUND TOTAL $258,904 $275,053 
+ 
+GAMBLING CONTROL BOARD Z002 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $597,412 $617,779 
+All Other $733,570 $741,581 
+ 
+  
+GENERAL FUND TOTAL $1,330,982 $1,359,360 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $572,967 $572,967 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$572,967 $572,967 
+ 
+Highway Safety DPS 0457 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $321,667 $338,694 
+All Other $1,720,114 $1,720,114 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,041,781 $2,058,808 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $33,121 $35,113 
+All Other $309,035 $309,035 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 815
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$342,156 $344,148 
+ 
+Highway Safety DPS 0457 
+Initiative: Continues one Highway Safety Coordinator 
+position to serve as the Child Passenger Safety Pro-
+gram Coordinator as established in Financial Order 
+006310 F1. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $66,240 $70,223 
+All Other $1,410 $1,410 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$67,650 $71,633 
+ 
+Highway Safety DPS 0457 
+Initiative: Provides funding for the replacement of 
+breathalyzers and supplies needed for field sobriety 
+testing. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Capital Expenditures $0 $650,100 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $650,100 
+ 
+HIGHWAY SAFETY DPS 0457 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $387,907 $408,917 
+All Other $1,721,524 $1,721,524 
+Capital Expenditures $0 $650,100 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,109,431 $2,780,541 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $33,121 $35,113 
+All Other $309,035 $309,035 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$342,156 $344,148 
+ 
+Licensing and Enforcement - Public Safety 0712 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $748,027 $772,961 
+All Other $240,595 $240,595 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$988,622 $1,013,556 
+ 
+Licensing and Enforcement - Public Safety 0712 
+Initiative: Provides funding for the increased cost of 
+building rent. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $192 $941 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$192 $941 
+ 
+LICENSING AND ENFORCEMENT - PUBLIC 
+SAFETY 0712 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+10.000 10.000 
+Personal Services $748,027 $772,961 
+All Other $240,787 $241,536 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$988,814 $1,014,497 
+ 
+Liquor Enforcement 0293 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $789,852 $811,953 
+All Other $130,891 $130,891 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 816
+ 
+  
+GENERAL FUND TOTAL $920,743 $942,844 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $19,190 $19,190 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$19,190 $19,190 
+ 
+LIQUOR ENFORCEMENT 0293 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $789,852 $811,953 
+All Other $130,891 $130,891 
+ 
+  
+GENERAL FUND TOTAL $920,743 $942,844 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $19,190 $19,190 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$19,190 $19,190 
+ 
+State Police 0291 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+314.500 314.500 
+Personal Services $17,884,217 $18,438,657 
+All Other $6,856,362 $6,856,362 
+ 
+  
+GENERAL FUND TOTAL $24,740,579 $25,295,019 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $327,467 $344,173 
+All Other $2,120,304 $2,120,304 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,447,771 $2,464,477 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $603,867 $632,860 
+All Other $531,000 $531,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,134,867 $1,163,860 
+ 
+State Police 0291 
+Initiative: Establishes 2 22-week State Police Sergeant 
+project positions to backfill when a troop sergeant is 
+teaching at the Maine Criminal Justice Academy. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $5,342 $5,684 
+ 
+  
+GENERAL FUND TOTAL $5,342 $5,684 
+ 
+State Police 0291 
+Initiative: Provides funding for the increased cost of 
+building rent. 
+GENERAL FUND 2011-12 2012-13 
+All Other $32,757 $35,562 
+ 
+  
+GENERAL FUND TOTAL $32,757 $35,562 
+ 
+State Police 0291 
+Initiative: Provides funding for the same level of dis-
+patch services administered by the Department of Pub-
+lic Safety, Bureau of Consolidated Emergency Com-
+munications. 
+GENERAL FUND 2011-12 2012-13 
+All Other $342,103 $422,771 
+ 
+  
+GENERAL FUND TOTAL $342,103 $422,771 
+ 
+State Police 0291 
+Initiative: Provides funding to cover the extra equip-
+ment cost of filling 22 vacant positions within the 
+State Police program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $79,872 $0 
+ 
+  
+GENERAL FUND TOTAL $79,872 $0 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 817
+State Police 0291 
+Initiative: Provides funding to cover the increased cost 
+of replacing state trooper vehicles. 
+GENERAL FUND 2011-12 2012-13 
+All Other $204,000 $204,000 
+ 
+  
+GENERAL FUND TOTAL $204,000 $204,000 
+ 
+State Police 0291 
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+GENERAL FUND 2011-12 2012-13 
+All Other $29,531 $55,803 
+ 
+  
+GENERAL FUND TOTAL $29,531 $55,803 
+ 
+State Police 0291 
+Initiative: Provides funding for the increased cost of 
+gasoline. 
+GENERAL FUND 2011-12 2012-13 
+All Other $124,119 $124,119 
+ 
+  
+GENERAL FUND TOTAL $124,119 $124,119 
+ 
+State Police 0291 
+Initiative: Provides funding for the criminal history 
+records information project. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $37,361 $37,361 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$37,361 $37,361 
+ 
+STATE POLICE 0291 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+314.500 314.500 
+Personal Services $17,889,559 $18,444,341 
+All Other $7,668,744 $7,698,617 
+ 
+  
+GENERAL FUND TOTAL $25,558,303 $26,142,958 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $327,467 $344,173 
+All Other $2,120,304 $2,120,304 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,447,771 $2,464,477 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+8.000 8.000 
+Personal Services $603,867 $632,860 
+All Other $568,361 $568,361 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,172,228 $1,201,221 
+ 
+Traffic Safety - Commercial Vehicle Enforcement 
+0715 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $329,178 $338,551 
+All Other $5,347 $5,347 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$334,525 $343,898 
+ 
+TRAFFIC SAFETY - COMMERCIAL VEHICLE 
+ENFORCEMENT 0715 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $329,178 $338,551 
+All Other $5,347 $5,347 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$334,525 $343,898 
+ 
+Turnpike Enforcement 0547 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+36.000 36.000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 818
+Personal Services $4,728,566 $4,861,365 
+All Other $1,080,303 $1,080,303 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,808,869 $5,941,668 
+ 
+Turnpike Enforcement 0547 
+Initiative: Provides funding for the projected increase 
+in insurance rates based upon calculations provided by 
+the Department of Administrative and Financial Ser-
+vices, Bureau of General Services, risk management 
+division. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $7,332 $13,842 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,332 $13,842 
+ 
+Turnpike Enforcement 0547 
+Initiative: Provides funding for the replacement of 
+vehicles. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Capital Expenditures $99,724 $99,724 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$99,724 $99,724 
+ 
+Turnpike Enforcement 0547 
+Initiative: Provides funding for the increased cost of 
+gasoline. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $63,966 $63,966 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$63,966 $63,966 
+ 
+TURNPIKE ENFORCEMENT 0547 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+36.000 36.000 
+Personal Services $4,728,566 $4,861,365 
+All Other $1,151,601 $1,158,111 
+Capital Expenditures $99,724 $99,724 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,979,891 $6,119,200 
+ 
+PUBLIC SAFETY, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $33,681,129 $34,435,566 
+FEDERAL 
+EXPENDITURES FUND 
+$7,781,922 $8,490,020 
+FUND FOR A HEALTHY 
+MAINE 
+$0 $0 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$16,526,343 $16,863,965 
+CONSOLIDATED 
+EMERGENCY 
+COMMUNICATIONS 
+FUND 
+$6,413,772 $6,655,616 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$64,403,166 $66,445,167 
+ 
+Sec. A-64.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+PUBLIC UTILITIES COMMISSION 
+Emergency Services Communication Bureau 0994 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $474,764 $493,470 
+All Other $8,399,352 $8,399,352 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$8,874,116 $8,892,822 
+ 
+Emergency Services Communication Bureau 0994 
+Initiative: Reduces funding for consulting services to 
+align allocations with anticipated resources. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($467,131) ($487,951) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($467,131) ($487,951) 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 819
+EMERGENCY SERVICES COMMUNICATION 
+BUREAU 0994 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+5.000 5.000 
+Personal Services $474,764 $493,470 
+All Other $7,932,221 $7,911,401 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$8,406,985 $8,404,871 
+ 
+Oversight and Evaluation Fund Z106 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+Oversight and Evaluation Fund Z106 
+Initiative: Provides funding in the Oversight and 
+Evaluation Fund program to carry out activities asso-
+ciated with overseeing the Efficiency Maine Trust as 
+enacted in Public Law 2009, chapter 372, Part B. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $138,000 $138,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$138,000 $138,000 
+ 
+OVERSIGHT AND EVALUATION FUND Z106 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $138,500 $138,500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$138,500 $138,500 
+ 
+Public Utilities - Administrative Division 0184 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $50,000 $50,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$50,000 $50,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+56.000 56.000 
+POSITIONS - FTE 
+COUNT 
+0.250 0.250 
+Personal Services $5,643,623 $5,933,883 
+All Other $2,030,668 $2,030,668 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,674,291 $7,964,551 
+ 
+Public Utilities - Administrative Division 0184 
+Initiative: Reduces funding in the PUC Miscellaneous 
+account, which is no longer being used. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($15,000) ($15,000) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($15,000) ($15,000) 
+ 
+PUBLIC UTILITIES - ADMINISTRATIVE 
+DIVISION 0184 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $50,000 $50,000 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$50,000 $50,000 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+56.000 56.000 
+POSITIONS - FTE 
+COUNT 
+0.250 0.250 
+Personal Services $5,643,623 $5,933,883 
+All Other $2,015,668 $2,015,668 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$7,659,291 $7,949,551 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 820
+PUBLIC UTILITIES 
+COMMISSION 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+FEDERAL 
+EXPENDITURES FUND 
+$50,000 $50,000 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$16,204,776 $16,492,922 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$16,254,776 $16,542,922 
+ 
+Sec. A-65.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+RETIREMENT SYSTEM, MAINE PUBLIC 
+EMPLOYEES 
+Retirement System - Retirement Allowance Fund 
+0085 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,122,570 $1,122,570 
+ 
+  
+GENERAL FUND TOTAL $1,122,570 $1,122,570 
+ 
+Retirement System - Retirement Allowance Fund 
+0085 
+Initiative: Provides funding for benefits for retired 
+governors and surviving spouses under the Maine Re-
+vised Statutes, Title 2, section 1-A. 
+GENERAL FUND 2011-12 2012-13 
+All Other $170,159 $177,886 
+ 
+  
+GENERAL FUND TOTAL $170,159 $177,886 
+ 
+Retirement System - Retirement Allowance Fund 
+0085 
+Initiative: Provides funding for benefits for pre-1984 
+retired judges and surviving spouses under the Maine 
+Revised Statutes, Title 4, section 1403. 
+GENERAL FUND 2011-12 2012-13 
+All Other $325,477 $365,554 
+ 
+  
+GENERAL FUND TOTAL $325,477 $365,554 
+ 
+Retirement System - Retirement Allowance Fund 
+0085 
+Initiative: Reduces funding to reflect projected savings 
+from changes to future pension obligations. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($6,231) ($13,958) 
+ 
+  
+GENERAL FUND TOTAL ($6,231) ($13,958) 
+ 
+RETIREMENT SYSTEM - RETIREMENT 
+ALLOWANCE FUND 0085 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $1,611,975 $1,652,052 
+ 
+  
+GENERAL FUND TOTAL $1,611,975 $1,652,052 
+ 
+RETIREMENT SYSTEM, 
+MAINE PUBLIC 
+EMPLOYEES 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $1,611,975 $1,652,052 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$1,611,975 $1,652,052 
+ 
+Sec. A-66.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+SACO RIVER CORRIDOR COMMISSION 
+Saco River Corridor Commission 0322 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $48,719 $48,719 
+ 
+  
+GENERAL FUND TOTAL $48,719 $48,719 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $34,348 $34,348 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$34,348 $34,348 
+ 
+Saco River Corridor Commission 0322 
+Initiative: Provides funding to appropriately recognize 
+the level of funding received. 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 821
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $6,000 $6,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$6,000 $6,000 
+ 
+SACO RIVER CORRIDOR COMMISSION 0322 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $48,719 $48,719 
+ 
+  
+GENERAL FUND TOTAL $48,719 $48,719 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $40,348 $40,348 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$40,348 $40,348 
+ 
+SACO RIVER CORRIDOR 
+COMMISSION 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $48,719 $48,719 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$40,348 $40,348 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$89,067 $89,067 
+ 
+Sec. A-67.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+SECRETARY OF STATE, DEPARTMENT OF  
+Administration - Archives 0050 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $794,462 $830,072 
+All Other $73,578 $73,578 
+ 
+  
+GENERAL FUND TOTAL $868,040 $903,650 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,807 $75,786 
+All Other $2,673 $2,673 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$76,480 $78,459 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $17,730 $17,730 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$17,730 $17,730 
+ 
+ADMINISTRATION - ARCHIVES 0050 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+12.000 12.000 
+Personal Services $794,462 $830,072 
+All Other $73,578 $73,578 
+ 
+  
+GENERAL FUND TOTAL $868,040 $903,650 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $73,807 $75,786 
+All Other $2,673 $2,673 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$76,480 $78,459 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $17,730 $17,730 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$17,730 $17,730 
+ 
+Administration - Motor Vehicles 0077 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 822
+All Other $485,423 $485,423 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$485,423 $485,423 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $99,742 $102,467 
+All Other $204,879 $204,879 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$304,621 $307,346 
+ 
+Administration - Motor Vehicles 0077 
+Initiative: Reduces funding in the Specialty License 
+Plate Fund account, the Maine Motor Vehicle Fran-
+chise Fund account and the Municipal Excise Tax Re-
+imbursement Fund account to match the anticipated 
+revenue collections. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($20,001) ($18,520) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($20,001) ($18,520) 
+ 
+ADMINISTRATION - MOTOR VEHICLES 0077 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $485,423 $485,423 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$485,423 $485,423 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $99,742 $102,467 
+All Other $184,878 $186,359 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$284,620 $288,826 
+ 
+Bureau of Administrative Services and  
+Corporations 0692 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+31.000 31.000 
+Personal Services $1,988,093 $2,082,775 
+All Other $726,686 $726,686 
+ 
+  
+GENERAL FUND TOTAL $2,714,779 $2,809,461 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $217,617 $233,368 
+All Other $14,385 $14,385 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$232,002 $247,753 
+ 
+Bureau of Administrative Services and  
+Corporations 0692 
+Initiative: Provides one-time funding to update the 
+publicly accessible website.  This appropriation must 
+be used solely for this purpose. 
+GENERAL FUND 2011-12 2012-13 
+All Other $32,000 $0 
+ 
+  
+GENERAL FUND TOTAL $32,000 $0 
+ 
+BUREAU OF ADMINISTRATIVE SERVICES 
+AND CORPORATIONS 0692 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+31.000 31.000 
+Personal Services $1,988,093 $2,082,775 
+All Other $758,686 $726,686 
+ 
+  
+GENERAL FUND TOTAL $2,746,779 $2,809,461 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+4.000 4.000 
+Personal Services $217,617 $233,368 
+All Other $14,385 $14,385 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 823
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$232,002 $247,753 
+ 
+Elections and Commissions 0693 
+Initiative: BASELINE BUDGET 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $108,880 $116,152 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$108,880 $116,152 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,000 $4,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,000 $4,000 
+ 
+Elections and Commissions 0693 
+Initiative: Provides funding for the Help America Vote 
+Act of 2002 program. 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+All Other $1,323,300 $1,323,300 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,323,300 $1,323,300 
+ 
+ELECTIONS AND COMMISSIONS 0693 
+PROGRAM SUMMARY 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+1.000 1.000 
+Personal Services $108,880 $116,152 
+All Other $1,323,300 $1,323,300 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,432,180 $1,439,452 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $4,000 $4,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,000 $4,000 
+ 
+Municipal Excise Tax Reimbursement Fund 0871 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,264,050 $1,264,050 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,264,050 $1,264,050 
+ 
+Municipal Excise Tax Reimbursement Fund 0871 
+Initiative: Reduces funding in the Specialty License 
+Plate Fund account, the Maine Motor Vehicle Fran-
+chise Fund account and the Municipal Excise Tax Re-
+imbursement Fund account to match the anticipated 
+revenue collections. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($414,050) ($414,050) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($414,050) ($414,050) 
+ 
+MUNICIPAL EXCISE TAX REIMBURSEMENT 
+FUND 0871 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $850,000 $850,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$850,000 $850,000 
+ 
+SECRETARY OF STATE, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $3,614,819 $3,713,111 
+FEDERAL 
+EXPENDITURES FUND 
+$1,994,083 $2,003,334 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$1,388,352 $1,408,309 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$6,997,254 $7,124,754 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 824
+Sec. A-68.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ST. CROIX INTERNATIONAL WATERWAY 
+COMMISSION 
+St. Croix International Waterway Commission 
+0576 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $22,676 $22,676 
+ 
+  
+GENERAL FUND TOTAL $22,676 $22,676 
+ 
+ST. CROIX INTERNATIONAL WATERWAY 
+COMMISSION 0576 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $22,676 $22,676 
+ 
+  
+GENERAL FUND TOTAL $22,676 $22,676 
+ 
+Sec. A-69.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+STATE HOUSE PRESERVATION AND 
+MAINTENANCE, RESERVE FUND FOR  
+Reserve Fund for State House Preservation and 
+Maintenance 0975 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $800,000 $800,000 
+ 
+  
+GENERAL FUND TOTAL $800,000 $800,000 
+ 
+RESERVE FUND FOR STATE HOUSE 
+PRESERVATION AND MAINTENANCE 0975 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $800,000 $800,000 
+ 
+  
+GENERAL FUND TOTAL $800,000 $800,000 
+ 
+Sec. A-70.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+TREASURER OF STATE, OFFICE OF 
+Administration - Treasury 0022 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.000 15.000 
+Personal Services $1,159,988 $1,196,787 
+All Other $823,573 $823,573 
+ 
+  
+GENERAL FUND TOTAL $1,983,561 $2,020,360 
+ 
+ABANDONED PROPERTY 
+FUND 
+2011-12 2012-13 
+All Other $217,686 $217,686 
+ 
+  
+ABANDONED PROPERTY 
+FUND TOTAL 
+$217,686 $217,686 
+ 
+Administration - Treasury 0022 
+Initiative: Provides funding to cover postage and pro-
+gramming costs for administering the revenue-sharing 
+program. 
+GENERAL FUND 2011-12 2012-13 
+All Other $9,000 $9,000 
+ 
+  
+GENERAL FUND TOTAL $9,000 $9,000 
+ 
+ADMINISTRATION - TREASURY 0022 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+15.000 15.000 
+Personal Services $1,159,988 $1,196,787 
+All Other $832,573 $832,573 
+ 
+  
+GENERAL FUND TOTAL $1,992,561 $2,029,360 
+ 
+ABANDONED PROPERTY 
+FUND 
+2011-12 2012-13 
+All Other $217,686 $217,686 
+ 
+  
+ABANDONED PROPERTY 
+FUND TOTAL 
+$217,686 $217,686 
+ 
+Debt Service - Treasury 0021 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 825
+All Other $94,728,820 $94,728,820 
+ 
+  
+GENERAL FUND TOTAL $94,728,820 $94,728,820 
+ 
+Debt Service - Treasury 0021 
+Initiative: Provides federal funds authorized in the 
+American Recovery and Reinvestment Act of 2009 to 
+fund 35% of interest expense on taxable bonds issued 
+for the General Fund from Build America bonds. 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $4,002 $4,002 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$4,002 $4,002 
+ 
+Debt Service - Treasury 0021 
+Initiative: Provides federal funds authorized in the 
+American Recovery and Reinvestment Act of 2009 to 
+fund 35% of interest expense on taxable bonds issued 
+for the Highway Fund from Build America bonds. 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $291,735 $291,735 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$291,735 $291,735 
+ 
+Debt Service - Treasury 0021 
+Initiative: Provides funding for debt service funding 
+levels for the 2012-2013 biennium based on projected 
+actual requirements. 
+GENERAL FUND 2011-12 2012-13 
+All Other $9,202,184 $8,822,992 
+ 
+  
+GENERAL FUND TOTAL $9,202,184 $8,822,992 
+ 
+Debt Service - Treasury 0021 
+Initiative: Recognizes savings from a change in the 
+assumption regarding the number of days of tax an-
+ticipation note borrowing. 
+GENERAL FUND 2011-12 2012-13 
+All Other ($937,500) $0 
+ 
+  
+GENERAL FUND TOTAL ($937,500) $0 
+ 
+DEBT SERVICE - TREASURY 0021 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $102,993,504 $103,551,812 
+ 
+  
+GENERAL FUND TOTAL $102,993,504 $103,551,812 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+2011-12 2012-13 
+All Other $295,737 $295,737 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND ARRA TOTAL 
+$295,737 $295,737 
+ 
+Disproportionate Tax Burden Fund 0472 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $16,263,499 $16,263,499 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$16,263,499 $16,263,499 
+ 
+Disproportionate Tax Burden Fund 0472 
+Initiative: Adjusts funding for the State - Municipal 
+Revenue Sharing program to bring allocations into line 
+with projected available re sources based on the repro-
+jection of revenue by the Revenue Forecasting Com-
+mittee in May 2011, the tax changes in this Act and 
+the reduction from the fixed dollar transfers to the 
+General Fund. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $2,206,501 $3,526,501 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,206,501 $3,526,501 
+ 
+DISPROPORTIONATE TAX BURDEN FUND 
+0472 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $18,470,000 $19,790,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$18,470,000 $19,790,000 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 826
+Passamaquoddy Sales Tax Fund 0915 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $17,607 $17,607 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$17,607 $17,607 
+ 
+PASSAMAQUODDY SALES TAX FUND 0915 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $17,607 $17,607 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$17,607 $17,607 
+ 
+State - Municipal Revenue Sharing 0020 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $72,258,368 $72,258,368 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$72,258,368 $72,258,368 
+ 
+State - Municipal Revenue Sharing 0020 
+Initiative: Adjusts funding for the State - Municipal 
+Revenue Sharing program to bring allocations into line 
+with projected available re sources based on the repro-
+jection of revenue by the Revenue Forecasting Com-
+mittee in May 2011, the tax changes in this Act and 
+the reduction from the fixed dollar transfers to the 
+General Fund. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $3,271,632 $1,951,632 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$3,271,632 $1,951,632 
+ 
+STATE - MUNICIPAL REVENUE SHARING 
+0020 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $75,530,000 $74,210,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$75,530,000 $74,210,000 
+ 
+TREASURER OF STATE, 
+OFFICE OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $104,986,065 $105,581,172 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$94,017,607 $94,017,607 
+FEDERAL 
+EXPENDITURES FUND 
+ARRA 
+$295,737 $295,737 
+ABANDONED 
+PROPERTY FUND 
+$217,686 $217,686 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$199,517,095 $200,112,202 
+ 
+Sec. A-71.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+UNIVERSITY OF MAINE SYSTEM, BOARD OF 
+TRUSTEES OF THE  
+Casco Bay Estuary Project - University of Southern 
+Maine 0983 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $35,000 $35,000 
+ 
+  
+GENERAL FUND TOTAL $35,000 $35,000 
+ 
+CASCO BAY ESTUARY PROJECT - 
+UNIVERSITY OF SOUTHERN MAINE 0983 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $35,000 $35,000 
+ 
+  
+GENERAL FUND TOTAL $35,000 $35,000 
+ 
+Debt Service - University of Maine System 0902 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $3,350,000 $3,350,000 
+ 
+  
+GENERAL FUND TOTAL $3,350,000 $3,350,000 
+ 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 827
+DEBT SERVICE - UNIVERSITY OF MAINE 
+SYSTEM 0902 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $3,350,000 $3,350,000 
+ 
+  
+GENERAL FUND TOTAL $3,350,000 $3,350,000 
+ 
+Educational and General Activities - UMS 0031 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $178,530,506 $178,530,506 
+ 
+  
+GENERAL FUND TOTAL $178,530,506 $178,530,506 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $550,000 $550,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$550,000 $550,000 
+ 
+EDUCATIONAL AND GENERAL ACTIVITIES - 
+UMS 0031 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $178,530,506 $178,530,506 
+ 
+  
+GENERAL FUND TOTAL $178,530,506 $178,530,506 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $550,000 $550,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$550,000 $550,000 
+ 
+Maine Economic Improvement Fund 0986 
+Initiative: BASELINE BUDGET 
+GENERAL FUND 2011-12 2012-13 
+All Other $14,700,000 $14,700,000 
+ 
+  
+GENERAL FUND TOTAL $14,700,000 $14,700,000 
+ 
+MAINE ECONOMIC IMPROVEMENT FUND 
+0986 
+PROGRAM SUMMARY 
+GENERAL FUND 2011-12 2012-13 
+All Other $14,700,000 $14,700,000 
+ 
+  
+GENERAL FUND TOTAL $14,700,000 $14,700,000 
+ 
+Maine Marine Wind Energy Demonstration Site 
+Fund Z110 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+MAINE MARINE WIND ENERGY 
+DEMONSTRATION SITE FUND Z110 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+UM Cooperative Extension - Pesticide Education 
+Z059 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$500 $500 
+ 
+UM Cooperative Extension - Pesticide Education 
+Z059 
+Initiative: Provides funding from a one-time transfer 
+of funds from the Department of Agriculture, Food 
+and Rural Resources, Board of Pesticides Control, 
+Other Special Revenue Fund s account to the UM Co-
+operative Extension - Pesticide Education program to 
+conduct research and provid e technical assistance and 
+educational programs with $185,000 allocated to the 
+Potato Integrated Pest Management Program and 
+$15,000 to the Wild Blueberry Integrated Pest Man-
+agement Program. The university may not assess fa-
+cilities or administration charges on this funding. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 828
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $200,000 $0 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,000 $0 
+ 
+UM COOPERATIVE EXTENSION - PESTICIDE 
+EDUCATION Z059 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $200,500 $500 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$200,500 $500 
+ 
+University of Maine Scholarship Fund Z011 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,236,375 $1,236,375 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,236,375 $1,236,375 
+ 
+University of Maine Scholarship Fund Z011 
+Initiative: Provides funding to bring allocations in line 
+with available resources of racino revenue projected 
+by the Revenue Forecasting Committee in December 
+2010. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $13,351 $24,444 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$13,351 $24,444 
+ 
+UNIVERSITY OF MAINE SCHOLARSHIP 
+FUND Z011 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $1,249,726 $1,260,819 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,249,726 $1,260,819 
+ 
+UNIVERSITY OF MAINE 
+SYSTEM, BOARD OF 
+TRUSTEES OF THE  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $196,615,506 $196,615,506 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$2,000,726 $1,811,819 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$198,616,232 $198,427,325 
+ 
+Sec. A-72.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+WORKERS' COMPENSATION BOARD 
+Administration - Workers' Compensation Board 
+0183 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+110.000 110.000 
+Personal Services $8,565,473 $8,874,430 
+All Other $1,982,811 $1,982,811 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,548,284 $10,857,241 
+ 
+Administration - Workers' Compensation Board 
+0183 
+Initiative: Reduces funding to reflect projected expen-
+ditures. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $0 ($45,160) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 ($45,160) 
+ 
+Administration - Workers' Compensation Board 
+0183 
+Initiative: Provides funding for the reorganization of 
+one Office Assistant II pos ition to one Office Associ-
+ate II position. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $5,223 $5,571 
+All Other $123 $132 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 829
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,346 $5,703 
+ 
+ADMINISTRATION - WORKERS' 
+COMPENSATION BOARD 0183 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+POSITIONS - 
+LEGISLATIVE COUNT 
+110.000 110.000 
+Personal Services $8,570,696 $8,880,001 
+All Other $1,982,934 $1,937,783 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$10,553,630 $10,817,784 
+ 
+Employment Rehabilitation Program 0195 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $125,000 $125,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$125,000 $125,000 
+ 
+EMPLOYMENT REHABILITATION 
+PROGRAM 0195 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other $125,000 $125,000 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$125,000 $125,000 
+ 
+Workers' Compensation Board 0751 
+Initiative: BASELINE BUDGET 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $15,000 $15,000 
+All Other $20,398 $20,398 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$35,398 $35,398 
+ 
+Workers' Compensation Board 0751 
+Initiative: Reduces funding to reflect projected expen-
+ditures. 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+All Other ($1,117) ($1,117) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+($1,117) ($1,117) 
+ 
+WORKERS' COMPENSATION BOARD 0751 
+PROGRAM SUMMARY 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $15,000 $15,000 
+All Other $19,281 $19,281 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$34,281 $34,281 
+ 
+WORKERS' 
+COMPENSATION BOARD 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+OTHER SPECIAL 
+REVENUE FUNDS 
+$10,712,911 $10,977,065 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$10,712,911 $10,977,065 
+ 
+PART B 
+Sec. B-1.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ADMINISTRATIVE AND FINANCIAL 
+SERVICES, DEPARTMENT OF 
+Financial and Personnel Services - Division of 0713 
+Initiative: RECLASSIFICATIONS 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+2011-12 2012-13 
+Personal Services $6,915 $7,175 
+ 
+  
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND TOTAL 
+$6,915 $7,175 
+ 
+Information Services 0155 
+Initiative: RECLASSIFICATIONS 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 830
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+2011-12 2012-13 
+Personal Services $44,607 $48,927 
+ 
+  
+OFFICE OF INFORMATION 
+SERVICES FUND TOTAL 
+$44,607 $48,927 
+ 
+Revenue Services - Bureau of 0002 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $2,676 $2,853 
+All Other ($2,676) ($2,853) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+ADMINISTRATIVE AND 
+FINANCIAL SERVICES, 
+DEPARTMENT OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+$6,915 $7,175 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+$44,607 $48,927 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$51,522 $56,102 
+ 
+AGRICULTURE, FOOD AND RURAL 
+RESOURCES, DEPARTMENT OF 
+Pesticides Control - Board of 0287 
+Initiative: RECLASSIFICATIONS 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $6,594 $6,690 
+All Other ($6,594) ($6,690) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+AGRICULTURE, FOOD 
+AND RURAL 
+RESOURCES, 
+DEPARTMENT OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+ 
+CONSERVATION, DEPARTMENT OF  
+Geological Survey 0237 
+Initiative: RECLASSIFICATIONS 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $4,714 $4,782 
+All Other ($4,714) ($4,782) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+CONSERVATION, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+OTHER SPECIAL 
+REVENUE FUNDS 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+ 
+EDUCATION, DEPARTMENT OF  
+Adult Education 0364 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $22,295 $22,564 
+All Other ($22,295) ($22,564) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+General Purpose Aid for Local Schools 0308 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $9,591 $12,816 
+All Other ($9,591) ($12,816) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Leadership Team Z077 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 831
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $1,113 $1,128 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,113 $1,128 
+ 
+PK-20 Curriculum, Instruction and Assessment  
+Z081 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $21,182 $21,436 
+All Other ($1,118) ($1,129) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$20,064 $20,307 
+ 
+Special Services Team Z080 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $1,873 $1,899 
+All Other ($1,873) ($1,899) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+EDUCATION, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+FEDERAL 
+EXPENDITURES FUND 
+$21,177 $21,435 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$21,177 $21,435 
+ 
+ENVIRONMENTAL PROTECTION, 
+DEPARTMENT OF 
+Remediation and Waste Management 0247 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $6,324 $3,151 
+All Other $188 $94 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$6,512 $3,245 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $8,766 $8,890 
+All Other ($5,863) ($5,947) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$2,903 $2,943 
+ 
+ENVIRONMENTAL 
+PROTECTION, 
+DEPARTMENT OF 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+FEDERAL 
+EXPENDITURES FUND 
+$6,512 $3,245 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$2,903 $2,943 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$9,415 $6,188 
+ 
+ETHICS AND ELECTION PRACTICES, 
+COMMISSION ON GOVERNMENTAL  
+Governmental Ethics and Election Practices - 
+Commission on 0414 
+Initiative: RECLASSIFICATIONS 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $36,692 $37,348 
+All Other ($36,692) ($37,348) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+ETHICS AND ELECTION 
+PRACTICES, 
+COMMISSION ON 
+GOVERNMENTAL  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+OTHER SPECIAL 
+REVENUE FUNDS 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 832
+EXECUTIVE DEPARTMENT 
+Planning Office 0082 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $5,358 $5,457 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,358 $5,457 
+ 
+Public Advocate 0410 
+Initiative: RECLASSIFICATIONS 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $5,775 $5,855 
+All Other $27 $27 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$5,802 $5,882 
+ 
+EXECUTIVE 
+DEPARTMENT 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+FEDERAL 
+EXPENDITURES FUND 
+$5,358 $5,457 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$5,802 $5,882 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$11,160 $11,339 
+ 
+HEALTH AND HUMAN SERVICES, 
+DEPARTMENT OF (FORMERLY DHS) 
+Bureau of Child and Family Services - Central 
+0307 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $3,045 $3,938 
+All Other $107 $138 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$3,152 $4,076 
+ 
+Bureau of Child and Family Services - Regional 
+0452 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $1,922 $2,177 
+All Other ($1,922) ($2,177) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Bureau of Medical Services 0129 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $2,559 $2,532 
+All Other $70 $69 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$2,629 $2,601 
+ 
+Division of Data, Research and Vital Statistics Z037 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $7,535 $7,638 
+All Other ($7,535) ($7,638) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $4,247 $5,015 
+All Other $115 $135 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$4,362 $5,150 
+ 
+Division of Purchased Services Z035 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $1,812 $1,837 
+All Other ($1,812) ($1,837) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $935 $949 
+All Other ($935) ($949) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 833
+Health - Bureau of 0143 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $5,010 $7,507 
+All Other $135 $203 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$5,145 $7,710 
+ 
+Office of Elder Services Central Office 0140 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $4,261 $4,220 
+All Other ($4,261) ($4,220) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OMB Division of Regional Business Operations 
+0196 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $2,176 $2,208 
+All Other ($2,176) ($2,208) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $1,781 $1,806 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$1,781 $1,806 
+ 
+HEALTH AND HUMAN 
+SERVICES, 
+DEPARTMENT OF 
+(FORMERLY DHS) 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+FEDERAL 
+EXPENDITURES FUND 
+$10,926 $14,387 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$6,143 $6,956 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$17,069 $21,343 
+ 
+HUMAN RIGHTS COMMISSION, MAINE 
+Human Rights Commission - Regulation 0150 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $21,374 $24,175 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$21,374 $24,175 
+ 
+HUMAN RIGHTS 
+COMMISSION, MAINE 
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+FEDERAL 
+EXPENDITURES FUND 
+$21,374 $24,175 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$21,374 $24,175 
+ 
+INLAND FISHERIES AND WILDLIFE, 
+DEPARTMENT OF  
+Licensing Services - Inland Fisheries and Wildlife 
+0531 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $3,797 $4,169 
+All Other ($3,797) ($4,169) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Resource Management Services - Inland Fisheries 
+and Wildlife 0534 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $5,385 $5,463 
+All Other ($5,385) ($5,463) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $12,558 $12,741 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 834
+All Other ($12,558) ($12,741) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+INLAND FISHERIES AND 
+WILDLIFE, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+FEDERAL 
+EXPENDITURES FUND 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+ 
+LABOR, DEPARTMENT OF  
+Blind and Visually Impaired - Division for the 0126 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $189,374 $17,539 
+All Other ($189,374) ($17,539) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $272,315 $31,335 
+All Other $3,317 $382 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$275,632 $31,717 
+ 
+Employment Security Services 0245 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $1,321 $1,340 
+All Other $16 $16 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$1,337 $1,356 
+ 
+Employment Services Activity 0852 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $7,475 $10,966 
+All Other $125 $184 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$7,600 $11,150 
+ 
+Rehabilitation Services 0799 
+Initiative: RECLASSIFICATIONS 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $6,588 $3,444 
+All Other $76 $40 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$6,664 $3,484 
+ 
+LABOR, DEPARTMENT 
+OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+FEDERAL 
+EXPENDITURES FUND 
+$291,233 $47,707 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$291,233 $47,707 
+ 
+LIBRARY, MAINE STATE  
+Maine State Library 0217 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $2,731 $3,920 
+All Other ($2,731) ($3,920) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+LIBRARY, MAINE STATE    
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+ 
+MARINE RESOURCES, DEPARTMENT OF  
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 835
+Bureau of Resource Management 0027 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $5,010 $7,507 
+All Other ($5,010) ($7,507) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+Sea Run Fisheries and Habitat Z049 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $11,121 $11,277 
+All Other ($11,121) ($11,277) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+FEDERAL 
+EXPENDITURES FUND 
+2011-12 2012-13 
+Personal Services $3,452 $3,502 
+All Other ($3,452) ($3,502) 
+ 
+  
+FEDERAL EXPENDITURES 
+FUND TOTAL 
+$0 $0 
+ 
+MARINE RESOURCES, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+FEDERAL 
+EXPENDITURES FUND 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+ 
+PUBLIC SAFETY, DEPARTMENT OF  
+State Police 0291 
+Initiative: RECLASSIFICATIONS 
+GENERAL FUND 2011-12 2012-13 
+Personal Services $14,465 $17,135 
+All Other ($14,465) ($17,135) 
+ 
+  
+GENERAL FUND TOTAL $0 $0 
+ 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $4,092 $4,152 
+All Other ($4,092) ($4,152) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+Turnpike Enforcement 0547 
+Initiative: RECLASSIFICATIONS 
+OTHER SPECIAL 
+REVENUE FUNDS 
+2011-12 2012-13 
+Personal Services $4,092 $4,152 
+All Other ($4,092) ($4,152) 
+ 
+  
+OTHER SPECIAL 
+REVENUE FUNDS TOTAL 
+$0 $0 
+ 
+PUBLIC SAFETY, 
+DEPARTMENT OF  
+  
+DEPARTMENT TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$0 $0 
+ 
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+$0 $0 
+SECTION TOTALS 2011-12 2012-13 
+   
+GENERAL FUND $0 $0 
+FEDERAL 
+EXPENDITURES FUND 
+$356,580 $116,406 
+OTHER SPECIAL 
+REVENUE FUNDS 
+$14,848 $15,781 
+FINANCIAL AND 
+PERSONNEL SERVICES 
+FUND 
+$6,915 $7,175 
+OFFICE OF 
+INFORMATION 
+SERVICES FUND 
+$44,607 $48,927 
+ 
+  
+SECTION TOTAL - ALL 
+FUNDS 
+$422,950 $188,289 
+ 
+PART C 
+Sec. C-1.  20-A MRSA §15671, sub-§7, ¶A, 
+as amended by PL 2009, c. 571, Pt. E, §17, is further 
+amended to read: 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 836
+A.  The base total calculated pursuant to section 
+15683, subsection 2 is subject to the following 
+annual targets. 
+(1)  For fiscal year 2005-06, the target is 
+84%. 
+(2)  For fiscal year 2006-07, the target is 
+90%. 
+(3)  For fiscal year 2007-08, the target is 
+95%. 
+(4)  For fiscal year 2008-09, the target is 
+97%. 
+(5)  For fiscal year 2009-10, the target is 
+97%. 
+(6)  For fiscal year 2010-11, the target is 
+97%. 
+(7)  For fiscal year  2011-12 and succeeding 
+years, the target is 100% 97%. 
+(8)  For fiscal year  2012-13 and succeeding 
+years, the target is 100%. 
+Sec. C-2.  20-A MRSA §15671, sub-§7, ¶B, 
+as amended by PL 2011, c. 1, Pt. C, §1, is further 
+amended to read: 
+B.  The annual targets fo r the state share percent-
+age of the statewide adju sted total cost of the 
+components of essential programs and services 
+are as follows. 
+(1)  For fiscal year 2005-06, the target is 
+52.6%. 
+(2)  For fiscal year 2006-07, the target is 
+53.86%. 
+(3)  For fiscal year 2007-08, the target is 
+53.51%. 
+(4)  For fiscal year 2008-09, the target is 
+52.52%. 
+(5) For fiscal year 2009-10, the target is 
+48.93%. 
+(6)  For fiscal year 2010-11, the target is 
+45.84%. 
+(7)  For fiscal year  2011-12 and succeeding 
+years, the target is 55% 46.18%. 
+Sec. C-3.  20-A MRSA §15671, sub-§7, ¶C 
+is enacted to read: 
+C.  Beginning in fiscal year 2011-12, the annual 
+targets for the state share percentage of the total 
+cost of funding public education from kindergar-
+ten to grade 12 including the cost of the compo-
+nents of essential programs and services plus the 
+state contributions to teacher retirement, retired 
+teachers' health insurance and retired teachers' life 
+insurance are as follows. 
+(1)  For fiscal year 2011-12, the target is 
+49.60%. 
+(2)  For fiscal year 2012-13, the target is 
+52.50%. 
+(3)  For fiscal year  2013-14 and succeeding 
+years, the target is 55%. 
+Sec. C-4.  20-A MRSA §15671-A, sub-§2, 
+¶B, as amended by PL 2011, c. 1, Pt. C, §2, is further 
+amended to read: 
+B.  For property tax years beginning on or after 
+April 1, 2005, the commissioner shall calculate 
+the full-value education mill rate that is required 
+to raise the statewide total local share.  The full-
+value education mill rate is calculated for each 
+fiscal year by dividing the applicable statewide to-
+tal local share by the ap plicable statewide valua-
+tion.  The full-value education mill rate must de-
+cline over the period from fiscal year 2005-06 to 
+fiscal year 2008-09 and may not exceed 9.0 mills 
+in fiscal year 2005-06 and may not exceed 8.0 
+mills in fiscal year 2008 -09.  The full-value edu-
+cation mill rate must be applied according to sec-
+tion 15688, subsection 3-A, paragraph A to de-
+termine a municipality's local cost share expecta-
+tion.  Full-value education mill rates must be de-
+rived according to the following schedule. 
+(1)  For the 2005 property tax year, the full-
+value education mill rate is the amount neces-
+sary to result in a 47.4% statewide total local 
+share in fiscal year 2005-06. 
+(2)  For the 2006 property tax year, the full-
+value education mill rate is the amount neces-
+sary to result in a 46.14% statewide total local 
+share in fiscal year 2006-07. 
+(3)  For the 2007 property tax year, the full-
+value education mill rate is the amount neces-
+sary to result in a 45.56%  46.49% statewide 
+total local share in fiscal year 2007-08. 
+(4)  For the 2008 property tax year, the full-
+value education mill rate is the amount neces-
+sary to result in a 45.99%  47.48% statewide 
+total local share in fiscal year 2008-09. 
+(4-A)  For the 2009 property tax year, the 
+full-value education mill rate is the amount 
+necessary to result in a 51.07% statewide to-
+tal local share in fiscal year 2009-10. 
+(4-B)  For the 2010 property tax year, the 
+full-value education mill rate is the amount 
+necessary to result in a 54.16% statewide to-
+tal local share in fiscal year 2010-11. 
+(4-C)  For the 2011 property tax year and 
+subsequent tax years, the full-value education 
+mill rate is the amount necessary to result in a 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 837
+45.0% 53.82%  statewide total local share in 
+fiscal year 2011-12 and after. 
+(5)  For the 2012 property tax year, the full-
+value education mill rate is the   amount nec-
+essary to result in a 47.74% statewide total 
+local share in fiscal year 2012-13. 
+(6) For the 2013 property tax year, the full-
+value education mill rate is the amount neces-
+sary to result in a 47.50% statewide total local 
+share in fiscal year 2013-14. 
+(7) For the 2014 property  tax year and subse-
+quent tax years, the full-value education mill 
+rate is the amount necessary to result in a 
+45% statewide total local share in fiscal year 
+2014-15 and after. 
+Sec. C-5.  20-A MRSA §15689, sub-§1-A, as 
+amended by PL 2007, c. 240, Pt. D, §3, is repealed. 
+Sec. C-6.  20-A MRSA §15689-A, sub-§20 
+is enacted to read: 
+20.  Center of Excellence for At-risk Students.   
+The commissioner may expend and disburse funds for 
+the Center of Excellence for At-risk Students in accor-
+dance with the provisions of chapter 227. 
+Sec. C-7.  Mill expectation.  The mill expecta-
+tion pursuant to the Maine Revised Statutes, Title 
+20-A, section 15671-A for fiscal year 2011-12 is 7.50. 
+Sec. C-8.  Total cost of funding public edu-
+cation from kindergarten to grade 12.  The total 
+cost of funding public education from kindergarten to 
+grade 12 for fiscal year 2011-12 is as follows: 
+   2011-12 
+   TOTAL 
+Total Operating Allocation   
+    
+ Total operating allocation pursuant 
+to the Maine Revised Statutes, 
+Title 20-A, section 15683 without 
+transitions percentage 
+ $1,390,771,314 
+    
+ Total operating allocation pursuant 
+to the Maine Revised Statutes, 
+Title 20-A, section 15683 with 
+97% transitions percentage 
+ $1,349,048,174 
+    
+ Total other subsidizable costs 
+pursuant to the Maine Revised 
+Statutes, Title 20-A, section 
+15681-A 
+ $413,851,257 
+   
+  
+Total Operating Allocation   
+    
+ Total operating allocation pursuant 
+to the Maine Revised Statutes, 
+Title 20-A, section 15683 and total 
+other subsidizable costs pursuant to 
+Title 20-A, section 15681-A 
+ $1,762,899,431 
+    
+Total Debt Service Allocation   
+    
+ Total debt service allocation  
+pursuant to the Maine Revised 
+Statutes, Title 20-A, section 
+15683-A 
+ $104,575,834 
+    
+Total Adjustments and  
+Miscellaneous Costs 
+  
+    
+ Total adjustments and  
+miscellaneous costs pursuant to the 
+Maine Revised Statutes, Title 
+20-A, sections 15689 and 15689-A 
+  $69,591,704 
+   
+  
+Total Cost of Funding Public  
+Education from Kindergarten to 
+Grade 12 
+  
+    
+ Total cost of funding public  
+education from kindergarten to 
+grade 12 for fiscal year 2011-12 
+pursuant to the Maine Revised 
+Statutes, Title 20-A, chapter 606-B 
+  $1,937,066,969 
+    
+ Total cost of the state contribution 
+to teacher retirement, teacher  
+retirement health insurance and 
+teacher retirement life insurance 
+for fiscal year 2011-12 pursuant to 
+the Maine Revised Statutes, Title 
+5, chapters 421 and 423 
+  $172,592,848 
+    
+ Adjustment pursuant to the Maine 
+Revised Statutes, Title 20-A,  
+section 15683, subsection 2 
+  $41,723,140 
+    
+ Total cost of funding public  
+education from kindergarten to 
+grade 12 
+  $2,151,382,957 
+ 
+Sec. C-9.    Local and state contributions to 
+total cost of funding public education from 
+kindergarten to grade 12.   The local contribution 
+and the state contribution appropriation provided for 
+general purpose aid for local schools for the fiscal year 
+beginning July 1, 2011 and ending June 30, 2012 is 
+calculated as follows: 
+ 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 838
+  2011-12 2011-12 
+  LOCAL STATE 
+Local and State  
+Contributions to the Total 
+Cost of Funding Public  
+Education from  
+Kindergarten to Grade 12 
+  
+    
+ Local and state  
+contributions to the total 
+cost of funding public 
+education from  
+kindergarten to grade 12 
+pursuant to the Maine 
+Revised Statutes, Title 
+20-A, section 15683 - 
+subject to statewide  
+distributions required by 
+law 
+$1,042,466,969  $894,600,000 
+    
+ State contribution to the 
+total cost of teacher  
+retirement, teacher  
+retirement health insurance 
+and teacher retirement life 
+insurance for fiscal year 
+2011-12 pursuant to the 
+Maine Revised Statutes, 
+Title 5, chapters 421 and 
+423 
+  $172,592,848 
+    
+ State contribution to the 
+total cost of funding public 
+education from kindergar-
+ten to grade 12 
+ $1,067,192,848 
+ 
+Sec. C-10.  Limit of State's obligation.  If 
+the State's continued obligation for any individual 
+component contained in those sections of this Part that 
+set the total cost of funding public education from kin-
+dergarten to grade 12 and th e local and state contribu-
+tions for that purpose exceeds the level of funding 
+provided for that component, any unexpended bal-
+ances occurring in other programs may be applied to 
+avoid proration of payments for any individual com-
+ponent.  Any unexpended balances from this Part may 
+not lapse but must be carried forward for the same 
+purpose. 
+Sec. C-11.  Authorization of payments. 
+Those sections of this Part that set the total cost of 
+funding public education from kindergarten to grade 
+12 and the local and state contributions for that pur-
+pose may not be construed to require the State to pro-
+vide payments that exceed the appropriation of funds 
+for general purpose aid for local schools for the fiscal 
+year beginning July 1, 2011 and ending June 30, 2012. 
+PART D 
+Sec. D-1.  Voluntary employee incentive 
+programs. Notwithstanding the Maine Revised Stat-
+utes, Title 5, section 903, subsections 1 and 2, the 
+Commissioner of Administrative and Financial Ser-
+vices shall offer for use prior to July 1, 2013 special 
+voluntary employee incentive programs for state em-
+ployees, including a 50% wo rkweek option, flexible 
+position staffing and time off without pay. Employee 
+participation in a voluntary employee incentive pro-
+gram is subject to the appr oval of the employee's ap-
+pointing authority. 
+Sec. D-2.  Continuation of health insur-
+ance.  Notwithstanding the Maine Revised Statutes, 
+Title 5, section 285, subsection 7 and Title 5, section 
+903, the State shall continue to pay health and dental 
+insurance benefits for a state employee who applies 
+prior to July 1, 2013 to participate in a voluntary em-
+ployee incentive program under section 1 based upon 
+the scheduled workweek in effect prior to the em-
+ployee's participation in the voluntary employee incen-
+tive program. 
+Sec. D-3.  Continuation of group life insur-
+ance.  Notwithstanding the Maine Revised Statutes, 
+Title 5, sections 903 and 18056 and the rules of the 
+Maine Public Employees Retirement System, the life, 
+accidental death and dism emberment, supplemental 
+and dependent insurance amounts for a state employee 
+who applies prior to July 1, 2013 to participate in a 
+voluntary employee incentive program under section 1 
+are based upon the scheduled hours of the employee 
+prior to the employee's participation in the voluntary 
+employee incentive program. 
+Sec. D-4.  General Fund savings.   Notwith-
+standing the Maine Revised Statutes, Title 5, section 
+1585, the State Budget Officer shall transfer the Gen-
+eral Fund savings resulting from the voluntary em-
+ployee incentive programs under section 1 to the Gen-
+eral Fund Compensation an d Benefit Plan account in 
+the Department of Administrative and Financial Ser-
+vices. The State Budget O fficer shall submit to the 
+joint standing committee of the Legislature having 
+jurisdiction over appropriations and financial affairs a 
+report of the transferred amounts no later than January 
+15, 2013 for fiscal year 2011-12 and no later than 
+January 15, 2014 for fiscal year 2012-13. 
+Sec. D-5.  Lapsed balances.   Notwithstanding 
+any other provision of law, $350,000 in fiscal year 
+2011-12 and $350,000 in fiscal year 2012-13 of sav-
+ings identified from the voluntary employee incentive 
+programs in this Part lapse to the General Fund. 
+PART E 
+Sec. E-1.  Merit increases.  Notwithstanding 
+the Maine Revised Statutes, Title 26, section 979-D or 
+1285 or any other provision of law, any merit increase, 
+regardless of funding source, scheduled to be awarded 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 839
+or paid between July 1, 2011 and June 30, 2013 to any 
+person employed by the departments and agencies 
+within the executive branch, including the constitu-
+tional officers and the Department of Audit, the legis-
+lative branch and the judicial branch may not be 
+awarded, authorized or implemented.  These savings 
+may be replaced by other Personal Services savings by 
+agreement of the State and the bargaining agents rep-
+resenting state employees. 
+Sec. E-2.  Longevity payments.  Notwith-
+standing the Maine Revised Statutes, Title 26, section 
+979-D or 1285 or any other provision of law, any lon-
+gevity payment, regardless of funding source, sched-
+uled to be awarded or paid between July 1, 2011 and 
+June 30, 2013 to any person not eligible for a longev-
+ity payment on June 30, 2011 and employed by the 
+departments and agencies within the executive branch, 
+including the constitutional officers and the Depart-
+ment of Audit, the legislative branch and the judicial 
+branch may not be awarded, authorized or imple-
+mented.  Employees eligible for a longevity payment 
+on June 30, 2011 remain eligible for a longevity pay-
+ment at the rate in effect on June 30, 2011 for the pe-
+riod between July 1, 2011 and June 30, 2013.  These 
+savings may be replaced by other Personal Services 
+savings by agreement of the State and the bargaining 
+agents representing state employees. 
+Sec. E-3.  Calculation and transfer.  Not-
+withstanding any other provision of law, the State 
+Budget Officer shall calculate the amount of savings in 
+this Part that applies against each General Fund ac-
+count for all departments and agencies from savings 
+associated with eliminati ng merit pay increases and 
+longevity payments and shall transfer the amounts by 
+financial order upon the approval of the Governor.  
+These transfers are consider ed adjustments to appro-
+priations in fiscal year 2011-12 and fiscal year 
+2012-13.  The State Budget  Officer shall provide a 
+report of the transferred amounts to the Joint Standing 
+Committee on Appropriations and Financial Affairs no 
+later than October 1, 2012. 
+Sec. E-4.  Appropriations and allocations.  
+The following appropriations and allocations are 
+made. 
+ADMINISTRATIVE AND FINANCIAL 
+SERVICES, DEPARTMENT OF 
+Executive Branch Departments and Independent 
+Agencies - Statewide 0017 
+Initiative: Deappropriates funds from eliminating lon-
+gevity payments for individuals not eligible on June 
+30, 2011 and maintains the longevity payment level 
+for those eligible on June 30, 2011 to the rate in effect 
+on June 30, 2011 during the 2012-2013 biennium. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($67,904) ($135,808) 
+ 
+  
+GENERAL FUND TOTAL ($67,904) ($135,808) 
+ 
+Executive Branch Departments and Independent 
+Agencies - Statewide 0017 
+Initiative: Reduces funding to reflect projected savings 
+from eliminating merit in creases for fiscal years 
+2011-12 and 2012-13. 
+GENERAL FUND 2011-12 2012-13 
+Personal Services ($3,101,710) ($6,333,361) 
+ 
+  
+GENERAL FUND TOTAL ($3,101,710) ($6,333,361) 
+ 
+ADMINISTRATIVE 
+AND FINANCIAL 
+SERVICES, 
+DEPARTMENT OF 
+  
+DEPARTMENT 
+TOTALS 
+2011-12 2012-13 
+   
+GENERAL FUND ($3,169,614) ($6,469,169) 
+ 
+  
+  
+DEPARTMENT TOTAL - 
+ALL FUNDS 
+($3,169,614) ($6,469,169) 
+ 
+PART F 
+Sec. F-1.  Attrition savings.  The attrition rate 
+for the 2012-2013 biennium is increased from 1.6% to 
+5.0% for judicial branch and executive branch depart-
+ments and agencies only. 
+PART G 
+Sec. G-1.  23 MRSA §4210-B, sub-§7, as en-
+acted by PL 2007, c. 677, §1, is repealed. 
+Sec. G-2.  23 MRSA §4210-B, sub-§7-A is 
+enacted to read: 
+7-A.  Sales tax revenue.    Beginning July 1, 
+2012 and every July 1st thereafter, the State Controller 
+shall transfer to the STAR Transportation Fund an 
+amount, as certified by the State Tax Assessor, that is 
+equivalent to 100% of the revenue from the tax im-
+posed on the value of rental for a period of less than 
+one year of an automobile pursuant to Title 36, section 
+1811 for the first 6 months of the prior fiscal year.  
+Beginning on October 1, 2012 and every October 1st 
+thereafter, the State Controll er shall transfer to the 
+STAR Transportation Fund an amount, as certified by 
+the State Tax Assessor, that is equivalent to 100% of 
+the revenue from the tax imposed on the value of 
+rental for a period of less than one year of an automo-
+bile pursuant to Title 36, section 1811 for the last 6 
+months of the prior fiscal year.  The tax amount must 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 840
+be based on actual sales for that fiscal year and may 
+not consider any accruals that may be required by law. 
+Sec. G-3.  Effective date.  This Part takes ef-
+fect June 30, 2012. 
+PART H 
+Sec. H-1.  Department of Administrative 
+and Financial Services; lease-purchase au-
+thorization.  Pursuant to the Maine Revised Statutes, 
+Title 5, section 1587, the Department of Administra-
+tive and Financial Services, in cooperation with the 
+Treasurer of State, may en ter into financing arrange-
+ments in fiscal years 2011-12 and 2012-13 for the ac-
+quisition of motor vehicles for the Central Fleet Man-
+agement Division.  The financing agreements entered 
+into in each fiscal year may not exceed $6,000,000 in 
+principal costs, and a financing arrangement may not 
+exceed 4 years in duration.  The interest rate may not 
+exceed 6%.  The annual prin cipal and interest costs 
+must be paid from the appropriate line category alloca-
+tions in the Central Fleet Management Division ac-
+count. 
+PART I 
+Sec. I-1.  30-A MRSA §5681, sub-§5-C, as 
+amended by PL 2011, c. 1, Pt. N, §1, is further 
+amended to read: 
+5-C.  Transfers to General Fund.   For the 
+months beginning on or after July 1, 2009, 
+$25,383,491 in fiscal year 2009-10 and , $38,145,323 
+in fiscal year 2010-11, $40,350,638 in fiscal year 
+2011-12 and $44,267,343 in fiscal year 2012-13  from 
+the total transfers pursuant to subsection 5 must be 
+transferred to General Fund undedicated revenue.  The 
+amounts transferred to General Fund undedicated 
+revenue each fiscal year pur suant to this subsection 
+must be deducted from the distributions required by 
+subsections 4-A and 4-B based on the percentage share 
+of the transfers to the Local Government Fund pursu-
+ant to subsection 5.  The reductions in this subsection 
+must be allocated to each month proportionately based 
+on the budgeted monthly transfers to the Local Gov-
+ernment Fund as determined  at the beginning of the 
+fiscal year. 
+PART J 
+Sec. J-1.  36 MRSA §111, sub-§2, as 
+amended by PL 2001, c. 396, §1, is repealed and the 
+following enacted in its place: 
+2.  Notice.   "Notice" means written notification 
+served personally, sent by certified mail or sent by 
+first-class mail to the last known address of the person 
+for whom the notification is intended. A person's last 
+known address is the person's  address as reported on 
+the person's most recently filed Maine tax return or as 
+otherwise specified by the person in written corre-
+spondence on file with the bureau, unless the bureau 
+determines that a different address is the most current 
+address for the person, in which case the bureau must 
+use that address.  Notice by first-class mail is deemed 
+to be received 3 days after the mailing, excluding Sun-
+days and legal holidays.  If the State Tax Assessor is  
+required by a provision of this Title to give notice by 
+certified mail and attempts to do so but the mailing is 
+returned with the notation "unclaimed" or "refused" or 
+a similar notation, the assessor may then give notice 
+by sending the notification by first-class mail. In the 
+case of a joint income tax return, notice may be a sin-
+gle joint notice except that, if the assessor is notified 
+by either spouse that separate residences have been 
+established, the assessor must mail a joint notice to 
+each spouse.  If the person for whom notification is 
+intended is deceased or under a legal disability, and 
+the assessor knows of the existence of a fiduciary rela-
+tionship with respect to that person, notice must be 
+sent by first-class mail to the last known address of the 
+fiduciary. 
+Sec. J-2.  36 MRSA §141, sub-§1, as 
+amended by PL 2009, c. 496, §3, is further amended to 
+read: 
+1.  General provisions.  Except as otherwise pro-
+vided by this Title , an amount of tax that a person de-
+clares on a return filed with  the State Tax Assessor to 
+be due to the State is deemed to be assessed at the time 
+the return is filed and is payable on or before the date 
+prescribed for filing the return, determined without 
+regard to an extension of time granted for filing the 
+return. When a return is filed, the assessor shall cause 
+it to be examined  examine it  and may conduct audits 
+or investigations to determine the correct tax liability. 
+If the assessor determines that the amount of tax 
+shown on the return is less than the correct amount, 
+the assessor shall assess the tax due the State and pro-
+vide notice to the taxpayer of the assessment . Except 
+as provided in subsection 2, an assessment may not be 
+made after 3 years from the date the return was filed or 
+3 years from the date the return was required to be 
+filed, whichever is later. The assessor may make a 
+supplemental assessment within the assessment period 
+prescribed by this section for the same period, periods 
+or partial periods previously assessed if the assessor 
+determines that a previous assessment understates the 
+tax due or otherwise is imperfect or incomplete in any 
+material respect. 
+Sec. J-3.  36 MRSA §141, sub-§2, as 
+amended by PL 2011, c. 1, Pt. BB, §1 and affected by 
+§3, is further amended to read: 
+2.  Exceptions.  The following are exceptions to 
+the 3-year time limit specified in subsection 1. 
+A.    An assessment may be made within 6 years 
+from the date the return was filed if the tax liabil-
+ity shown on the return, after adjustments neces-
+sary to correct any mathematical errors apparent 
+on the face of the return, is less than 1/2 of the tax 
+liability determined by the State Tax Assessor  as-
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 841
+sessor.  In determining whether the 50% threshold 
+provided by this paragraph is satisfied, the asses-
+sor may not consider any portion of the under-
+stated tax liability for which the taxpayer has sub-
+stantial authority supporting its position. 
+B.    An assessment may be made at any time with 
+respect to a time period for which a fraudulent re-
+turn has been filed. 
+C.  An assessment may be made at any time with 
+respect to a period for which a return has become 
+due but has not been filed. If a person who has 
+failed to file a return does not provide to the as-
+sessor, within 60 days of receipt of notice, infor-
+mation that the assessor considers necessary to de-
+termine the person's tax liability for that period, 
+the assessor may assess an estimated tax liability 
+based upon the best information otherwise avail-
+able. In any proceeding for the collection of tax 
+for that period, that estimate is prima facie evi-
+dence of the tax liability.  The 60-day period pro-
+vided by this paragraph must be extended for an 
+additional 60 days if the taxpayer requests an ex-
+tension in writing prior to the expiration of the 
+original 60-day period. 
+E.    The time limitations for assessment specified 
+in this section may be extended to any later date 
+to which the State Tax Assessor  assessor and per-
+son liable for tax taxpayer agree in writing. 
+Sec. J-4.  36 MRSA §145, as enacted by PL 
+2007, c. 627, §5, is amended to read: 
+§145.  Declaration of jeopardy 
+If the State Tax Assessor determines that the col-
+lection of any tax will be jeopardized by delay, the 
+assessor, upon giving notice of this determination to 
+the person liable for the tax by personal service or 
+certified mail, may demand an immediate return with 
+respect to any period or immediate payment of any tax 
+declared to be in jeopardy , or both, and may terminate 
+the current reporting period and demand an immediate 
+return and payment with respect to that period. Not-
+withstanding any other provision of law, taxes de-
+clared to be in jeopardy are payable immediately, and 
+the assessor may proceed immediately to collect those 
+taxes by any collection method authorized by this Ti-
+tle. The person liable for the tax may stay collection 
+by requesting reconsideration of the declaration of 
+jeopardy in accordance with section 151 and deposit-
+ing with the assessor,  within the time period specified 
+in section 151,  30 days from receipt of notice of the 
+determination of jeopardy  a bond or other security in 
+the amount of the liability w ith respect to which the 
+stay of collection is sought. A determination of jeop-
+ardy by the assessor is pres umed to be correct, and the 
+burden of showing otherwise is on the taxpayer. 
+Sec. J-5.  36 MRSA §151, first ¶, as amended 
+by PL 2001, c. 583, §1, is further amended to read: 
+Any A person who is subject to an assessment by 
+the State Tax Assessor or entitled by law to receive 
+notice of a determination of the assessor and who is 
+aggrieved as a result of  by that action may request in 
+writing, within 30 60 days after receipt of notice of the 
+assessment or the determination, reconsideration by 
+the assessor of the assessment or the determination.  If 
+a person who  receives notice of an assessment and  
+does not file a  request for  reconsideration of the as-
+sessment in writing within the specified time period 60 
+days, the assessor may not reconsider the assessment 
+pursuant to this section and no review is available in 
+Superior Court regardless of whether the taxpayer  per-
+son subsequently makes payment and requests a re-
+fund. 
+Sec. J-6.  36 MRSA §171, as amended by PL 
+2001, c. 583, §3, is further amended to read: 
+§171.  Demand letter 
+1.  Taxes imposed by this Title.   If any tax im-
+posed by this Title is not paid on or before its due date 
+and no further administrative or judicial review of the 
+assessment is available under section 151, the asses-
+sor, within 3 years after administrative and judicial 
+review have been exhausted, may give the taxpayer 
+notice of the amount to be paid, specifically designat-
+ing the tax, interest and penalty due, and demand 
+payment of that amount within 10 days of that tax-
+payer's receipt of notice.  The notice must be given by 
+personal service or sent by certified mail.  The notice 
+must include a warning that, upon failure of that tax-
+payer to pay as demanded, the assessor may proceed to 
+collect the amount due by any collection method au-
+thorized by this Title.  The notice must also  describe 
+the procedures applicable to the levy and sale of prop-
+erty under section 176-A, the alternatives available to 
+the taxpayer that could forestall levy on property, in-
+cluding installment agreemen ts, and the provisions of 
+this Title relating to redemption of property and the 
+release of the lien on property  created by virtue of the 
+levy.  If the taxpayer has filed a petition for relief un-
+der the United States Bankruptcy Code, the running of 
+the 3-year period of limitation imposed by this section 
+is stayed until the bankruptcy case is closed or a dis-
+charge is granted, whichever occurs first. 
+2.  Other debts owed to State.   In the case of a 
+fee, fine, penalty or other obligation first owed to the 
+State on or after January 1, 1988 and authorized to be 
+collected by the bureau, the assessor, within 3 years 
+after the obligation is first placed with the bureau for 
+collection, may give the taxpayer notice of the amount 
+to be paid, including any interest and penalties pro-
+vided by law, and demand payment of that amount 
+within 10 days of that taxpayer's receipt of notice.  The 
+notice must be given by personal service or sent by 
+certified mail. The notice must include a warning that, 
+upon failure of that taxpayer to pay as demanded, the 
+assessor may proceed to collect the amount due by any 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 842
+collection method authorized by section 175-A or 
+176-A.  The notice must describe the procedures ap-
+plicable to the levy and sale of property under section 
+176-A, the alternatives ava ilable to the taxpayer that 
+could forestall levy on property, including installment 
+agreements, and the provisions  of this Title relating to 
+redemption of property and the release of the lien on 
+property created by virtue of the levy. 
+Sec. J-7.  36 MRSA §172, first ¶, as enacted 
+by PL 1981, c. 364, §11, is amended to read: 
+If any tax liability imposed under this Title that 
+has become final, other than property tax, assessed and 
+deemed final  a liability for a tax imposed  under this 
+Title Part 2,  remains unpaid in an amount exceeding 
+$1,000 for a period greater than 60 days after the tax-
+payer has received notice of such  that finality by per-
+sonal service or certified mail,  and the taxpayer r e-
+fuses fails to cooperate with the bureau in establishing 
+and remaining in compliance with a reasonable plan 
+for liquidating that liability, the State Tax Assessor 
+shall certify the liability and lack of cooperation: 
+Sec. J-8.  36 MRSA §175, sub-§2, as 
+amended by PL 2009, c. 496, §4, is further amended to 
+read: 
+2.  Failure to file or pay taxes; determination to 
+prevent renewal, reissuance or other extension of 
+license or certificate.  If the assessor determines that a 
+person who holds a license or  certificate of authority 
+issued by this State to conduct a profession, trade or 
+business has neglected or refused failed to file a return 
+at the time required under this Title or to pay a tax 
+liability due under this Title that has been demanded, 
+other than taxes due pursuant to Part 2, and the person 
+continues to fail to file or pay after at least 2 specific 
+written notices, each giving 30 days to respond, have 
+been sent by certified mail or served by a civil officer  
+first-class mail, then the assessor shall notify the per-
+son in writing by certified mail or personal service that 
+continued failure to file the required tax return or to 
+pay the overdue tax liability may result in loss of the 
+person's license or certificat e of authority.  If the per-
+son continues for a period in excess of 30 days from 
+notice of possible denial of renewal or reissuance of a 
+license or certificate of authority to fail to file or show 
+reason why the person is not required to file or if the 
+person continues not to pay, the assessor shall notify 
+the person in writing  by certified mail or personal ser-
+vice of the assessor's determination to prevent renewal, 
+reissuance or extension of the license or certificate of 
+authority by the issuing agency.  A review of this de-
+termination is available by requesting reconsideration 
+under section 151, subject to appeal to the Superior 
+Court as provided in section 151.  Either by failure to 
+proceed to the next step of appeal or by exhaustion of 
+the steps of appeal, the determination to prevent re-
+newal or reissuance of the li cense or certificate of au-
+thority becomes final unless otherwise determined on 
+appeal.  In any event, the license or certificate of au-
+thority remains in effect until all appeals have been 
+taken to their final conclusion. 
+Sec. J-9.  36 MRSA §176-A, sub-§1, ¶B-1 is 
+enacted to read: 
+B-1.  "Notice" means written notification served 
+personally or sent by certified mail, except with 
+respect to notice to a person who has consented in 
+writing to some other means of notification. 
+Sec. J-10.  36 MRSA §176-A, sub-§1, ¶D, as 
+enacted by PL 1989, c. 880, Pt. E, §3, is repealed. 
+Sec. J-11.  36 MRSA §176-A, sub-§2, ¶E, as 
+amended by PL 2001, c. 583, §5, is further amended to 
+read: 
+E.    The effect of a levy on salary or wages pay-
+able to or received by a taxpayer is continuous 
+from the date the levy is first made until the liabil-
+ity giving rise to the levy is satisfied.  Except as 
+otherwise provided by this paragraph, a levy on 
+any other intangible personal property or rights to 
+intangible personal property remains in effect un-
+til one year after the date that notice of levy and 
+demand under subsection 3, paragraph A is served 
+on received by  the person in possession of or li-
+able to the taxpayer with respect to intangible per-
+sonal property, including property that is first pos-
+sessed or liabilities that arise after the date of se r-
+vice receipt of the notice of levy and demand .  In 
+the case of a levy upon property held by a finan-
+cial institution described in subsection 3, para-
+graph A, the levy extends  only ex tends to ac-
+counts in existence on the date the notice of levy 
+and demand is served on received by the financial 
+institution, but includes deposits made or col-
+lected in those accounts after the notice of levy  is 
+served received .  A levy on intangible personal 
+property or rights to intangible personal property, 
+ownership of which is disputed at on the time date 
+that notice the levy is served  received, remains in 
+effect until one year after the dispute is resolved 
+by competent authority. 
+Sec. J-12.  36 MRSA §176-A, sub-§3, as 
+amended by PL 2005, c. 218, §6, is further amended to 
+read: 
+3.  Surrender of property or discharge of obli-
+gation; exceptions; personal liability; penalty.   A 
+surrender of property or discharge of obligation is 
+governed by this subsection. 
+A.    Except as otherwise provided in paragraph B, 
+any person who is  in possession of, or obligated 
+with respect to, property or rights to property sub-
+ject to levy upon which a levy has been made 
+shall, upon demand of the assessor, surrender any 
+such the property or rights or discharge any such  
+the obligation to the assessor within 21 days after 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 843
+receipt of the notice of levy, except that part of the 
+property or rights as  that is, at the time of the de-
+mand, subject to an attachment or execution under 
+any judicial process.  It is a defense to the liability 
+imposed by this subsection that the person refu s-
+ing who fails to comply with the terms of a notice 
+of a levy or that person's bailor has a valid claim 
+against the delinquent taxpayer accruing  that ac-
+crued prior to service  receipt of the notice of levy  
+or a valid security interest or lien upon the prop-
+erty of the taxpayer that was  perfected prior to 
+service receipt of the notice of levy ; but this de-
+fense exonerates the person refusing to comply 
+from liability is available only to the extent of that 
+claim, security interest or lien. 
+Any financial institution chartered under state or 
+federal law, including, but not limited to, trust 
+companies, savings banks, savings and loan asso-
+ciations, national banks and credit unions, shall 
+surrender to the assessor any deposits, including 
+any interest in the financial institution that would 
+otherwise be required to be surrendered under this 
+subsection only after 21 days after service  receipt 
+of the notice of levy, but not later than 30 days af-
+ter service receipt of the notice of levy.  Except as 
+provided in subsection 5, paragraph D, with re-
+spect to a levy on salary or wages, any person in 
+possession of, or obligated with respect to, prop-
+erty subject to a continuing levy against intangible 
+personal property, which property is first pos-
+sessed or which obligation first arises subsequent 
+to service  receipt of a notice of levy on such  by 
+that person, shall, upon demand of the assessor, 
+surrender the property or rights, or discharge the 
+obligation to the assessor within 30 days after the 
+property is first possessed or the obligation first 
+arises. 
+B.    A levy with respect to a life insurance or en-
+dowment contract is governed by this paragraph. 
+(1)  A levy on an organization with respect to 
+a life insurance or endowment contract issued 
+by that organization, without necessity for the 
+surrender of the contract document, consti-
+tutes a demand by the assessor for payment of 
+the amount described in subparagraph (2) and 
+the exercise of the right of the person against 
+whom the tax is assessed to the advance of 
+that amount.  The organization shall pay over 
+the amount no later than 90 days after service 
+receipt of the notice of levy.  Notice must in-
+clude a certification by the assessor that a 
+copy of the notice has been mailed to the per-
+son against whom the tax is assessed at that 
+person's last known address. 
+(2)  A levy under this paragraph is deemed to 
+be satisfied if the organization pays over to 
+the assessor the amount that the organization 
+could have advanced to the person against 
+whom the tax is assessed on the date pre-
+scribed in subparagraph (1) for the satisfac-
+tion of the levy, increased by the amount of 
+any advance, including contractual interest, 
+made to the person on or after the date the or-
+ganization had actual  received notice or oth-
+erwise had knowledge of the existence of the 
+lien with respect to which the levy is made, 
+other than an advance, including contractual 
+interest, made automatically to maintain the 
+contract in force under an agreement entered 
+into before the organization had any  received 
+such notice or had such knowledge. 
+(3)  The satisfaction of a levy under subpara-
+graph (2) is without prejudice to any civil ac-
+tion for the enforcement of any lien imposed 
+by section 175-A with respect to the contract. 
+C.    Any person who fails or refuses to surrender 
+any property or rights to property, subject to levy, 
+upon demand by the assessor: 
+(1)  Is liable in person and estate to the State 
+in a sum equal to the value of the property not 
+so surrendered, but not exceeding the amount 
+of taxes for the collection of which the levy 
+has been made, together with costs and inter-
+est at the rate determined pursuant to section 
+186 on the sum from the date of the levy.  
+Any amount, other than costs, recovered un-
+der this paragraph must be credited against 
+the tax liability for the collection of which the 
+levy was made; and 
+(2)  Without reasonable cause, is liable for a 
+penalty equal to 50% of the amount recover-
+able under subparagraph (1).  A part of the 
+penalty may not be credited against the tax li-
+ability for the collection of which the levy 
+was made. 
+It is lawful for the The assessor to may collect the 
+liability established by this paragraph by assess-
+ment and collection in the manner described in 
+this Part. 
+D.    Any person in possession of, or obligated 
+with respect to, property subject to levy upon 
+which a levy has been made, who, upon demand 
+by the assessor, surrenders  that property or rights 
+to that property, or discharges the obligation to the 
+assessor, or who pays a liability under paragraph 
+C, subparagraph (1) is discharged from any obli-
+gation or liability to the delinquent taxpayer with 
+respect to the property ar ising from the surrender 
+or payment.  In the case of a levy satisfied pursu-
+ant to paragraph B, the organization is discharged 
+from any obligation or liability to any beneficiary 
+arising from the surrender or payment. 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 844
+Sec. J-13.  36 MRSA §176-A, sub-§5, ¶D, as 
+enacted by PL 1989, c. 880, Pt. E, §3, is amended to 
+read: 
+D.    A levy upon salary and wages must specify 
+the amount of percentage to be surrendered and 
+delivered to the assessor by the taxpayer's em-
+ployer for each pay period, consistent with the 
+provisions of this paragraph.  Salaries and wages 
+are exempt from levy to the extent of 75% of the 
+taxpayer's disposable earnings for any pay period, 
+or an amount equal to the federal minimum hourly 
+wage multiplied by 30, multiplied by the number 
+of weeks in the pay period, whichever is less.  A 
+levy on salaries and wages is continuous from the 
+date on which the notice of levy is served received 
+until the delinquency is discharged and applies to 
+all pay periods commencing after the  that date on 
+which the notice of levy is served .  The assessor 
+shall notify the taxpayer's employer immediately  
+as soon as practicable  upon discharge of the de-
+linquency that the levy has been discontinued. 
+Sec. J-14.  36 MRSA §176-A, sub-§6, ¶A, as 
+amended by PL 1999, c. 699, Pt. D, §27 and affected 
+by §30, is further amended to read: 
+A.    As soon as practicable after seizure of prop-
+erty, the assessor shall give notice in writing  to 
+the owner of the property , or, in the case of per-
+sonal property, the possessor of the property, or 
+leave notice at the owner's or possessor's usual 
+place of abode or business , if any, within the 
+State.  If the owner or possessor cannot be readily 
+located, or has no dwe lling or place of business 
+within the State, the notice may be mailed to that 
+person's last known address  sent by first-class 
+mail.  In the case of real property, the notice must 
+be filed in the registry of deeds in the county 
+where the property is lo cated.  The notice must 
+specify the sum demanded and contain: 
+(1)  In the case of personal property, an ac-
+count of the property seized; and 
+(2)  In the case of real  property, a description 
+with reasonable certain ty of the property 
+seized. 
+In the case of levy on a motor vehicle that is the 
+subject of a Certificate of Title issued by the Sec-
+retary of State, a copy of the notice must be filed 
+with the Secretary of St ate, who shall note the 
+levy in the records of ownership of the motor ve-
+hicle in question.  In the case of levy on that type 
+of personal property, a security interest in which 
+may be perfected by filing in the office of the Sec-
+retary of State, a copy of the notice must be filed 
+in the office of the Secret ary of State, who shall 
+file the notice of levy as a financing statement. 
+Sec. J-15.  36 MRSA §176-A, sub-§6, ¶B, as 
+amended by PL 2009, c. 434, §10, is further amended 
+to read: 
+B.  The assessor, as soon as practicable after the 
+seizure of property, shall cause a notice to be pub-
+lished in a newspaper of general circulation within 
+the county where the seizur e is made, or, if there 
+is no such newspaper, post the notice at the city or 
+town hall nearest the pl ace where the seizure is 
+made and in at least 2 other public places.  In the 
+case of real property, the notice must be served on 
+sent by certified mail to  all persons holding an in-
+terest of record, including, without limitation, re-
+corded leases and security interest of all types, in 
+the property as reflected at the time the notice of 
+levy is recorded by the indices of the registry of 
+deeds in the county where the property is located.  
+In the case of personal property that is  a motor 
+vehicle subject to a certificate of title issued by 
+the Secretary of State, notice must be served on  
+sent by certified mail to  all persons holding a se-
+curity interest of record in the motor vehicle as set 
+forth in the records of the Secretary of State.  In 
+the case of personal property that may be  is  the 
+subject of a security intere st perfected by filing in 
+the office of the Secretary of State, notice must be 
+served upon  sent by certified mail to  all secured 
+parties claiming an interest in the property seized 
+as reflected at the time the notice of levy is re-
+corded in the records main tained by the Secretary 
+of State pursuant to Title 11.  The notice must 
+specify the property to be sold, subject to the li-
+abilities of prior encumbrances, if any, and the 
+time, place, manner and conditions of the sale.  If 
+levy is made without regard to the 10-day period 
+provided in section 171, public notice of sale of 
+the property seized may not be made within the 
+10-day period unless subsection 7 applies.  It is a 
+Class E crime to intentionally remove or deface 
+the posted notice of sale prior to the scheduled 
+sale date, unless the property has been redeemed 
+or the sale is for some other reason canceled.  The 
+assessor or any law enforcement officer may enter 
+onto the land if necessary to carry out the pur-
+poses of this section. 
+Sec. J-16.  36 MRSA §176-A, sub-§15, ¶A, 
+as enacted by PL 1989, c. 880, Pt. E, §3, is amended to 
+read: 
+A.    Who claims an interest in property that has 
+wrongfully been levied upon may apply to the as-
+sessor for a stay of proceedings under this section 
+at any time before the property has been sold but 
+within 5 days after receiving actual  notice of the  
+levy.  Any An action for a stay is governed by Ti-
+tle 5, section 11004; or 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 845
+PART K 
+Sec. K-1.  36 MRSA §187-B, sub-§1, as 
+amended by PL 2007, c. 627, §6, is further amended to 
+read: 
+1.  Failure to file return.   Any  A  person who 
+fails to make and file any return required under this 
+Title at or before the time the return becomes due is 
+liable for one of the following penalties if the person's 
+tax liability shown on such  that  return or otherwise 
+determined to be due is greater than $25. 
+A.  If the return is filed before or within 30 days 
+after the taxpayer receives from the assessor a 
+formal demand that the return be filed, or if the re-
+turn is not filed but the tax due is assessed by the 
+assessor before the taxpayer receives from the as-
+sessor a formal demand that the return be filed, 
+the penalty is $25 or 10% of the tax due, which-
+ever is greater. 
+B.  If the return is not filed within 30 days after 
+the taxpayer receives from the assessor a formal 
+demand that the return be filed, the penalty is 
+100% $25 or 25%  of the tax due, whichever is 
+greater.  The 30-day period provided by this para-
+graph is  must be  extended for up to 120 days if 
+the taxpayer requests an extension in writing prior 
+to the expiration of the original 30-day period. 
+C.  If the return is not filed and the assessor makes 
+a determination of jeopardy pursuant to section 
+145, the penalty is 100% 25% of the tax due. 
+This subsection does not apply to any a return required 
+pursuant to chapter 459 and  that is  administered pur-
+suant to the International Fuel Tax Agreement. 
+Sec. K-2.  Application.  This Part takes effect 
+October 1, 2011 and applies to penalties accruing un-
+der this section on or after October 1, 2011. 
+PART L 
+Sec. L-1.  36 MRSA §187-B, sub-§7, as 
+amended by PL 2007, c. 437, §5, is further amended to 
+read: 
+7.  Reasonable cause.   For reasonable cause, the 
+State Tax Assessor  The assessor  shall waive or abate 
+or, in the case of those penalties that do not accrue 
+automatically under subsection 6, refrain from impos-
+ing any penalty imposed by subsection 1; subsection , 
+1-A; subsection, 2; subsections , 4-A, 4-B, 5-A and  or 
+5-B; or by the terms of the International Fuel Tax 
+Agreement if grounds constituting reasonable cause 
+are established by the taxpayer or if the assessor de-
+termines that grounds constituting reasonable cause 
+are otherwise apparent .  Reasonable cause includes, 
+but is not limited to, the following circumstances: 
+A.  The failure to file or pay resulted directly from 
+erroneous information provided by the Bureau of 
+Revenue Services; 
+B.  The failure to file or pay resulted directly from 
+the death or serious illness of the taxpayer or a 
+member of the taxpayer's immediate family; 
+C.  The failure to file or pay resulted directly from 
+a natural disaster; 
+D.  A return that was due monthly was filed and 
+paid less than one month late and all of the tax-
+payer's returns and payments during the preceding 
+12 months were timely; 
+E.  A return that was due other than monthly was 
+filed and paid less than one month late and all of 
+the taxpayer's returns and payments during the 
+preceding 3 years were timely; 
+F.  The taxpayer has supplied substantial authority 
+justifying the failure to file or pay; or 
+G.  The amount subject to a penalty imposed by 
+subsections subsection 1, 2 and , 4-A; and subse c-
+tion or 5-A is de minimis when considered in rela-
+tion to the amount otherwise properly paid, the 
+reason for the failure to file or pay and the tax-
+payer's compliance history. 
+The Absent a determination by the assessor that 
+grounds constituting reasonable cause are otherwise 
+apparent, the  burden of establishing grounds for 
+waiver or abatement is on the taxpayer. 
+PART M 
+Sec. M-1.  36 MRSA §135, sub-§1, as 
+amended by PL 2007, c. 438, §7, is further amended to 
+read: 
+1.  Taxpayers.   Persons subject to tax under this 
+Title shall maintain such records as the State Tax As-
+sessor determines necessary for the reasonable admini-
+stration of this Title.  Records pertaining to taxes im-
+posed by chapters 371 and , 575 and 577 and by Part 8 
+must be retained as long as is required by applicable 
+federal law and regulation.  Records pertaining to the 
+special fuel tax user returns filed pursuant to section 
+3209, subsection 2 and the International Fuel Tax 
+Agreement pursuant to section 3209, subsection 1-B 
+must be retained for 4 years.   Records pertaining to all 
+other taxes imposed by this Title must be retained for a 
+period of at least 6 years.  The records must be kept in 
+such a manner as to ensure their security and accessi-
+bility for inspection by the assessor or any designated 
+agent engaged in the administration of this Title.  
+Sec. M-2.  36 MRSA §144, sub-§2, ¶A, as 
+amended by PL 2011, c. 211, §18, is further amended 
+to read: 
+A.  Subsection 1 does not apply in the case of 
+premiums imposed pursuant to Title 10, section 
+1020, subsection 6-A, sales and use taxes imposed 
+by Part 3, estate taxes imposed by chapter 575 or 
+577, income taxes imposed by Part 8 and any 
+
+PUBLIC  LAW,   C.  380  FIRST  REGULAR  SESSION  -  2011 
+ 846
+other tax imposed by this Title for which a spe-
+cific statutory refund provision exists. 
+Sec. M-3.  36 MRSA §4061, as enacted by PL 
+1981, c. 451, §7, is amended to read: 
+§4061.  Applicability of provisions 
+This chapter applies to the estates of persons who 
+die after June 30, 1986 and before January 1, 2013. 
+Sec. M-4.  36 MRSA §4062, sub-§1-A, ¶A, 
+as amended by PL 2009, c. 213, Pt. E, §1 and affected 
+by §6, is further amended to read: 
+A.  For the estates of decedents dying after De-
+cember 31, 2002, "feder al credit" means the 
+maximum credit against the tax on the federal 
+taxable estate for state death taxes determined un-
+der the Code, Section 2011 as of December 31, 
+2002 exclusive of the reduction of the maximum 
+credit contained in the Code, Section 2011(b)(2); 
+the period of limitations under the Code, Section 
+2011(c); and the termination provision contained 
+in the Code, Section 2011( f). The state death tax 
+deduction contained in the Code, Section 2058 
+must be disregarded. The unified credit must be 
+determined under the Code, Section 2010 as of 
+December 31, 2000. The termination provision 
+contained in the Code, Section 2210 must be dis-
+regarded.  Notwithstanding any other provision of 
+this Title to the contrary, the tax determined by 
+this chapter for estates of decedents dying after 
+December 31, 2009 must be determined in accor-
+dance with the law applicable to decedents dying 
+during calendar year 200 9, except that for pur-
+poses of calculation of the amount of property that 
+may be treated as Maine qualified terminable in-
+terest property under subsection 2-B, paragraph C, 
+the applicable exclusion amount must be deter-
+mined in accordance with the law applicable as of 
+the decedent's actual date of death; and 
+Sec. M-5.  36 MRSA §4062, sub-§3, as en-
+acted by PL 1981, c. 451, §7, is amended to read: 
+3.  Nonresident.  "Nonresident" means a natural 
+person domiciled in a jurisdiction other than Maine  
+this State at the time of his that person's death. 
+Sec. M-6.  36 MRSA §4062, sub-§6, as en-
+acted by PL 1981, c. 451, §7, is amended to read: 
+6.  Resident.  "Resident" means a natural person 
+domiciled in this State at the time of his  that person's  
+death. 
+Sec. M-7.  36 MRSA §4064, as amended by 
+PL 2007, c. 466, Pt. A, §62 and affected by §63, is 
+further amended to read: 
+§4064.  Tax on estate of nonresident  
+A tax is imposed upon the transfer of real property 
+and tangible personal property situated in this State 
+and held by an individual who dies prior to January 1, 
+2002 or after December 31, 2002 and who at the time 
+of death was not a resident of  this State. When real or 
+tangible personal prope rty has been transferred into a 
+trust or a limited liability company or other pass -
+through entity, the tax imposed by this section applies 
+as if the trust or limited liability company or other 
+pass-through entity did not exist and the property was 
+personally owned by the decedent.   Maine property is 
+subject to the tax imposed by this section to the extent 
+that such property is either  included in the decedent's 
+federal gross estate or is Maine elective property.  The 
+amount of this tax is equal to that proportion of the 
+federal credit that the value of the decedent's Maine 
+real and tangible personal pr operty in this State bears 
+to the value of the decedent's federal gross estate.  The 
+share of the federal credit used to determine the 
+amount of a nonresident individual's estate tax under 
+this section is computed without regard to whether the 
+specific real or tangible pe rsonal property located in 
+the State is marital deduction property. 
+Proceeds from the sale of property are taxable un-
+der this section if those p roceeds are included in the 
+federal gross estate and the sale was made in conte m-
+plation of death.  A sale of property made within 6 
+months prior to the death of the grantor is deemed to 
+be in contemplation of death within the meaning of 
+this section. 
+When real or tangible personal property is owned 
+by a pass-through entity, the entity must be disre-
+garded and the property must be treated as personally 
+owned by the decedent if the entity does not actively 
+carry on a business for the purpose of profit and gain; 
+the ownership of the property in the entity was not for 
+a valid business purpose; or the property was acquired 
+by other than a bona fide sale for full and adequate 
+consideration and the decedent retained a power with 
+respect to or interest in the property that would bring 
+the real or tangible personal property located in this 
+State within the decedent's federal gross estate. 
+Sec. M-8.  36 MRSA §4068, sub-§2, ¶B, as 
+enacted by PL 2005, c. 218, §43, is amended to read: 
+B.  The federal gross estate, increased by the 
+amount of adjusted taxable gifts made by the de-
+cedent after December 31, 1976 and by the aggre-
+gate amount of any specific gift tax exemption 
+under former Code, Section 2521 used by the de-
+cedent after September 8, 1976 exceed  and by 
+Maine elective property, exceeds  the exclusion 
+and related unified credit amounts specified in 
+section 4062, subsection 1-A. 
+Sec. M-9.  36 MRSA c. 577 is enacted to read: 
+
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  380 
+ 847
