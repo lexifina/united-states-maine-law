@@ -1,60 +1,51 @@
-# Chapter 12
+# An Act To Amend the
 
 CHAPTER 12
- S.P. 177 - L.D. 594 
-Resolve, To Enhance Economic 
-Development in the City of 
-Eastport by Facilitating the 
-Ability of the City of Eastport 
-To Transfer Ownership  
-of Property 
+ H.P. 1160 - L.D. 1577 
+An Act To Amend the  
+Winthrop Utilities  
+District Charter 
 Emergency preamble. Whereas, acts and re-
 solves of the Legislature do  not become effective until 
 90 days after adjournment unless enacted as emergen-
 cies; and 
-Whereas, the City of Eastport has determined 
-that the city no longer needs the property known as 
-"the Boat School Property"; and 
-Whereas, the City of Eastport is no longer fi-
-nancially able to continue to support the extensive 
-operating costs of the Boat School Property; and 
-Whereas, the City of Eastport has determined 
-that the sale of the Boat School Property is in the best 
-interest of the city; and 
+Whereas, the Winthrop Utilities District does 
+not have a provision in its charter to file a lien for 
+nonpayment of utility rates; and 
+Whereas, without such a provision the district is 
+unable to file a lien for nonpayment of utility rates; 
+and 
+Whereas, there are customers of the district who 
+have failed to pay the rates due; and 
+Whereas, the inability to file liens for nonpay-
+ment of utility rates is causing financial hardship for 
+the district; and 
+Whereas, to provide the district with the author-
+ity to file a lien for nonpayment of rates, it is necessary 
+that the following legislation take effect immediately; 
+and 
 Whereas, in the judgment of the Legislature, 
 these facts create an emerge ncy within the meaning of 
 the Constitution of Maine and require the following 
 legislation as immediately necessary for the preserva-
 tion of the public peace, hea lth and safety; now, there-
-fore, be it 
-Sec. 1.  Resolve 2007, c. 116, §1, amended. 
-Resolved: That Resolve 2007, c. 116, §1 is amended 
-to read: 
-Sec. 1.  Property interests to be conveyed.  
-Resolved:  That the Maine Community College Sys-
-tem shall transfer, as is, to the City of Eastport, with 
-no representations or warran ties, by release, quitclaim 
-deed without covenant 3 parcels of land, together with 
-the buildings located on the parcels of land, described 
-in Governor's Deed to Maine Technical College Sys-
-tem dated November 19, 2002 and recorded in Book 
-2693, Page 074 of the Washington County Registry of 
-Deeds as "EASTPORT Parcel One, Parcel Two and 
-Parcel Three" at Pages 076 to 079, together with any 
-and all interests in and easem ents and restrictions cur-
-rently on the parcels of land, if any, except that the 
-Maine Community College System shall reserve 
-easements that permit Washington County Community 
-College to access and use without charge until Sep-
-tember 1, 2008 all land and buildings currently used 
-by the college to deliver marine trades education and 
-in perpetuity the contiguous waterfront, ramps, piers, 
-docks and floats, together with all related rights of 
-automobile parking and college boat docking, hauling 
-and storage.  The City of Eastport may not tran sfer 
-ownership of the property conveyed to it pursuant to 
-this resolve without the consent of the Legislature. 
+fore, 
+Be it enacted by the People of the State of 
+Maine as follows: 
+
+FIRST  REGULAR  SESSION  -  2011  PRIVATE  AND  SPECIAL  LAW,   C.  14 
+1137 
+Sec. 1.  P&SL 1923, c. 98, §15-B is enacted to 
+read: 
+Sec. 15-B.  Collection of rates and assess-
+ments.  The collection of rates and assessments by 
+the treasurer of the district  is governed by the Maine 
+Revised Statutes, Title 38, sections 1203, 1204, 1205, 
+1206, 1207, 1207-A, 1208 and 1208-A.  Any notice of 
+impending automatic foreclosure issued by the district 
+pursuant to section 1208 must bear the name "Win-
+throp Utilities District" in all appropriate locations. 
 Emergency clause.  In view of the emergency 
 cited in the preamble, this legislation takes effect when 
 approved. 
-Effective March 31, 2011.
+Effective June 2, 2011.
