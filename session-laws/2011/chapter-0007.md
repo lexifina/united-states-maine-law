@@ -1,31 +1,18 @@
-# An Act To Qualify the Port of
+# An Act To Amend the Laws
 
 CHAPTER 7
- H.P. 440 - L.D. 557 
-An Act To Qualify the Port of 
-Eastport as Tax Exempt for 
-Purpose of Bonding 
+ H.P. 34 - L.D. 41 
+An Act To Amend the Laws 
+Governing the Maine Potato 
+Board 
 Emergency preamble. Whereas, acts and re-
 solves of the Legislature do  not become effective until 
 90 days after adjournment unless enacted as emergen-
 cies; and 
-Whereas, Private and Special Law 1977, chapter 
-14 established the Eastport Port Authority to provide 
-vitally needed economic stimulus to the City of East-
-port; and 
-Whereas, Private and Special Law 1979, chapter 
-8 increased the bonding authority of the Eastport Port 
-Authority to $6,000,000; and 
-Whereas, the federal Internal Revenue Service 
-has determined that Eastport Port Authority as cur-
-rently constituted does not qualify as a "political sub-
-division" under the Internal Revenue Code for pur-
-poses of issuing tax-exempt bonds; and 
-Whereas, the ability to exercise its current bond-
-ing authority on a tax-exempt basis will assist the 
-Eastport Port Authority to improve and expand its 
-facilities and contribute to job creation and economic 
-development in Washington County; and 
+Whereas, it is imperative that this legislation 
+take effect immediately because the increase in the 
+potato tax proposed in this legislation is scheduled to 
+take effect September 1, 2011; and 
 Whereas, in the judgment of the Legislature, 
 these facts create an emerge ncy within the meaning of 
 the Constitution of Maine and require the following 
@@ -34,77 +21,102 @@ tion of the public peace, hea lth and safety; now, there-
 fore, 
 Be it enacted by the People of the State of 
 Maine as follows: 
-Sec. 1.  P&SL 1977, c. 14, last ¶, as amended 
-by P&SL 1993, c. 82, §1, is further amended to read: 
-The directors are the administrative officers of the 
-authority and may employ assistants as they may con-
-sider necessary to carry out this Act.  They shall make 
-plans to obtain title to the wharf or wharves, or loca-
-tions for the wharf or wharve s, and they have the au-
-thority to acquire, construct, operate, maintain, repair 
-and replace piers, terminals, industrial parks and 
-transportation and warehouse facilities, roads, railways 
-and other facilities on the land and in the waters within 
-the limits of the City of Eastport, as will in their judg-
-ment improve and increase the harbor, docking and 
-warehousing facilities in the City of Eastport and enter 
-into contracts for administration, operations, manage-
-ment and consulting services within and beyond the 
-boundaries of the City of Eastport.  With the consent 
-of the Eastport city council, or a vote of a majority of 
-the Eastport city council, the  The  authority may take 
-or acquire within the limits of the City of Eastport, real 
-property by purchase or otherwise, by gift or grant,  or 
-by the exercise of the righ t of eminent domain, which 
-right is expressly delegated to the Eastport Port Au-
-thority, and hold the real property and rights and 
-easements to the real prop erty as the directors may 
-from time to time consider necessary for the purpose 
-of constructing and maintaining the Eastport Port Au-
-thority piers, docks and warehouses, highways and 
-other port facilities, and have has the right to construct 
-suitable buildings, filling stations,  and  restaurants or 
-engage in other business opportunities that are not in 
-direct competition with established businesses, and 
-have has  the authority to lease the same, upon the 
-terms as the directors or a majority of the directors 
-may determine to be in the best interests of the author-
-ity, the proceeds from leases  to accrue to the credit of 
-the Eastport Port Authority.  These wharves, buildings 
-and property are exempt from taxation by the City of 
-Eastport, except that this exemption does not exempt 
-any lessee or person in possession, other than the port 
-authority, from taxes or assessments payable under the 
-Maine Revised Statutes, Title 36, section 551.  The 
-Port Authority has the right to acquire property with-
-out the approval of the city  council, except that the 
-property so acquired may not be exempted from taxa-
-tion.  The authority shall render annually, at the end of 
-the fiscal year, an annual report to the city council, 
-showing financial reports, together with recommenda-
-tions and plans for the improvement and operation of 
-facilities.  The board of directors has the power to es-
-tablish bylaws and all rules and regulations governing 
-the operation and maintenance of facilities under the 
-control of the Eastport Port Authority; charge such 
-fees as may, in their judg ment, be necessary for park-
-ing, docking and storage privileges; contract for the 
-construction of the wharf or wharves,  or warehouse or 
+Sec. 1.  36 MRSA §4603, sub-§5, as amended 
+by PL 2005, c. 176, §2, is further amended to read: 
+5.  Meetings of executive councils and assem-
+blies.  Executive councils shall annually elect officers, 
+including a chair, vice-chair and secretary.  Each ex-
+ecutive council shall hold meetings from time to time, 
+no less than 2 times  once a year, upon call of the ex-
+ecutive council chair, a ma jority of the executive 
+council or upon call of the board.  Each assembly shall 
+hold meetings from time to time, no less than once a 
+year, upon call of a majority of its executive council or 
+upon call of the board, provided  except  that district 
+assemblies of growers may hold these meetings jointly 
+in statewide sessions or in concert with other assem-
+blies or groups of assemblies.  All meetings of assem-
+blies and executive councils must be open to the pub-
+lic and otherwise in compliance with Title 1, chapter 
+13. 
+Sec. 2.  36 MRSA §4603, sub-§6, as enacted 
+by PL 1985, c. 753, §§14 and 15, is amended to read: 
+6.  Composition of the board.   The board's 
+members shall be selected from  board consists of  the 
+executive councils as follows. following members:  
+A.  Two members shall be  elected by the execu-
+tive council of the tablesto ck growers' assemblies, 
+provided except  that no dealer may serve in this 
+capacity.; 
+B.  Two members shall be  elected by the execu-
+tive council of the seed growers' assemblies, pr o-
+vided except that no dealer may serve in this ca-
+pacity.; 
+C.  Two members shall be  elected by the execu-
+tive council of the processing growers' assemblies, 
+provided except  that no dealer may serve in this 
+capacity.; 
+D.  Three members shall be  One member  elected 
+by the executive council of  the dealers' assembly, 
+provided that at least one dealer member must 
+also be a potato grower.; 
+E.  Two members shall be  elected by the execu-
+tive council of the processors' assembly.; 
+F.  The immediate past president of the board; and 
+G.  One grower member elected at large from all 
+growers. 
+In the event of the permanen t disqualification or resig-
+nation of a board member, the executive council re-
+sponsible for electing that member shall elect a re-
+placement for the balance of the term remaining. 
+Sec. 3.  36 MRSA §4603, sub-§8, as enacted 
+by PL 1985, c. 753, §§14 and 15, is amended to read: 
+8.  Board meetings.  A regular annual meeting of 
+the board shall  must be held on a date determined by 
+the board.  Other meetings, of  which shall  there must  
+be at least monthly  6 per year , with the exception of 
+the months of May and September, shall be  may be  
+held upon call of the chairman chair or of a majority of 
+the board or by vote of the board.  A majority of the 
+board's members shall constitute  constitutes a quorum 
+at any board meeting. The vot e of a majority of board 
+members present shall constitute  constitutes the act of 
+the board at a meeting where a quorum is present.  All 
+board meetings shall  must  be open to the public and 
+shall must be in compliance with Title 1, chapter 13, 
+except as otherwise provided in this chapter. 
+Sec. 4.  36 MRSA §4605, sub-§1, as enacted 
+by PL 1985, c. 753, §§14 and 15, is amended to read: 
+1.  Rate.   A tax is levied and imposed at the rate 
+of $.05  $.06  per hundredweight, effective September 
+1, 2011, on all potatoes grown in this State, provided  
+except that no tax may be imposed on any potatoes 
+which that  are retained by the grower to be used by 
+him the grower  for seed purposes or for home con-
+sumption and provided further that  no tax may be im-
+posed on any potatoes received by a processor which  
+that are certified as unmerchantable by a federal state 
+inspector. 
+Sec. 5.  36 MRSA §4605, sub-§6, as amended 
+by PL 1991, c. 376, §58, is further amended to read: 
+6.  Records and reports.   Every shipper shall, on 
+or before the last day of each month, report to the State 
+Tax Assessor the quantity of potatoes received, sold or 
+shipped by the shipper during the preceding calendar 
+month and any additional information that the State 
+Tax Assessor determines pertinent, on forms furnished 
+by the State Tax Assessor.  At the time of filing the 
 
-PRIVATE  AND  SPECIAL  LAW,   C.  8  FIRST  REGULAR  SESSION  -  2011 
-1132 
-warehouses, and borrow money for these purposes; 
-arrange for its financing; and provide for its protection 
-by insurance against damage by fire, water or wind 
-and for any other casualty which  that  the directors 
-wish to insure against,  and for liability against injury 
-to persons and property.  The directors may accept 
-federal, state and private grants and contributions for 
-the purposes of this Act and may enter into partner-
-ships, joint ventures or other business relationships, 
-either directly or through an affiliate corporation 
-owned by the authority. 
+FIRST  REGULAR  SESSION  -  2011  PUBLIC  LAW,   C.  9 
+55 
+report, each shipper shall pay to the State Tax Asses-
+sor a tax at the rate of $.0 5 $.06  per hundredweight 
+upon all potatoes reported as purchased, sold or 
+shipped, subject to subsection 1. 
 Emergency clause.  In view of the emergency 
 cited in the preamble, this legislation takes effect when 
-approved. 
-Effective May 19, 2011.
+approved except that those sections of this Act that 
+amend the Maine Revised Statutes, Title 36, section 
+4605, subsections 1 and 6 take effect September 1, 
+2011. 
+Effective March 25, 2011, unless otherwise indicated.
