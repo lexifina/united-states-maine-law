@@ -1,0 +1,5 @@
+# Resolve, Directing the Commission on Governmental Ethics and Election Practices To Adopt Routine Technical Rules Governing the Maine Clean Election Act and Equipment Repurchase
+
+Resolve, Directing the Commission on Governmental Ethics and Election Practices To Adopt Routine Technical Rules Governing the Maine Clean Election Act and Equipment Repurchase
+
+Sec. 1. Commission on Governmental Ethics and Election Practices to adopt rules. Resolved: That the Commission on Governmental Ethics and Election Practices shall adopt rules governing the Maine Clean Election Act so that equipment that has been purchased for a candidate's campaign using Maine Clean Election Act funds must be sold for at least 75% of the original purchase price if the equipment is sold to the candidate or a member of the candidate's immediate family or campaign staff. Rules adopted in accordance with this resolve are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
