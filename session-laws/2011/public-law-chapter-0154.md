@@ -1,0 +1,15 @@
+# An Act To Promote the Financial Literacy of High School Students
+
+An Act To Promote the Financial Literacy of High School Students
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 20-A MRSA §254, sub-§13 is enacted to read: 13 . Technical assistance; integrated model for instruction in personal finance. The commissioner shall develop a program of technical assistance that promotes the importance of financial literacy and encourages school administrative units to implement an integrated model for instruction in personal finance that may be used in secondary schools as part of the instruction in social studies or mathematics required by section 4722, subsection 2, paragraphs B and C. The commissioner, in consultation with the Finance Authority of Maine, the Office of Securities within the Department of Professional and Financial Regulation, Jobs for Maine's Graduates, organizations representing banks, credit unions and financial professionals and other interested organizations promoting personal finance initiatives, shall prepare and distribute annually, in January, a report to school boards and superintendents that includes strategies and resources available to implement an integrated model for instruction in personal finance for use in secondary schools. The annual report must also be provided to the joint standing committee of the Legislature having jurisdiction over education matters, and the department shall post the report on its publicly accessible website.
+
+13 . Technical assistance; integrated model for instruction in personal finance. The commissioner shall develop a program of technical assistance that promotes the importance of financial literacy and encourages school administrative units to implement an integrated model for instruction in personal finance that may be used in secondary schools as part of the instruction in social studies or mathematics required by section 4722, subsection 2, paragraphs B and C. The commissioner, in consultation with the Finance Authority of Maine, the Office of Securities within the Department of Professional and Financial Regulation, Jobs for Maine's Graduates, organizations representing banks, credit unions and financial professionals and other interested organizations promoting personal finance initiatives, shall prepare and distribute annually, in January, a report to school boards and superintendents that includes strategies and resources available to implement an integrated model for instruction in personal finance for use in secondary schools. The annual report must also be provided to the joint standing committee of the Legislature having jurisdiction over education matters, and the department shall post the report on its publicly accessible website.
+
+Effective 90 days following adjournment of the 125th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 125th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 125th Legislature, First Regular Session, unless otherwise indicated.
