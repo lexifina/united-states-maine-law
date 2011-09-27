@@ -1,0 +1,5 @@
+# Resolve, Directing the Department of Public Safety, Division of Liquor Licensing and Compliance To Amend Its Rules Governing the Return of Spirits by Consumers
+
+Resolve, Directing the Department of Public Safety, Division of Liquor Licensing and Compliance To Amend Its Rules Governing the Return of Spirits by Consumers
+
+Sec. 1. Department of Public Safety's division of liquor licensing and compliance to amend rules. Resolved: That, no later than January 1, 2012, the Department of Public Safety's division of liquor licensing and compliance shall amend its rules regarding the return of spirits by a consumer. The rules must provide that an agency liquor store may permit the return of a bottle of spirits from a consumer if the bottle has not been opened or tampered with and is accompanied by a sales receipt that shows the bottle of spirits was purchased within the last 10 days from that agency liquor store. Rules adopted pursuant to this resolve are routine technical rules as defined in the Maine Revised Statutes, Title 5, chapter 375, subchapter 2-A.
