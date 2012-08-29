@@ -1,0 +1,45 @@
+# An Act To Provide Tax Relief for Maine's Citizens by Reducing Income Taxes
+
+An Act To Provide Tax Relief for Maine's Citizens by Reducing Income Taxes
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 5 MRSA §1518-A, as enacted by PL 2005, c. 2, Pt. A, §4 and affected by §14, is amended to read: § 1518-A. Tax Relief Fund for Maine Residents 1. Tax Relief Fund for Maine Residents. There is created the Tax Relief Fund for Maine Residents, referred to in this section as "the fund," which must be used to provide tax relief to residents of the State. The fund consists of all resources transferred to the fund under subsection 4 and section 1536 and other resources made available to the fund. The fund must be used to reduce the individual income tax rates to 4% pursuant to subsection 1-A. 1-A . Implementation. By September 1, 2014 and annually thereafter, if the State Controller determines that the benefits required under the Circuitbreaker Program under Title 36, chapter 907 have been fully funded, the State Controller shall inform the State Tax Assessor of the amount available in the fund for the purposes of subsection 1. A . By November 1st annually, the State Tax Assessor shall calculate the amount by which the income tax rates under Title 36, section 5111, subsections 1-C, 2-C and 3-C may be reduced during the subsequent tax year using the amount available from the fund. Bracket rate reductions must be a minimum of 0.2 percentage points in the first year in which reductions are made and a minimum of 0.1 percentage points in subsequent years. If sufficient funds are not available to pay for the minimum reduction, a rate reduction may not be made until the amount in the fund is sufficient to pay for the reduction. When the amount is sufficient to pay for the reduction, the reduction must first be applied equally to each bracket under Title 36, section 5111, subsections 1-C, 2-C and 3-C until the lower bracket reaches 4%. Funds available from the fund in subsequent years must be applied to reduce the higher bracket rates until there is a single bracket with a rate of 4%, after which future tax relief may be identified. B . The State Tax Assessor shall provide public notice of new bracket rates calculated under this subsection by November 15th annually. C . New bracket rates calculated under this subsection apply beginning with tax years that begin on or after January 1st of the calendar year following the determinations made under this subsection. 2. Nonlapsing fund. Any unexpended balance in the Tax Relief Fund for Maine Residents may not lapse but must be carried forward to be used pursuant to subsection 1 1-A . 3 . Transfer for income tax reduction. In the fiscal years immediately following the calculation of the income tax rate reduction under subsection 1-A, paragraph A, the State Tax Assessor shall certify to the State Controller the amount of the reduction in General Fund revenue by fiscal year, and the State Controller shall transfer from the fund the amount certified for the reduction in revenue attributable to adjustments made under subsection 1-A to the General Fund unappropriated surplus. 4 . Transfer from General Fund revenue growth. Beginning with fiscal year 2013-14 and before any other transfers from the General Fund, the State Controller shall transfer to the fund at the close of each fiscal year 40% of the amount by which General Fund budgeted revenue for that fiscal year exceeds the General Fund appropriation limitation calculated for that fiscal year under section 1534.
+
+§ 1518-A. Tax Relief Fund for Maine Residents
+
+1. Tax Relief Fund for Maine Residents. There is created the Tax Relief Fund for Maine Residents, referred to in this section as "the fund," which must be used to provide tax relief to residents of the State. The fund consists of all resources transferred to the fund under subsection 4 and section 1536 and other resources made available to the fund. The fund must be used to reduce the individual income tax rates to 4% pursuant to subsection 1-A.
+
+A . By November 1st annually, the State Tax Assessor shall calculate the amount by which the income tax rates under Title 36, section 5111, subsections 1-C, 2-C and 3-C may be reduced during the subsequent tax year using the amount available from the fund. Bracket rate reductions must be a minimum of 0.2 percentage points in the first year in which reductions are made and a minimum of 0.1 percentage points in subsequent years. If sufficient funds are not available to pay for the minimum reduction, a rate reduction may not be made until the amount in the fund is sufficient to pay for the reduction. When the amount is sufficient to pay for the reduction, the reduction must first be applied equally to each bracket under Title 36, section 5111, subsections 1-C, 2-C and 3-C until the lower bracket reaches 4%. Funds available from the fund in subsequent years must be applied to reduce the higher bracket rates until there is a single bracket with a rate of 4%, after which future tax relief may be identified.
+
+B . The State Tax Assessor shall provide public notice of new bracket rates calculated under this subsection by November 15th annually.
+
+C . New bracket rates calculated under this subsection apply beginning with tax years that begin on or after January 1st of the calendar year following the determinations made under this subsection.
+
+2. Nonlapsing fund. Any unexpended balance in the Tax Relief Fund for Maine Residents may not lapse but must be carried forward to be used pursuant to subsection 1 1-A .
+
+3 . Transfer for income tax reduction. In the fiscal years immediately following the calculation of the income tax rate reduction under subsection 1-A, paragraph A, the State Tax Assessor shall certify to the State Controller the amount of the reduction in General Fund revenue by fiscal year, and the State Controller shall transfer from the fund the amount certified for the reduction in revenue attributable to adjustments made under subsection 1-A to the General Fund unappropriated surplus.
+
+4 . Transfer from General Fund revenue growth. Beginning with fiscal year 2013-14 and before any other transfers from the General Fund, the State Controller shall transfer to the fund at the close of each fiscal year 40% of the amount by which General Fund budgeted revenue for that fiscal year exceeds the General Fund appropriation limitation calculated for that fiscal year under section 1534.
+
+Sec. 2. 5 MRSA §1536, sub-§1, as amended by PL 2011, c. 380, Pt. X, §2, is further amended to read: 1. Fourth priority reserve. The State Controller shall, as the 4th priority after the transfers to the State Contingent Account pursuant to section 1507, the transfers to the Loan Insurance Reserve pursuant to section 1511 and the transfers pursuant to section 1522 at the close of each fiscal year, transfer from the unappropriated surplus of the General Fund an amount equal to the amount available from the unappropriated surplus after all required deductions of appropriations, budgeted financial commitments and adjustments considered necessary by the State Controller have been made as follows: A. Thirty-five percent to the stabilization fund; B. Twenty Thirteen percent to the Retirement Allowance Fund established in section 17251; C. Twenty Thirteen percent to the Reserve for General Fund Operating Capital; D. Fifteen Nine percent to the Retiree Health Insurance Internal Service Fund established in section 1519 to be used solely for the purpose of amortizing the unfunded actuarial liability associated with future health benefits; and E. Ten percent to the Capital Construction and Improvements Reserve Fund established in section 1516-A . ; and F . Twenty percent to the Tax Relief Fund for Maine Residents established in section 1518-A.
+
+A. Thirty-five percent to the stabilization fund;
+
+B. Twenty Thirteen percent to the Retirement Allowance Fund established in section 17251;
+
+C. Twenty Thirteen percent to the Reserve for General Fund Operating Capital;
+
+D. Fifteen Nine percent to the Retiree Health Insurance Internal Service Fund established in section 1519 to be used solely for the purpose of amortizing the unfunded actuarial liability associated with future health benefits; and
+
+E. Ten percent to the Capital Construction and Improvements Reserve Fund established in section 1516-A . ; and
+
+F . Twenty percent to the Tax Relief Fund for Maine Residents established in section 1518-A.
+
+Sec. 3. Application. That section of this Act that amends the Maine Revised Statutes, Title 5, section 1536, subsection 1 applies to fiscal years beginning on or after July 1, 2012.
+
+Effective 90 days following adjournment of the 125th Legislature, Second Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 125th Legislature, Second Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 125th Legislature, Second Regular Session, unless otherwise indicated.
