@@ -1,0 +1,27 @@
+# An Act To Revise Maine's Unemployment Compensation Laws
+
+An Act To Revise Maine's Unemployment Compensation Laws
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 26 MRSA §1221, sub-§3, ¶A, as amended by PL 2005, c. 40, §1, is further amended to read: A. At the time the status of an employing unit is ascertained to be that of an employer, the commissioner shall establish and maintain, until the employer status is terminated, for the employer an experience rating record, to which are credited all the contributions that the employer pays on the employer's own behalf. This chapter may not be construed to grant any employer or individuals in the employer's service prior claims or rights to the amounts paid by the employer into the fund. Benefits paid to an eligible individual under the Maine Employment Security Law must be charged against the experience rating record of the claimant's most recent subject employer or to the General Fund if the otherwise chargeable experience rating record is that of an employer whose status as such has been terminated; except that no charge may be made to an individual employer but must be made to the General Fund if the commission finds that: (1) The claimant's separation from the claimant's last employer was for misconduct in connection with the claimant's employment or was voluntary without good cause attributable to the employer; (2) The claimant has refused to accept reemployment in suitable work when offered by a previous employer, without good cause attributable to the employer; (3) Benefits paid are not chargeable against any employer's experience rating record in accordance with section 1194, subsection 11, paragraphs B and C; (5) Reimbursements are made to a state, the Virgin Islands or Canada for benefits paid to a claimant under a reciprocal benefits arrangement as authorized in section 1082, subsection 12, as long as the wages of the claimant transferred to the other state, the Virgin Islands or Canada under such an arrangement are less than the amount of wages for insured work required for benefit purposes by section 1192, subsection 5; (6) The claimant was hired by the claimant's last employer to fill a position left open by a Legislator given a leave of absence under chapter 7, subchapter 5-A, and the claimant's separation from this employer was because the employer restored the Legislator to the position after the Legislator's leave of absence as required by chapter 7, subchapter 5-A; or (7) The claimant was hired by the claimant's last employer to fill a position left open by an individual who left to enter active duty in the United States military, and the claimant's separation from this employer was because the employer restored the military serviceperson to the person's former employment upon separation from military service . ; or (8) The claimant was hired by the claimant's last employer to fill a position left open by an individual given a leave of absence for family medical leave provided under Maine or federal law, and the claimant's separation from this employer was because the employer restored the individual to the position at the completion of the leave.
+
+(1) The claimant's separation from the claimant's last employer was for misconduct in connection with the claimant's employment or was voluntary without good cause attributable to the employer;
+
+(2) The claimant has refused to accept reemployment in suitable work when offered by a previous employer, without good cause attributable to the employer;
+
+(3) Benefits paid are not chargeable against any employer's experience rating record in accordance with section 1194, subsection 11, paragraphs B and C;
+
+(5) Reimbursements are made to a state, the Virgin Islands or Canada for benefits paid to a claimant under a reciprocal benefits arrangement as authorized in section 1082, subsection 12, as long as the wages of the claimant transferred to the other state, the Virgin Islands or Canada under such an arrangement are less than the amount of wages for insured work required for benefit purposes by section 1192, subsection 5;
+
+(6) The claimant was hired by the claimant's last employer to fill a position left open by a Legislator given a leave of absence under chapter 7, subchapter 5-A, and the claimant's separation from this employer was because the employer restored the Legislator to the position after the Legislator's leave of absence as required by chapter 7, subchapter 5-A; or
+
+(7) The claimant was hired by the claimant's last employer to fill a position left open by an individual who left to enter active duty in the United States military, and the claimant's separation from this employer was because the employer restored the military serviceperson to the person's former employment upon separation from military service . ; or
+
+(8) The claimant was hired by the claimant's last employer to fill a position left open by an individual given a leave of absence for family medical leave provided under Maine or federal law, and the claimant's separation from this employer was because the employer restored the individual to the position at the completion of the leave.
+
+Effective 90 days following adjournment of the 126th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 126th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 126th Legislature, First Regular Session, unless otherwise indicated.
