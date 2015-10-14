@@ -1,0 +1,21 @@
+# An Act To Clarify Rulemaking for Transportation of Public School Students
+
+An Act To Clarify Rulemaking for Transportation of Public School Students
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 20-A MRSA §5401, sub-§17, as enacted by PL 2007, c. 572, Pt. A, §5, is amended to read: 17. Rules; federal or state requirements for public preschool transportation. The department may adopt rules to implement the provisions of this section. A rule authorized or provisionally adopted by the department pursuant to this subsection or Title 29-A, section 2311 after January 1, 2008 that concerns the transportation of public preschool students is a major substantive rule and subject to legislative review in accordance with Title 5, chapter 375, subchapter 2-A. An amendment to a rule adopted pursuant to this subsection or Title 29-A, section 2311 prior to January 1, 2008 is considered a major substantive rule when the amendment concerns the transportation of public preschool students, and it is subject to legislative review in accordance with Title 5, chapter 375, subchapter 2-A. Should the Federal Government or the State require transportation of public preschool children, the department shall develop and adopt rules regarding such transportation, and those rules are major substantive rules as defined in Title 5, chapter 375, subchapter 2-A.
+
+17. Rules; federal or state requirements for public preschool transportation. The department may adopt rules to implement the provisions of this section. A rule authorized or provisionally adopted by the department pursuant to this subsection or Title 29-A, section 2311 after January 1, 2008 that concerns the transportation of public preschool students is a major substantive rule and subject to legislative review in accordance with Title 5, chapter 375, subchapter 2-A. An amendment to a rule adopted pursuant to this subsection or Title 29-A, section 2311 prior to January 1, 2008 is considered a major substantive rule when the amendment concerns the transportation of public preschool students, and it is subject to legislative review in accordance with Title 5, chapter 375, subchapter 2-A. Should the Federal Government or the State require transportation of public preschool children, the department shall develop and adopt rules regarding such transportation, and those rules are major substantive rules as defined in Title 5, chapter 375, subchapter 2-A.
+
+Sec. 2. 29-A MRSA §2311, as amended by PL 2007, c. 572, Pt. A, §17, is further amended to read: § 2311. Rules The Commissioner of Education may adopt or amend rules consistent with this Title and in accordance with the Maine Administrative Procedure Act, concerning school bus construction, equipment, operation and identification. Rules adopted pursuant to this section that concern the transportation of public preschool students are major substantive rules as defined in Title 5, chapter 375, subchapter 2-A. Should the Federal Government or the State require transportation of public preschool children, the Department of Education shall develop and adopt rules regarding such transportation, and those rules are major substantive rules as defined in Title 5, chapter 375, subchapter 2-A.
+
+§ 2311. Rules
+
+The Commissioner of Education may adopt or amend rules consistent with this Title and in accordance with the Maine Administrative Procedure Act, concerning school bus construction, equipment, operation and identification. Rules adopted pursuant to this section that concern the transportation of public preschool students are major substantive rules as defined in Title 5, chapter 375, subchapter 2-A. Should the Federal Government or the State require transportation of public preschool children, the Department of Education shall develop and adopt rules regarding such transportation, and those rules are major substantive rules as defined in Title 5, chapter 375, subchapter 2-A.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
