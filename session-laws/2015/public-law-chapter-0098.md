@@ -1,0 +1,17 @@
+# An Act To Amend the Laws Governing the Location of Motor Vehicle Excise Tax Collection for Motor Vehicles Owned by Public Utilities
+
+An Act To Amend the Laws Governing the Location of Motor Vehicle Excise Tax Collection for Motor Vehicles Owned by Public Utilities
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 36 MRSA §1484, sub-§3, ¶C, as amended by PL 2007, c. 627, §33, is repealed and the following enacted in its place: C . The excise tax on a motor vehicle owned by a corporation or a partnership must be paid to the place in which the owner's registered or main office is located, except that if the owner has an additional permanent place of business where motor vehicles are customarily kept, the tax on these vehicles must be paid to the place where that permanent place of business is located. The temporary location of an office and the stationing of vehicles in connection with a construction project of less than 24 months' duration are not considered to constitute a permanent place of business. If the owner is a foreign corporation or partnership not maintaining a place of business within the State, the excise tax must be paid to the Secretary of State. Within 3 years from the date of an excise tax levy under the authority of this paragraph, a municipality, county or motor vehicle owner that feels the excise tax has been improperly levied may request a determination of this question by the State Tax Assessor. The State Tax Assessor's determination is limited to the same 3-year period and is binding on all of the parties. Any of the parties may seek review of the determination in accordance with the Maine Rules of Civil Procedure, Rule 80-C. Within 30 days after receipt of notice of a determination made by the State Tax Assessor under this paragraph, a municipality or county that has incorrectly accepted excise tax money must pay the money, together with interest at the maximum rate established by the Treasurer of State pursuant to section 505, to the municipality or county identified in the determination as the proper place of payment.
+
+Within 3 years from the date of an excise tax levy under the authority of this paragraph, a municipality, county or motor vehicle owner that feels the excise tax has been improperly levied may request a determination of this question by the State Tax Assessor. The State Tax Assessor's determination is limited to the same 3-year period and is binding on all of the parties. Any of the parties may seek review of the determination in accordance with the Maine Rules of Civil Procedure, Rule 80-C. Within 30 days after receipt of notice of a determination made by the State Tax Assessor under this paragraph, a municipality or county that has incorrectly accepted excise tax money must pay the money, together with interest at the maximum rate established by the Treasurer of State pursuant to section 505, to the municipality or county identified in the determination as the proper place of payment.
+
+Sec. 2. Effective date. This Act takes effect January 1, 2017.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
