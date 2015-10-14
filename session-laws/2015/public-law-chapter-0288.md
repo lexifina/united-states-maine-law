@@ -1,0 +1,31 @@
+# An Act To Require Child-resistant Packaging for Nicotine Liquid Containers
+
+An Act To Require Child-resistant Packaging for Nicotine Liquid Containers
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 22 MRSA §1560-B is enacted to read: § 1560-B . Liquid nicotine 1 . Definitions. As used in this section, unless the context otherwise indicates, the following terms have the following meanings. A . "Child-resistant packaging" means packaging meeting the specifications in 16 Code of Federal Regulations, Section 1700.15(b) (2015) and tested by the method described in 16 Code of Federal Regulations, Section 1700.20 (2015). B . "Electronic nicotine delivery device" means any noncombustible device containing or delivering nicotine or any other substance intended for human consumption that employs a heating element, power source, electronic circuit or other electronic, chemical or mechanical means and that may be used to simulate smoking through inhalation of vapor or aerosol from the device, including, without limitation, a device manufactured, distributed, marketed or sold as an electronic cigarette, electronic cigar, electronic pipe, electronic hookah or so-called vape pen. "Electronic nicotine delivery device" does not include any product regulated as a drug or device by the United States Food and Drug Administration under Chapter V of the Federal Food, Drug, and Cosmetic Act. C . "Nicotine liquid container" means a container used to hold a liquid, gel or other substance containing nicotine that is sold, marketed or intended for use as or with an electronic nicotine delivery device. "Nicotine liquid container" does not include a cartridge or other container that contains a liquid or other substance containing nicotine and is sold, marketed or intended for use as long as the cartridge or other container is prefilled and sealed by the manufacturer and not intended to be opened by the consumer. 2 . Prohibition. Beginning January 1, 2016, a person may not sell, furnish, give away or offer to sell, furnish or give away a nicotine liquid container unless the container is child-resistant packaging. 3 . Penalties. This subsection applies to violations of subsection 2. A . A person who violates subsection 2 commits a civil violation for which a fine of $500 may be adjudged. B . A person who violates subsection 2 after having previously violated subsection 2 commits a civil violation for which a fine of $1,000 may be adjudged. C . A person who violates subsection 2 after having previously violated subsection 2 more than once commits a civil violation for which a fine of $5,000 may be adjudged. 4 . Repeal. The commissioner shall monitor the status of any effective date of final regulations issued by the United States Food and Drug Administration or by any other federal agency that mandate child-resistant packaging standards for nicotine liquid containers. The commissioner shall notify the joint standing committee of the Legislature having jurisdiction over health and human services matters when the final regulations have been adopted. The joint standing committee, upon receiving this notification, may report out a bill repealing this section.
+
+§ 1560-B . Liquid nicotine
+
+A . "Child-resistant packaging" means packaging meeting the specifications in 16 Code of Federal Regulations, Section 1700.15(b) (2015) and tested by the method described in 16 Code of Federal Regulations, Section 1700.20 (2015).
+
+B . "Electronic nicotine delivery device" means any noncombustible device containing or delivering nicotine or any other substance intended for human consumption that employs a heating element, power source, electronic circuit or other electronic, chemical or mechanical means and that may be used to simulate smoking through inhalation of vapor or aerosol from the device, including, without limitation, a device manufactured, distributed, marketed or sold as an electronic cigarette, electronic cigar, electronic pipe, electronic hookah or so-called vape pen. "Electronic nicotine delivery device" does not include any product regulated as a drug or device by the United States Food and Drug Administration under Chapter V of the Federal Food, Drug, and Cosmetic Act.
+
+C . "Nicotine liquid container" means a container used to hold a liquid, gel or other substance containing nicotine that is sold, marketed or intended for use as or with an electronic nicotine delivery device. "Nicotine liquid container" does not include a cartridge or other container that contains a liquid or other substance containing nicotine and is sold, marketed or intended for use as long as the cartridge or other container is prefilled and sealed by the manufacturer and not intended to be opened by the consumer.
+
+2 . Prohibition. Beginning January 1, 2016, a person may not sell, furnish, give away or offer to sell, furnish or give away a nicotine liquid container unless the container is child-resistant packaging.
+
+A . A person who violates subsection 2 commits a civil violation for which a fine of $500 may be adjudged.
+
+B . A person who violates subsection 2 after having previously violated subsection 2 commits a civil violation for which a fine of $1,000 may be adjudged.
+
+C . A person who violates subsection 2 after having previously violated subsection 2 more than once commits a civil violation for which a fine of $5,000 may be adjudged.
+
+4 . Repeal. The commissioner shall monitor the status of any effective date of final regulations issued by the United States Food and Drug Administration or by any other federal agency that mandate child-resistant packaging standards for nicotine liquid containers. The commissioner shall notify the joint standing committee of the Legislature having jurisdiction over health and human services matters when the final regulations have been adopted. The joint standing committee, upon receiving this notification, may report out a bill repealing this section.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
