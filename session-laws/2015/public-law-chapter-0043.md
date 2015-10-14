@@ -1,0 +1,13 @@
+# An Act To Repeal Outdated Statutory Sections Relating to Regional Ride Share Programs
+
+An Act To Repeal Outdated Statutory Sections Relating to Regional Ride Share Programs
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 10 MRSA c. 216, as amended, is repealed.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 127th Legislature, First Regular Session, unless otherwise indicated.
