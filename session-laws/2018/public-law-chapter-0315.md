@@ -1,0 +1,479 @@
+# An Act To Provide Funding for Geographic Information System Services
+
+An Act To Provide Funding for Geographic Information System Services
+
+Emergency preamble. Whereas, acts and resolves of the Legislature do not become effective until 90 days after adjournment unless enacted as emergencies; and
+
+Whereas, this legislation provides funding to the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information for the current fiscal year; and
+
+Whereas, certain obligations and expenses related to the provision of services by the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information to state agencies will become due and payable during the current fiscal year; and
+
+Whereas, in the judgment of the Legislature, these facts create an emergency within the meaning of the Constitution of Maine and require the following legislation as immediately necessary for the preservation of the public peace, health and safety; now, therefore,
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. Appropriations and allocations. The following appropriations and allocations are made. ADMINISTRATIVE AND FINANCIAL SERVICES, DEPARTMENT OF Revenue Services, Bureau of 0002 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $263,213 $265,725 GENERAL FUND TOTAL $263,213 $265,725 ADMINISTRATIVE AND FINANCIAL SERVICES, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $263,213 $265,725 DEPARTMENT TOTAL - ALL FUNDS $263,213 $265,725 AGRICULTURE, CONSERVATION AND FORESTRY, DEPARTMENT OF Office of the Commissioner 0401 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $102,512 $102,921 GENERAL FUND TOTAL $102,512 $102,921 OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $18,090 $18,163 OTHER SPECIAL REVENUE FUNDS TOTAL $18,090 $18,163 AGRICULTURE, CONSERVATION AND FORESTRY, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $102,512 $102,921 OTHER SPECIAL REVENUE FUNDS $18,090 $18,163 DEPARTMENT TOTAL - ALL FUNDS $120,602 $121,084 BAXTER STATE PARK AUTHORITY Baxter State Park Authority 0253 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $6,780 $6,818 OTHER SPECIAL REVENUE FUNDS TOTAL $6,780 $6,818 BAXTER STATE PARK AUTHORITY DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $6,780 $6,818 DEPARTMENT TOTAL - ALL FUNDS $6,780 $6,818 DEFENSE, VETERANS AND EMERGENCY MANAGEMENT, DEPARTMENT OF Administration - Maine Emergency Management Agency 0214 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. FEDERAL EXPENDITURES FUND 2017-18 2018-19 All Other $40,410 $40,640 FEDERAL EXPENDITURES FUND TOTAL $40,410 $40,640 DEFENSE, VETERANS AND EMERGENCY MANAGEMENT, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 FEDERAL EXPENDITURES FUND $40,410 $40,640 DEPARTMENT TOTAL - ALL FUNDS $40,410 $40,640 EDUCATION, DEPARTMENT OF School Finance and Operations Z078 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $5,644 $5,681 GENERAL FUND TOTAL $5,644 $5,681 EDUCATION, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $5,644 $5,681 DEPARTMENT TOTAL - ALL FUNDS $5,644 $5,681 ENVIRONMENTAL PROTECTION, DEPARTMENT OF Administration - Environmental Protection 0251 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $103,271 $103,753 GENERAL FUND TOTAL $103,271 $103,753 OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $44,604 $44,604 OTHER SPECIAL REVENUE FUNDS TOTAL $44,604 $44,604 ENVIRONMENTAL PROTECTION, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $103,271 $103,753 OTHER SPECIAL REVENUE FUNDS $44,604 $44,604 DEPARTMENT TOTAL - ALL FUNDS $147,875 $148,357 HEALTH AND HUMAN SERVICES, DEPARTMENT OF Office of the Commissioner 0142 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $27,655 $27,793 GENERAL FUND TOTAL $27,655 $27,793 OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $18,437 $18,529 OTHER SPECIAL REVENUE FUNDS TOTAL $18,437 $18,529 HEALTH AND HUMAN SERVICES, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $27,655 $27,793 OTHER SPECIAL REVENUE FUNDS $18,437 $18,529 DEPARTMENT TOTAL - ALL FUNDS $46,092 $46,322 HOUSING AUTHORITY, MAINE STATE Housing Authority - State 0442 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $6,780 $6,818 OTHER SPECIAL REVENUE FUNDS TOTAL $6,780 $6,818 HOUSING AUTHORITY, MAINE STATE DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $6,780 $6,818 DEPARTMENT TOTAL - ALL FUNDS $6,780 $6,818 INLAND FISHERIES AND WILDLIFE, DEPARTMENT OF Office of the Commissioner - Inland Fisheries and Wildlife 0529 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $108,102 $108,584 GENERAL FUND TOTAL $108,102 $108,584 INLAND FISHERIES AND WILDLIFE, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $108,102 $108,584 DEPARTMENT TOTAL - ALL FUNDS $108,102 $108,584 LABOR, DEPARTMENT OF Administration - Labor 0030 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $5,644 $5,681 GENERAL FUND TOTAL $5,644 $5,681 LABOR, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $5,644 $5,681 DEPARTMENT TOTAL - ALL FUNDS $5,644 $5,681 MARINE RESOURCES, DEPARTMENT OF Bureau of Policy and Management 0258 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. GENERAL FUND 2017-18 2018-19 All Other $59,729 $59,959 GENERAL FUND TOTAL $59,729 $59,959 MARINE RESOURCES, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $59,729 $59,959 DEPARTMENT TOTAL - ALL FUNDS $59,729 $59,959 PUBLIC SAFETY, DEPARTMENT OF Fire Marshal - Office of 0327 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $38,138 $38,368 OTHER SPECIAL REVENUE FUNDS TOTAL $38,138 $38,368 PUBLIC SAFETY, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $38,138 $38,368 DEPARTMENT TOTAL - ALL FUNDS $38,138 $38,368 PUBLIC UTILITIES COMMISSION Emergency Services Communication Bureau 0994 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $40,979 $41,209 OTHER SPECIAL REVENUE FUNDS TOTAL $40,979 $41,209 PUBLIC UTILITIES COMMISSION DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $40,979 $41,209 DEPARTMENT TOTAL - ALL FUNDS $40,979 $41,209 SECRETARY OF STATE, DEPARTMENT OF Administration - Motor Vehicles 0077 Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information. HIGHWAY FUND 2017-18 2018-19 All Other $6,212 $6,249 HIGHWAY FUND TOTAL $6,212 $6,249 SECRETARY OF STATE, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 HIGHWAY FUND $6,212 $6,249 DEPARTMENT TOTAL - ALL FUNDS $6,212 $6,249 SECTION TOTALS 2017-18 2018-19 GENERAL FUND $675,770 $680,097 HIGHWAY FUND $6,212 $6,249 FEDERAL EXPENDITURES FUND $40,410 $40,640 OTHER SPECIAL REVENUE FUNDS $173,808 $174,509 SECTION TOTAL - ALL FUNDS $896,200 $901,495
+
+ADMINISTRATIVE AND FINANCIAL SERVICES, DEPARTMENT OF
+
+Revenue Services, Bureau of 0002
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $263,213 $265,725 GENERAL FUND TOTAL $263,213 $265,725
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $263,213 | $265,725
+
+All Other
+
+GENERAL FUND TOTAL | $263,213 | $265,725
+
+ADMINISTRATIVE AND FINANCIAL SERVICES, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $263,213 $265,725 DEPARTMENT TOTAL - ALL FUNDS $263,213 $265,725
+
+ADMINISTRATIVE AND FINANCIAL SERVICES, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $263,213 | $265,725
+
+GENERAL FUND
+
+DEPARTMENT TOTAL - ALL FUNDS | $263,213 | $265,725
+
+AGRICULTURE, CONSERVATION AND FORESTRY, DEPARTMENT OF
+
+Office of the Commissioner 0401
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $102,512 $102,921 GENERAL FUND TOTAL $102,512 $102,921
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $102,512 | $102,921
+
+All Other
+
+GENERAL FUND TOTAL | $102,512 | $102,921
+
+OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $18,090 $18,163 OTHER SPECIAL REVENUE FUNDS TOTAL $18,090 $18,163
+
+OTHER SPECIAL REVENUE FUNDS | 2017-18 | 2018-19
+
+All Other | $18,090 | $18,163
+
+All Other
+
+OTHER SPECIAL REVENUE FUNDS TOTAL | $18,090 | $18,163
+
+AGRICULTURE, CONSERVATION AND FORESTRY, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $102,512 $102,921 OTHER SPECIAL REVENUE FUNDS $18,090 $18,163 DEPARTMENT TOTAL - ALL FUNDS $120,602 $121,084
+
+AGRICULTURE, CONSERVATION AND FORESTRY, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $102,512 | $102,921
+
+GENERAL FUND
+
+OTHER SPECIAL REVENUE FUNDS | $18,090 | $18,163
+
+OTHER SPECIAL REVENUE FUNDS
+
+DEPARTMENT TOTAL - ALL FUNDS | $120,602 | $121,084
+
+BAXTER STATE PARK AUTHORITY
+
+Baxter State Park Authority 0253
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $6,780 $6,818 OTHER SPECIAL REVENUE FUNDS TOTAL $6,780 $6,818
+
+OTHER SPECIAL REVENUE FUNDS | 2017-18 | 2018-19
+
+All Other | $6,780 | $6,818
+
+All Other
+
+OTHER SPECIAL REVENUE FUNDS TOTAL | $6,780 | $6,818
+
+BAXTER STATE PARK AUTHORITY DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $6,780 $6,818 DEPARTMENT TOTAL - ALL FUNDS $6,780 $6,818
+
+BAXTER STATE PARK AUTHORITY |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+OTHER SPECIAL REVENUE FUNDS | $6,780 | $6,818
+
+OTHER SPECIAL REVENUE FUNDS
+
+DEPARTMENT TOTAL - ALL FUNDS | $6,780 | $6,818
+
+DEFENSE, VETERANS AND EMERGENCY MANAGEMENT, DEPARTMENT OF
+
+Administration - Maine Emergency Management Agency 0214
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+FEDERAL EXPENDITURES FUND 2017-18 2018-19 All Other $40,410 $40,640 FEDERAL EXPENDITURES FUND TOTAL $40,410 $40,640
+
+FEDERAL EXPENDITURES FUND | 2017-18 | 2018-19
+
+All Other | $40,410 | $40,640
+
+All Other
+
+FEDERAL EXPENDITURES FUND TOTAL | $40,410 | $40,640
+
+DEFENSE, VETERANS AND EMERGENCY MANAGEMENT, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 FEDERAL EXPENDITURES FUND $40,410 $40,640 DEPARTMENT TOTAL - ALL FUNDS $40,410 $40,640
+
+DEFENSE, VETERANS AND EMERGENCY MANAGEMENT, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+FEDERAL EXPENDITURES FUND | $40,410 | $40,640
+
+FEDERAL EXPENDITURES FUND
+
+DEPARTMENT TOTAL - ALL FUNDS | $40,410 | $40,640
+
+EDUCATION, DEPARTMENT OF
+
+School Finance and Operations Z078
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $5,644 $5,681 GENERAL FUND TOTAL $5,644 $5,681
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $5,644 | $5,681
+
+All Other
+
+GENERAL FUND TOTAL | $5,644 | $5,681
+
+EDUCATION, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $5,644 $5,681 DEPARTMENT TOTAL - ALL FUNDS $5,644 $5,681
+
+EDUCATION, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $5,644 | $5,681
+
+GENERAL FUND
+
+DEPARTMENT TOTAL - ALL FUNDS | $5,644 | $5,681
+
+ENVIRONMENTAL PROTECTION, DEPARTMENT OF
+
+Administration - Environmental Protection 0251
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $103,271 $103,753 GENERAL FUND TOTAL $103,271 $103,753
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $103,271 | $103,753
+
+All Other
+
+GENERAL FUND TOTAL | $103,271 | $103,753
+
+OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $44,604 $44,604 OTHER SPECIAL REVENUE FUNDS TOTAL $44,604 $44,604
+
+OTHER SPECIAL REVENUE FUNDS | 2017-18 | 2018-19
+
+All Other | $44,604 | $44,604
+
+All Other
+
+OTHER SPECIAL REVENUE FUNDS TOTAL | $44,604 | $44,604
+
+ENVIRONMENTAL PROTECTION, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $103,271 $103,753 OTHER SPECIAL REVENUE FUNDS $44,604 $44,604 DEPARTMENT TOTAL - ALL FUNDS $147,875 $148,357
+
+ENVIRONMENTAL PROTECTION, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $103,271 | $103,753
+
+GENERAL FUND
+
+OTHER SPECIAL REVENUE FUNDS | $44,604 | $44,604
+
+OTHER SPECIAL REVENUE FUNDS
+
+DEPARTMENT TOTAL - ALL FUNDS | $147,875 | $148,357
+
+HEALTH AND HUMAN SERVICES, DEPARTMENT OF
+
+Office of the Commissioner 0142
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $27,655 $27,793 GENERAL FUND TOTAL $27,655 $27,793
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $27,655 | $27,793
+
+All Other
+
+GENERAL FUND TOTAL | $27,655 | $27,793
+
+OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $18,437 $18,529 OTHER SPECIAL REVENUE FUNDS TOTAL $18,437 $18,529
+
+OTHER SPECIAL REVENUE FUNDS | 2017-18 | 2018-19
+
+All Other | $18,437 | $18,529
+
+All Other
+
+OTHER SPECIAL REVENUE FUNDS TOTAL | $18,437 | $18,529
+
+HEALTH AND HUMAN SERVICES, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $27,655 $27,793 OTHER SPECIAL REVENUE FUNDS $18,437 $18,529 DEPARTMENT TOTAL - ALL FUNDS $46,092 $46,322
+
+HEALTH AND HUMAN SERVICES, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $27,655 | $27,793
+
+GENERAL FUND
+
+OTHER SPECIAL REVENUE FUNDS | $18,437 | $18,529
+
+OTHER SPECIAL REVENUE FUNDS
+
+DEPARTMENT TOTAL - ALL FUNDS | $46,092 | $46,322
+
+HOUSING AUTHORITY, MAINE STATE
+
+Housing Authority - State 0442
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $6,780 $6,818 OTHER SPECIAL REVENUE FUNDS TOTAL $6,780 $6,818
+
+OTHER SPECIAL REVENUE FUNDS | 2017-18 | 2018-19
+
+All Other | $6,780 | $6,818
+
+All Other
+
+OTHER SPECIAL REVENUE FUNDS TOTAL | $6,780 | $6,818
+
+HOUSING AUTHORITY, MAINE STATE DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $6,780 $6,818 DEPARTMENT TOTAL - ALL FUNDS $6,780 $6,818
+
+HOUSING AUTHORITY, MAINE STATE |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+OTHER SPECIAL REVENUE FUNDS | $6,780 | $6,818
+
+OTHER SPECIAL REVENUE FUNDS
+
+DEPARTMENT TOTAL - ALL FUNDS | $6,780 | $6,818
+
+INLAND FISHERIES AND WILDLIFE, DEPARTMENT OF
+
+Office of the Commissioner - Inland Fisheries and Wildlife 0529
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $108,102 $108,584 GENERAL FUND TOTAL $108,102 $108,584
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $108,102 | $108,584
+
+All Other
+
+GENERAL FUND TOTAL | $108,102 | $108,584
+
+INLAND FISHERIES AND WILDLIFE, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $108,102 $108,584 DEPARTMENT TOTAL - ALL FUNDS $108,102 $108,584
+
+INLAND FISHERIES AND WILDLIFE, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $108,102 | $108,584
+
+GENERAL FUND
+
+DEPARTMENT TOTAL - ALL FUNDS | $108,102 | $108,584
+
+LABOR, DEPARTMENT OF
+
+Administration - Labor 0030
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $5,644 $5,681 GENERAL FUND TOTAL $5,644 $5,681
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $5,644 | $5,681
+
+All Other
+
+GENERAL FUND TOTAL | $5,644 | $5,681
+
+LABOR, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $5,644 $5,681 DEPARTMENT TOTAL - ALL FUNDS $5,644 $5,681
+
+LABOR, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $5,644 | $5,681
+
+GENERAL FUND
+
+DEPARTMENT TOTAL - ALL FUNDS | $5,644 | $5,681
+
+MARINE RESOURCES, DEPARTMENT OF
+
+Bureau of Policy and Management 0258
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+GENERAL FUND 2017-18 2018-19 All Other $59,729 $59,959 GENERAL FUND TOTAL $59,729 $59,959
+
+GENERAL FUND | 2017-18 | 2018-19
+
+All Other | $59,729 | $59,959
+
+All Other
+
+GENERAL FUND TOTAL | $59,729 | $59,959
+
+MARINE RESOURCES, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 GENERAL FUND $59,729 $59,959 DEPARTMENT TOTAL - ALL FUNDS $59,729 $59,959
+
+MARINE RESOURCES, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $59,729 | $59,959
+
+GENERAL FUND
+
+DEPARTMENT TOTAL - ALL FUNDS | $59,729 | $59,959
+
+PUBLIC SAFETY, DEPARTMENT OF
+
+Fire Marshal - Office of 0327
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $38,138 $38,368 OTHER SPECIAL REVENUE FUNDS TOTAL $38,138 $38,368
+
+OTHER SPECIAL REVENUE FUNDS | 2017-18 | 2018-19
+
+All Other | $38,138 | $38,368
+
+All Other
+
+OTHER SPECIAL REVENUE FUNDS TOTAL | $38,138 | $38,368
+
+PUBLIC SAFETY, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $38,138 $38,368 DEPARTMENT TOTAL - ALL FUNDS $38,138 $38,368
+
+PUBLIC SAFETY, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+OTHER SPECIAL REVENUE FUNDS | $38,138 | $38,368
+
+OTHER SPECIAL REVENUE FUNDS
+
+DEPARTMENT TOTAL - ALL FUNDS | $38,138 | $38,368
+
+PUBLIC UTILITIES COMMISSION
+
+Emergency Services Communication Bureau 0994
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+OTHER SPECIAL REVENUE FUNDS 2017-18 2018-19 All Other $40,979 $41,209 OTHER SPECIAL REVENUE FUNDS TOTAL $40,979 $41,209
+
+OTHER SPECIAL REVENUE FUNDS | 2017-18 | 2018-19
+
+All Other | $40,979 | $41,209
+
+All Other
+
+OTHER SPECIAL REVENUE FUNDS TOTAL | $40,979 | $41,209
+
+PUBLIC UTILITIES COMMISSION DEPARTMENT TOTALS 2017-18 2018-19 OTHER SPECIAL REVENUE FUNDS $40,979 $41,209 DEPARTMENT TOTAL - ALL FUNDS $40,979 $41,209
+
+PUBLIC UTILITIES COMMISSION |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+OTHER SPECIAL REVENUE FUNDS | $40,979 | $41,209
+
+OTHER SPECIAL REVENUE FUNDS
+
+DEPARTMENT TOTAL - ALL FUNDS | $40,979 | $41,209
+
+SECRETARY OF STATE, DEPARTMENT OF
+
+Administration - Motor Vehicles 0077
+
+Initiative: Provides funding for the Department of Administrative and Financial Services, Office of Geographic Information Systems and Maine Library of Geographic Information.
+
+HIGHWAY FUND 2017-18 2018-19 All Other $6,212 $6,249 HIGHWAY FUND TOTAL $6,212 $6,249
+
+HIGHWAY FUND | 2017-18 | 2018-19
+
+All Other | $6,212 | $6,249
+
+All Other
+
+HIGHWAY FUND TOTAL | $6,212 | $6,249
+
+SECRETARY OF STATE, DEPARTMENT OF DEPARTMENT TOTALS 2017-18 2018-19 HIGHWAY FUND $6,212 $6,249 DEPARTMENT TOTAL - ALL FUNDS $6,212 $6,249
+
+SECRETARY OF STATE, DEPARTMENT OF |  | 
+
+DEPARTMENT TOTALS | 2017-18 | 2018-19
+
+HIGHWAY FUND | $6,212 | $6,249
+
+HIGHWAY FUND
+
+DEPARTMENT TOTAL - ALL FUNDS | $6,212 | $6,249
+
+SECTION TOTALS 2017-18 2018-19 GENERAL FUND $675,770 $680,097 HIGHWAY FUND $6,212 $6,249 FEDERAL EXPENDITURES FUND $40,410 $40,640 OTHER SPECIAL REVENUE FUNDS $173,808 $174,509 SECTION TOTAL - ALL FUNDS $896,200 $901,495
+
+SECTION TOTALS | 2017-18 | 2018-19
+
+GENERAL FUND | $675,770 | $680,097
+
+GENERAL FUND
+
+HIGHWAY FUND | $6,212 | $6,249
+
+HIGHWAY FUND
+
+FEDERAL EXPENDITURES FUND | $40,410 | $40,640
+
+FEDERAL EXPENDITURES FUND
+
+OTHER SPECIAL REVENUE FUNDS | $173,808 | $174,509
+
+OTHER SPECIAL REVENUE FUNDS
+
+SECTION TOTAL - ALL FUNDS | $896,200 | $901,495
+
+Emergency clause. In view of the emergency cited in the preamble, this legislation takes effect when approved.
+
+Effective 90 days following adjournment of the 128th Legislature, First Special Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 128th Legislature, First Special Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 128th Legislature, First Special Session, unless otherwise indicated.
