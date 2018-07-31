@@ -1,0 +1,21 @@
+# An Act To Prohibit Third Parties from Facilitating Transfers of Moose Permits for Consideration
+
+An Act To Prohibit Third Parties from Facilitating Transfers of Moose Permits for Consideration
+
+Be it enacted by the People of the State of Maine as follows:
+
+Sec. 1. 12 MRSA §11110, as repealed and replaced by PL 2015, c. 301, §14, is amended to read: § 11110. Transfer of hunting areas or zones 1. Transfer permitted. A person who has been assigned a designated hunting area, zone or season by the department for purposes of hunting a game animal may exchange that designated zone, area or season with another person assigned a different hunting zone, area or season for the same game animal for purposes of hunting that same game animal. The department may assist in the exchange to ensure that the permit holders meet the requirements of section 10756, but the State bears no responsibility for enforcing the terms of the exchange between the permit holders. The commissioner may adopt rules to implement this section. Rules adopted pursuant to this section are routine technical rules as defined in Title 5, chapter 375, subchapter 2-A. 2 . Transfer of moose permit for consideration prohibited. Notwithstanding subsection 1, the holder of a moose permit who has been assigned a designated hunting area, zone or season by the department may not exchange that designated zone, area or season with another person assigned a different hunting zone, area or season for any consideration other than the other person's different hunting zone, area or season. A person who violates this subsection commits a Class D crime. 3 . Facilitating for consideration transfer of a moose permit prohibited. A person may not facilitate for consideration the exchange of moose permits between holders of moose permits who are exchanging those permits pursuant to subsection 1. For purposes of this subsection, "facilitate for consideration" means to directly receive compensation or something of value solely as part of an exchange of moose permits. A person who violates this subsection commits a Class E crime.
+
+§ 11110. Transfer of hunting areas or zones
+
+1. Transfer permitted. A person who has been assigned a designated hunting area, zone or season by the department for purposes of hunting a game animal may exchange that designated zone, area or season with another person assigned a different hunting zone, area or season for the same game animal for purposes of hunting that same game animal. The department may assist in the exchange to ensure that the permit holders meet the requirements of section 10756, but the State bears no responsibility for enforcing the terms of the exchange between the permit holders. The commissioner may adopt rules to implement this section. Rules adopted pursuant to this section are routine technical rules as defined in Title 5, chapter 375, subchapter 2-A.
+
+2 . Transfer of moose permit for consideration prohibited. Notwithstanding subsection 1, the holder of a moose permit who has been assigned a designated hunting area, zone or season by the department may not exchange that designated zone, area or season with another person assigned a different hunting zone, area or season for any consideration other than the other person's different hunting zone, area or season. A person who violates this subsection commits a Class D crime.
+
+3 . Facilitating for consideration transfer of a moose permit prohibited. A person may not facilitate for consideration the exchange of moose permits between holders of moose permits who are exchanging those permits pursuant to subsection 1. For purposes of this subsection, "facilitate for consideration" means to directly receive compensation or something of value solely as part of an exchange of moose permits. A person who violates this subsection commits a Class E crime.
+
+Effective 90 days following adjournment of the 128th Legislature, Second Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 128th Legislature, Second Regular Session, unless otherwise indicated.
+
+Effective 90 days following adjournment of the 128th Legislature, Second Regular Session, unless otherwise indicated.
