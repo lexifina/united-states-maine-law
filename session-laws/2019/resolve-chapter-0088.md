@@ -1,0 +1,5 @@
+# Resolve, To Require the Department of Health and Human Services To Develop a Plan for Neurobehavioral Beds
+
+Resolve, To Require the Department of Health and Human Services To Develop a Plan for Neurobehavioral Beds
+
+Sec. 1. Department of Health and Human Services to develop a plan for neurobehavioral beds. Resolved: That the Department of Health and Human Services shall develop a plan to provide up to 16 new neurobehavioral beds in the State to serve individuals with brain injury and accompanying significant behavioral challenges who need short-term treatment for no longer than one year before transitioning to a long-term care environment. These individuals must be unable to be served appropriately in the community or in a nursing facility lacking specialized neurobehavioral services but must not need hospitalization. The department shall submit a report with the plan, together with any necessary legislation, to the Joint Standing Committee on Health and Human Services no later than January 30, 2020. The committee is authorized to report out a bill based on the report to the Second Regular Session of the 129th Legislature.
